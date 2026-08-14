@@ -1,0 +1,823 @@
+{
+ "genero": "Hoeglundina",
+ "fecha_verificacion": "2026-08-12T14:57:17-05:00",
+ "elegido": {
+  "genero": "Hoeglundina",
+  "nombre_buscado": "Hoeglundina",
+  "especie": "Hoeglundina elegans",
+  "fuente": "Zenodo",
+  "institucion": "Zenodo",
+  "url_imagen": "https://zenodo.org/api/records/13344303/files/figure.png/content",
+  "url_pagina": "https://zenodo.org/records/13344303",
+  "titulo": "FIGURE 11 in Pleistocene to Holocene benthic foraminiferal assemblages from the Peruvian continental margin",
+  "autor": "Erdem, Zeynep, Schönfeld, Joachim",
+  "descripcion": "FIGURE 11. SEM images; scale bar equals 200 μm. 1. Bolivina interjuncta 47-2; 168 cm, 2. Bolivina plicata microspheric form 416; 200 cm, 3. Bolivina plicata macrospheric form 416; 100 cm, 4. Bolivina spissa 52-2; 520 cm, 5. Uvigerina peregrina 416; 200 cm (different specimen depicted in optical microscope and SEM image), 6. Praeglobobulimina spinescens 47-2; 168 cm, 7. Stainforthia complanata 50-4; 210 cm, 8. Uvigerina auberiana 50-4; 350 cm, 9. Uvigerina semiornata 52-2; 230 cm, 10. Bolivina alata 50-4; 110 cm, 11. Buliminella cf. curta 50-4; 100 cm, 12.-13 Bulimina exilis 50-4; 100 cm & 350 ",
+  "lic_texto": "cc-by-4.0",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "2017",
+  "_crudo": {
+   "id": 13344303,
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "title": "FIGURE 11 in Pleistocene to Holocene benthic foraminiferal assemblages from the Peruvian continental margin",
+   "creators": [
+    {
+     "name": "Erdem, Zeynep",
+     "affiliation": null
+    },
+    {
+     "name": "Schönfeld, Joachim",
+     "affiliation": null
+    }
+   ],
+   "file": "figure.png"
+  },
+  "lic_id": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 2,
+  "requiere_atribucion": "Si",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 1,
+  "tipo_imagen": "MEB / SEM",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:16-05:00",
+  "snapshot": "http://web.archive.org/web/20250707235725/https://zenodo.org/records/13344303",
+  "snapshot_nota": "instantánea previa de 20250707235725",
+  "url_licencia_api": "https://zenodo.org/api/records/13344303",
+  "vistas_requeridas": 3,
+  "vistas_clase": "trocoespiral",
+  "vistas_paneles": "1",
+  "vistas_estado": "revisar",
+  "nota_vistas": "vistas por confirmar a ojo: lámina en mosaico: los paneles se tocan y no se pueden contar; vale solo si el recorte conserva el grupo de vistas del taxón",
+  "especie_vigente": "Hoeglundina elegans (d'Orbigny, 1826)",
+  "especie_etiqueta": "Hoeglundina elegans (d'Orbigny, 1826)",
+  "especie_autor": "(d'Orbigny, 1826)",
+  "especie_estado": "aceptado",
+  "especie_nota": "",
+  "paneles": [
+   {
+    "genero": "Hoeglundina",
+    "nombre_buscado": "Hoeglundina",
+    "especie": "Hoeglundina elegans",
+    "fuente": "Zenodo",
+    "institucion": "Zenodo",
+    "url_imagen": "https://zenodo.org/api/records/13344303/files/figure.png/content",
+    "url_pagina": "https://zenodo.org/records/13344303",
+    "titulo": "FIGURE 11 in Pleistocene to Holocene benthic foraminiferal assemblages from the Peruvian continental margin",
+    "autor": "Erdem, Zeynep, Schönfeld, Joachim",
+    "descripcion": "FIGURE 11. SEM images; scale bar equals 200 μm. 1. Bolivina interjuncta 47-2; 168 cm, 2. Bolivina plicata microspheric form 416; 200 cm, 3. Bolivina plicata macrospheric form 416; 100 cm, 4. Bolivina spissa 52-2; 520 cm, 5. Uvigerina peregrina 416; 200 cm (different specimen depicted in optical microscope and SEM image), 6. Praeglobobulimina spinescens 47-2; 168 cm, 7. Stainforthia complanata 50-4; 210 cm, 8. Uvigerina auberiana 50-4; 350 cm, 9. Uvigerina semiornata 52-2; 230 cm, 10. Bolivina alata 50-4; 110 cm, 11. Buliminella cf. curta 50-4; 100 cm, 12.-13 Bulimina exilis 50-4; 100 cm & 350 ",
+    "lic_texto": "cc-by-4.0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "2017",
+    "_crudo": {
+     "id": 13344303,
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "title": "FIGURE 11 in Pleistocene to Holocene benthic foraminiferal assemblages from the Peruvian continental margin",
+     "creators": [
+      {
+       "name": "Erdem, Zeynep",
+       "affiliation": null
+      },
+      {
+       "name": "Schönfeld, Joachim",
+       "affiliation": null
+      }
+     ],
+     "file": "figure.png"
+    },
+    "lic_id": "CC BY 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 2,
+    "requiere_atribucion": "Si",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 1,
+    "tipo_imagen": "MEB / SEM",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:16-05:00",
+    "snapshot": "http://web.archive.org/web/20250707235725/https://zenodo.org/records/13344303",
+    "snapshot_nota": "instantánea previa de 20250707235725",
+    "url_licencia_api": "https://zenodo.org/api/records/13344303",
+    "especie_vigente": "Hoeglundina elegans (d'Orbigny, 1826)",
+    "especie_etiqueta": "Hoeglundina elegans (d'Orbigny, 1826)",
+    "especie_autor": "(d'Orbigny, 1826)",
+    "especie_estado": "aceptado",
+    "especie_nota": "",
+    "etiqueta": "a",
+    "rol": "principal"
+   },
+   {
+    "genero": "Hoeglundina",
+    "nombre_buscado": "Hoeglundina",
+    "especie": "",
+    "fuente": "iDigBio",
+    "institucion": "",
+    "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:565499cb-57ae-4a28-857a-54d3bbf7bd59/full/!1920,1920/0/default.jpg",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/f67a2f6c-4843-4e62-8283-b51784a67574",
+    "titulo": "Pulvinulina partschiana (YPM IP 254175). Digital Image: Yale Peabody Museum; photo by Jessica Utrup 2022",
+    "autor": "Jessica Utrup",
+    "descripcion": "",
+    "lic_texto": "CC0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "f67a2f6c-4843-4e62-8283-b51784a67574",
+     "type": "mediarecords",
+     "etag": "546492984f2469b892aabf8dd958066c2a3325cd",
+     "data": {
+      "dcterms:type": "StillImage",
+      "ac:providerManagedID": "urn:uuid:565499cb-57ae-4a28-857a-54d3bbf7bd59",
+      "dc:creator": "Jessica Utrup",
+      "dc:type": "StillImage",
+      "dcterms:title": "Pulvinulina partschiana (YPM IP 254175). Digital Image: Yale Peabody Museum; photo by Jessica Utrup 2022",
+      "ac:comments": "irn:960453",
+      "ac:digitizationDate": "2022",
+      "dcterms:format": "image/jpeg",
+      "dc:format": "image/jpeg",
+      "coreid": "urn:uuid:ddb3e772-44ad-4126-b132-d947a5d87a7b",
+      "dcterms:identifier": "urn:uuid:565499cb-57ae-4a28-857a-54d3bbf7bd59",
+      "ac:metadataLanguage": "en",
+      "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:565499cb-57ae-4a28-857a-54d3bbf7bd59/full/!1920,1920/0/default.jpg",
+      "xmp:MetadataDate": "2022-05-21T15:48:12Z",
+      "dcterms:creator": "Jessica Utrup",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "uuid": "f67a2f6c-4843-4e62-8283-b51784a67574",
+      "format": "image/jpeg",
+      "recordset": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+      "dqs": 0.5454545454545454,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "records": [
+       "a29ae181-496f-4ea2-950e-6b079ec82230"
+      ],
+      "etag": "546492984f2469b892aabf8dd958066c2a3325cd",
+      "flags": [
+       "dwc_basisofrecord_invalid"
+      ],
+      "indexData": {
+       "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+       "dc:type": "StillImage",
+       "idigbio:etag": "546492984f2469b892aabf8dd958066c2a3325cd",
+       "idigbio:uuid": "f67a2f6c-4843-4e62-8283-b51784a67574",
+       "ac:comments": "irn:960453",
+       "coreid": "urn:uuid:ddb3e772-44ad-4126-b132-d947a5d87a7b",
+       "dcterms:identifier": "urn:uuid:565499cb-57ae-4a28-857a-54d3bbf7bd59",
+       "idigbio:recordIds": [
+        "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:565499cb-57ae-4a28-857a-54d3bbf7bd59"
+       ],
+       "idigbio:dateModified": "2022-12-06T21:22:39.577182",
+       "ac:metadataLanguage": "en",
+       "dcterms:creator": "Jessica Utrup",
+       "idigbio:parent": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+       "dcterms:type": "StillImage",
+       "ac:providerManagedID": "urn:uuid:565499cb-57ae-4a28-857a-54d3bbf7bd59",
+       "dc:creator": "Jessica Utrup",
+       "dcterms:title": "Pulvinulina partschiana (YPM IP 254175). Digital Image: Yale Peabody Museum; photo by Jessica Utrup 2022",
+       "ac:digitizationDate": "2022",
+       "dcterms:format": "image/jpeg",
+       "dc:format": "image/jpeg",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:565499cb-57ae-4a28-857a-54d3bbf7bd59/full/!1920,1920/0/default.jpg",
+       "xmp:MetadataDate": "2022-05-21T15:48:12Z",
+       "idigbio:siblings": {
+        "record": [
+         "a29ae181-496f-4ea2-950e-6b079ec82230"
+        ]
+       },
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:565499cb-57ae-4a28-857a-54d3bbf7bd59"
+      ],
+      "type": "stillimage",
+      "datemodified": "2022-12-06T21:22:39.577182+00:00",
+      "accessuri": "https://images.collections.yale.edu/iiif/2/ypm:565499cb-57ae-4a28-857a-54d3bbf7bd59/full/!1920,1920/0/default.jpg"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:08-05:00",
+    "etiqueta": "b",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Hoeglundina",
+    "nombre_buscado": "Hoeglundina",
+    "especie": "",
+    "fuente": "iDigBio",
+    "institucion": "",
+    "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:6a483506-1a68-4d4d-93bb-10a4622a9d28/full/!1920,1920/0/default.jpg",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/30b4c11e-bf72-49ad-b0dd-249f3430a59b",
+    "titulo": "Pulvinulina partschiana (YPM IP 254175). Digital Image: Yale Peabody Museum; photo by Jessica Utrup 2022",
+    "autor": "Jessica Utrup",
+    "descripcion": "",
+    "lic_texto": "CC0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "30b4c11e-bf72-49ad-b0dd-249f3430a59b",
+     "type": "mediarecords",
+     "etag": "279d233b659210994862367a2ee197254f95918c",
+     "data": {
+      "dcterms:type": "StillImage",
+      "ac:providerManagedID": "urn:uuid:6a483506-1a68-4d4d-93bb-10a4622a9d28",
+      "dc:creator": "Jessica Utrup",
+      "dc:type": "StillImage",
+      "dcterms:title": "Pulvinulina partschiana (YPM IP 254175). Digital Image: Yale Peabody Museum; photo by Jessica Utrup 2022",
+      "ac:comments": "irn:960374",
+      "ac:digitizationDate": "2022",
+      "dcterms:format": "image/jpeg",
+      "dc:format": "image/jpeg",
+      "coreid": "urn:uuid:ddb3e772-44ad-4126-b132-d947a5d87a7b",
+      "dcterms:identifier": "urn:uuid:6a483506-1a68-4d4d-93bb-10a4622a9d28",
+      "ac:metadataLanguage": "en",
+      "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:6a483506-1a68-4d4d-93bb-10a4622a9d28/full/!1920,1920/0/default.jpg",
+      "xmp:MetadataDate": "2022-05-21T15:49:07Z",
+      "dcterms:creator": "Jessica Utrup",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "uuid": "30b4c11e-bf72-49ad-b0dd-249f3430a59b",
+      "format": "image/jpeg",
+      "recordset": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+      "dqs": 0.5454545454545454,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "records": [
+       "a29ae181-496f-4ea2-950e-6b079ec82230"
+      ],
+      "etag": "279d233b659210994862367a2ee197254f95918c",
+      "flags": [
+       "dwc_basisofrecord_invalid"
+      ],
+      "indexData": {
+       "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+       "dc:type": "StillImage",
+       "idigbio:etag": "279d233b659210994862367a2ee197254f95918c",
+       "idigbio:uuid": "30b4c11e-bf72-49ad-b0dd-249f3430a59b",
+       "ac:comments": "irn:960374",
+       "coreid": "urn:uuid:ddb3e772-44ad-4126-b132-d947a5d87a7b",
+       "dcterms:identifier": "urn:uuid:6a483506-1a68-4d4d-93bb-10a4622a9d28",
+       "idigbio:recordIds": [
+        "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:6a483506-1a68-4d4d-93bb-10a4622a9d28"
+       ],
+       "idigbio:dateModified": "2022-12-06T21:22:39.577182",
+       "ac:metadataLanguage": "en",
+       "dcterms:creator": "Jessica Utrup",
+       "idigbio:parent": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+       "dcterms:type": "StillImage",
+       "ac:providerManagedID": "urn:uuid:6a483506-1a68-4d4d-93bb-10a4622a9d28",
+       "dc:creator": "Jessica Utrup",
+       "dcterms:title": "Pulvinulina partschiana (YPM IP 254175). Digital Image: Yale Peabody Museum; photo by Jessica Utrup 2022",
+       "ac:digitizationDate": "2022",
+       "dcterms:format": "image/jpeg",
+       "dc:format": "image/jpeg",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:6a483506-1a68-4d4d-93bb-10a4622a9d28/full/!1920,1920/0/default.jpg",
+       "xmp:MetadataDate": "2022-05-21T15:49:07Z",
+       "idigbio:siblings": {
+        "record": [
+         "a29ae181-496f-4ea2-950e-6b079ec82230"
+        ]
+       },
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:6a483506-1a68-4d4d-93bb-10a4622a9d28"
+      ],
+      "type": "stillimage",
+      "datemodified": "2022-12-06T21:22:39.577182+00:00",
+      "accessuri": "https://images.collections.yale.edu/iiif/2/ypm:6a483506-1a68-4d4d-93bb-10a4622a9d28/full/!1920,1920/0/default.jpg"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:08-05:00",
+    "etiqueta": "c",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Hoeglundina",
+    "nombre_buscado": "Hoeglundina",
+    "especie": "Hoeglundina elegans",
+    "fuente": "Zenodo",
+    "institucion": "Zenodo",
+    "url_imagen": "https://zenodo.org/api/records/13311130/files/figure.png/content",
+    "url_pagina": "https://zenodo.org/records/13311130",
+    "titulo": "FIGURE 15 in Illustrated guide to Pliocene foraminifera from Miyakojima, Ryukyu Island Arc, with comments on biostratigraph",
+    "autor": "Hanagata, S, Nobuhara, T",
+    "descripcion": "FIGURE 15. Family Epistominidae and Globorotaliidae. All scale bars = 0.1mm, unless otherwise indicated. 1, 2. Hoeglundina elegans (d'Orbigny) large form, 1: MPC-26324 from sample 2-2 (Minebari Formation, PL5); 2: MPC- 26325 from sample 4 (Minebari F., PL5). 3, 4. Clavatorella aff. suturanii Giannelli and Salvatorini, 3: MPC-25930 from sample 5 (Minebari F., PL5); 4: MPC-25931 from sample MK01 (Yonahama F., PL2). 5, 6. Globorotalia conoidea Walters, 5: MPC-25968 from sample 7 (Yonahama F., PL4); 6: MPC-25969 from sample 8-2 (Yonahama F., PL4). 7, 8. Globorotalia conomiozea Kennett, 7: MPC-2597",
+    "lic_texto": "cc-by-4.0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "2015",
+    "_crudo": {
+     "id": 13311130,
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "title": "FIGURE 15 in Illustrated guide to Pliocene foraminifera from Miyakojima, Ryukyu Island Arc, with comments on biostratigraph",
+     "creators": [
+      {
+       "name": "Hanagata, S",
+       "affiliation": null
+      },
+      {
+       "name": "Nobuhara, T",
+       "affiliation": null
+      }
+     ],
+     "file": "figure.png"
+    },
+    "lic_id": "CC BY 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 2,
+    "requiere_atribucion": "Si",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:16-05:00",
+    "etiqueta": "d",
+    "rol": "alternativa"
+   }
+  ],
+  "nota_alternativas": "3 imagen(es) alternativa(s) del mismo género, verificadas con los mismos criterios, para elegir la mejor al ilustrar: b) Pulvinulina partschiana (YPM IP 254175). Digital Image: Yale Peabody Museum; photo by Jessica Utrup 2022 [iDigBio, CC0 1.0]; c) Pulvinulina partschiana (YPM IP 254175). Digital Image: Yale Peabody Museum; photo by Jessica Utrup 2022 [iDigBio, CC0 1.0]; d) Hoeglundina elegans [Zenodo, CC BY 4.0]. Se publica UNA; la elegida es la que hay que acreditar"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Hoeglundina",
+   "especie": "Hoeglundina elegans",
+   "url_imagen": "https://zenodo.org/api/records/13344303/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13344303",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Hoeglundina",
+   "especie": "",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:565499cb-57ae-4a28-857a-54d3bbf7bd59/full/!1920,1920/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/f67a2f6c-4843-4e62-8283-b51784a67574",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Hoeglundina",
+   "especie": "",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:6a483506-1a68-4d4d-93bb-10a4622a9d28/full/!1920,1920/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/30b4c11e-bf72-49ad-b0dd-249f3430a59b",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Hoeglundina",
+   "especie": "Hoeglundina elegans",
+   "url_imagen": "https://zenodo.org/api/records/13311130/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13311130",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Hoeglundina",
+   "especie": "Hoeglundina elegans",
+   "url_imagen": "https://zenodo.org/api/records/13311128/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13311128",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "paneles": [
+  {
+   "genero": "Hoeglundina",
+   "nombre_buscado": "Hoeglundina",
+   "especie": "Hoeglundina elegans",
+   "fuente": "Zenodo",
+   "institucion": "Zenodo",
+   "url_imagen": "https://zenodo.org/api/records/13344303/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13344303",
+   "titulo": "FIGURE 11 in Pleistocene to Holocene benthic foraminiferal assemblages from the Peruvian continental margin",
+   "autor": "Erdem, Zeynep, Schönfeld, Joachim",
+   "descripcion": "FIGURE 11. SEM images; scale bar equals 200 μm. 1. Bolivina interjuncta 47-2; 168 cm, 2. Bolivina plicata microspheric form 416; 200 cm, 3. Bolivina plicata macrospheric form 416; 100 cm, 4. Bolivina spissa 52-2; 520 cm, 5. Uvigerina peregrina 416; 200 cm (different specimen depicted in optical microscope and SEM image), 6. Praeglobobulimina spinescens 47-2; 168 cm, 7. Stainforthia complanata 50-4; 210 cm, 8. Uvigerina auberiana 50-4; 350 cm, 9. Uvigerina semiornata 52-2; 230 cm, 10. Bolivina alata 50-4; 110 cm, 11. Buliminella cf. curta 50-4; 100 cm, 12.-13 Bulimina exilis 50-4; 100 cm & 350 ",
+   "lic_texto": "cc-by-4.0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "2017",
+   "_crudo": {
+    "id": 13344303,
+    "license": {
+     "id": "cc-by-4.0"
+    },
+    "title": "FIGURE 11 in Pleistocene to Holocene benthic foraminiferal assemblages from the Peruvian continental margin",
+    "creators": [
+     {
+      "name": "Erdem, Zeynep",
+      "affiliation": null
+     },
+     {
+      "name": "Schönfeld, Joachim",
+      "affiliation": null
+     }
+    ],
+    "file": "figure.png"
+   },
+   "lic_id": "CC BY 4.0",
+   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 2,
+   "requiere_atribucion": "Si",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 1,
+   "tipo_imagen": "MEB / SEM",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:16-05:00",
+   "snapshot": "http://web.archive.org/web/20250707235725/https://zenodo.org/records/13344303",
+   "snapshot_nota": "instantánea previa de 20250707235725",
+   "url_licencia_api": "https://zenodo.org/api/records/13344303",
+   "especie_vigente": "Hoeglundina elegans (d'Orbigny, 1826)",
+   "especie_etiqueta": "Hoeglundina elegans (d'Orbigny, 1826)",
+   "especie_autor": "(d'Orbigny, 1826)",
+   "especie_estado": "aceptado",
+   "especie_nota": "",
+   "etiqueta": "a",
+   "rol": "principal"
+  },
+  {
+   "genero": "Hoeglundina",
+   "nombre_buscado": "Hoeglundina",
+   "especie": "",
+   "fuente": "iDigBio",
+   "institucion": "",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:565499cb-57ae-4a28-857a-54d3bbf7bd59/full/!1920,1920/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/f67a2f6c-4843-4e62-8283-b51784a67574",
+   "titulo": "Pulvinulina partschiana (YPM IP 254175). Digital Image: Yale Peabody Museum; photo by Jessica Utrup 2022",
+   "autor": "Jessica Utrup",
+   "descripcion": "",
+   "lic_texto": "CC0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "f67a2f6c-4843-4e62-8283-b51784a67574",
+    "type": "mediarecords",
+    "etag": "546492984f2469b892aabf8dd958066c2a3325cd",
+    "data": {
+     "dcterms:type": "StillImage",
+     "ac:providerManagedID": "urn:uuid:565499cb-57ae-4a28-857a-54d3bbf7bd59",
+     "dc:creator": "Jessica Utrup",
+     "dc:type": "StillImage",
+     "dcterms:title": "Pulvinulina partschiana (YPM IP 254175). Digital Image: Yale Peabody Museum; photo by Jessica Utrup 2022",
+     "ac:comments": "irn:960453",
+     "ac:digitizationDate": "2022",
+     "dcterms:format": "image/jpeg",
+     "dc:format": "image/jpeg",
+     "coreid": "urn:uuid:ddb3e772-44ad-4126-b132-d947a5d87a7b",
+     "dcterms:identifier": "urn:uuid:565499cb-57ae-4a28-857a-54d3bbf7bd59",
+     "ac:metadataLanguage": "en",
+     "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:565499cb-57ae-4a28-857a-54d3bbf7bd59/full/!1920,1920/0/default.jpg",
+     "xmp:MetadataDate": "2022-05-21T15:48:12Z",
+     "dcterms:creator": "Jessica Utrup",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "uuid": "f67a2f6c-4843-4e62-8283-b51784a67574",
+     "format": "image/jpeg",
+     "recordset": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+     "dqs": 0.5454545454545454,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "records": [
+      "a29ae181-496f-4ea2-950e-6b079ec82230"
+     ],
+     "etag": "546492984f2469b892aabf8dd958066c2a3325cd",
+     "flags": [
+      "dwc_basisofrecord_invalid"
+     ],
+     "indexData": {
+      "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+      "dc:type": "StillImage",
+      "idigbio:etag": "546492984f2469b892aabf8dd958066c2a3325cd",
+      "idigbio:uuid": "f67a2f6c-4843-4e62-8283-b51784a67574",
+      "ac:comments": "irn:960453",
+      "coreid": "urn:uuid:ddb3e772-44ad-4126-b132-d947a5d87a7b",
+      "dcterms:identifier": "urn:uuid:565499cb-57ae-4a28-857a-54d3bbf7bd59",
+      "idigbio:recordIds": [
+       "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:565499cb-57ae-4a28-857a-54d3bbf7bd59"
+      ],
+      "idigbio:dateModified": "2022-12-06T21:22:39.577182",
+      "ac:metadataLanguage": "en",
+      "dcterms:creator": "Jessica Utrup",
+      "idigbio:parent": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+      "dcterms:type": "StillImage",
+      "ac:providerManagedID": "urn:uuid:565499cb-57ae-4a28-857a-54d3bbf7bd59",
+      "dc:creator": "Jessica Utrup",
+      "dcterms:title": "Pulvinulina partschiana (YPM IP 254175). Digital Image: Yale Peabody Museum; photo by Jessica Utrup 2022",
+      "ac:digitizationDate": "2022",
+      "dcterms:format": "image/jpeg",
+      "dc:format": "image/jpeg",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:565499cb-57ae-4a28-857a-54d3bbf7bd59/full/!1920,1920/0/default.jpg",
+      "xmp:MetadataDate": "2022-05-21T15:48:12Z",
+      "idigbio:siblings": {
+       "record": [
+        "a29ae181-496f-4ea2-950e-6b079ec82230"
+       ]
+      },
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:565499cb-57ae-4a28-857a-54d3bbf7bd59"
+     ],
+     "type": "stillimage",
+     "datemodified": "2022-12-06T21:22:39.577182+00:00",
+     "accessuri": "https://images.collections.yale.edu/iiif/2/ypm:565499cb-57ae-4a28-857a-54d3bbf7bd59/full/!1920,1920/0/default.jpg"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:08-05:00",
+   "etiqueta": "b",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Hoeglundina",
+   "nombre_buscado": "Hoeglundina",
+   "especie": "",
+   "fuente": "iDigBio",
+   "institucion": "",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:6a483506-1a68-4d4d-93bb-10a4622a9d28/full/!1920,1920/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/30b4c11e-bf72-49ad-b0dd-249f3430a59b",
+   "titulo": "Pulvinulina partschiana (YPM IP 254175). Digital Image: Yale Peabody Museum; photo by Jessica Utrup 2022",
+   "autor": "Jessica Utrup",
+   "descripcion": "",
+   "lic_texto": "CC0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "30b4c11e-bf72-49ad-b0dd-249f3430a59b",
+    "type": "mediarecords",
+    "etag": "279d233b659210994862367a2ee197254f95918c",
+    "data": {
+     "dcterms:type": "StillImage",
+     "ac:providerManagedID": "urn:uuid:6a483506-1a68-4d4d-93bb-10a4622a9d28",
+     "dc:creator": "Jessica Utrup",
+     "dc:type": "StillImage",
+     "dcterms:title": "Pulvinulina partschiana (YPM IP 254175). Digital Image: Yale Peabody Museum; photo by Jessica Utrup 2022",
+     "ac:comments": "irn:960374",
+     "ac:digitizationDate": "2022",
+     "dcterms:format": "image/jpeg",
+     "dc:format": "image/jpeg",
+     "coreid": "urn:uuid:ddb3e772-44ad-4126-b132-d947a5d87a7b",
+     "dcterms:identifier": "urn:uuid:6a483506-1a68-4d4d-93bb-10a4622a9d28",
+     "ac:metadataLanguage": "en",
+     "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:6a483506-1a68-4d4d-93bb-10a4622a9d28/full/!1920,1920/0/default.jpg",
+     "xmp:MetadataDate": "2022-05-21T15:49:07Z",
+     "dcterms:creator": "Jessica Utrup",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "uuid": "30b4c11e-bf72-49ad-b0dd-249f3430a59b",
+     "format": "image/jpeg",
+     "recordset": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+     "dqs": 0.5454545454545454,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "records": [
+      "a29ae181-496f-4ea2-950e-6b079ec82230"
+     ],
+     "etag": "279d233b659210994862367a2ee197254f95918c",
+     "flags": [
+      "dwc_basisofrecord_invalid"
+     ],
+     "indexData": {
+      "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+      "dc:type": "StillImage",
+      "idigbio:etag": "279d233b659210994862367a2ee197254f95918c",
+      "idigbio:uuid": "30b4c11e-bf72-49ad-b0dd-249f3430a59b",
+      "ac:comments": "irn:960374",
+      "coreid": "urn:uuid:ddb3e772-44ad-4126-b132-d947a5d87a7b",
+      "dcterms:identifier": "urn:uuid:6a483506-1a68-4d4d-93bb-10a4622a9d28",
+      "idigbio:recordIds": [
+       "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:6a483506-1a68-4d4d-93bb-10a4622a9d28"
+      ],
+      "idigbio:dateModified": "2022-12-06T21:22:39.577182",
+      "ac:metadataLanguage": "en",
+      "dcterms:creator": "Jessica Utrup",
+      "idigbio:parent": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+      "dcterms:type": "StillImage",
+      "ac:providerManagedID": "urn:uuid:6a483506-1a68-4d4d-93bb-10a4622a9d28",
+      "dc:creator": "Jessica Utrup",
+      "dcterms:title": "Pulvinulina partschiana (YPM IP 254175). Digital Image: Yale Peabody Museum; photo by Jessica Utrup 2022",
+      "ac:digitizationDate": "2022",
+      "dcterms:format": "image/jpeg",
+      "dc:format": "image/jpeg",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:6a483506-1a68-4d4d-93bb-10a4622a9d28/full/!1920,1920/0/default.jpg",
+      "xmp:MetadataDate": "2022-05-21T15:49:07Z",
+      "idigbio:siblings": {
+       "record": [
+        "a29ae181-496f-4ea2-950e-6b079ec82230"
+       ]
+      },
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:6a483506-1a68-4d4d-93bb-10a4622a9d28"
+     ],
+     "type": "stillimage",
+     "datemodified": "2022-12-06T21:22:39.577182+00:00",
+     "accessuri": "https://images.collections.yale.edu/iiif/2/ypm:6a483506-1a68-4d4d-93bb-10a4622a9d28/full/!1920,1920/0/default.jpg"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:08-05:00",
+   "etiqueta": "c",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Hoeglundina",
+   "nombre_buscado": "Hoeglundina",
+   "especie": "Hoeglundina elegans",
+   "fuente": "Zenodo",
+   "institucion": "Zenodo",
+   "url_imagen": "https://zenodo.org/api/records/13311130/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13311130",
+   "titulo": "FIGURE 15 in Illustrated guide to Pliocene foraminifera from Miyakojima, Ryukyu Island Arc, with comments on biostratigraph",
+   "autor": "Hanagata, S, Nobuhara, T",
+   "descripcion": "FIGURE 15. Family Epistominidae and Globorotaliidae. All scale bars = 0.1mm, unless otherwise indicated. 1, 2. Hoeglundina elegans (d'Orbigny) large form, 1: MPC-26324 from sample 2-2 (Minebari Formation, PL5); 2: MPC- 26325 from sample 4 (Minebari F., PL5). 3, 4. Clavatorella aff. suturanii Giannelli and Salvatorini, 3: MPC-25930 from sample 5 (Minebari F., PL5); 4: MPC-25931 from sample MK01 (Yonahama F., PL2). 5, 6. Globorotalia conoidea Walters, 5: MPC-25968 from sample 7 (Yonahama F., PL4); 6: MPC-25969 from sample 8-2 (Yonahama F., PL4). 7, 8. Globorotalia conomiozea Kennett, 7: MPC-2597",
+   "lic_texto": "cc-by-4.0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "2015",
+   "_crudo": {
+    "id": 13311130,
+    "license": {
+     "id": "cc-by-4.0"
+    },
+    "title": "FIGURE 15 in Illustrated guide to Pliocene foraminifera from Miyakojima, Ryukyu Island Arc, with comments on biostratigraph",
+    "creators": [
+     {
+      "name": "Hanagata, S",
+      "affiliation": null
+     },
+     {
+      "name": "Nobuhara, T",
+      "affiliation": null
+     }
+    ],
+    "file": "figure.png"
+   },
+   "lic_id": "CC BY 4.0",
+   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 2,
+   "requiere_atribucion": "Si",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:16-05:00",
+   "etiqueta": "d",
+   "rol": "alternativa"
+  }
+ ],
+ "nota_paneles": "cada panel es una imagen distinta con su propia licencia y su propia respuesta cruda en _crudo; los de rol «alternativa» son opciones para elegir, no partes de una misma figura"
+}

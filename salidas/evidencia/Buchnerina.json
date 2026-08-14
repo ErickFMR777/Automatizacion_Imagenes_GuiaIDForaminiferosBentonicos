@@ -1,0 +1,51 @@
+{
+ "genero": "Buchnerina",
+ "fecha_verificacion": "2026-07-29T23:33:53-05:00",
+ "elegido": null,
+ "alternativas_consideradas": [
+  {
+   "fuente": "Wikimedia Commons",
+   "nombre_buscado": "Buchnerina",
+   "especie": "Buchnerina castrensis",
+   "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Haeckel_Thalamophora_81.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Haeckel_Thalamophora_81.jpg",
+   "lic_id": "Dominio publico",
+   "estado_final": "dudosa",
+   "nivel": 3,
+   "motivo": "archivo de Commons sin subida institucional ni 'own work' verificable"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Buchnerina",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/49713be0-8167-43a0-8e97-8c98aa02038d",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/5f832850-160a-430e-9d8c-300d5cac40a1",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Buchnerina",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/b9040c59-d940-4172-972e-400a7488ba48",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/11adf3bc-2768-4df7-b2ed-732cab0348da",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Buchnerina",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/c1d75030-fae0-4fb9-a207-7c90b808f028",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/bbf202ec-3d5d-4034-b709-354f6857c317",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  }
+ ]
+}

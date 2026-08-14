@@ -1,0 +1,177 @@
+{
+ "genero": "Gypsina",
+ "fecha_verificacion": "2026-07-29T23:43:32-05:00",
+ "elegido": {
+  "genero": "Gypsina",
+  "nombre_buscado": "Gypsina",
+  "especie": "Orbitolina concava",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=12804795&h=1710",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/79dbecca-d644-44e1-905e-cbbdacfdb6f0",
+  "titulo": "Orbitolina concava vesicularis USNM PAL 375484 syntype",
+  "autor": "Jennifer Jett",
+  "descripcion": "Orbitolina concava vesicularis USNM PAL 375484 syntype",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 1710,
+  "alto": 2388,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "79dbecca-d644-44e1-905e-cbbdacfdb6f0",
+   "type": "mediarecords",
+   "etag": "dad8156b2c86a2e02e69b758d144114088c26419",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "2388",
+    "dc:creator": "Jennifer Jett",
+    "dc:type": "image",
+    "dcterms:title": "Orbitolina concava vesicularis USNM PAL 375484 syntype",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/370509122-7e3b-4d99-bc20-a868292ccf06",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m306f599fd-7a89-4fea-ae85-3568273d90f6",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Orbitolina concava vesicularis USNM PAL 375484 syntype",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12804795&h=1710",
+    "exif:PixelYDimension": "1710",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Orbitolina concava vesicularis",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 1710,
+    "uuid": "79dbecca-d644-44e1-905e-cbbdacfdb6f0",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 2388,
+    "records": [
+     "3c7d42ad-8a1d-4013-9aff-8d53e4ec0376"
+    ],
+    "etag": "dad8156b2c86a2e02e69b758d144114088c26419",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "1710",
+     "coreid": "http://n2t.net/ark:/65665/370509122-7e3b-4d99-bc20-a868292ccf06",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m306f599fd-7a89-4fea-ae85-3568273d90f6",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m306f599fd-7a89-4fea-ae85-3568273d90f6"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Orbitolina concava vesicularis USNM PAL 375484 syntype",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Jennifer Jett",
+     "dcterms:title": "Orbitolina concava vesicularis USNM PAL 375484 syntype",
+     "exif:PixelXDimension": "2388",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "3c7d42ad-8a1d-4013-9aff-8d53e4ec0376"
+      ]
+     },
+     "idigbio:etag": "dad8156b2c86a2e02e69b758d144114088c26419",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12804795&h=1710",
+     "dwc:scientificName": "Orbitolina concava vesicularis",
+     "idigbio:uuid": "79dbecca-d644-44e1-905e-cbbdacfdb6f0",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m306f599fd-7a89-4fea-ae85-3568273d90f6"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=12804795&h=1710"
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:08-05:00",
+  "obs_extra": [
+   "el ejemplar está etiquetado como «Orbitolina concava» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Gypsina. Citar la imagen indicando ambas denominaciones"
+  ],
+  "taxon_fuente": {
+   "genero_api": "Gypsina",
+   "nombre_vigente": "Orbitolina concava vesicularis",
+   "etiqueta": "Orbitolina concava vesicularis",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  },
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/79dbecca-d644-44e1-905e-cbbdacfdb6f0"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Europe PMC (PMC OA)",
+   "nombre_buscado": "Gypsina",
+   "especie": "Gypsina",
+   "url_imagen": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e9c7/6135384/3c3a3c8f7c1a/pone.0202746.g009.jpg",
+   "url_pagina": "https://europepmc.org/article/PMC/PMC6135384",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Gypsina",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=12804795&h=1710",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/79dbecca-d644-44e1-905e-cbbdacfdb6f0",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Gypsina",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=12804732&h=1482",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/8838f197-a6c2-41ca-b7c1-f7ee6b078ec4",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "correcciones": [
+  {
+   "fecha": "2026-07-30T12:09:07-05:00",
+   "motivo": "se corrigió la página fuente para que declare la licencia de la imagen (paso 18b)",
+   "campos": {
+    "url_licencia_api": {
+     "antes": null,
+     "ahora": "https://search.idigbio.org/v2/view/mediarecords/79dbecca-d644-44e1-905e-cbbdacfdb6f0"
+    }
+   }
+  }
+ ]
+}

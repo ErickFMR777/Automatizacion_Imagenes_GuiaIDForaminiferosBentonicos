@@ -1,0 +1,477 @@
+{
+ "batchcomplete": true,
+ "continue": {
+  "gsroffset": 5,
+  "continue": "gsroffset||"
+ },
+ "query": {
+  "pages": [
+   {
+    "pageid": 99213112,
+    "ns": 6,
+    "title": "File:XLIV.—On the nomenclature of the Foraminifera (IA biostor-90926).pdf",
+    "index": 5,
+    "imagerepository": "local",
+    "imageinfo": [
+     {
+      "user": "Fæ",
+      "size": 4342734,
+      "width": 689,
+      "height": 1183,
+      "pagecount": 13,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/XLIV.%E2%80%94On_the_nomenclature_of_the_Foraminifera_%28IA_biostor-90926%29.pdf",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:XLIV.%E2%80%94On_the_nomenclature_of_the_Foraminifera_(IA_biostor-90926).pdf",
+      "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=99213112",
+      "extmetadata": {
+       "DateTime": {
+        "value": "2021-01-24 07:07:31",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+       },
+       "ObjectName": {
+        "value": "<div class=\"fn\">\nXLIV.—On the nomenclature of the Foraminifera</div>",
+        "source": "commons-desc-page"
+       },
+       "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+       },
+       "Categories": {
+        "value": "PD-old-100-expired|Scans from the Internet Archive/unverified|CC-PD-Mark|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|Old books in Internet Archive additional collections|PD-old missing SDC copyright status",
+        "source": "commons-categories",
+        "hidden": ""
+       },
+       "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+       },
+       "Artist": {
+        "value": "<div class=\"fn value\">\n<dl><dd>W K Parker</dd>\n<dd>T R Jones</dd></dl></div>",
+        "source": "commons-desc-page"
+       },
+       "ImageDescription": {
+        "value": "<div class=\"description\">\nSubjects:</div>",
+        "source": "commons-desc-page"
+       },
+       "Credit": {
+        "value": "<dl><dd><a href=\"//archive.org/details/biostor-90926\" class=\"extiw\" title=\"iarchive:biostor-90926\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier</bdi>: biostor-90926</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/biostor-90926/biostor-90926.pdf\">https://archive.org/download/biostor-90926/biostor-90926.pdf</a></dd></dl>\n<ul><li>IA digitizing sponsor: BioStor</li></ul>",
+        "source": "commons-desc-page"
+       },
+       "LicenseShortName": {
+        "value": "Public domain",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "UsageTerms": {
+        "value": "Public domain",
+        "source": "commons-desc-page"
+       },
+       "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "Copyrighted": {
+        "value": "False",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "License": {
+        "value": "pd",
+        "source": "commons-templates",
+        "hidden": ""
+       }
+      },
+      "mime": "application/pdf"
+     }
+    ]
+   },
+   {
+    "pageid": 101257621,
+    "ns": 6,
+    "title": "File:Notes on British Foraminifera (IA jstor-111832).pdf",
+    "index": 4,
+    "imagerepository": "local",
+    "imageinfo": [
+     {
+      "user": "Fæ",
+      "size": 180567,
+      "width": 789,
+      "height": 1222,
+      "pagecount": 4,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Notes_on_British_Foraminifera_%28IA_jstor-111832%29.pdf",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Notes_on_British_Foraminifera_(IA_jstor-111832).pdf",
+      "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101257621",
+      "extmetadata": {
+       "DateTime": {
+        "value": "2021-03-09 22:04:54",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+       },
+       "ObjectName": {
+        "value": "<div class=\"fn\">\nNotes on British Foraminifera</div>",
+        "source": "commons-desc-page"
+       },
+       "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+       },
+       "Categories": {
+        "value": "PD-old-100-expired|Scans from the Internet Archive/unverified|CC-PD-Mark|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|Internet Archive (JSTOR cover page removed)|Old books in Internet Archive additional collections|PD-old missing SDC copyright status",
+        "source": "commons-categories",
+        "hidden": ""
+       },
+       "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+       },
+       "Artist": {
+        "value": "<div class=\"fn value\">\nJeffreys, J. Gwyn</div>",
+        "source": "commons-desc-page"
+       },
+       "ImageDescription": {
+        "value": "<div class=\"description\">\n<p>\"Notes on British Foraminifera\" is an article from &lt;a href=\"/search.php?query=collection%3Ajstor_procroyasocilon3%20AND%20volume%3A7\" rel=\"nofollow\"&gt;Proceedings of the Royal Society of London, Volume 7&lt;/a&gt;.</p> <p>View more articles from &lt;a href=\"/search.php?query=collection%3Ajstor_procroyasocilon3\" rel=\"nofollow\"&gt;Proceedings of the Royal Society of London&lt;/a&gt;.<br>View &lt;a href=\"<a rel=\"nofollow\" class=\"external free\" href=\"http://www.jstor.org/stable/10.2307/111832\">http://www.jstor.org/stable/10.2307/111832</a>\" rel=\"nofollow\"&gt;this article on JSTOR&lt;/a&gt;.<br>View &lt;a href=\"/download/jstor-111832/10.2307_111832.xml\" rel=\"nofollow\"&gt;this article's JSTOR metadata&lt;/a&gt;.<br></p><p>You may also retrieve all of this items metadata in JSON at the following URL: &lt;a href=\"<a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/metadata/jstor-111832\">https://archive.org/metadata/jstor-111832</a>\" rel=\"nofollow\"&gt;<a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/metadata/jstor-111832\">https://archive.org/metadata/jstor-111832</a>&lt;/a&gt;</p>\n<br>Subjects:</div>",
+        "source": "commons-desc-page"
+       },
+       "Credit": {
+        "value": "<dl><dd><a href=\"//archive.org/details/jstor-111832\" class=\"extiw\" title=\"iarchive:jstor-111832\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier</bdi>: jstor-111832</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/jstor-111832/111832.pdf\">https://archive.org/download/jstor-111832/111832.pdf</a></dd></dl>\n<ul><li>IA contributor: JSTOR</li></ul>",
+        "source": "commons-desc-page"
+       },
+       "LicenseShortName": {
+        "value": "Public domain",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "UsageTerms": {
+        "value": "Public domain",
+        "source": "commons-desc-page"
+       },
+       "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "Copyrighted": {
+        "value": "False",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "License": {
+        "value": "pd",
+        "source": "commons-templates",
+        "hidden": ""
+       }
+      },
+      "mime": "application/pdf"
+     }
+    ]
+   },
+   {
+    "pageid": 124321260,
+    "ns": 6,
+    "title": "File:Foraminifera Phototable.jpg",
+    "index": 3,
+    "imagerepository": "local",
+    "imageinfo": [
+     {
+      "user": "Felix QW",
+      "size": 1173303,
+      "width": 2205,
+      "height": 3114,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Foraminifera_Phototable.jpg",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Foraminifera_Phototable.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=124321260",
+      "extmetadata": {
+       "DateTime": {
+        "value": "2022-10-18 06:48:54",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+       },
+       "ObjectName": {
+        "value": "Foraminifera Phototable",
+        "source": "mediawiki-metadata"
+       },
+       "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+       },
+       "Categories": {
+        "value": "Foraminifera|Images with extracted images",
+        "source": "commons-categories",
+        "hidden": ""
+       },
+       "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+       },
+       "ImageDescription": {
+        "value": "Common benthic foraminiferal taxa in the North Atlantic seafloor surface sediments, found at a depth of 2389 m at 59.9664° latitude and −47.0353° longitude.\n1 Gyroidina orbicularis, a spiral view, b umbilical view, c apertural view. 2 Hansenisca soldanii, a spiral view, b umbilical view, c apertural view. 3 Oridorsalis sp., a spiral view, b umbilical view. 4 Cibicidoides wuellerstorfi, a umbilical view, b spiral view. 5 Elphidium incertum?. 6 Astrononion stelligerum, a side view, b apertural view.7 Pullenia quinqueloba, a side view, b apertural view. 8 Cassidulina reniforme. 9 Globocassidulina subglobosa. 10 Cassidulina laevigata. 11 Alabaminella weddellensis, a spiral view, b umbilical view. 12 Trifarina angulosa. 13 Uvigerina aculeata. 14 ?. 15 ?. 16 Trochammina inflata. 17 ?. Scale 100 μm.",
+        "source": "commons-desc-page"
+       },
+       "DateTimeOriginal": {
+        "value": "2019-09-26",
+        "source": "commons-desc-page"
+       },
+       "Credit": {
+        "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.sciencedirect.com/science/article/pii/S2352340919309096?via%3Dihub#fig2\">https://www.sciencedirect.com/science/article/pii/S2352340919309096?via%3Dihub#fig2</a>",
+        "source": "commons-desc-page"
+       },
+       "Artist": {
+        "value": "Anna Tikhonova, Sofia Merenkova, Sergei Korsun and Alexander Matul",
+        "source": "commons-desc-page"
+       },
+       "LicenseShortName": {
+        "value": "CC BY 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "UsageTerms": {
+        "value": "Creative Commons Attribution 4.0",
+        "source": "commons-desc-page"
+       },
+       "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by/4.0",
+        "source": "commons-desc-page"
+       },
+       "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "License": {
+        "value": "cc-by-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+       }
+      },
+      "mime": "image/jpeg"
+     }
+    ]
+   },
+   {
+    "pageid": 193384933,
+    "ns": 6,
+    "title": "File:Foraminifera (10.3897-BDJ.10.e87457) Figure 7.jpg",
+    "index": 2,
+    "imagerepository": "local",
+    "imageinfo": [
+     {
+      "user": "Christian Ferrer",
+      "size": 2987211,
+      "width": 2480,
+      "height": 3508,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Foraminifera_%2810.3897-BDJ.10.e87457%29_Figure_7.jpg",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Foraminifera_(10.3897-BDJ.10.e87457)_Figure_7.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=193384933",
+      "extmetadata": {
+       "DateTime": {
+        "value": "2026-06-04 21:02:23",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+       },
+       "ObjectName": {
+        "value": "Foraminifera (10.3897-BDJ.10.e87457) Figure 7",
+        "source": "mediawiki-metadata"
+       },
+       "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+       },
+       "Categories": {
+        "value": "Foraminifera|Amphicoryna|Lenticulina|Neolenticulina|Amphicoryna scalaris|Uvigerina|Trifarina bradyi|Trifarina angulosa|Media from Kireenko et al. 2022 - 10.3897/BDJ.10.e87457|Trifarina|Uvigerina mediterranea|Uvigerina peregrina|Fursenkoina fusiformis|Fursenkoina|Fursenkoina complanata|Geminospira bradyi|Geminospira|Robertinoides|Robertinoides bradyi|Neolenticulina variabilis|Lenticulina gibba",
+        "source": "commons-categories",
+        "hidden": ""
+       },
+       "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+       },
+       "ImageDescription": {
+        "value": "Figure 7.\n<dl><dd>Station 5656 MC (continued). 45 <i>Trifarina angulosa</i>, a side view, b apertural view; 46 <i>Trifarina bradyi</i>, a side view, b apertural view; 47 <i>Uvigerina mediterranea</i>; 48<i> Uvigerina peregrina</i>, a side view, b apertural view; 49 <i>Fursenkoina fusiformis</i>, a apertural view, b side view; 50 <i>Fursenkoina complanata</i>, a apertural view, b side view; 51 <i>Geminospira bradyi</i>, a apertural view, b side view; 52 <i>Robertinoides</i> sp., a side view, b lateral view; 53 <i>Robertinoides bradyi</i>, a apertural view, b side view; 54 <i>Neolenticulina variabilis</i>, a side view, b lateral view; 55 <i>Lenticulina gibba</i>; 56 <i>Amphicoryna scalaris</i>, a side view, b apertural view. Scale 100 µm.</dd></dl>",
+        "source": "commons-desc-page"
+       },
+       "DateTimeOriginal": {
+        "value": "2022-07-22",
+        "source": "commons-desc-page"
+       },
+       "Credit": {
+        "value": "Kireenko L, Tikhonova A, Kozina N, Matul A (2022) Image dataset of benthic foraminifera in multicorer and gravity corer sediments from north-western Scotland shelf (North Atlantic Ocean). <i>Biodiversity Data Journal</i> 10: e87457. <a rel=\"nofollow\" class=\"external free\" href=\"https://doi.org/10.3897/BDJ.10.e87457\">https://doi.org/10.3897/BDJ.10.e87457</a>",
+        "source": "commons-desc-page"
+       },
+       "Artist": {
+        "value": "Kireenko <i>et al.</i> (2022)",
+        "source": "commons-desc-page"
+       },
+       "Permission": {
+        "value": "<div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png\" decoding=\"async\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png\" decoding=\"async\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by/4.0/deed.en\" class=\"extiw\" title=\"creativecommons:by/4.0/deed.en\">Attribution 4.0 International</a> license.</div><div class=\"rlicense-desc\" style=\"text-align:start;\" dir=\"ltr\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> – to copy, distribute and transmit the work</li>\n<li><b>to remix</b> – to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li></ul></dd></dl>\n</div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by/4.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY 4.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution 4.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div>",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "LicenseShortName": {
+        "value": "CC BY 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "UsageTerms": {
+        "value": "Creative Commons Attribution 4.0",
+        "source": "commons-desc-page"
+       },
+       "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by/4.0",
+        "source": "commons-desc-page"
+       },
+       "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "License": {
+        "value": "cc-by-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+       }
+      },
+      "mime": "image/jpeg"
+     }
+    ]
+   },
+   {
+    "pageid": 193397344,
+    "ns": 6,
+    "title": "File:Foraminifera (10.3897-BDJ.10.e87457) Figure 12.jpg",
+    "index": 1,
+    "imagerepository": "local",
+    "imageinfo": [
+     {
+      "user": "Christian Ferrer",
+      "size": 3201371,
+      "width": 2540,
+      "height": 3584,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Foraminifera_%2810.3897-BDJ.10.e87457%29_Figure_12.jpg",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Foraminifera_(10.3897-BDJ.10.e87457)_Figure_12.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=193397344",
+      "extmetadata": {
+       "DateTime": {
+        "value": "2026-06-05 09:42:07",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+       },
+       "ObjectName": {
+        "value": "Foraminifera (10.3897-BDJ.10.e87457) Figure 12",
+        "source": "mediawiki-metadata"
+       },
+       "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+       },
+       "Categories": {
+        "value": "Foraminifera|Amphicoryna|Lenticulina|Neolenticulina|Amphicoryna scalaris|Amphicoryna separans|Bulimina|Bulimina marginata|Uvigerina|Trifarina bradyi|Trifarina angulosa|Trifarina fluens|Media from Kireenko et al. 2022 - 10.3897/BDJ.10.e87457|Bulimina aculeata|Trifarina|Uvigerina mediterranea|Uvigerina peregrina|Neolenticulina variabilis|Lenticulina gibba|Bulimina elongata",
+        "source": "commons-categories",
+        "hidden": ""
+       },
+       "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+       },
+       "ImageDescription": {
+        "value": "Figure 12.\n<dl><dd>Station 5656 GC (continued). 17 <i>Bulimina marginata</i>, a side view, b apertural view; 18 <i>Bulimina elongata</i>, a side view, b apertural view; 19 <i>Bulimina aculeata</i>, a side view, b apertural view; 20 <i>Bulimina aculeata</i>, a side view, b apertural view; 21 <i>Trifarina angulosa</i>, a side view, b apertural view; 22 <i>Trifarina fluens</i>, a side view, b apertural view; 23 <i>Trifarina bradyi</i>, a side view, b apertural view; 24 <i>Uvigerina peregrina</i>, a side view, b apertural view; 25 <i>Uvigerina mediterranea</i>, a side view, b apertural view; 26 <i>Amphicoryna scalaris</i>, a side view, b apertural view; 27 <i>Amphicoryna separans</i>, a side view, b apertural view; 28 <i>Neolenticulina variabilis</i>, a side view, b apertural view; 29 <i>Lenticulina gibba</i>, a side view, b apertural view. Scale 100 µm.</dd></dl>",
+        "source": "commons-desc-page"
+       },
+       "DateTimeOriginal": {
+        "value": "2022-07-22",
+        "source": "commons-desc-page"
+       },
+       "Credit": {
+        "value": "Kireenko L, Tikhonova A, Kozina N, Matul A (2022) Image dataset of benthic foraminifera in multicorer and gravity corer sediments from north-western Scotland shelf (North Atlantic Ocean). <i>Biodiversity Data Journal</i> 10: e87457. <a rel=\"nofollow\" class=\"external free\" href=\"https://doi.org/10.3897/BDJ.10.e87457\">https://doi.org/10.3897/BDJ.10.e87457</a>",
+        "source": "commons-desc-page"
+       },
+       "Artist": {
+        "value": "Kireenko <i>et al.</i> (2022)",
+        "source": "commons-desc-page"
+       },
+       "Permission": {
+        "value": "<div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png\" decoding=\"async\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png\" decoding=\"async\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by/4.0/deed.en\" class=\"extiw\" title=\"creativecommons:by/4.0/deed.en\">Attribution 4.0 International</a> license.</div><div class=\"rlicense-desc\" style=\"text-align:start;\" dir=\"ltr\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> – to copy, distribute and transmit the work</li>\n<li><b>to remix</b> – to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li></ul></dd></dl>\n</div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by/4.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY 4.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution 4.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div>",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "LicenseShortName": {
+        "value": "CC BY 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "UsageTerms": {
+        "value": "Creative Commons Attribution 4.0",
+        "source": "commons-desc-page"
+       },
+       "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by/4.0",
+        "source": "commons-desc-page"
+       },
+       "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "License": {
+        "value": "cc-by-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+       }
+      },
+      "mime": "image/jpeg"
+     }
+    ]
+   }
+  ]
+ }
+}

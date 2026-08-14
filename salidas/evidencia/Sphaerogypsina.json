@@ -1,0 +1,115 @@
+{
+ "genero": "Sphaerogypsina",
+ "fecha_verificacion": "2026-07-29T23:43:32-05:00",
+ "elegido": {
+  "genero": "Sphaerogypsina",
+  "nombre_buscado": "Sphaerogypsina",
+  "especie": "Sphaerogypsina globulus",
+  "fuente": "Zenodo",
+  "institucion": "Zenodo",
+  "url_imagen": "https://zenodo.org/api/records/15187965/files/figure.png/content",
+  "url_pagina": "https://zenodo.org/records/15187965",
+  "titulo": "FIG. 11. — A, B in Biostratigraphic revision and systematic discussion of Granorotalia sublobata Benedetti, Di Carlo & Pignatti, 2011",
+  "autor": "Deveciler, Ali",
+  "descripcion": "FIG. 11. — A, B, Alveolina cf. levantina Hottinger, 1960: A, almost axial section (20/K1/6/1); B, transversal section (20/K2/4/7). C-E, Asterigerina rotula (Kaufmann, 1867): C, equatorial section with stellate chambers around umbilicus, and axial section of Granorotalia sublobata Benedetti, Di Carlo & Pignatti, 2011 (20/K3/3/1a); D, axial section (20/K2/4/1); E, axial section (20/K1/1/2). F, Sphaerogypsina globulus (Reuss, 1848), transversal section showing globular test shape (20/K1/C/3). G-I, Gyroidinella magna (Le Calvez, 1949): G, transversal section (20/K3/1/2); H, nearly axial section (2",
+  "lic_texto": "cc-zero",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "2025",
+  "_crudo": {
+   "id": 15187965,
+   "license": {
+    "id": "cc-zero"
+   },
+   "title": "FIG. 11. — A, B in Biostratigraphic revision and systematic discussion of Granorotalia sublobata Benedetti, Di Carlo & Pignatti, 2011",
+   "creators": [
+    {
+     "name": "Deveciler, Ali",
+     "affiliation": "General Directorate of Mineral Research and Exploration, Department of Geological Researches, Ankara (Türkiye)"
+    }
+   ],
+   "file": "figure.png"
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:17-05:00",
+  "url_licencia_api": "https://zenodo.org/api/records/15187965",
+  "licencia_2a_pagina": "https://web.archive.org/web/20260811203907/https://zenodo.org/records/15187965",
+  "licencia_2a_nota": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Europe PMC (PMC OA)",
+   "nombre_buscado": "Sphaerogypsina",
+   "especie": "Sphaerogypsina globulus",
+   "url_imagen": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e9c7/6135384/3c3a3c8f7c1a/pone.0202746.g009.jpg",
+   "url_pagina": "https://europepmc.org/article/PMC/PMC6135384",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Sphaerogypsina",
+   "especie": "Sphaerogypsina globulus",
+   "url_imagen": "https://zenodo.org/api/records/15187965/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/15187965",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Sphaerogypsina",
+   "especie": "Sphaerogypsina globulus",
+   "url_imagen": "https://zenodo.org/api/records/10961680/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10961680",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "correcciones": [
+  {
+   "fecha": "2026-07-30T12:09:07-05:00",
+   "motivo": "se corrigió la página fuente para que declare la licencia de la imagen (paso 18b)",
+   "campos": {
+    "url_licencia_api": {
+     "antes": null,
+     "ahora": "https://zenodo.org/api/records/15187965"
+    }
+   }
+  },
+  {
+   "fecha": "2026-08-11T16:22:56-05:00",
+   "motivo": "la selección cambió después de escribir esta evidencia; se sincronizan los campos afectados",
+   "campos": {
+    "licencia_2a_pagina": {
+     "antes": null,
+     "ahora": "https://web.archive.org/web/20260811203907/https://zenodo.org/records/15187965"
+    },
+    "licencia_2a_nota": {
+     "antes": null,
+     "ahora": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)"
+    }
+   }
+  }
+ ]
+}

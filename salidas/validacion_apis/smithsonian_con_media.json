@@ -1,0 +1,2957 @@
+{
+ "status": 200,
+ "responseCode": 1,
+ "response": {
+  "rows": [
+   {
+    "id": "ld1-1643414855765-1643414873827-1",
+    "title": "Uvigerina altacostata Cushman & Ellisor, 1939",
+    "unitCode": "NMNHPALEO",
+    "type": "edanmdm",
+    "url": "edanmdm:nmnhpaleobiology_3142532",
+    "content": {
+     "freetext": {
+      "notes": [
+       {
+        "label": "Record Last Modified",
+        "content": "29 Jul 2022"
+       }
+      ],
+      "setName": [
+       {
+        "label": "See more items in",
+        "content": "Paleogeneral"
+       },
+       {
+        "label": "See more items in",
+        "content": "Types: Foraminifera"
+       },
+       {
+        "label": "See more items in",
+        "content": "Foraminiferida Primary Type Microslides"
+       },
+       {
+        "label": "See more items in",
+        "content": "Paleobiology"
+       }
+      ],
+      "publisher": [
+       {
+        "label": "Published Name",
+        "content": "Uvigerina altacostata Cushman & Ellisor, 1939"
+       }
+      ],
+      "dataSource": [
+       {
+        "label": "Data Source",
+        "content": "NMNH - Paleobiology Dept."
+       }
+      ],
+      "identifier": [
+       {
+        "label": "USNM Number",
+        "content": "CC25216"
+       }
+      ],
+      "taxonomicName": [
+       {
+        "label": "Taxonomy",
+        "content": "Chromista Foraminifera Globothalamea Rotaliana Rotaliida Uvigerinidae Uvigerininae"
+       }
+      ]
+     },
+     "indexedStructured": {
+      "topic": [
+       "Paleogeneral",
+       "Globothalamea"
+      ],
+      "tax_class": [
+       "Globothalamea"
+      ],
+      "tax_order": [
+       "Rotaliida"
+      ],
+      "tax_family": [
+       "Uvigerinidae"
+      ],
+      "tax_phylum": [
+       "Foraminifera"
+      ],
+      "tax_kingdom": [
+       "Chromista"
+      ],
+      "scientific_name": [
+       "Uvigerina altacostata Cushman & Ellisor, 1939"
+      ],
+      "online_media_type": [
+       "Images"
+      ]
+     },
+     "descriptiveNonRepeating": {
+      "guid": "http://n2t.net/ark:/65665/337578a8c-0a49-47af-bcd3-85d1ee79ef37",
+      "title": {
+       "label": "title",
+       "content": "Uvigerina altacostata Cushman & Ellisor, 1939"
+      },
+      "record_ID": "nmnhpaleobiology_3142532",
+      "unit_code": "NMNHPALEO",
+      "title_sort": "UVIGERINA ALTACOSTATA CUSHMAN ELLISOR 1939",
+      "data_source": "NMNH - Paleobiology Dept.",
+      "record_link": "http://n2t.net/ark:/65665/337578a8c-0a49-47af-bcd3-85d1ee79ef37",
+      "online_media": {
+       "media": [
+        {
+         "id": "media:NMNH-Uvigerinaaltacostatacc25216holo",
+         "guid": "http://n2t.net/ark:/65665/m3fa960c42-91a2-45df-9d40-aaea47064170",
+         "type": "Images",
+         "idsId": "ark:/65665/m3fa960c4291a245df9d40aaea47064170",
+         "usage": {
+          "access": "CC0"
+         },
+         "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3fa960c4291a245df9d40aaea47064170",
+         "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3fa960c4291a245df9d40aaea47064170/90",
+         "altTextAccessibility": "",
+         "extDescrAccessibility": "",
+         "resources": [
+          {
+           "label": "High-resolution JPEG",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinaaltacostatacc25216holo.jpg",
+           "width": 1912,
+           "height": 2552,
+           "dimensions": "1912x2552"
+          },
+          {
+           "label": "Screen Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinaaltacostatacc25216holo_screen"
+          },
+          {
+           "label": "Thumbnail Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinaaltacostatacc25216holo_thumb"
+          }
+         ]
+        }
+       ],
+       "mediaCount": 1
+      },
+      "metadata_usage": {
+       "access": "CC0"
+      }
+     }
+    },
+    "hash": "739632d9283346e7e67dc44e128bde825590959a",
+    "docSignature": "329696bcff291a19997834ce79616fc9",
+    "timestamp": "1663786884",
+    "lastTimeUpdated": "1752256997",
+    "version": "1752256619"
+   },
+   {
+    "id": "ld1-1643414855765-1643414874495-2",
+    "title": "Uvigerina exilis Cushman, 1948",
+    "unitCode": "NMNHPALEO",
+    "type": "edanmdm",
+    "url": "edanmdm:nmnhpaleobiology_3144552",
+    "content": {
+     "freetext": {
+      "notes": [
+       {
+        "label": "Record Last Modified",
+        "content": "29 Jul 2022"
+       }
+      ],
+      "setName": [
+       {
+        "label": "See more items in",
+        "content": "Paleogeneral"
+       },
+       {
+        "label": "See more items in",
+        "content": "Types: Foraminifera"
+       },
+       {
+        "label": "See more items in",
+        "content": "Foraminiferida Primary Type Microslides"
+       },
+       {
+        "label": "See more items in",
+        "content": "Paleobiology"
+       }
+      ],
+      "publisher": [
+       {
+        "label": "Published Name",
+        "content": "Uvigerina exilis Cushman, 1948"
+       }
+      ],
+      "dataSource": [
+       {
+        "label": "Data Source",
+        "content": "NMNH - Paleobiology Dept."
+       }
+      ],
+      "identifier": [
+       {
+        "label": "USNM Number",
+        "content": "CC45680"
+       }
+      ],
+      "taxonomicName": [
+       {
+        "label": "Taxonomy",
+        "content": "Chromista Foraminifera Globothalamea Rotaliana Rotaliida Uvigerinidae Uvigerininae"
+       }
+      ]
+     },
+     "indexedStructured": {
+      "topic": [
+       "Paleogeneral",
+       "Globothalamea"
+      ],
+      "tax_class": [
+       "Globothalamea"
+      ],
+      "tax_order": [
+       "Rotaliida"
+      ],
+      "tax_family": [
+       "Uvigerinidae"
+      ],
+      "tax_phylum": [
+       "Foraminifera"
+      ],
+      "tax_kingdom": [
+       "Chromista"
+      ],
+      "scientific_name": [
+       "Uvigerina exilis Cushman, 1948"
+      ],
+      "online_media_type": [
+       "Images"
+      ]
+     },
+     "descriptiveNonRepeating": {
+      "guid": "http://n2t.net/ark:/65665/386621461-b5af-4342-a6e8-9ab6336bcf1c",
+      "title": {
+       "label": "title",
+       "content": "Uvigerina exilis Cushman, 1948"
+      },
+      "record_ID": "nmnhpaleobiology_3144552",
+      "unit_code": "NMNHPALEO",
+      "title_sort": "UVIGERINA EXILIS CUSHMAN 1948",
+      "data_source": "NMNH - Paleobiology Dept.",
+      "record_link": "http://n2t.net/ark:/65665/386621461-b5af-4342-a6e8-9ab6336bcf1c",
+      "online_media": {
+       "media": [
+        {
+         "id": "media:NMNH-UvigerinaexilisCC45680holo1",
+         "guid": "http://n2t.net/ark:/65665/m3554dfa9b-37d7-4172-990d-6f1b571a5b8a",
+         "type": "Images",
+         "idsId": "ark:/65665/m3554dfa9b37d74172990d6f1b571a5b8a",
+         "usage": {
+          "access": "CC0"
+         },
+         "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3554dfa9b37d74172990d6f1b571a5b8a",
+         "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3554dfa9b37d74172990d6f1b571a5b8a/90",
+         "altTextAccessibility": "",
+         "extDescrAccessibility": "",
+         "resources": [
+          {
+           "label": "High-resolution JPEG",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinaexilisCC45680holo1.jpg",
+           "width": 1915,
+           "height": 2552,
+           "dimensions": "1915x2552"
+          },
+          {
+           "label": "Screen Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinaexilisCC45680holo1_screen"
+          },
+          {
+           "label": "Thumbnail Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinaexilisCC45680holo1_thumb"
+          }
+         ]
+        }
+       ],
+       "mediaCount": 1
+      },
+      "metadata_usage": {
+       "access": "CC0"
+      }
+     }
+    },
+    "hash": "da0277d33b432dee3429a3a96ef7a5d1655771b7",
+    "docSignature": "d79fc4f4a0b40006d39e46e3c9386b7b",
+    "timestamp": "1663786884",
+    "lastTimeUpdated": "1752256997",
+    "version": "1752256619"
+   },
+   {
+    "id": "ld1-1643414675818-1643414704715-1",
+    "title": "Uvigerina hannai Kleinpell, 1938",
+    "unitCode": "NMNHPALEO",
+    "type": "edanmdm",
+    "url": "edanmdm:nmnhpaleobiology_3264282",
+    "content": {
+     "freetext": {
+      "notes": [
+       {
+        "label": "Record Last Modified",
+        "content": "2 Mar 2017"
+       }
+      ],
+      "setName": [
+       {
+        "label": "See more items in",
+        "content": "Paleogeneral"
+       },
+       {
+        "label": "See more items in",
+        "content": "Types: Foraminifera"
+       },
+       {
+        "label": "See more items in",
+        "content": "Foraminiferida Secondary Type And Biologic Microslides"
+       },
+       {
+        "label": "See more items in",
+        "content": "Paleobiology"
+       }
+      ],
+      "publisher": [
+       {
+        "label": "Published Name",
+        "content": "Uvigerina hannai Kleinpell, 1938"
+       }
+      ],
+      "dataSource": [
+       {
+        "label": "Data Source",
+        "content": "NMNH - Paleobiology Dept."
+       }
+      ],
+      "identifier": [
+       {
+        "label": "USNM Number",
+        "content": "CC38042"
+       }
+      ],
+      "taxonomicName": [
+       {
+        "label": "Taxonomy",
+        "content": "Chromista Foraminifera Globothalamea Rotaliana Rotaliida Uvigerinidae Uvigerininae"
+       }
+      ]
+     },
+     "indexedStructured": {
+      "topic": [
+       "Paleogeneral",
+       "Globothalamea"
+      ],
+      "tax_class": [
+       "Globothalamea"
+      ],
+      "tax_order": [
+       "Rotaliida"
+      ],
+      "tax_family": [
+       "Uvigerinidae"
+      ],
+      "tax_phylum": [
+       "Foraminifera"
+      ],
+      "tax_kingdom": [
+       "Chromista"
+      ],
+      "scientific_name": [
+       "Uvigerina hannai Kleinpell, 1938"
+      ],
+      "online_media_type": [
+       "Images"
+      ]
+     },
+     "descriptiveNonRepeating": {
+      "guid": "http://n2t.net/ark:/65665/3bdac17dc-798a-45eb-bc11-8bc233c5a5b5",
+      "title": {
+       "label": "title",
+       "content": "Uvigerina hannai Kleinpell, 1938"
+      },
+      "record_ID": "nmnhpaleobiology_3264282",
+      "unit_code": "NMNHPALEO",
+      "title_sort": "UVIGERINA HANNAI KLEINPELL 1938",
+      "data_source": "NMNH - Paleobiology Dept.",
+      "record_link": "http://n2t.net/ark:/65665/3bdac17dc-798a-45eb-bc11-8bc233c5a5b5",
+      "online_media": {
+       "media": [
+        {
+         "id": "media:NMNH-Uvigerinahannaicc38042topotypesplesiotypes",
+         "guid": "http://n2t.net/ark:/65665/m356be66ae-ac54-4b05-8c5f-7e5ec9cba1c9",
+         "type": "Images",
+         "idsId": "ark:/65665/m356be66aeac544b058c5f7e5ec9cba1c9",
+         "usage": {
+          "access": "CC0"
+         },
+         "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m356be66aeac544b058c5f7e5ec9cba1c9",
+         "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m356be66aeac544b058c5f7e5ec9cba1c9/90",
+         "altTextAccessibility": "",
+         "extDescrAccessibility": "",
+         "resources": [
+          {
+           "label": "High-resolution TIFF",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinahannaicc38042topotypesplesiotypes.tif",
+           "width": 2560,
+           "height": 1919,
+           "dimensions": "2560x1919"
+          },
+          {
+           "label": "High-resolution JPEG",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinahannaicc38042topotypesplesiotypes.jpg",
+           "width": 2560,
+           "height": 1919,
+           "dimensions": "2560x1919"
+          },
+          {
+           "label": "Screen Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinahannaicc38042topotypesplesiotypes_screen"
+          },
+          {
+           "label": "Thumbnail Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinahannaicc38042topotypesplesiotypes_thumb"
+          }
+         ]
+        }
+       ],
+       "mediaCount": 1
+      },
+      "metadata_usage": {
+       "access": "CC0"
+      }
+     }
+    },
+    "hash": "2003bf0b2b947c20b9c0a3bebd4d78865f6a9f3c",
+    "docSignature": "f7d8a24c65065a6f73b2a656925702ea",
+    "timestamp": "1663783965",
+    "lastTimeUpdated": "1752258247",
+    "version": "1752256915"
+   },
+   {
+    "id": "ld1-1643414675818-1643414703411-1",
+    "title": "Uvigerina pigmea d'Orbigny, 1826",
+    "unitCode": "NMNHPALEO",
+    "type": "edanmdm",
+    "url": "edanmdm:nmnhpaleobiology_3260220",
+    "content": {
+     "freetext": {
+      "notes": [
+       {
+        "label": "Record Last Modified",
+        "content": "2 Mar 2017"
+       }
+      ],
+      "setName": [
+       {
+        "label": "See more items in",
+        "content": "Paleogeneral"
+       },
+       {
+        "label": "See more items in",
+        "content": "Types: Foraminifera"
+       },
+       {
+        "label": "See more items in",
+        "content": "Foraminiferida Secondary Type And Biologic Microslides"
+       },
+       {
+        "label": "See more items in",
+        "content": "Paleobiology"
+       }
+      ],
+      "publisher": [
+       {
+        "label": "Published Name",
+        "content": "Uvigerina pigmea d'Orbigny, 1826"
+       }
+      ],
+      "dataSource": [
+       {
+        "label": "Data Source",
+        "content": "NMNH - Paleobiology Dept."
+       }
+      ],
+      "identifier": [
+       {
+        "label": "USNM Number",
+        "content": "CC14039"
+       }
+      ],
+      "taxonomicName": [
+       {
+        "label": "Taxonomy",
+        "content": "Chromista Foraminifera Globothalamea Rotaliana Rotaliida Uvigerinidae Uvigerininae"
+       }
+      ]
+     },
+     "indexedStructured": {
+      "topic": [
+       "Paleogeneral",
+       "Globothalamea"
+      ],
+      "tax_class": [
+       "Globothalamea"
+      ],
+      "tax_order": [
+       "Rotaliida"
+      ],
+      "tax_family": [
+       "Uvigerinidae"
+      ],
+      "tax_phylum": [
+       "Foraminifera"
+      ],
+      "tax_kingdom": [
+       "Chromista"
+      ],
+      "scientific_name": [
+       "Uvigerina pigmea d'Orbigny, 1826"
+      ],
+      "online_media_type": [
+       "Images"
+      ]
+     },
+     "descriptiveNonRepeating": {
+      "guid": "http://n2t.net/ark:/65665/3f2403c5d-31b9-4831-a7c4-33830098ace1",
+      "title": {
+       "label": "title",
+       "content": "Uvigerina pigmea d'Orbigny, 1826"
+      },
+      "record_ID": "nmnhpaleobiology_3260220",
+      "unit_code": "NMNHPALEO",
+      "title_sort": "UVIGERINA PIGMEA DORBIGNY 1826",
+      "data_source": "NMNH - Paleobiology Dept.",
+      "record_link": "http://n2t.net/ark:/65665/3f2403c5d-31b9-4831-a7c4-33830098ace1",
+      "online_media": {
+       "media": [
+        {
+         "id": "media:NMNH-Uvigerinapigmeacc14039topotypesplesiotypes",
+         "guid": "http://n2t.net/ark:/65665/m3d0e2ba14-c46a-4916-ba79-ce0103b0e5e7",
+         "type": "Images",
+         "idsId": "ark:/65665/m3d0e2ba14c46a4916ba79ce0103b0e5e7",
+         "usage": {
+          "access": "CC0"
+         },
+         "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3d0e2ba14c46a4916ba79ce0103b0e5e7",
+         "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3d0e2ba14c46a4916ba79ce0103b0e5e7/90",
+         "altTextAccessibility": "",
+         "extDescrAccessibility": "",
+         "resources": [
+          {
+           "label": "High-resolution TIFF",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinapigmeacc14039topotypesplesiotypes.tif",
+           "width": 2553,
+           "height": 1916,
+           "dimensions": "2553x1916"
+          },
+          {
+           "label": "High-resolution JPEG",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinapigmeacc14039topotypesplesiotypes.jpg",
+           "width": 2553,
+           "height": 1916,
+           "dimensions": "2553x1916"
+          },
+          {
+           "label": "Screen Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinapigmeacc14039topotypesplesiotypes_screen"
+          },
+          {
+           "label": "Thumbnail Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinapigmeacc14039topotypesplesiotypes_thumb"
+          }
+         ]
+        }
+       ],
+       "mediaCount": 1
+      },
+      "metadata_usage": {
+       "access": "CC0"
+      }
+     }
+    },
+    "hash": "26bcc0da736b49354bf79d393d81d68ba1ac5f7b",
+    "docSignature": "8e1779b7eb977d80f888381ff8097333",
+    "timestamp": "1663783965",
+    "lastTimeUpdated": "1752258247",
+    "version": "1752256915"
+   },
+   {
+    "id": "ld1-1643414675818-1643414707031-0",
+    "title": "Uvigerina hispida Schwager, 1866",
+    "unitCode": "NMNHPALEO",
+    "type": "edanmdm",
+    "url": "edanmdm:nmnhpaleobiology_3270914",
+    "content": {
+     "freetext": {
+      "notes": [
+       {
+        "label": "Record Last Modified",
+        "content": "1 Dec 2014"
+       }
+      ],
+      "setName": [
+       {
+        "label": "See more items in",
+        "content": "Paleogeneral"
+       },
+       {
+        "label": "See more items in",
+        "content": "Types: Foraminifera"
+       },
+       {
+        "label": "See more items in",
+        "content": "Foraminiferida Secondary Type And Biologic Microslides"
+       },
+       {
+        "label": "See more items in",
+        "content": "Paleobiology"
+       }
+      ],
+      "publisher": [
+       {
+        "label": "Published Name",
+        "content": "Uvigerina hispida Schwager, 1866"
+       }
+      ],
+      "dataSource": [
+       {
+        "label": "Data Source",
+        "content": "NMNH - Paleobiology Dept."
+       }
+      ],
+      "identifier": [
+       {
+        "label": "USNM Number",
+        "content": "MO497197"
+       }
+      ],
+      "taxonomicName": [
+       {
+        "label": "Taxonomy",
+        "content": "Chromista Foraminifera Globothalamea Rotaliana Rotaliida Uvigerinidae Uvigerininae"
+       }
+      ]
+     },
+     "indexedStructured": {
+      "topic": [
+       "Paleogeneral",
+       "Globothalamea"
+      ],
+      "tax_class": [
+       "Globothalamea"
+      ],
+      "tax_order": [
+       "Rotaliida"
+      ],
+      "tax_family": [
+       "Uvigerinidae"
+      ],
+      "tax_phylum": [
+       "Foraminifera"
+      ],
+      "tax_kingdom": [
+       "Chromista"
+      ],
+      "scientific_name": [
+       "Uvigerina hispida Schwager, 1866"
+      ],
+      "online_media_type": [
+       "Images"
+      ]
+     },
+     "descriptiveNonRepeating": {
+      "guid": "http://n2t.net/ark:/65665/37c58463d-a186-4388-b9c9-c9a14b0a0804",
+      "title": {
+       "label": "title",
+       "content": "Uvigerina hispida Schwager, 1866"
+      },
+      "record_ID": "nmnhpaleobiology_3270914",
+      "unit_code": "NMNHPALEO",
+      "title_sort": "UVIGERINA HISPIDA SCHWAGER 1866",
+      "data_source": "NMNH - Paleobiology Dept.",
+      "record_link": "http://n2t.net/ark:/65665/37c58463d-a186-4388-b9c9-c9a14b0a0804",
+      "online_media": {
+       "media": [
+        {
+         "id": "media:NMNH-Uvigerinahispidausnm497197plesiotypeKleinpell",
+         "guid": "http://n2t.net/ark:/65665/m3430582ec-3968-4faa-87e1-0cb88a8f37b3",
+         "type": "Images",
+         "idsId": "ark:/65665/m3430582ec39684faa87e10cb88a8f37b3",
+         "usage": {
+          "access": "CC0"
+         },
+         "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3430582ec39684faa87e10cb88a8f37b3",
+         "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3430582ec39684faa87e10cb88a8f37b3/90",
+         "altTextAccessibility": "",
+         "extDescrAccessibility": "",
+         "resources": [
+          {
+           "label": "High-resolution TIFF",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinahispidausnm497197plesiotypeKleinpell.tif",
+           "width": 1918,
+           "height": 2557,
+           "dimensions": "1918x2557"
+          },
+          {
+           "label": "High-resolution JPEG",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinahispidausnm497197plesiotypeKleinpell.jpg",
+           "width": 1918,
+           "height": 2557,
+           "dimensions": "1918x2557"
+          },
+          {
+           "label": "Screen Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinahispidausnm497197plesiotypeKleinpell_screen"
+          },
+          {
+           "label": "Thumbnail Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinahispidausnm497197plesiotypeKleinpell_thumb"
+          }
+         ]
+        }
+       ],
+       "mediaCount": 1
+      },
+      "metadata_usage": {
+       "access": "CC0"
+      }
+     }
+    },
+    "hash": "4f5d2e4c369f75926fc255d1358c3bb6ef8dd420",
+    "docSignature": "64550e74c9c401c0168e6ffb2bf29ca7",
+    "timestamp": "1663784368",
+    "lastTimeUpdated": "1752258247",
+    "version": "1752256915"
+   },
+   {
+    "id": "ld1-1643414675818-1643414704479-1",
+    "title": "Uvigerina hispida Schwager, 1866",
+    "unitCode": "NMNHPALEO",
+    "type": "edanmdm",
+    "url": "edanmdm:nmnhpaleobiology_3263739",
+    "content": {
+     "freetext": {
+      "notes": [
+       {
+        "label": "Record Last Modified",
+        "content": "9 Dec 2022"
+       }
+      ],
+      "setName": [
+       {
+        "label": "See more items in",
+        "content": "Paleogeneral"
+       },
+       {
+        "label": "See more items in",
+        "content": "Types: Foraminifera"
+       },
+       {
+        "label": "See more items in",
+        "content": "Foraminiferida Secondary Type And Biologic Microslides"
+       },
+       {
+        "label": "See more items in",
+        "content": "Paleobiology"
+       }
+      ],
+      "publisher": [
+       {
+        "label": "Published Name",
+        "content": "Uvigerina hispida Schwager, 1866"
+       }
+      ],
+      "dataSource": [
+       {
+        "label": "Data Source",
+        "content": "NMNH - Paleobiology Dept."
+       }
+      ],
+      "identifier": [
+       {
+        "label": "USNM Number",
+        "content": "CC35434"
+       }
+      ],
+      "taxonomicName": [
+       {
+        "label": "Taxonomy",
+        "content": "Chromista Foraminifera Globothalamea Rotaliana Rotaliida Uvigerinidae Uvigerininae"
+       }
+      ]
+     },
+     "indexedStructured": {
+      "topic": [
+       "Paleogeneral",
+       "Globothalamea"
+      ],
+      "tax_class": [
+       "Globothalamea"
+      ],
+      "tax_order": [
+       "Rotaliida"
+      ],
+      "tax_family": [
+       "Uvigerinidae"
+      ],
+      "tax_phylum": [
+       "Foraminifera"
+      ],
+      "tax_kingdom": [
+       "Chromista"
+      ],
+      "scientific_name": [
+       "Uvigerina hispida Schwager, 1866"
+      ],
+      "online_media_type": [
+       "Images"
+      ]
+     },
+     "descriptiveNonRepeating": {
+      "guid": "http://n2t.net/ark:/65665/309635fac-f204-4cd3-bcb2-5f3064d4ee01",
+      "title": {
+       "label": "title",
+       "content": "Uvigerina hispida Schwager, 1866"
+      },
+      "record_ID": "nmnhpaleobiology_3263739",
+      "unit_code": "NMNHPALEO",
+      "title_sort": "UVIGERINA HISPIDA SCHWAGER 1866",
+      "data_source": "NMNH - Paleobiology Dept.",
+      "record_link": "http://n2t.net/ark:/65665/309635fac-f204-4cd3-bcb2-5f3064d4ee01",
+      "online_media": {
+       "media": [
+        {
+         "id": "media:NMNH-Uvigerinahispidacc35434topotypesfromSchwagersample",
+         "guid": "http://n2t.net/ark:/65665/m307928838-7e11-4de6-8a87-b1faebf1768f",
+         "type": "Images",
+         "idsId": "ark:/65665/m3079288387e114de68a87b1faebf1768f",
+         "usage": {
+          "access": "CC0"
+         },
+         "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3079288387e114de68a87b1faebf1768f",
+         "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3079288387e114de68a87b1faebf1768f/90",
+         "altTextAccessibility": "",
+         "extDescrAccessibility": "",
+         "resources": [
+          {
+           "label": "High-resolution TIFF",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinahispidacc35434topotypesfromSchwagersample.tif",
+           "width": 1919,
+           "height": 2559,
+           "dimensions": "1919x2559"
+          },
+          {
+           "label": "High-resolution JPEG",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinahispidacc35434topotypesfromSchwagersample.jpg",
+           "width": 1919,
+           "height": 2559,
+           "dimensions": "1919x2559"
+          },
+          {
+           "label": "Screen Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinahispidacc35434topotypesfromSchwagersample_screen"
+          },
+          {
+           "label": "Thumbnail Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinahispidacc35434topotypesfromSchwagersample_thumb"
+          }
+         ]
+        }
+       ],
+       "mediaCount": 1
+      },
+      "metadata_usage": {
+       "access": "CC0"
+      }
+     }
+    },
+    "hash": "5a5cbdedeba50127c81dd2e2fa36f9eb4ac0a746",
+    "docSignature": "238a2712cbdfe2b2abf72e7340b7656b",
+    "timestamp": "1663783965",
+    "lastTimeUpdated": "1752258247",
+    "version": "1752256915"
+   },
+   {
+    "id": "ld1-1643414675818-1643414705175-1",
+    "title": "Uvigerina joaquinensis Kleinpell, 1938",
+    "unitCode": "NMNHPALEO",
+    "type": "edanmdm",
+    "url": "edanmdm:nmnhpaleobiology_3265542",
+    "content": {
+     "freetext": {
+      "notes": [
+       {
+        "label": "Record Last Modified",
+        "content": "2 Mar 2017"
+       }
+      ],
+      "setName": [
+       {
+        "label": "See more items in",
+        "content": "Paleogeneral"
+       },
+       {
+        "label": "See more items in",
+        "content": "Types: Foraminifera"
+       },
+       {
+        "label": "See more items in",
+        "content": "Foraminiferida Secondary Type And Biologic Microslides"
+       },
+       {
+        "label": "See more items in",
+        "content": "Paleobiology"
+       }
+      ],
+      "publisher": [
+       {
+        "label": "Published Name",
+        "content": "Uvigerina joaquinensis Kleinpell, 1938"
+       }
+      ],
+      "dataSource": [
+       {
+        "label": "Data Source",
+        "content": "NMNH - Paleobiology Dept."
+       }
+      ],
+      "identifier": [
+       {
+        "label": "USNM Number",
+        "content": "CC42305"
+       }
+      ],
+      "taxonomicName": [
+       {
+        "label": "Taxonomy",
+        "content": "Chromista Foraminifera Globothalamea Rotaliana Rotaliida Uvigerinidae Uvigerininae"
+       }
+      ]
+     },
+     "indexedStructured": {
+      "topic": [
+       "Paleogeneral",
+       "Globothalamea"
+      ],
+      "tax_class": [
+       "Globothalamea"
+      ],
+      "tax_order": [
+       "Rotaliida"
+      ],
+      "tax_family": [
+       "Uvigerinidae"
+      ],
+      "tax_phylum": [
+       "Foraminifera"
+      ],
+      "tax_kingdom": [
+       "Chromista"
+      ],
+      "scientific_name": [
+       "Uvigerina joaquinensis Kleinpell, 1938"
+      ],
+      "online_media_type": [
+       "Images"
+      ]
+     },
+     "descriptiveNonRepeating": {
+      "guid": "http://n2t.net/ark:/65665/3fc2d193b-dffa-4868-b7cc-401b94fd38e5",
+      "title": {
+       "label": "title",
+       "content": "Uvigerina joaquinensis Kleinpell, 1938"
+      },
+      "record_ID": "nmnhpaleobiology_3265542",
+      "unit_code": "NMNHPALEO",
+      "title_sort": "UVIGERINA JOAQUINENSIS KLEINPELL 1938",
+      "data_source": "NMNH - Paleobiology Dept.",
+      "record_link": "http://n2t.net/ark:/65665/3fc2d193b-dffa-4868-b7cc-401b94fd38e5",
+      "online_media": {
+       "media": [
+        {
+         "id": "media:NMNH-Uvigerinajoaquinensiscc42305topotypescenter",
+         "guid": "http://n2t.net/ark:/65665/m34fba16d3-dca6-4434-b963-2a7bbc41fb8e",
+         "type": "Images",
+         "idsId": "ark:/65665/m34fba16d3dca64434b9632a7bbc41fb8e",
+         "usage": {
+          "access": "CC0"
+         },
+         "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m34fba16d3dca64434b9632a7bbc41fb8e",
+         "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m34fba16d3dca64434b9632a7bbc41fb8e/90",
+         "altTextAccessibility": "",
+         "extDescrAccessibility": "",
+         "resources": [
+          {
+           "label": "High-resolution TIFF",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinajoaquinensiscc42305topotypescenter.tif",
+           "width": 2558,
+           "height": 1919,
+           "dimensions": "2558x1919"
+          },
+          {
+           "label": "High-resolution JPEG",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinajoaquinensiscc42305topotypescenter.jpg",
+           "width": 2558,
+           "height": 1919,
+           "dimensions": "2558x1919"
+          },
+          {
+           "label": "Screen Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinajoaquinensiscc42305topotypescenter_screen"
+          },
+          {
+           "label": "Thumbnail Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinajoaquinensiscc42305topotypescenter_thumb"
+          }
+         ]
+        }
+       ],
+       "mediaCount": 1
+      },
+      "metadata_usage": {
+       "access": "CC0"
+      }
+     }
+    },
+    "hash": "e36b41a98e72f7687c27d3e0eb3ee7cd5485adc6",
+    "docSignature": "5f7fb72a5887ff02197b4c5211b27229",
+    "timestamp": "1663783965",
+    "lastTimeUpdated": "1752258247",
+    "version": "1752256915"
+   },
+   {
+    "id": "ld1-1643414855765-1643414875204-0",
+    "title": "Uvigerina cocoaensis Cushman, 1925",
+    "unitCode": "NMNHPALEO",
+    "type": "edanmdm",
+    "url": "edanmdm:nmnhpaleobiology_3147191",
+    "content": {
+     "freetext": {
+      "notes": [
+       {
+        "label": "Record Last Modified",
+        "content": "29 Jul 2022"
+       }
+      ],
+      "setName": [
+       {
+        "label": "See more items in",
+        "content": "Paleogeneral"
+       },
+       {
+        "label": "See more items in",
+        "content": "Types: Foraminifera"
+       },
+       {
+        "label": "See more items in",
+        "content": "Foraminiferida Primary Type Microslides"
+       },
+       {
+        "label": "See more items in",
+        "content": "Paleobiology"
+       }
+      ],
+      "publisher": [
+       {
+        "label": "Published Name",
+        "content": "Uvigerina cocoaensis Cushman, 1925"
+       }
+      ],
+      "dataSource": [
+       {
+        "label": "Data Source",
+        "content": "NMNH - Paleobiology Dept."
+       }
+      ],
+      "identifier": [
+       {
+        "label": "USNM Number",
+        "content": "MO353686"
+       }
+      ],
+      "taxonomicName": [
+       {
+        "label": "Taxonomy",
+        "content": "Chromista Foraminifera Globothalamea Rotaliana Rotaliida Uvigerinidae Uvigerininae"
+       }
+      ]
+     },
+     "indexedStructured": {
+      "topic": [
+       "Paleogeneral",
+       "Globothalamea"
+      ],
+      "tax_class": [
+       "Globothalamea"
+      ],
+      "tax_order": [
+       "Rotaliida"
+      ],
+      "tax_family": [
+       "Uvigerinidae"
+      ],
+      "tax_phylum": [
+       "Foraminifera"
+      ],
+      "tax_kingdom": [
+       "Chromista"
+      ],
+      "scientific_name": [
+       "Uvigerina cocoaensis Cushman, 1925"
+      ],
+      "online_media_type": [
+       "Images"
+      ]
+     },
+     "descriptiveNonRepeating": {
+      "guid": "http://n2t.net/ark:/65665/393c3dea1-480f-40f0-92c6-fc84ad543a1d",
+      "title": {
+       "label": "title",
+       "content": "Uvigerina cocoaensis Cushman, 1925"
+      },
+      "record_ID": "nmnhpaleobiology_3147191",
+      "unit_code": "NMNHPALEO",
+      "title_sort": "UVIGERINA COCOAENSIS CUSHMAN 1925",
+      "data_source": "NMNH - Paleobiology Dept.",
+      "record_link": "http://n2t.net/ark:/65665/393c3dea1-480f-40f0-92c6-fc84ad543a1d",
+      "online_media": {
+       "media": [
+        {
+         "id": "media:NMNH-Uvigerinacocoaensisholotypeusnm353686",
+         "guid": "http://n2t.net/ark:/65665/m3aa96fc2d-9b78-41f9-bf68-5bd58a310229",
+         "type": "Images",
+         "idsId": "ark:/65665/m3aa96fc2d9b7841f9bf685bd58a310229",
+         "usage": {
+          "access": "CC0"
+         },
+         "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3aa96fc2d9b7841f9bf685bd58a310229",
+         "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3aa96fc2d9b7841f9bf685bd58a310229/90",
+         "altTextAccessibility": "",
+         "extDescrAccessibility": "",
+         "resources": [
+          {
+           "label": "High-resolution TIFF",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinacocoaensisholotypeusnm353686.tif",
+           "width": 2559,
+           "height": 1915,
+           "dimensions": "2559x1915"
+          },
+          {
+           "label": "High-resolution JPEG",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinacocoaensisholotypeusnm353686.jpg",
+           "width": 2559,
+           "height": 1915,
+           "dimensions": "2559x1915"
+          },
+          {
+           "label": "Screen Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinacocoaensisholotypeusnm353686_screen"
+          },
+          {
+           "label": "Thumbnail Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinacocoaensisholotypeusnm353686_thumb"
+          }
+         ]
+        }
+       ],
+       "mediaCount": 1
+      },
+      "metadata_usage": {
+       "access": "CC0"
+      }
+     }
+    },
+    "hash": "ee4413ce128dc4b51e11d4b02abeb9829538b18d",
+    "docSignature": "3963834143fdc5ade3c3faf98bfe5fae",
+    "timestamp": "1663786884",
+    "lastTimeUpdated": "1752256997",
+    "version": "1752256619"
+   },
+   {
+    "id": "ld1-1643414855765-1643414879468-0",
+    "title": "Uvigerina peregrina Cushman, 1923",
+    "unitCode": "NMNHPALEO",
+    "type": "edanmdm",
+    "url": "edanmdm:nmnhpaleobiology_3153830",
+    "content": {
+     "freetext": {
+      "notes": [
+       {
+        "label": "Record Last Modified",
+        "content": "29 Jul 2022"
+       }
+      ],
+      "setName": [
+       {
+        "label": "See more items in",
+        "content": "Paleogeneral"
+       },
+       {
+        "label": "See more items in",
+        "content": "Types: Foraminifera"
+       },
+       {
+        "label": "See more items in",
+        "content": "Foraminiferida Primary Type Microslides"
+       },
+       {
+        "label": "See more items in",
+        "content": "Paleobiology"
+       }
+      ],
+      "publisher": [
+       {
+        "label": "Published Name",
+        "content": "Uvigerina peregrina Cushman, 1923"
+       }
+      ],
+      "dataSource": [
+       {
+        "label": "Data Source",
+        "content": "NMNH - Paleobiology Dept."
+       }
+      ],
+      "identifier": [
+       {
+        "label": "USNM Number",
+        "content": "PP17574"
+       }
+      ],
+      "taxonomicName": [
+       {
+        "label": "Taxonomy",
+        "content": "Chromista Foraminifera Globothalamea Rotaliida Uvigerinidae"
+       }
+      ]
+     },
+     "indexedStructured": {
+      "topic": [
+       "Paleogeneral",
+       "Globothalamea"
+      ],
+      "tax_class": [
+       "Globothalamea"
+      ],
+      "tax_order": [
+       "Rotaliida"
+      ],
+      "tax_family": [
+       "Uvigerinidae"
+      ],
+      "tax_phylum": [
+       "Foraminifera"
+      ],
+      "tax_kingdom": [
+       "Chromista"
+      ],
+      "scientific_name": [
+       "Uvigerina peregrina Cushman, 1923"
+      ],
+      "online_media_type": [
+       "Images"
+      ]
+     },
+     "descriptiveNonRepeating": {
+      "guid": "http://n2t.net/ark:/65665/3efca7bbf-75f4-4f60-affc-293fced714f9",
+      "title": {
+       "label": "title",
+       "content": "Uvigerina peregrina Cushman, 1923"
+      },
+      "record_ID": "nmnhpaleobiology_3153830",
+      "unit_code": "NMNHPALEO",
+      "title_sort": "UVIGERINA PEREGRINA CUSHMAN 1923",
+      "data_source": "NMNH - Paleobiology Dept.",
+      "record_link": "http://n2t.net/ark:/65665/3efca7bbf-75f4-4f60-affc-293fced714f9",
+      "online_media": {
+       "media": [
+        {
+         "id": "media:NMNH-UvigerinaperegrinaUSNM17574",
+         "guid": "http://n2t.net/ark:/65665/m3924f81cb-d5b1-4e07-958b-ef24e0b29e51",
+         "type": "Images",
+         "idsId": "ark:/65665/m3924f81cbd5b14e07958bef24e0b29e51",
+         "usage": {
+          "access": "CC0"
+         },
+         "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3924f81cbd5b14e07958bef24e0b29e51",
+         "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3924f81cbd5b14e07958bef24e0b29e51/90",
+         "altTextAccessibility": "",
+         "extDescrAccessibility": "",
+         "resources": [
+          {
+           "label": "High-resolution TIFF",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinaperegrinaUSNM17574.tif",
+           "width": 1920,
+           "height": 2560,
+           "dimensions": "1920x2560"
+          },
+          {
+           "label": "High-resolution JPEG",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinaperegrinaUSNM17574.jpg",
+           "width": 1920,
+           "height": 2560,
+           "dimensions": "1920x2560"
+          },
+          {
+           "label": "Screen Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinaperegrinaUSNM17574_screen"
+          },
+          {
+           "label": "Thumbnail Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinaperegrinaUSNM17574_thumb"
+          }
+         ]
+        }
+       ],
+       "mediaCount": 1
+      },
+      "metadata_usage": {
+       "access": "CC0"
+      }
+     }
+    },
+    "hash": "f8ca9c2b5fd00314de13714b5c269b5e2627c963",
+    "docSignature": "ff8924ae360218af364749a97919e002",
+    "timestamp": "1663786884",
+    "lastTimeUpdated": "1752256997",
+    "version": "1752256619"
+   },
+   {
+    "id": "ld1-1643414855765-1643414874720-1",
+    "title": "Uvigerina incilis Todd, 1948",
+    "unitCode": "NMNHPALEO",
+    "type": "edanmdm",
+    "url": "edanmdm:nmnhpaleobiology_3144767",
+    "content": {
+     "freetext": {
+      "notes": [
+       {
+        "label": "Record Last Modified",
+        "content": "29 Jul 2022"
+       }
+      ],
+      "setName": [
+       {
+        "label": "See more items in",
+        "content": "Paleogeneral"
+       },
+       {
+        "label": "See more items in",
+        "content": "Types: Foraminifera"
+       },
+       {
+        "label": "See more items in",
+        "content": "Foraminiferida Primary Type Microslides"
+       },
+       {
+        "label": "See more items in",
+        "content": "Paleobiology"
+       }
+      ],
+      "publisher": [
+       {
+        "label": "Published Name",
+        "content": "Uvigerina incilis Todd, 1948"
+       }
+      ],
+      "dataSource": [
+       {
+        "label": "Data Source",
+        "content": "NMNH - Paleobiology Dept."
+       }
+      ],
+      "identifier": [
+       {
+        "label": "USNM Number",
+        "content": "CC46846"
+       }
+      ],
+      "taxonomicName": [
+       {
+        "label": "Taxonomy",
+        "content": "Chromista Foraminifera Globothalamea Rotaliana Rotaliida Uvigerinidae Uvigerininae"
+       }
+      ]
+     },
+     "indexedStructured": {
+      "topic": [
+       "Paleogeneral",
+       "Globothalamea"
+      ],
+      "tax_class": [
+       "Globothalamea"
+      ],
+      "tax_order": [
+       "Rotaliida"
+      ],
+      "tax_family": [
+       "Uvigerinidae"
+      ],
+      "tax_phylum": [
+       "Foraminifera"
+      ],
+      "tax_kingdom": [
+       "Chromista"
+      ],
+      "scientific_name": [
+       "Uvigerina incilis Todd, 1948"
+      ],
+      "online_media_type": [
+       "Images"
+      ]
+     },
+     "descriptiveNonRepeating": {
+      "guid": "http://n2t.net/ark:/65665/386b4a9aa-61e3-4c2f-becc-1dc0131338e6",
+      "title": {
+       "label": "title",
+       "content": "Uvigerina incilis Todd, 1948"
+      },
+      "record_ID": "nmnhpaleobiology_3144767",
+      "unit_code": "NMNHPALEO",
+      "title_sort": "UVIGERINA INCILIS TODD 1948",
+      "data_source": "NMNH - Paleobiology Dept.",
+      "record_link": "http://n2t.net/ark:/65665/386b4a9aa-61e3-4c2f-becc-1dc0131338e6",
+      "online_media": {
+       "media": [
+        {
+         "id": "media:NMNH-Uvigerinainciliscc46846para",
+         "guid": "http://n2t.net/ark:/65665/m37b9db832-5fd7-4682-8fd1-7e15633ce652",
+         "type": "Images",
+         "idsId": "ark:/65665/m37b9db8325fd746828fd17e15633ce652",
+         "usage": {
+          "access": "CC0"
+         },
+         "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m37b9db8325fd746828fd17e15633ce652",
+         "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m37b9db8325fd746828fd17e15633ce652/90",
+         "altTextAccessibility": "",
+         "extDescrAccessibility": "",
+         "resources": [
+          {
+           "label": "High-resolution TIFF",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinainciliscc46846para.tif",
+           "width": 1917,
+           "height": 2560,
+           "dimensions": "1917x2560"
+          },
+          {
+           "label": "High-resolution JPEG",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinainciliscc46846para.jpg",
+           "width": 1917,
+           "height": 2560,
+           "dimensions": "1917x2560"
+          },
+          {
+           "label": "Screen Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinainciliscc46846para_screen"
+          },
+          {
+           "label": "Thumbnail Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinainciliscc46846para_thumb"
+          }
+         ]
+        }
+       ],
+       "mediaCount": 1
+      },
+      "metadata_usage": {
+       "access": "CC0"
+      }
+     }
+    },
+    "hash": "ff2410f48f19c8e5aab0cfde2a83155556570fe5",
+    "docSignature": "5f5f1d49973b79fa2d8d151ff3869217",
+    "timestamp": "1663786884",
+    "lastTimeUpdated": "1752256997",
+    "version": "1752256619"
+   },
+   {
+    "id": "ld1-1643414855765-1643414879535-2",
+    "title": "Uvigerina peregrina Cushman, 1923",
+    "unitCode": "NMNHPALEO",
+    "type": "edanmdm",
+    "url": "edanmdm:nmnhpaleobiology_3153828",
+    "content": {
+     "freetext": {
+      "notes": [
+       {
+        "label": "Record Last Modified",
+        "content": "29 Jul 2022"
+       }
+      ],
+      "setName": [
+       {
+        "label": "See more items in",
+        "content": "Paleogeneral"
+       },
+       {
+        "label": "See more items in",
+        "content": "Types: Foraminifera"
+       },
+       {
+        "label": "See more items in",
+        "content": "Foraminiferida Primary Type Microslides"
+       },
+       {
+        "label": "See more items in",
+        "content": "Paleobiology"
+       }
+      ],
+      "publisher": [
+       {
+        "label": "Published Name",
+        "content": "Uvigerina peregrina Cushman, 1923"
+       }
+      ],
+      "dataSource": [
+       {
+        "label": "Data Source",
+        "content": "NMNH - Paleobiology Dept."
+       }
+      ],
+      "identifier": [
+       {
+        "label": "USNM Number",
+        "content": "PP17572A"
+       }
+      ],
+      "taxonomicName": [
+       {
+        "label": "Taxonomy",
+        "content": "Chromista Foraminifera Globothalamea Rotaliida Uvigerinidae"
+       }
+      ]
+     },
+     "indexedStructured": {
+      "topic": [
+       "Paleogeneral",
+       "Globothalamea"
+      ],
+      "tax_class": [
+       "Globothalamea"
+      ],
+      "tax_order": [
+       "Rotaliida"
+      ],
+      "tax_family": [
+       "Uvigerinidae"
+      ],
+      "tax_phylum": [
+       "Foraminifera"
+      ],
+      "tax_kingdom": [
+       "Chromista"
+      ],
+      "scientific_name": [
+       "Uvigerina peregrina Cushman, 1923"
+      ],
+      "online_media_type": [
+       "Images"
+      ]
+     },
+     "descriptiveNonRepeating": {
+      "guid": "http://n2t.net/ark:/65665/3ecf1bc5d-7b03-4456-8d32-e45ca0236505",
+      "title": {
+       "label": "title",
+       "content": "Uvigerina peregrina Cushman, 1923"
+      },
+      "record_ID": "nmnhpaleobiology_3153828",
+      "unit_code": "NMNHPALEO",
+      "title_sort": "UVIGERINA PEREGRINA CUSHMAN 1923",
+      "data_source": "NMNH - Paleobiology Dept.",
+      "record_link": "http://n2t.net/ark:/65665/3ecf1bc5d-7b03-4456-8d32-e45ca0236505",
+      "online_media": {
+       "media": [
+        {
+         "id": "media:NMNH-UvigerinaperegrinaUSNM17572a",
+         "guid": "http://n2t.net/ark:/65665/m36a9bc7ca-9d73-402b-8281-2cac125e8bc2",
+         "type": "Images",
+         "idsId": "ark:/65665/m36a9bc7ca9d73402b82812cac125e8bc2",
+         "usage": {
+          "access": "CC0"
+         },
+         "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m36a9bc7ca9d73402b82812cac125e8bc2",
+         "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m36a9bc7ca9d73402b82812cac125e8bc2/90",
+         "altTextAccessibility": "",
+         "extDescrAccessibility": "",
+         "resources": [
+          {
+           "label": "High-resolution TIFF",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinaperegrinaUSNM17572a.tif",
+           "width": 1746,
+           "height": 1920,
+           "dimensions": "1746x1920"
+          },
+          {
+           "label": "High-resolution JPEG",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinaperegrinaUSNM17572a.jpg",
+           "width": 1746,
+           "height": 1920,
+           "dimensions": "1746x1920"
+          },
+          {
+           "label": "Screen Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinaperegrinaUSNM17572a_screen"
+          },
+          {
+           "label": "Thumbnail Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinaperegrinaUSNM17572a_thumb"
+          }
+         ]
+        }
+       ],
+       "mediaCount": 1
+      },
+      "metadata_usage": {
+       "access": "CC0"
+      }
+     }
+    },
+    "hash": "053309ee258efa18c76d3f0ddea1d41d4831c5dc",
+    "docSignature": "4b7d558a717facb642201dfa9a2b8152",
+    "timestamp": "1663786884",
+    "lastTimeUpdated": "1752256997",
+    "version": "1752256619"
+   },
+   {
+    "id": "ld1-1643414855765-1643414873520-2",
+    "title": "Uvigerina pygmaea capayana Hedberg, 1937",
+    "unitCode": "NMNHPALEO",
+    "type": "edanmdm",
+    "url": "edanmdm:nmnhpaleobiology_3142039",
+    "content": {
+     "freetext": {
+      "notes": [
+       {
+        "label": "Record Last Modified",
+        "content": "29 Jul 2022"
+       }
+      ],
+      "setName": [
+       {
+        "label": "See more items in",
+        "content": "Paleogeneral"
+       },
+       {
+        "label": "See more items in",
+        "content": "Types: Foraminifera"
+       },
+       {
+        "label": "See more items in",
+        "content": "Foraminiferida Primary Type Microslides"
+       },
+       {
+        "label": "See more items in",
+        "content": "Paleobiology"
+       }
+      ],
+      "publisher": [
+       {
+        "label": "Published Name",
+        "content": "Uvigerina pygmaea capayana Hedberg, 1937"
+       }
+      ],
+      "dataSource": [
+       {
+        "label": "Data Source",
+        "content": "NMNH - Paleobiology Dept."
+       }
+      ],
+      "identifier": [
+       {
+        "label": "USNM Number",
+        "content": "CC23601"
+       }
+      ],
+      "taxonomicName": [
+       {
+        "label": "Taxonomy",
+        "content": "Chromista Foraminifera Globothalamea Rotaliida Uvigerinidae"
+       }
+      ]
+     },
+     "indexedStructured": {
+      "topic": [
+       "Paleogeneral",
+       "Globothalamea"
+      ],
+      "tax_class": [
+       "Globothalamea"
+      ],
+      "tax_order": [
+       "Rotaliida"
+      ],
+      "tax_family": [
+       "Uvigerinidae"
+      ],
+      "tax_phylum": [
+       "Foraminifera"
+      ],
+      "tax_kingdom": [
+       "Chromista"
+      ],
+      "scientific_name": [
+       "Uvigerina pygmaea capayana Hedberg, 1937"
+      ],
+      "online_media_type": [
+       "Images"
+      ]
+     },
+     "descriptiveNonRepeating": {
+      "guid": "http://n2t.net/ark:/65665/3ea94cc18-70cd-4ec1-8597-7f2767c69dc7",
+      "title": {
+       "label": "title",
+       "content": "Uvigerina pygmaea capayana Hedberg, 1937"
+      },
+      "record_ID": "nmnhpaleobiology_3142039",
+      "unit_code": "NMNHPALEO",
+      "title_sort": "UVIGERINA PYGMAEA CAPAYANA HEDBERG 1937",
+      "data_source": "NMNH - Paleobiology Dept.",
+      "record_link": "http://n2t.net/ark:/65665/3ea94cc18-70cd-4ec1-8597-7f2767c69dc7",
+      "online_media": {
+       "media": [
+        {
+         "id": "media:NMNH-UvigerinapygmaeacopayanaCC23601holo",
+         "guid": "http://n2t.net/ark:/65665/m37d59caae-b463-499f-92a7-a637a6df4b5b",
+         "type": "Images",
+         "idsId": "ark:/65665/m37d59caaeb463499f92a7a637a6df4b5b",
+         "usage": {
+          "access": "CC0"
+         },
+         "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m37d59caaeb463499f92a7a637a6df4b5b",
+         "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m37d59caaeb463499f92a7a637a6df4b5b/90",
+         "altTextAccessibility": "",
+         "extDescrAccessibility": "",
+         "resources": [
+          {
+           "label": "High-resolution TIFF",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinapygmaeacopayanaCC23601holo.tif",
+           "width": 1916,
+           "height": 2555,
+           "dimensions": "1916x2555"
+          },
+          {
+           "label": "High-resolution JPEG",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinapygmaeacopayanaCC23601holo.jpg",
+           "width": 1916,
+           "height": 2555,
+           "dimensions": "1916x2555"
+          },
+          {
+           "label": "Screen Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinapygmaeacopayanaCC23601holo_screen"
+          },
+          {
+           "label": "Thumbnail Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinapygmaeacopayanaCC23601holo_thumb"
+          }
+         ]
+        }
+       ],
+       "mediaCount": 1
+      },
+      "metadata_usage": {
+       "access": "CC0"
+      }
+     }
+    },
+    "hash": "15eb7827424b182c7c62be616702698c00d2cad5",
+    "docSignature": "043590fc65290f90305a59c7bf47ffe3",
+    "timestamp": "1663786884",
+    "lastTimeUpdated": "1752256997",
+    "version": "1752256619"
+   },
+   {
+    "id": "ld1-1643414855765-1643414873155-2",
+    "title": "Uvigerina gallowayi Cushman, 1929",
+    "unitCode": "NMNHPALEO",
+    "type": "edanmdm",
+    "url": "edanmdm:nmnhpaleobiology_3139885",
+    "content": {
+     "freetext": {
+      "notes": [
+       {
+        "label": "Record Last Modified",
+        "content": "29 Jul 2022"
+       }
+      ],
+      "setName": [
+       {
+        "label": "See more items in",
+        "content": "Paleogeneral"
+       },
+       {
+        "label": "See more items in",
+        "content": "Types: Foraminifera"
+       },
+       {
+        "label": "See more items in",
+        "content": "Foraminiferida Primary Type Microslides"
+       },
+       {
+        "label": "See more items in",
+        "content": "Paleobiology"
+       }
+      ],
+      "publisher": [
+       {
+        "label": "Published Name",
+        "content": "Uvigerina gallowayi Cushman, 1929"
+       }
+      ],
+      "dataSource": [
+       {
+        "label": "Data Source",
+        "content": "NMNH - Paleobiology Dept."
+       }
+      ],
+      "identifier": [
+       {
+        "label": "USNM Number",
+        "content": "CC12315"
+       }
+      ],
+      "taxonomicName": [
+       {
+        "label": "Taxonomy",
+        "content": "Chromista Foraminifera Globothalamea Rotaliana Rotaliida Uvigerinidae Uvigerininae"
+       }
+      ]
+     },
+     "indexedStructured": {
+      "topic": [
+       "Paleogeneral",
+       "Globothalamea"
+      ],
+      "tax_class": [
+       "Globothalamea"
+      ],
+      "tax_order": [
+       "Rotaliida"
+      ],
+      "tax_family": [
+       "Uvigerinidae"
+      ],
+      "tax_phylum": [
+       "Foraminifera"
+      ],
+      "tax_kingdom": [
+       "Chromista"
+      ],
+      "scientific_name": [
+       "Uvigerina gallowayi Cushman, 1929"
+      ],
+      "online_media_type": [
+       "Images"
+      ]
+     },
+     "descriptiveNonRepeating": {
+      "guid": "http://n2t.net/ark:/65665/394d9a8fe-23ed-4eb2-99eb-74aa14418799",
+      "title": {
+       "label": "title",
+       "content": "Uvigerina gallowayi Cushman, 1929"
+      },
+      "record_ID": "nmnhpaleobiology_3139885",
+      "unit_code": "NMNHPALEO",
+      "title_sort": "UVIGERINA GALLOWAYI CUSHMAN 1929",
+      "data_source": "NMNH - Paleobiology Dept.",
+      "record_link": "http://n2t.net/ark:/65665/394d9a8fe-23ed-4eb2-99eb-74aa14418799",
+      "online_media": {
+       "media": [
+        {
+         "id": "media:NMNH-Uvigerinagallowayiparatypescc12315",
+         "guid": "http://n2t.net/ark:/65665/m3a024e98e-2bd7-4add-b514-9b815be4a388",
+         "type": "Images",
+         "idsId": "ark:/65665/m3a024e98e2bd74addb5149b815be4a388",
+         "usage": {
+          "access": "CC0"
+         },
+         "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3a024e98e2bd74addb5149b815be4a388",
+         "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3a024e98e2bd74addb5149b815be4a388/90",
+         "altTextAccessibility": "",
+         "extDescrAccessibility": "",
+         "resources": [
+          {
+           "label": "High-resolution TIFF",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinagallowayiparatypescc12315.tif",
+           "width": 2552,
+           "height": 1913,
+           "dimensions": "2552x1913"
+          },
+          {
+           "label": "High-resolution JPEG",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinagallowayiparatypescc12315.jpg",
+           "width": 2552,
+           "height": 1913,
+           "dimensions": "2552x1913"
+          },
+          {
+           "label": "Screen Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinagallowayiparatypescc12315_screen"
+          },
+          {
+           "label": "Thumbnail Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinagallowayiparatypescc12315_thumb"
+          }
+         ]
+        }
+       ],
+       "mediaCount": 1
+      },
+      "metadata_usage": {
+       "access": "CC0"
+      }
+     }
+    },
+    "hash": "23bb8b60819874d7fb933d7255f6388eb8aa248f",
+    "docSignature": "ce86d44e60ddbb6fd3d0ed3529a8939c",
+    "timestamp": "1663786884",
+    "lastTimeUpdated": "1752256997",
+    "version": "1752256619"
+   },
+   {
+    "id": "ld1-1643414855765-1643414875099-0",
+    "title": "Uvigerina maqfiensis LeRoy, 1953",
+    "unitCode": "NMNHPALEO",
+    "type": "edanmdm",
+    "url": "edanmdm:nmnhpaleobiology_3145676",
+    "content": {
+     "freetext": {
+      "notes": [
+       {
+        "label": "Record Last Modified",
+        "content": "29 Jul 2022"
+       }
+      ],
+      "setName": [
+       {
+        "label": "See more items in",
+        "content": "Paleogeneral"
+       },
+       {
+        "label": "See more items in",
+        "content": "Types: Foraminifera"
+       },
+       {
+        "label": "See more items in",
+        "content": "Foraminiferida Primary Type Microslides"
+       },
+       {
+        "label": "See more items in",
+        "content": "Paleobiology"
+       }
+      ],
+      "publisher": [
+       {
+        "label": "Published Name",
+        "content": "Uvigerina maqfiensis LeRoy, 1953"
+       }
+      ],
+      "dataSource": [
+       {
+        "label": "Data Source",
+        "content": "NMNH - Paleobiology Dept."
+       }
+      ],
+      "identifier": [
+       {
+        "label": "USNM Number",
+        "content": "CC58050"
+       }
+      ],
+      "taxonomicName": [
+       {
+        "label": "Taxonomy",
+        "content": "Chromista Foraminifera Globothalamea Rotaliana Rotaliida Uvigerinidae Uvigerininae"
+       }
+      ]
+     },
+     "indexedStructured": {
+      "topic": [
+       "Paleogeneral",
+       "Globothalamea"
+      ],
+      "tax_class": [
+       "Globothalamea"
+      ],
+      "tax_order": [
+       "Rotaliida"
+      ],
+      "tax_family": [
+       "Uvigerinidae"
+      ],
+      "tax_phylum": [
+       "Foraminifera"
+      ],
+      "tax_kingdom": [
+       "Chromista"
+      ],
+      "scientific_name": [
+       "Uvigerina maqfiensis LeRoy, 1953"
+      ],
+      "online_media_type": [
+       "Images"
+      ]
+     },
+     "descriptiveNonRepeating": {
+      "guid": "http://n2t.net/ark:/65665/3eea30f5e-9b33-4077-97e6-0290de5965ff",
+      "title": {
+       "label": "title",
+       "content": "Uvigerina maqfiensis LeRoy, 1953"
+      },
+      "record_ID": "nmnhpaleobiology_3145676",
+      "unit_code": "NMNHPALEO",
+      "title_sort": "UVIGERINA MAQFIENSIS LEROY 1953",
+      "data_source": "NMNH - Paleobiology Dept.",
+      "record_link": "http://n2t.net/ark:/65665/3eea30f5e-9b33-4077-97e6-0290de5965ff",
+      "online_media": {
+       "media": [
+        {
+         "id": "media:NMNH-UvigerinamagfiensisCC58050holo1",
+         "guid": "http://n2t.net/ark:/65665/m33a3ee30e-9463-43ca-8ab2-2afb4c45a440",
+         "type": "Images",
+         "idsId": "ark:/65665/m33a3ee30e946343ca8ab22afb4c45a440",
+         "usage": {
+          "access": "CC0"
+         },
+         "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m33a3ee30e946343ca8ab22afb4c45a440",
+         "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m33a3ee30e946343ca8ab22afb4c45a440/90",
+         "altTextAccessibility": "",
+         "extDescrAccessibility": "",
+         "resources": [
+          {
+           "label": "High-resolution TIFF",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinamagfiensisCC58050holo1.tif",
+           "width": 1911,
+           "height": 2554,
+           "dimensions": "1911x2554"
+          },
+          {
+           "label": "High-resolution JPEG",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinamagfiensisCC58050holo1.jpg",
+           "width": 1911,
+           "height": 2554,
+           "dimensions": "1911x2554"
+          },
+          {
+           "label": "Screen Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinamagfiensisCC58050holo1_screen"
+          },
+          {
+           "label": "Thumbnail Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinamagfiensisCC58050holo1_thumb"
+          }
+         ]
+        }
+       ],
+       "mediaCount": 1
+      },
+      "metadata_usage": {
+       "access": "CC0"
+      }
+     }
+    },
+    "hash": "25bfb64589469b72b24ba2cbe32d4293899cc391",
+    "docSignature": "8f279b92f1e62fbe24a5487a9c408b57",
+    "timestamp": "1663679722",
+    "lastTimeUpdated": "1752256997",
+    "version": "1752256619"
+   },
+   {
+    "id": "ld1-1643414855765-1643414873584-1",
+    "title": "Uvigerina carapitana Hedberg, 1937",
+    "unitCode": "NMNHPALEO",
+    "type": "edanmdm",
+    "url": "edanmdm:nmnhpaleobiology_3142040",
+    "content": {
+     "freetext": {
+      "notes": [
+       {
+        "label": "Record Last Modified",
+        "content": "29 Jul 2022"
+       }
+      ],
+      "setName": [
+       {
+        "label": "See more items in",
+        "content": "Paleogeneral"
+       },
+       {
+        "label": "See more items in",
+        "content": "Types: Foraminifera"
+       },
+       {
+        "label": "See more items in",
+        "content": "Foraminiferida Primary Type Microslides"
+       },
+       {
+        "label": "See more items in",
+        "content": "Paleobiology"
+       }
+      ],
+      "publisher": [
+       {
+        "label": "Published Name",
+        "content": "Uvigerina carapitana Hedberg, 1937"
+       }
+      ],
+      "dataSource": [
+       {
+        "label": "Data Source",
+        "content": "NMNH - Paleobiology Dept."
+       }
+      ],
+      "identifier": [
+       {
+        "label": "USNM Number",
+        "content": "CC23602"
+       }
+      ],
+      "taxonomicName": [
+       {
+        "label": "Taxonomy",
+        "content": "Chromista Foraminifera Globothalamea Rotaliana Rotaliida Uvigerinidae Uvigerininae"
+       }
+      ]
+     },
+     "indexedStructured": {
+      "topic": [
+       "Paleogeneral",
+       "Globothalamea"
+      ],
+      "tax_class": [
+       "Globothalamea"
+      ],
+      "tax_order": [
+       "Rotaliida"
+      ],
+      "tax_family": [
+       "Uvigerinidae"
+      ],
+      "tax_phylum": [
+       "Foraminifera"
+      ],
+      "tax_kingdom": [
+       "Chromista"
+      ],
+      "scientific_name": [
+       "Uvigerina carapitana Hedberg, 1937"
+      ],
+      "online_media_type": [
+       "Images"
+      ]
+     },
+     "descriptiveNonRepeating": {
+      "guid": "http://n2t.net/ark:/65665/3092c695d-c7a8-466a-b94e-ed5d391490ab",
+      "title": {
+       "label": "title",
+       "content": "Uvigerina carapitana Hedberg, 1937"
+      },
+      "record_ID": "nmnhpaleobiology_3142040",
+      "unit_code": "NMNHPALEO",
+      "title_sort": "UVIGERINA CARAPITANA HEDBERG 1937",
+      "data_source": "NMNH - Paleobiology Dept.",
+      "record_link": "http://n2t.net/ark:/65665/3092c695d-c7a8-466a-b94e-ed5d391490ab",
+      "online_media": {
+       "media": [
+        {
+         "id": "media:NMNH-Uvigerinacarapitanaholotypecc23602",
+         "guid": "http://n2t.net/ark:/65665/m3ef4399b3-a609-401f-be57-143c4aab405a",
+         "type": "Images",
+         "idsId": "ark:/65665/m3ef4399b3a609401fbe57143c4aab405a",
+         "usage": {
+          "access": "CC0"
+         },
+         "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3ef4399b3a609401fbe57143c4aab405a",
+         "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3ef4399b3a609401fbe57143c4aab405a/90",
+         "altTextAccessibility": "",
+         "extDescrAccessibility": "",
+         "resources": [
+          {
+           "label": "High-resolution TIFF",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinacarapitanaholotypecc23602.tif",
+           "width": 2550,
+           "height": 1910,
+           "dimensions": "2550x1910"
+          },
+          {
+           "label": "High-resolution JPEG",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinacarapitanaholotypecc23602.jpg",
+           "width": 2550,
+           "height": 1910,
+           "dimensions": "2550x1910"
+          },
+          {
+           "label": "Screen Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinacarapitanaholotypecc23602_screen"
+          },
+          {
+           "label": "Thumbnail Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinacarapitanaholotypecc23602_thumb"
+          }
+         ]
+        }
+       ],
+       "mediaCount": 1
+      },
+      "metadata_usage": {
+       "access": "CC0"
+      }
+     }
+    },
+    "hash": "27eb1cfff5ffa09248f929502e489c104f810c37",
+    "docSignature": "282d767d67c479973fd99daa2d22f4f7",
+    "timestamp": "1663786884",
+    "lastTimeUpdated": "1752256997",
+    "version": "1752256619"
+   },
+   {
+    "id": "ld1-1643414855765-1643414879831-0",
+    "title": "Uvigerina flintii Cushman, 1923",
+    "unitCode": "NMNHPALEO",
+    "type": "edanmdm",
+    "url": "edanmdm:nmnhpaleobiology_3154498",
+    "content": {
+     "freetext": {
+      "notes": [
+       {
+        "label": "Record Last Modified",
+        "content": "29 Jul 2022"
+       }
+      ],
+      "setName": [
+       {
+        "label": "See more items in",
+        "content": "Paleogeneral"
+       },
+       {
+        "label": "See more items in",
+        "content": "Types: Foraminifera"
+       },
+       {
+        "label": "See more items in",
+        "content": "Foraminiferida Primary Type Microslides"
+       },
+       {
+        "label": "See more items in",
+        "content": "Paleobiology"
+       }
+      ],
+      "publisher": [
+       {
+        "label": "Published Name",
+        "content": "Uvigerina flintii Cushman, 1923"
+       }
+      ],
+      "dataSource": [
+       {
+        "label": "Data Source",
+        "content": "NMNH - Paleobiology Dept."
+       }
+      ],
+      "identifier": [
+       {
+        "label": "USNM Number",
+        "content": "PP17639"
+       }
+      ],
+      "taxonomicName": [
+       {
+        "label": "Taxonomy",
+        "content": "Chromista Foraminifera Globothalamea Rotaliida Uvigerinidae"
+       }
+      ]
+     },
+     "indexedStructured": {
+      "topic": [
+       "Paleogeneral",
+       "Globothalamea"
+      ],
+      "tax_class": [
+       "Globothalamea"
+      ],
+      "tax_order": [
+       "Rotaliida"
+      ],
+      "tax_family": [
+       "Uvigerinidae"
+      ],
+      "tax_phylum": [
+       "Foraminifera"
+      ],
+      "tax_kingdom": [
+       "Chromista"
+      ],
+      "scientific_name": [
+       "Uvigerina flintii Cushman, 1923"
+      ],
+      "online_media_type": [
+       "Images"
+      ]
+     },
+     "descriptiveNonRepeating": {
+      "guid": "http://n2t.net/ark:/65665/356277aae-a9e6-4bab-9d71-0d99a7cfd86d",
+      "title": {
+       "label": "title",
+       "content": "Uvigerina flintii Cushman, 1923"
+      },
+      "record_ID": "nmnhpaleobiology_3154498",
+      "unit_code": "NMNHPALEO",
+      "title_sort": "UVIGERINA FLINTII CUSHMAN 1923",
+      "data_source": "NMNH - Paleobiology Dept.",
+      "record_link": "http://n2t.net/ark:/65665/356277aae-a9e6-4bab-9d71-0d99a7cfd86d",
+      "online_media": {
+       "media": [
+        {
+         "id": "media:NMNH-Uvigerinaflintiiusnm17639",
+         "guid": "http://n2t.net/ark:/65665/m38f01be0d-2cb7-4c69-8507-efcba224c6ff",
+         "type": "Images",
+         "idsId": "ark:/65665/m38f01be0d2cb74c698507efcba224c6ff",
+         "usage": {
+          "access": "CC0"
+         },
+         "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m38f01be0d2cb74c698507efcba224c6ff",
+         "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m38f01be0d2cb74c698507efcba224c6ff/90",
+         "altTextAccessibility": "",
+         "extDescrAccessibility": "",
+         "resources": [
+          {
+           "label": "High-resolution TIFF",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinaflintiiusnm17639.tif",
+           "width": 1500,
+           "height": 1410,
+           "dimensions": "1500x1410"
+          },
+          {
+           "label": "High-resolution JPEG",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinaflintiiusnm17639.jpg",
+           "width": 1500,
+           "height": 1410,
+           "dimensions": "1500x1410"
+          },
+          {
+           "label": "Screen Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinaflintiiusnm17639_screen"
+          },
+          {
+           "label": "Thumbnail Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinaflintiiusnm17639_thumb"
+          }
+         ]
+        }
+       ],
+       "mediaCount": 1
+      },
+      "metadata_usage": {
+       "access": "CC0"
+      }
+     }
+    },
+    "hash": "2b6f98dc9956831a732d0c4524efde422419cac2",
+    "docSignature": "87b448c554b933675853a03e7c916dc7",
+    "timestamp": "1663786884",
+    "lastTimeUpdated": "1752256997",
+    "version": "1752256619"
+   },
+   {
+    "id": "ld1-1643414855765-1643414875710-1",
+    "title": "Uvigerina parvula Cushman & Thomas, 1929",
+    "unitCode": "NMNHPALEO",
+    "type": "edanmdm",
+    "url": "edanmdm:nmnhpaleobiology_3147241",
+    "content": {
+     "freetext": {
+      "notes": [
+       {
+        "label": "Record Last Modified",
+        "content": "29 Jul 2022"
+       }
+      ],
+      "setName": [
+       {
+        "label": "See more items in",
+        "content": "Paleogeneral"
+       },
+       {
+        "label": "See more items in",
+        "content": "Types: Foraminifera"
+       },
+       {
+        "label": "See more items in",
+        "content": "Foraminiferida Primary Type Microslides"
+       },
+       {
+        "label": "See more items in",
+        "content": "Paleobiology"
+       }
+      ],
+      "publisher": [
+       {
+        "label": "Published Name",
+        "content": "Uvigerina parvula Cushman & Thomas, 1929"
+       }
+      ],
+      "dataSource": [
+       {
+        "label": "Data Source",
+        "content": "NMNH - Paleobiology Dept."
+       }
+      ],
+      "identifier": [
+       {
+        "label": "USNM Number",
+        "content": "MO371014"
+       }
+      ],
+      "taxonomicName": [
+       {
+        "label": "Taxonomy",
+        "content": "Chromista Foraminifera Globothalamea Rotaliida Uvigerinidae"
+       }
+      ]
+     },
+     "indexedStructured": {
+      "topic": [
+       "Paleogeneral",
+       "Globothalamea"
+      ],
+      "tax_class": [
+       "Globothalamea"
+      ],
+      "tax_order": [
+       "Rotaliida"
+      ],
+      "tax_family": [
+       "Uvigerinidae"
+      ],
+      "tax_phylum": [
+       "Foraminifera"
+      ],
+      "tax_kingdom": [
+       "Chromista"
+      ],
+      "scientific_name": [
+       "Uvigerina parvula Cushman & Thomas, 1929"
+      ],
+      "online_media_type": [
+       "Images"
+      ]
+     },
+     "descriptiveNonRepeating": {
+      "guid": "http://n2t.net/ark:/65665/3f0d98775-46e7-4f43-9f34-6fee963e4812",
+      "title": {
+       "label": "title",
+       "content": "Uvigerina parvula Cushman & Thomas, 1929"
+      },
+      "record_ID": "nmnhpaleobiology_3147241",
+      "unit_code": "NMNHPALEO",
+      "title_sort": "UVIGERINA PARVULA CUSHMAN THOMAS 1929",
+      "data_source": "NMNH - Paleobiology Dept.",
+      "record_link": "http://n2t.net/ark:/65665/3f0d98775-46e7-4f43-9f34-6fee963e4812",
+      "online_media": {
+       "media": [
+        {
+         "id": "media:NMNH-UvigerinaparvulaMO371014holo",
+         "guid": "http://n2t.net/ark:/65665/m3b73907ce-a38f-4cd3-a380-9924bdb5395a",
+         "type": "Images",
+         "idsId": "ark:/65665/m3b73907cea38f4cd3a3809924bdb5395a",
+         "usage": {
+          "access": "CC0"
+         },
+         "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3b73907cea38f4cd3a3809924bdb5395a",
+         "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3b73907cea38f4cd3a3809924bdb5395a/90",
+         "altTextAccessibility": "",
+         "extDescrAccessibility": "",
+         "resources": [
+          {
+           "label": "High-resolution TIFF",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinaparvulaMO371014holo.tif",
+           "width": 1099,
+           "height": 2032,
+           "dimensions": "1099x2032"
+          },
+          {
+           "label": "High-resolution JPEG",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinaparvulaMO371014holo.jpg",
+           "width": 1099,
+           "height": 2032,
+           "dimensions": "1099x2032"
+          },
+          {
+           "label": "Screen Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinaparvulaMO371014holo_screen"
+          },
+          {
+           "label": "Thumbnail Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinaparvulaMO371014holo_thumb"
+          }
+         ]
+        }
+       ],
+       "mediaCount": 1
+      },
+      "metadata_usage": {
+       "access": "CC0"
+      }
+     }
+    },
+    "hash": "336210f5fb1771d2f2b79010b5e7cb85917bbdc8",
+    "docSignature": "79ccca0366e988a3b23987104d85d1d9",
+    "timestamp": "1663786884",
+    "lastTimeUpdated": "1752256997",
+    "version": "1752256619"
+   },
+   {
+    "id": "ld1-1643414855765-1643414879503-1",
+    "title": "Uvigerina peregrina Cushman, 1923",
+    "unitCode": "NMNHPALEO",
+    "type": "edanmdm",
+    "url": "edanmdm:nmnhpaleobiology_3153827",
+    "content": {
+     "freetext": {
+      "notes": [
+       {
+        "label": "Record Last Modified",
+        "content": "29 Jul 2022"
+       }
+      ],
+      "setName": [
+       {
+        "label": "See more items in",
+        "content": "Paleogeneral"
+       },
+       {
+        "label": "See more items in",
+        "content": "Types: Foraminifera"
+       },
+       {
+        "label": "See more items in",
+        "content": "Foraminiferida Primary Type Microslides"
+       },
+       {
+        "label": "See more items in",
+        "content": "Paleobiology"
+       }
+      ],
+      "publisher": [
+       {
+        "label": "Published Name",
+        "content": "Uvigerina peregrina Cushman, 1923"
+       }
+      ],
+      "dataSource": [
+       {
+        "label": "Data Source",
+        "content": "NMNH - Paleobiology Dept."
+       }
+      ],
+      "identifier": [
+       {
+        "label": "USNM Number",
+        "content": "PP17572"
+       }
+      ],
+      "taxonomicName": [
+       {
+        "label": "Taxonomy",
+        "content": "Chromista Foraminifera Globothalamea Rotaliida Uvigerinidae"
+       }
+      ]
+     },
+     "indexedStructured": {
+      "topic": [
+       "Paleogeneral",
+       "Globothalamea"
+      ],
+      "tax_class": [
+       "Globothalamea"
+      ],
+      "tax_order": [
+       "Rotaliida"
+      ],
+      "tax_family": [
+       "Uvigerinidae"
+      ],
+      "tax_phylum": [
+       "Foraminifera"
+      ],
+      "tax_kingdom": [
+       "Chromista"
+      ],
+      "scientific_name": [
+       "Uvigerina peregrina Cushman, 1923"
+      ],
+      "online_media_type": [
+       "Images"
+      ]
+     },
+     "descriptiveNonRepeating": {
+      "guid": "http://n2t.net/ark:/65665/3ad42cbd7-7c0f-4528-bd88-e3f1e7171699",
+      "title": {
+       "label": "title",
+       "content": "Uvigerina peregrina Cushman, 1923"
+      },
+      "record_ID": "nmnhpaleobiology_3153827",
+      "unit_code": "NMNHPALEO",
+      "title_sort": "UVIGERINA PEREGRINA CUSHMAN 1923",
+      "data_source": "NMNH - Paleobiology Dept.",
+      "record_link": "http://n2t.net/ark:/65665/3ad42cbd7-7c0f-4528-bd88-e3f1e7171699",
+      "online_media": {
+       "media": [
+        {
+         "id": "media:NMNH-UvigerinaperegrinaUSNM17572",
+         "guid": "http://n2t.net/ark:/65665/m38282307e-d8cb-42b3-aa8c-42ee9b842293",
+         "type": "Images",
+         "idsId": "ark:/65665/m38282307ed8cb42b3aa8c42ee9b842293",
+         "usage": {
+          "access": "CC0"
+         },
+         "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m38282307ed8cb42b3aa8c42ee9b842293",
+         "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m38282307ed8cb42b3aa8c42ee9b842293/90",
+         "altTextAccessibility": "",
+         "extDescrAccessibility": "",
+         "resources": [
+          {
+           "label": "High-resolution TIFF",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinaperegrinaUSNM17572.tif",
+           "width": 1872,
+           "height": 1809,
+           "dimensions": "1872x1809"
+          },
+          {
+           "label": "High-resolution JPEG",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinaperegrinaUSNM17572.jpg",
+           "width": 1872,
+           "height": 1809,
+           "dimensions": "1872x1809"
+          },
+          {
+           "label": "Screen Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinaperegrinaUSNM17572_screen"
+          },
+          {
+           "label": "Thumbnail Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinaperegrinaUSNM17572_thumb"
+          }
+         ]
+        }
+       ],
+       "mediaCount": 1
+      },
+      "metadata_usage": {
+       "access": "CC0"
+      }
+     }
+    },
+    "hash": "43eebb57f75e0af5600ad7b047f7f2e10e979070",
+    "docSignature": "b430f47b73be5e2ad3ce962f91f3d666",
+    "timestamp": "1663786884",
+    "lastTimeUpdated": "1752256997",
+    "version": "1752256619"
+   },
+   {
+    "id": "ld1-1643414855765-1643414874709-1",
+    "title": "Uvigerina excellens Todd, 1948",
+    "unitCode": "NMNHPALEO",
+    "type": "edanmdm",
+    "url": "edanmdm:nmnhpaleobiology_3144766",
+    "content": {
+     "freetext": {
+      "notes": [
+       {
+        "label": "Record Last Modified",
+        "content": "29 Jul 2022"
+       }
+      ],
+      "setName": [
+       {
+        "label": "See more items in",
+        "content": "Paleogeneral"
+       },
+       {
+        "label": "See more items in",
+        "content": "Types: Foraminifera"
+       },
+       {
+        "label": "See more items in",
+        "content": "Foraminiferida Primary Type Microslides"
+       },
+       {
+        "label": "See more items in",
+        "content": "Paleobiology"
+       }
+      ],
+      "publisher": [
+       {
+        "label": "Published Name",
+        "content": "Uvigerina excellens Todd, 1948"
+       }
+      ],
+      "dataSource": [
+       {
+        "label": "Data Source",
+        "content": "NMNH - Paleobiology Dept."
+       }
+      ],
+      "identifier": [
+       {
+        "label": "USNM Number",
+        "content": "CC46845"
+       }
+      ],
+      "taxonomicName": [
+       {
+        "label": "Taxonomy",
+        "content": "Chromista Foraminifera Globothalamea Rotaliana Rotaliida Uvigerinidae Uvigerininae"
+       }
+      ]
+     },
+     "indexedStructured": {
+      "topic": [
+       "Paleogeneral",
+       "Globothalamea"
+      ],
+      "tax_class": [
+       "Globothalamea"
+      ],
+      "tax_order": [
+       "Rotaliida"
+      ],
+      "tax_family": [
+       "Uvigerinidae"
+      ],
+      "tax_phylum": [
+       "Foraminifera"
+      ],
+      "tax_kingdom": [
+       "Chromista"
+      ],
+      "scientific_name": [
+       "Uvigerina excellens Todd, 1948"
+      ],
+      "online_media_type": [
+       "Images"
+      ]
+     },
+     "descriptiveNonRepeating": {
+      "guid": "http://n2t.net/ark:/65665/3e6911045-0759-43bb-8e0d-9a31ff563d7f",
+      "title": {
+       "label": "title",
+       "content": "Uvigerina excellens Todd, 1948"
+      },
+      "record_ID": "nmnhpaleobiology_3144766",
+      "unit_code": "NMNHPALEO",
+      "title_sort": "UVIGERINA EXCELLENS TODD 1948",
+      "data_source": "NMNH - Paleobiology Dept.",
+      "record_link": "http://n2t.net/ark:/65665/3e6911045-0759-43bb-8e0d-9a31ff563d7f",
+      "online_media": {
+       "media": [
+        {
+         "id": "media:NMNH-Uvigerinaexcellenscc46845paratypes",
+         "guid": "http://n2t.net/ark:/65665/m366d20272-db99-4f80-b6e8-d79fd5d2f2e7",
+         "type": "Images",
+         "idsId": "ark:/65665/m366d20272db994f80b6e8d79fd5d2f2e7",
+         "usage": {
+          "access": "CC0"
+         },
+         "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m366d20272db994f80b6e8d79fd5d2f2e7",
+         "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m366d20272db994f80b6e8d79fd5d2f2e7/90",
+         "altTextAccessibility": "",
+         "extDescrAccessibility": "",
+         "resources": [
+          {
+           "label": "High-resolution TIFF",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinaexcellenscc46845paratypes.tif",
+           "width": 2283,
+           "height": 1458,
+           "dimensions": "2283x1458"
+          },
+          {
+           "label": "High-resolution JPEG",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinaexcellenscc46845paratypes.jpg",
+           "width": 2283,
+           "height": 1458,
+           "dimensions": "2283x1458"
+          },
+          {
+           "label": "Screen Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinaexcellenscc46845paratypes_screen"
+          },
+          {
+           "label": "Thumbnail Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinaexcellenscc46845paratypes_thumb"
+          }
+         ]
+        }
+       ],
+       "mediaCount": 1
+      },
+      "metadata_usage": {
+       "access": "CC0"
+      }
+     }
+    },
+    "hash": "506a5a8a0d5a29d9bce415f68eb07dfbfdbd9c95",
+    "docSignature": "a58d9755b0a0107747347aec272b80dd",
+    "timestamp": "1663786884",
+    "lastTimeUpdated": "1752256997",
+    "version": "1752256619"
+   },
+   {
+    "id": "ld1-1643414855765-1643414877178-0",
+    "title": "Uvigerina bellula Bandy, 1956",
+    "unitCode": "NMNHPALEO",
+    "type": "edanmdm",
+    "url": "edanmdm:nmnhpaleobiology_3147949",
+    "content": {
+     "freetext": {
+      "notes": [
+       {
+        "label": "Record Last Modified",
+        "content": "29 Jul 2022"
+       }
+      ],
+      "setName": [
+       {
+        "label": "See more items in",
+        "content": "Paleogeneral"
+       },
+       {
+        "label": "See more items in",
+        "content": "Types: Foraminifera"
+       },
+       {
+        "label": "See more items in",
+        "content": "Foraminiferida Primary Type Microslides"
+       },
+       {
+        "label": "See more items in",
+        "content": "Paleobiology"
+       }
+      ],
+      "publisher": [
+       {
+        "label": "Published Name",
+        "content": "Uvigerina bellula Bandy, 1956"
+       }
+      ],
+      "dataSource": [
+       {
+        "label": "Data Source",
+        "content": "NMNH - Paleobiology Dept."
+       }
+      ],
+      "identifier": [
+       {
+        "label": "USNM Number",
+        "content": "MO624402A"
+       }
+      ],
+      "taxonomicName": [
+       {
+        "label": "Taxonomy",
+        "content": "Chromista Foraminifera Globothalamea Rotaliana Rotaliida Uvigerinidae Uvigerininae"
+       }
+      ]
+     },
+     "indexedStructured": {
+      "topic": [
+       "Paleogeneral",
+       "Globothalamea"
+      ],
+      "tax_class": [
+       "Globothalamea"
+      ],
+      "tax_order": [
+       "Rotaliida"
+      ],
+      "tax_family": [
+       "Uvigerinidae"
+      ],
+      "tax_phylum": [
+       "Foraminifera"
+      ],
+      "tax_kingdom": [
+       "Chromista"
+      ],
+      "scientific_name": [
+       "Uvigerina bellula Bandy, 1956"
+      ],
+      "online_media_type": [
+       "Images"
+      ]
+     },
+     "descriptiveNonRepeating": {
+      "guid": "http://n2t.net/ark:/65665/3f5669e7e-7321-47a9-90a9-4255c88de52d",
+      "title": {
+       "label": "title",
+       "content": "Uvigerina bellula Bandy, 1956"
+      },
+      "record_ID": "nmnhpaleobiology_3147949",
+      "unit_code": "NMNHPALEO",
+      "title_sort": "UVIGERINA BELLULA BANDY 1956",
+      "data_source": "NMNH - Paleobiology Dept.",
+      "record_link": "http://n2t.net/ark:/65665/3f5669e7e-7321-47a9-90a9-4255c88de52d",
+      "online_media": {
+       "media": [
+        {
+         "id": "media:NMNH-UvigerinabellulaMO624402holo1",
+         "guid": "http://n2t.net/ark:/65665/m339cba046-d8c3-48d8-a251-9326c430fcef",
+         "type": "Images",
+         "idsId": "ark:/65665/m339cba046d8c348d8a2519326c430fcef",
+         "usage": {
+          "access": "CC0"
+         },
+         "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m339cba046d8c348d8a2519326c430fcef",
+         "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m339cba046d8c348d8a2519326c430fcef/90",
+         "altTextAccessibility": "",
+         "extDescrAccessibility": "",
+         "resources": [
+          {
+           "label": "High-resolution TIFF",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinabellulaMO624402holo1.tif",
+           "width": 1632,
+           "height": 2256,
+           "dimensions": "1632x2256"
+          },
+          {
+           "label": "High-resolution JPEG",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinabellulaMO624402holo1.jpg",
+           "width": 1632,
+           "height": 2256,
+           "dimensions": "1632x2256"
+          },
+          {
+           "label": "Screen Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinabellulaMO624402holo1_screen"
+          },
+          {
+           "label": "Thumbnail Image",
+           "url": "https://ids.si.edu/ids/download?id=NMNH-UvigerinabellulaMO624402holo1_thumb"
+          }
+         ]
+        }
+       ],
+       "mediaCount": 1
+      },
+      "metadata_usage": {
+       "access": "CC0"
+      }
+     }
+    },
+    "hash": "615be2d0c67a29762bfa832d9c921e7a56943426",
+    "docSignature": "aa71f9c568923ddc255181c7be366777",
+    "timestamp": "1663786884",
+    "lastTimeUpdated": "1752256997",
+    "version": "1752256619"
+   }
+  ],
+  "facets": {},
+  "rowCount": 186,
+  "message": "content found"
+ }
+}

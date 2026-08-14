@@ -1,0 +1,1334 @@
+{
+ "version": "6.9",
+ "hitCount": 106,
+ "nextCursorMark": "AoIIQDTPfyg1MjEyOTYyMg==",
+ "nextPageUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=\"Uvigerina\" AND OPEN_ACCESS:y AND HAS_FT:y&cursorMark=AoIIQDTPfyg1MjEyOTYyMg==&resultType=core&pageSize=5&format=json",
+ "request": {
+  "queryString": "\"Uvigerina\" AND OPEN_ACCESS:y AND HAS_FT:y",
+  "resultType": "core",
+  "cursorMark": "*",
+  "pageSize": 5,
+  "sort": "",
+  "synonym": false
+ },
+ "resultList": {
+  "result": [
+   {
+    "id": "41318631",
+    "source": "MED",
+    "pmid": "41318631",
+    "pmcid": "PMC12672564",
+    "fullTextIdList": {
+     "fullTextId": [
+      "PMC12672564"
+     ]
+    },
+    "doi": "10.1038/s41598-025-26923-z",
+    "title": "Sequence stratigraphy of the syn-rift miocene succession in the Abu Rudeis-Sidri Field, Gulf of Suez, Egypt.",
+    "authorString": "Assal EM, Farouk S, Omran MA, Belal N, Sarhan MA.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Assal EM",
+       "firstName": "Ehab M",
+       "lastName": "Assal",
+       "initials": "EM",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-1833-5015"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Geology Department, Faculty of Science, Damietta University, New Damietta City, Damietta, 34517, Egypt."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Farouk S",
+       "firstName": "Sherif",
+       "lastName": "Farouk",
+       "initials": "S",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Exploration Department, Egyptian Petroleum Research Institute (EPRI), 1 Ahmed El-Zomor Street, Nasr City, Cairo, 11727, Egypt."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Omran MA",
+       "firstName": "Mohamed A",
+       "lastName": "Omran",
+       "initials": "MA",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Geology Department, Faculty of Science, Damietta University, New Damietta City, Damietta, 34517, Egypt."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Belal N",
+       "firstName": "Nancy",
+       "lastName": "Belal",
+       "initials": "N",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0003-0390-303X"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Geology Department, Faculty of Science, Damietta University, New Damietta City, Damietta, 34517, Egypt."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Sarhan MA",
+       "firstName": "Mohammad A",
+       "lastName": "Sarhan",
+       "initials": "MA",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0001-5526-2268"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Geology Department, Faculty of Science, Damietta University, New Damietta City, Damietta, 34517, Egypt. msarhan@du.edu.eg."
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "authorIdList": {
+     "authorId": [
+      {
+       "type": "ORCID",
+       "value": "0000-0001-5526-2268"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-1833-5015"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0003-0390-303X"
+      }
+     ]
+    },
+    "dataLinksTagsList": {
+     "dataLinkstag": [
+      "supporting_data"
+     ]
+    },
+    "journalInfo": {
+     "issue": "1",
+     "volume": "15",
+     "journalIssueId": 4040030,
+     "dateOfPublication": "2025 Nov",
+     "monthOfPublication": 11,
+     "yearOfPublication": 2025,
+     "printPublicationDate": "2025-11-01",
+     "journal": {
+      "title": "Scientific reports",
+      "medlineAbbreviation": "Sci Rep",
+      "essn": "2045-2322",
+      "issn": "2045-2322",
+      "isoabbreviation": "Sci Rep",
+      "nlmid": "101563288"
+     }
+    },
+    "pubYear": "2025",
+    "pageInfo": "42906",
+    "abstractText": "The syn-rift Miocene succession of the Gulf of Suez remains poorly constrained, with persistent uncertainties in rift initiation timing, paleoenvironmental reconstruction, and the interplay between tectonics and eustasy-factors that complicate stratigraphic correlation and hydrocarbon exploration. This study aims to refine the chronostratigraphic framework, reconstruct depositional environments, and develop a detailed sequence stratigraphic model for the Abu Rudeis-Sidri Field in the east-central Gulf of Suez through integration of high-resolution foraminiferal biostratigraphy, wireline logs, and seismic data from four wells (ARM-7, ARS-6, SIDRI-20, SIDRI-9). Planktonic and benthic foraminifera constrain the succession to the early Burdigalian-early Langhian, encompassing the Globigerinoides altiaperturus-Catapsydrax dissimilis, Trilobatus trilobus, and Praeorbulina glomerosa zones. Ten benthic biofacies define paleodepths from inner shelf (< 50 m) to upper slope (> 150 m), enabling reconstruction of depositional environments and relative sea-level trends. Four third-order depositional sequences (SQ1-SQ4) are recognized, bounded by regionally mappable sequence boundaries and maximum flooding surfaces. Stacking patterns reveal deepening from SQ1 to SQ3 followed by shoaling and lagoonal restriction in SQ4. Tectonic subsidence and block tilting exerted primary control on accommodation, whereas eustatic influence is expressed mainly at flooding surfaces. Correlation with regional and global sea-level curves shows partial alignment with Burdigalian-Langhian cycles, underscoring the dominance of local tectonics. This refined framework enhances understanding of syn-rift sedimentation and provides predictive insights for hydrocarbon exploration in rift-related basins.",
+    "affiliation": "Geology Department, Faculty of Science, Damietta University, New Damietta City, Damietta, 34517, Egypt.",
+    "publicationStatus": "epublish",
+    "language": "eng",
+    "pubModel": "Electronic",
+    "pubTypeList": {
+     "pubType": [
+      "research-article",
+      "Journal Article"
+     ]
+    },
+    "grantsList": {
+     "grant": [
+      {
+       "agency": "Damietta University",
+       "orderIn": 0
+      }
+     ]
+    },
+    "keywordList": {
+     "keyword": [
+      "Miocene",
+      "Biostratigraphy",
+      "Gulf Of Suez",
+      "Wireline Logs",
+      "Abu Rudeis–sidri Field",
+      "Sequence Stratigraphy"
+     ]
+    },
+    "subsetList": {
+     "subset": [
+      {
+       "code": "IM",
+       "name": "Index Medicus"
+      }
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1038/s41598-025-26923-z"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "html",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC12672564"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "pdf",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC12672564?pdf=render"
+      }
+     ]
+    },
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "inPMC": "Y",
+    "hasPDF": "Y",
+    "hasBook": "N",
+    "hasSuppl": "Y",
+    "citedByCount": 0,
+    "hasData": "Y",
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasLabsLinks": "Y",
+    "license": "cc by",
+    "hasEvaluations": "N",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCreation": "2025-11-29",
+    "firstIndexDate": "2025-11-30",
+    "fullTextReceivedDate": "2025-12-23",
+    "dateOfRevision": "2025-12-05",
+    "electronicPublicationDate": "2025-11-29",
+    "firstPublicationDate": "2025-11-29"
+   },
+   {
+    "id": "41093831",
+    "source": "MED",
+    "pmid": "41093831",
+    "pmcid": "PMC12528459",
+    "fullTextIdList": {
+     "fullTextId": [
+      "PMC12528459"
+     ]
+    },
+    "doi": "10.1038/s41467-025-65002-9",
+    "title": "Southern Ocean evidence for recurring West Antarctic Ice Sheet destabilization during Marine Isotope Stage 11.",
+    "authorString": "Jebasinski L, Frick DA, Kapuge AKIU, Basak C, Saavedra-Pellitero M, Winckler G, Lamy F, Gottschalk J.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Jebasinski L",
+       "firstName": "L",
+       "lastName": "Jebasinski",
+       "initials": "L",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0009-0006-7931-5356"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Institute of Geosciences, Kiel University, Kiel, Germany. lena.jebasinski@ifg.uni-kiel.de."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Frick DA",
+       "firstName": "D A",
+       "lastName": "Frick",
+       "initials": "DA",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-8530-3064"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Institute of Geosciences, Kiel University, Kiel, Germany."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Kapuge AKIU",
+       "firstName": "A K I U",
+       "lastName": "Kapuge",
+       "initials": "AKIU",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Department of Earth Sciences, University of Delaware, Newark, DE, USA."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Basak C",
+       "firstName": "C",
+       "lastName": "Basak",
+       "initials": "C",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Department of Earth Sciences, University of Delaware, Newark, DE, USA."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Saavedra-Pellitero M",
+       "firstName": "M",
+       "lastName": "Saavedra-Pellitero",
+       "initials": "M",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0003-0621-7932"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "School of the Environment and Life Sciences, University of Portsmouth, Portsmouth, UK."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Winckler G",
+       "firstName": "G",
+       "lastName": "Winckler",
+       "initials": "G",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0001-8718-2684"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Columbia Climate School, Columbia University, New York, NY, USA."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Lamy F",
+       "firstName": "F",
+       "lastName": "Lamy",
+       "initials": "F",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0001-5952-1765"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Alfred Wegener Institute (AWI) Helmholtz Centre for Polar and Marine Research, Bremerhaven, Germany."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Gottschalk J",
+       "firstName": "J",
+       "lastName": "Gottschalk",
+       "initials": "J",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-0403-3059"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Institute of Geosciences, Kiel University, Kiel, Germany."
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "authorIdList": {
+     "authorId": [
+      {
+       "type": "ORCID",
+       "value": "0000-0001-5952-1765"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0001-8718-2684"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-0403-3059"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-8530-3064"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0003-0621-7932"
+      },
+      {
+       "type": "ORCID",
+       "value": "0009-0006-7931-5356"
+      }
+     ]
+    },
+    "dataLinksTagsList": {
+     "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+     ]
+    },
+    "journalInfo": {
+     "issue": "1",
+     "volume": "16",
+     "journalIssueId": 4025269,
+     "dateOfPublication": "2025 Oct",
+     "monthOfPublication": 10,
+     "yearOfPublication": 2025,
+     "printPublicationDate": "2025-10-01",
+     "journal": {
+      "title": "Nature communications",
+      "medlineAbbreviation": "Nat Commun",
+      "essn": "2041-1723",
+      "issn": "2041-1723",
+      "isoabbreviation": "Nat Commun",
+      "nlmid": "101528555"
+     }
+    },
+    "pubYear": "2025",
+    "pageInfo": "9138",
+    "abstractText": "Millennial-scale deoxygenation of Antarctic Bottom Water (AABW) in the Atlantic Southern Ocean during past interglacials was linked to West Antarctic Ice Sheet (WAIS) melt-driven suppression of dense water formation along the Antarctic margin. However, the circum-Antarctic extent of these 'AABW stagnation events' and drivers of WAIS retreat remain unclear. Here, we identify recurring bottom water O<sub>2</sub> minima in the central Pacific Southern Ocean during Marine Isotope Stage (MIS) 11 (424-374 ka ago) that are synchronous with their Atlantic Southern Ocean counterparts. As they (partially) align with Circumpolar Deep Water (CDW) warming above present-day levels and/or a reorganization of deep-ocean circulation, we postulate recurring and synchronized Pacific-Atlantic AABW perturbation events during MIS11 through WAIS retreat and enhanced exposure to ocean heat (i.e., CDW) from below. This indicates a significant contribution of WAIS meltwater to sea-level high-stands during MIS11 and, by analogy, to sea-level rise due to ocean warming in the future.",
+    "affiliation": "Institute of Geosciences, Kiel University, Kiel, Germany. lena.jebasinski@ifg.uni-kiel.de.",
+    "publicationStatus": "epublish",
+    "language": "eng",
+    "pubModel": "Electronic",
+    "pubTypeList": {
+     "pubType": [
+      "research-article",
+      "Journal Article"
+     ]
+    },
+    "grantsList": {
+     "grant": [
+      {
+       "grantId": "OCE 2406582",
+       "agency": "National Science Foundation (NSF)",
+       "orderIn": 0
+      }
+     ]
+    },
+    "subsetList": {
+     "subset": [
+      {
+       "code": "IM",
+       "name": "Index Medicus"
+      }
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1038/s41467-025-65002-9"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "html",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC12528459"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "pdf",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC12528459?pdf=render"
+      }
+     ]
+    },
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "inPMC": "Y",
+    "hasPDF": "Y",
+    "hasBook": "N",
+    "hasSuppl": "Y",
+    "citedByCount": 1,
+    "hasData": "Y",
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasLabsLinks": "Y",
+    "license": "cc by",
+    "hasEvaluations": "N",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCreation": "2025-10-15",
+    "firstIndexDate": "2025-10-16",
+    "fullTextReceivedDate": "2025-10-21",
+    "dateOfRevision": "2025-10-19",
+    "electronicPublicationDate": "2025-10-15",
+    "firstPublicationDate": "2025-10-15"
+   },
+   {
+    "id": "39724094",
+    "source": "MED",
+    "pmid": "39724094",
+    "pmcid": "PMC11671011",
+    "fullTextIdList": {
+     "fullTextId": [
+      "PMC11671011"
+     ]
+    },
+    "doi": "10.1371/journal.pone.0310684",
+    "title": "Orbital and suborbital temperature variability in the central Mediterranean across the Pliocene/Pleistocene transition.",
+    "authorString": "Zanola E, Rodrigues T, Bonomo S, Ferretti P, Fornaciari E, Di Stefano A, Incarbona A, Preto N, Raffi I, Capraro L.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Zanola E",
+       "firstName": "Elena",
+       "lastName": "Zanola",
+       "initials": "E",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0009-0008-3383-733X"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Dipartimento di Geoscienze, Università degli Studi di Padova, Padova, Italy."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Rodrigues T",
+       "firstName": "Teresa",
+       "lastName": "Rodrigues",
+       "initials": "T",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0001-7811-7506"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Divisão de Geologia e Georecursos Marinhos, Instituto Português do Mar e da Atmosfera (IPMA), Lisboa, Portugal."
+         },
+         {
+          "affiliation": "Center of Marine Sciences, CCMAR, Algarve University, Faro, Portugal."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Bonomo S",
+       "firstName": "Sergio",
+       "lastName": "Bonomo",
+       "initials": "S",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0001-7077-494X"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "CNR- Istituto di Geologia Ambientale e Geoingegneria (IGAG), Area Della Ricerca di Roma, 1, Montelibretti, Italy."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Ferretti P",
+       "firstName": "Patrizia",
+       "lastName": "Ferretti",
+       "initials": "P",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Dipartimento di Scienze Ambientali, Informatica e Statistica, Università Ca' Foscari di Venezia, Venezia, Italy."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Fornaciari E",
+       "firstName": "Eliana",
+       "lastName": "Fornaciari",
+       "initials": "E",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Dipartimento di Geoscienze, Università degli Studi di Padova, Padova, Italy."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Di Stefano A",
+       "firstName": "Agata",
+       "lastName": "Di Stefano",
+       "initials": "A",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-2953-4191"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Dipartimento di Scienze Biologiche, Geologiche e Ambientali, Università degli Studi di Catania, Catania, Italy."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Incarbona A",
+       "firstName": "Alessandro",
+       "lastName": "Incarbona",
+       "initials": "A",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Dipartimento di Scienze della Terra e del Mare, Palermo, Italy."
+         },
+         {
+          "affiliation": "National Biodiversity Future Center (NBFC), Palermo, Italy."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Preto N",
+       "firstName": "Nereo",
+       "lastName": "Preto",
+       "initials": "N",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0001-8757-328X"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Dipartimento di Geoscienze, Università degli Studi di Padova, Padova, Italy."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Raffi I",
+       "firstName": "Isabella",
+       "lastName": "Raffi",
+       "initials": "I",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "International Research School of Planetology - IRSPS, Università degli Studi \"G. D'Annunzio\" di Chieti-Pescara, Pescara, Italy."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Capraro L",
+       "firstName": "Luca",
+       "lastName": "Capraro",
+       "initials": "L",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0003-1718-2106"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Dipartimento di Geoscienze, Università degli Studi di Padova, Padova, Italy."
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "authorIdList": {
+     "authorId": [
+      {
+       "type": "ORCID",
+       "value": "0000-0001-7077-494X"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0001-7811-7506"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0001-8757-328X"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-2953-4191"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0003-1718-2106"
+      },
+      {
+       "type": "ORCID",
+       "value": "0009-0008-3383-733X"
+      }
+     ]
+    },
+    "dataLinksTagsList": {
+     "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+     ]
+    },
+    "journalInfo": {
+     "issue": "12",
+     "volume": "19",
+     "journalIssueId": 3862973,
+     "dateOfPublication": "2024 ",
+     "monthOfPublication": 0,
+     "yearOfPublication": 2024,
+     "printPublicationDate": "2024-01-01",
+     "journal": {
+      "title": "PloS one",
+      "medlineAbbreviation": "PLoS One",
+      "essn": "1932-6203",
+      "issn": "1932-6203",
+      "isoabbreviation": "PLoS One",
+      "nlmid": "101285081"
+     }
+    },
+    "pubYear": "2024",
+    "pageInfo": "e0310684",
+    "abstractText": "A high-resolution record of central Mediterranean Sea Surface Temperatures (SSTs) based on the alkenone UK'37 index and planktic δ18O values for the surface-dweller G. ruber has been reconstructed across the Pliocene/Pleistocene transition at Monte San Nicola (Sicily), reference area for the GSSP (Global Boundary Stratotype Section and Point) of the Gelasian Stage. Spectral analyses indicate that the SST record is predominantly paced by a cyclicity in the ~47 kyr time domain, consistent with the obliquity driven glacial-interglacial variability that is expected to dominate in the interval of relevance. In addition, two suborbital periodicities in the ~5 kyr and ~8 kyr time domains provide a pervasive spectral signal that proves to be especially strong during the MIS (Marine Isotope Stage) 100 glacial, at the inception of the Northern Hemisphere Glaciation. This high frequency climatic instability, a prominent feature of the early Gelasian, might reflect episodic events of massive disruption of the Atlantic Meridional Overturning Circulation with increased production of cold, low-salinity water masses in the North Atlantic. Alternatively, it may be interpreted as the resonance (i.e., harmonics) of the low-latitude precessional forcing in mid-latitude regions. Although the driving mechanisms of these processes remain largely unconstrained, our study emphasizes the role of the central Mediterranean as the main reference for high-resolution paleoclimatic studies in the Neogene and the Quaternary.",
+    "affiliation": "Dipartimento di Geoscienze, Università degli Studi di Padova, Padova, Italy.",
+    "publicationStatus": "epublish",
+    "language": "eng",
+    "pubModel": "Electronic-eCollection",
+    "pubTypeList": {
+     "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article"
+     ]
+    },
+    "grantsList": {
+     "grant": [
+      {
+       "grantId": "PRIN 20227ZCCFX",
+       "agency": "Ministero dell’Istruzione, dell’Università e della Ricerca",
+       "orderIn": 0
+      },
+      {
+       "grantId": "SID2022",
+       "agency": "Università degli Studi di Padova",
+       "orderIn": 0
+      }
+     ]
+    },
+    "meshHeadingList": {
+     "meshHeading": [
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Animals"
+      },
+      {
+       "majorTopic_YN": "Y",
+       "descriptorName": "Temperature"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Fossils"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Mediterranean Sea"
+      }
+     ]
+    },
+    "subsetList": {
+     "subset": [
+      {
+       "code": "IM",
+       "name": "Index Medicus"
+      }
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1371/journal.pone.0310684"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "html",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC11671011"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "pdf",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC11671011?pdf=render"
+      }
+     ]
+    },
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "inPMC": "Y",
+    "hasPDF": "Y",
+    "hasBook": "N",
+    "hasSuppl": "Y",
+    "citedByCount": 0,
+    "hasData": "Y",
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasLabsLinks": "Y",
+    "license": "cc by",
+    "hasEvaluations": "N",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCompletion": "2024-12-26",
+    "dateOfCreation": "2024-12-26",
+    "firstIndexDate": "2024-12-26",
+    "fullTextReceivedDate": "2024-12-28",
+    "dateOfRevision": "2026-06-12",
+    "electronicPublicationDate": "2024-12-26",
+    "firstPublicationDate": "2024-12-26"
+   },
+   {
+    "id": "40819061",
+    "source": "MED",
+    "pmid": "40819061",
+    "pmcid": "PMC12357856",
+    "fullTextIdList": {
+     "fullTextId": [
+      "PMC12357856"
+     ]
+    },
+    "doi": "10.1038/s41467-025-62446-x",
+    "title": "Major sea level fall during the Pliocene M2 glaciation.",
+    "authorString": "Yang Z, Lear CH, Barker S, Elsey J, Gasson E, Rosenthal Y, Slater SM, Thomas-Sparkes A.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Yang Z",
+       "firstName": "Zifei",
+       "lastName": "Yang",
+       "initials": "Z",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0003-3350-6385"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "School of Earth and Environmental Sciences, Cardiff University, Cardiff, UK. Zifei.Yang@soton.ac.uk."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Lear CH",
+       "firstName": "Caroline H",
+       "lastName": "Lear",
+       "initials": "CH",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-7533-4430"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "School of Earth and Environmental Sciences, Cardiff University, Cardiff, UK."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Barker S",
+       "firstName": "Stephen",
+       "lastName": "Barker",
+       "initials": "S",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "School of Earth and Environmental Sciences, Cardiff University, Cardiff, UK."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Elsey J",
+       "firstName": "Jonathan",
+       "lastName": "Elsey",
+       "initials": "J",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-8321-0358"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "School of Earth and Environmental Sciences, Cardiff University, Cardiff, UK."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Gasson E",
+       "firstName": "Edward",
+       "lastName": "Gasson",
+       "initials": "E",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Department of Earth and Environmental Sciences, University of Exeter, Penryn, UK."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Rosenthal Y",
+       "firstName": "Yair",
+       "lastName": "Rosenthal",
+       "initials": "Y",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Department of Marine and Coastal Sciences and Department of Earth and Planetary Sciences, Rutgers the State University, New Brunswick, USA."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Slater SM",
+       "firstName": "Sophie M",
+       "lastName": "Slater",
+       "initials": "SM",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0003-0120-6732"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "School of Earth and Environmental Sciences, Cardiff University, Cardiff, UK."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Thomas-Sparkes A",
+       "firstName": "Amy",
+       "lastName": "Thomas-Sparkes",
+       "initials": "A",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "School of Earth and Environmental Sciences, Cardiff University, Cardiff, UK."
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "authorIdList": {
+     "authorId": [
+      {
+       "type": "ORCID",
+       "value": "0000-0002-7533-4430"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-8321-0358"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0003-0120-6732"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0003-3350-6385"
+      }
+     ]
+    },
+    "dataLinksTagsList": {
+     "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+     ]
+    },
+    "journalInfo": {
+     "issue": "1",
+     "volume": "16",
+     "journalIssueId": 3985749,
+     "dateOfPublication": "2025 Aug",
+     "monthOfPublication": 8,
+     "yearOfPublication": 2025,
+     "printPublicationDate": "2025-08-01",
+     "journal": {
+      "title": "Nature communications",
+      "medlineAbbreviation": "Nat Commun",
+      "essn": "2041-1723",
+      "issn": "2041-1723",
+      "isoabbreviation": "Nat Commun",
+      "nlmid": "101528555"
+     }
+    },
+    "pubYear": "2025",
+    "pageInfo": "7641",
+    "abstractText": "The extent of ice growth during the Pliocene M2 glaciation (~3.3 Ma) has been called into question, with benthic foraminiferal oxygen isotope records interpreted primarily as a cooling signal. Here we improve the benthic foraminiferal Mg/Ca paleothermometer, allowing bottom water temperature reconstructions with a precision of ±0.2-0.3°C (1 s.d.). Applying this approach to M2 implies a significant increase in ice volume (~55 m SLE) that was more tightly coupled to a drop in CO<sub>2</sub> than to ocean temperature. We suggest that the M2 glaciation was driven by a reduction in northern hemisphere poleward heat transport, and amplified by a reduction in southern hemisphere poleward heat transport caused by restriction of the Indonesian Seaway. The cryosphere growth drove the atmospheric CO<sub>2</sub> decrease, which likely contributed to the overall magnitude of ice growth. These results demonstrate the sensitivity of the cryosphere to changes in ocean heat transport in a similar to modern climate.",
+    "affiliation": "School of Earth and Environmental Sciences, Cardiff University, Cardiff, UK. Zifei.Yang@soton.ac.uk.",
+    "publicationStatus": "epublish",
+    "language": "eng",
+    "pubModel": "Electronic",
+    "pubTypeList": {
+     "pubType": [
+      "research-article",
+      "Journal Article"
+     ]
+    },
+    "grantsList": {
+     "grant": [
+      {
+       "grantId": "NE/T007397/2",
+       "agency": "RCUK | Natural Environment Research Council (NERC)",
+       "orderIn": 0
+      }
+     ]
+    },
+    "subsetList": {
+     "subset": [
+      {
+       "code": "IM",
+       "name": "Index Medicus"
+      }
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1038/s41467-025-62446-x"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "html",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC12357856"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "pdf",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC12357856?pdf=render"
+      }
+     ]
+    },
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "inPMC": "Y",
+    "hasPDF": "Y",
+    "hasBook": "N",
+    "hasSuppl": "Y",
+    "citedByCount": 0,
+    "hasData": "Y",
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasLabsLinks": "Y",
+    "license": "cc by",
+    "hasEvaluations": "N",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCreation": "2025-08-16",
+    "firstIndexDate": "2025-08-21",
+    "fullTextReceivedDate": "2025-08-22",
+    "dateOfRevision": "2025-08-20",
+    "electronicPublicationDate": "2025-08-16",
+    "firstPublicationDate": "2025-08-16"
+   },
+   {
+    "id": "PPR960545",
+    "source": "PPR",
+    "fullTextIdList": {
+     "fullTextId": [
+      "PPR960545"
+     ]
+    },
+    "doi": "10.1101/2024.12.28.630586",
+    "title": "Mesopelagic fish responses to Pleistocene climatic variability in the Eastern Mediterranean and implications for the biological pump",
+    "authorString": "Agiadi K, Vasiliev I, Vite A, Zarkogiannis S, Fuster-Alonso A, Mestre-Tomás J, Koskeridou E, Quillévéré F.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Agiadi K",
+       "firstName": "Konstantina",
+       "lastName": "Agiadi",
+       "initials": "K",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0001-8073-559X"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Department of Geology, , Josef-Holaubek-Platz 2, UZA II , , ,"
+         },
+         {
+          "affiliation": "Renewable Marine Resources Department, Institute of Marine Sciences ( - ), Passeig Marítim de la Barceloneta, 37-49 , ,"
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Vasiliev I",
+       "firstName": "Iuliana",
+       "lastName": "Vasiliev",
+       "initials": "I",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": ", Senckenberganlage 25 , ,"
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Vite A",
+       "firstName": "Antoine",
+       "lastName": "Vite",
+       "initials": "A",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": ", , , , ,"
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Zarkogiannis S",
+       "firstName": "Stergios",
+       "lastName": "Zarkogiannis",
+       "initials": "S",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0001-7441-5506"
+       },
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": ","
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Fuster-Alonso A",
+       "firstName": "Alba",
+       "lastName": "Fuster-Alonso",
+       "initials": "A",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Renewable Marine Resources Department, Institute of Marine Sciences ( - ), Passeig Marítim de la Barceloneta, 37-49 , ,"
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Mestre-Tomás J",
+       "firstName": "Jorge",
+       "lastName": "Mestre-Tomás",
+       "initials": "J",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Renewable Marine Resources Department, Institute of Marine Sciences ( - ), Passeig Marítim de la Barceloneta, 37-49 , ,"
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Koskeridou E",
+       "firstName": "Efterpi",
+       "lastName": "Koskeridou",
+       "initials": "E",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": ", Panepistimiopolis , ,"
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Quillévéré F",
+       "firstName": "Frédéric",
+       "lastName": "Quillévéré",
+       "initials": "F",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": ", , , , ,"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "authorIdList": {
+     "authorId": [
+      {
+       "type": "ORCID",
+       "value": "0000-0001-7441-5506"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0001-8073-559X"
+      },
+      {
+       "type": "ORCID",
+       "value": "0000-0002-8983-3417"
+      }
+     ]
+    },
+    "dataLinksTagsList": {
+     "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+     ]
+    },
+    "pubYear": "2024",
+    "abstractText": "<h4>  Abstract </h4>  Mesopelagic fishes play a crucial role in the global carbon cycle through their diel vertical migration (DVM), but the impacts of neither natural nor anthropogenic climate change on DVM patterns are currently known. Studying the geological past can elucidate changes in DVM patterns under swelling climate pressure and allow estimating the impacts of the current climate crisis. We present a multi-proxy, ecosystem-level assessment of paleoenvironmental changes in the Eastern Mediterranean during the Middle Pleistocene (marine isotope stages MIS 23–18; 923–756 ka B.P.) and use the carbon and oxygen isotopic composition of fossil fish otoliths to assess the impacts of these changes on DVM and their possible implications on the biological pump. Temperature was the primary driver of ecosystem change during MIS 21 interglacial, whereas productivity became a dominant factor in MIS 19 interglacial. Responses of organisms throughout the water column varied. Our results indicate increased productivity across trophic levels during MIS 19, which affected foraminiferal biomasses, but did not inhibit fish DVM. In contrast, the early MIS 21 warming led to a reduction in DVM by mesopelagic fishes and consequently a drop in biological pump efficiency.",
+    "pubTypeList": {
+     "pubType": [
+      "Preprint"
+     ]
+    },
+    "bookOrReportDetails": {
+     "publisher": "bioRxiv",
+     "yearOfPublication": 2024
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "doi",
+       "site": "Unpaywall",
+       "url": "https://doi.org/10.1101/2024.12.28.630586"
+      },
+      {
+       "availability": "Free",
+       "availabilityCode": "F",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.1101/2024.12.28.630586"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "html",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/article/PPR/PPR960545"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "pdf",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/api/fulltextRepo?pprId=PPR960545&type=FILE&fileName=EMS202420-pdf.pdf&mimeType=application/pdf"
+      }
+     ]
+    },
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "inPMC": "N",
+    "hasPDF": "Y",
+    "hasBook": "N",
+    "hasSuppl": "Y",
+    "citedByCount": 0,
+    "hasData": "Y",
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasLabsLinks": "Y",
+    "license": "cc by",
+    "hasEvaluations": "N",
+    "authMan": "N",
+    "epmcAuthMan": "Y",
+    "nihAuthMan": "N",
+    "manuscriptId": "EMS202420",
+    "hasTMAccessionNumbers": "Y",
+    "tmAccessionTypeList": {
+     "accessionType": [
+      "doi"
+     ]
+    },
+    "dateOfCreation": "2024-12-30",
+    "firstIndexDate": "2024-12-30",
+    "fullTextReceivedDate": "2025-12-22",
+    "firstPublicationDate": "2024-12-29"
+   }
+  ]
+ }
+}

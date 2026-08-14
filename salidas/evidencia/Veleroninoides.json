@@ -1,0 +1,153 @@
+{
+ "genero": "Veleroninoides",
+ "fecha_verificacion": "2026-08-11T17:24:34-05:00",
+ "elegido": {
+  "genero": "Veleroninoides",
+  "nombre_buscado": "Veleroninoides",
+  "especie": "Haplophragmoides veleronis",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=13064140&h=2000",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/ec5e3b10-4343-4a1c-8041-152a4b9539a7",
+  "titulo": "Haplophragmoides veleronis USNM CC 35824 paratype",
+  "autor": "Jennifer Jett",
+  "descripcion": "Haplophragmoides veleronis USNM CC 35824 paratype",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 2196,
+  "alto": 1910,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "ec5e3b10-4343-4a1c-8041-152a4b9539a7",
+   "type": "mediarecords",
+   "etag": "083816818b3888ea749efafeae871c4a3d78c24e",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "1910",
+    "dc:creator": "Jennifer Jett",
+    "dc:type": "image",
+    "dcterms:title": "Haplophragmoides veleronis USNM CC 35824 paratype",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/3186bd82c-c62d-4f3f-b782-492e173ee393",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m35e91bec9-6b7e-477d-9b2e-60ae942db3a3",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Haplophragmoides veleronis USNM CC 35824 paratype",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=13064140&h=2000",
+    "exif:PixelYDimension": "2196",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Haplophragmoides veleronis",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 2196,
+    "uuid": "ec5e3b10-4343-4a1c-8041-152a4b9539a7",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 1910,
+    "records": [
+     "80b90345-ffae-4167-aef6-31b8621f9552"
+    ],
+    "etag": "083816818b3888ea749efafeae871c4a3d78c24e",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "2196",
+     "coreid": "http://n2t.net/ark:/65665/3186bd82c-c62d-4f3f-b782-492e173ee393",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m35e91bec9-6b7e-477d-9b2e-60ae942db3a3",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m35e91bec9-6b7e-477d-9b2e-60ae942db3a3"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Haplophragmoides veleronis USNM CC 35824 paratype",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Jennifer Jett",
+     "dcterms:title": "Haplophragmoides veleronis USNM CC 35824 paratype",
+     "exif:PixelXDimension": "1910",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "80b90345-ffae-4167-aef6-31b8621f9552"
+      ]
+     },
+     "idigbio:etag": "083816818b3888ea749efafeae871c4a3d78c24e",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=13064140&h=2000",
+     "dwc:scientificName": "Haplophragmoides veleronis",
+     "idigbio:uuid": "ec5e3b10-4343-4a1c-8041-152a4b9539a7",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m35e91bec9-6b7e-477d-9b2e-60ae942db3a3"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=13064140&h=2000"
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:11:55-05:00",
+  "snapshot_nota": "Wayback respondió HTTP 520",
+  "obs_extra": [
+   "el ejemplar está etiquetado como «Haplophragmoides veleronis» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Veleroninoides. Citar la imagen indicando ambas denominaciones"
+  ],
+  "taxon_fuente": {
+   "genero_api": "Veleroninoides",
+   "nombre_vigente": "Haplophragmoides veleronis",
+   "etiqueta": "Haplophragmoides veleronis",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  },
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/ec5e3b10-4343-4a1c-8041-152a4b9539a7",
+  "vistas_requeridas": 2,
+  "vistas_clase": "planiespiral",
+  "vistas_estado": "sin_remedio",
+  "nota_vistas": "vista única; una forma planiespiral se documenta idealmente con 2 vistas. no hay material libre para reunir 2 vistas: 0 alternativas revisadas",
+  "especie_vigente": "Veleroninoides veleronis (Cushman & McCulloch, 1939)",
+  "especie_etiqueta": "Haplophragmoides veleronis Cushman & McCulloch, 1939",
+  "especie_autor": "(Cushman & McCulloch, 1939)",
+  "especie_estado": "unaccepted",
+  "especie_nota": "el nombre de la etiqueta está unaccepted en WoRMS; la combinación vigente es «Veleroninoides veleronis (Cushman & McCulloch, 1939)»"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Veleroninoides",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=13064140&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/ec5e3b10-4343-4a1c-8041-152a4b9539a7",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ]
+}

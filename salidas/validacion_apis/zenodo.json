@@ -1,0 +1,1696 @@
+{
+ "hits": {
+  "hits": [
+   {
+    "created": "2024-08-12T13:33:18.222669+00:00",
+    "modified": "2024-08-12T13:33:18.828405+00:00",
+    "id": 13305629,
+    "conceptrecid": "13305628",
+    "doi": "10.5281/zenodo.13305629",
+    "conceptdoi": "10.5281/zenodo.13305628",
+    "doi_url": "https://doi.org/10.5281/zenodo.13305629",
+    "metadata": {
+     "title": "FIGURE 4. All scale bars are 100 in Neogene benthic foraminifera from the southern Bering Sea (IODP Expedition 323)",
+     "doi": "10.5281/zenodo.13305629",
+     "publication_date": "2015-12-31",
+     "description": "FIGURE 4. All scale bars are 100 µm. 1. Takayanagia delicata, 1H-CC; a. ventral view; b. dorsal view; c. edge view. 2. Eubuliminella exilis, 1H-CC, lateral view. 3. Eubuliminella cf. Eubuliminella exilis, 1H-CC, lateral view. 4. Fursenkoina complanata, 1H-CC, a. lateral view; b. edge view. 5. Bulimina rostratiformis, 8H-3, 146–148 cm; a. lateral view; b. apertural view. 6. Bulimina spicata, 62X-5, 146–148 cm, lateral view. 7. Globobulimina affinis, 8H-CC, lateral view. 8. Globobulimina auriculata, 25H-CC, lateral view. 9. Globobulimina barbata, 8H-3, 146–148 cm; a. lateral view; b. apertural view. 10. Globobulimina barbata, 52H-CC, lateral view. 11. Globobulimina cf. Globobulimina pacifica, 8H-CC, lateral view. 12. Globobulimina cf. Globobulimina spinenscens, 61X-5, 115–117 cm; a. lateral view; b. apertural view. 13. Globobulimina ovata, 18H-3, 146–148 cm; a. lateral view; b. apertural view. 14. Globobulimina ovata, 36H-5, 148–150 cm, lateral view. 15. Uvigerina peregrina, 1H-CC; a. lateral view; b. apertural view. 16. Uvigerina peregrina, 3H-CC; a. lateral view; b. apertural view. 17. Uvigerina proboscidea, 12H-3, 146–148 cm; a. lateral view; b. apertural view. 18. Uvigerina proboscidea, 14H-CC, lateral view. 19. Uvigerina senticosa, 7H-CC, lateral view. 20. Uvigerina senticosa, 14H-CC; a. lateral view; b. apertural view. 21. Uvigerina interruptacostata, 3H-CC; a. lateral view; b. apertural view. 22. Uvigerina interruptacostata, 8H-3, 146–148 cm, lateral view. 23. Rutherfordoides erectus, 1H-CC; a. lateral view view; b. edge view. 24. Siphonodosaria sp. A, 36H-5, 148–150 cm, lateral view.",
+     "access_right": "open",
+     "creators": [
+      {
+       "name": "Setoyama, Eiichi",
+       "affiliation": null
+      },
+      {
+       "name": "Kaminski, Michael A.",
+       "affiliation": null
+      }
+     ],
+     "keywords": [
+      "Biodiversity",
+      "Taxonomy",
+      "Chromista",
+      "Foraminifera",
+      "Globothalamea",
+      "Rotaliida",
+      "Cassidulinidae",
+      "Takayanagia",
+      "Turrilinidae",
+      "Eubuliminella",
+      "Buliminidae",
+      "Bulimina",
+      "Globobulimina",
+      "Uvigerinidae",
+      "Uvigerina",
+      "Bolivinitidae",
+      "Fursenkoina",
+      "Rutherfordoides"
+     ],
+     "related_identifiers": [
+      {
+       "identifier": "10.26879/462",
+       "relation": "isPartOf",
+       "resource_type": "publication-article",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "urn:lsid:plazi.org:pub:1B43FFEBFFE4404DCA53FFA0ED1DFA34",
+       "relation": "isPartOf",
+       "resource_type": "publication-article",
+       "scheme": "lsid"
+      },
+      {
+       "identifier": "http://publication.plazi.org/id/1B43FFEBFFE4404DCA53FFA0ED1DFA34",
+       "relation": "isPartOf",
+       "resource_type": "publication-article",
+       "scheme": "url"
+      },
+      {
+       "identifier": "https://zenodo.org/record/13305619",
+       "relation": "isPartOf",
+       "resource_type": "publication-article",
+       "scheme": "url"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/E77A8793FFE3404ACA8BFEB3EC1FF903",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/E77A8793FFE3404ACA9CFCE9E89DFB16",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/E77A8793FFE3404AC918FE93E9DCF9F8",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/E77A8793FFE3404AC92BFC7EE950FF16",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/E77A8793FFE3404AC9D4FAF3E968FC53",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/E77A8793FFE34044C9DEF9D8EC97FB76",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/E77A8793FFED4044CAA7FEF3EF16F8F3",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/E77A8793FFED4044CB5AFD78EFD1FC78",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/E77A8793FFED4044CAAFF9FEE9DEFB56",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/E77A8793FFED4044C93DFED3E943F913",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/E77A8793FFED4044C9D8FC39E913FF10",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/E77A8793FFED4047C9CDFA96EC65FACB",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/E77A8793FFEE4047CB57FEB1EFD7F8E8",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/E77A8793FFEE4047CB5CFD4EEFD7FEF6",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/E77A8793FFEE4047CB55FAB3EFB7FD0B",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/E77A8793FFEE4047C937FF66E967F82E",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/E77A8793FFEE4047C919FD8BE807FC60",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      }
+     ],
+     "resource_type": {
+      "title": "Figure",
+      "type": "image",
+      "subtype": "figure"
+     },
+     "journal": {
+      "issue": "4",
+      "pages": "1-30",
+      "title": "Palaeontologia Electronica",
+      "volume": "76"
+     },
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "communities": [
+      {
+       "id": "biosyslit"
+      }
+     ],
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "13305628"
+        }
+       }
+      ]
+     },
+     "notes": "Published as part of <i>Setoyama, Eiichi &amp; Kaminski, Michael A., 2015, Neogene benthic foraminifera from the southern Bering Sea (IODP Expedition 323), pp. 1-30 in Palaeontologia Electronica (International ed. in English) 76 (4)</i> on page 9, DOI: 10.26879/462, <a href=\"http://zenodo.org/record/13305619\">http://zenodo.org/record/13305619</a>"
+    },
+    "title": "FIGURE 4. All scale bars are 100 in Neogene benthic foraminifera from the southern Bering Sea (IODP Expedition 323)",
+    "links": {
+     "self": "https://zenodo.org/api/records/13305629",
+     "self_html": "https://zenodo.org/records/13305629",
+     "preview_html": "https://zenodo.org/records/13305629?preview=1",
+     "doi": "https://doi.org/10.5281/zenodo.13305629",
+     "self_doi": "https://doi.org/10.5281/zenodo.13305629",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13305629",
+     "reserve_doi": "https://zenodo.org/api/records/13305629/draft/pids/doi",
+     "parent": "https://zenodo.org/api/records/13305628",
+     "parent_html": "https://zenodo.org/records/13305628",
+     "parent_doi": "https://doi.org/10.5281/zenodo.13305628",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13305628",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:13305629/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:13305629/sequence/default",
+     "files": "https://zenodo.org/api/records/13305629/files",
+     "media_files": "https://zenodo.org/api/records/13305629/media-files",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:13305629:figure.png/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:13305629:figure.png/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:13305629:figure.png/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:13305629:figure.png/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:13305629:figure.png/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:13305629:figure.png/full/%5E1200,/0/default.jpg"
+     },
+     "archive": "https://zenodo.org/api/records/13305629/files-archive",
+     "archive_media": "https://zenodo.org/api/records/13305629/media-files-archive",
+     "latest": "https://zenodo.org/api/records/13305629/versions/latest",
+     "latest_html": "https://zenodo.org/records/13305629/latest",
+     "versions": "https://zenodo.org/api/records/13305629/versions",
+     "draft": "https://zenodo.org/api/records/13305629/draft",
+     "access_links": "https://zenodo.org/api/records/13305629/access/links",
+     "access_grants": "https://zenodo.org/api/records/13305629/access/grants",
+     "access_users": "https://zenodo.org/api/records/13305629/access/users",
+     "access_request": "https://zenodo.org/api/records/13305629/access/request",
+     "access": "https://zenodo.org/api/records/13305629/access",
+     "communities": "https://zenodo.org/api/records/13305629/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/13305629/communities-suggestions",
+     "request_deletion": "https://zenodo.org/api/records/13305629/request-deletion",
+     "file_modification": "https://zenodo.org/api/records/13305629/file-modification",
+     "quota_increase": "https://zenodo.org/api/records/13305629/quota-increase",
+     "requests": "https://zenodo.org/api/records/13305629/requests"
+    },
+    "updated": "2024-08-12T13:33:18.828405+00:00",
+    "recid": "13305629",
+    "revision": 5,
+    "files": [
+     {
+      "id": "f8758924-fb17-4048-bb2f-24197a1fa784",
+      "key": "figure.png",
+      "size": 7538340,
+      "checksum": "md5:71c67be76c41f20c03dce78ea9c9ffa5",
+      "links": {
+       "self": "https://zenodo.org/api/records/13305629/files/figure.png/content"
+      }
+     }
+    ],
+    "swh": null,
+    "owners": [
+     {
+      "id": "1161"
+     }
+    ],
+    "status": "published",
+    "stats": {
+     "downloads": 75,
+     "unique_downloads": 72,
+     "views": 106,
+     "unique_views": 105,
+     "version_downloads": 75,
+     "version_unique_downloads": 72,
+     "version_unique_views": 105,
+     "version_views": 106
+    },
+    "state": "done",
+    "submitted": true
+   },
+   {
+    "created": "2024-08-03T07:43:30.113306+00:00",
+    "modified": "2024-08-03T08:10:07.872479+00:00",
+    "id": 13190149,
+    "conceptrecid": "13190148",
+    "doi": "10.5281/zenodo.13190149",
+    "conceptdoi": "10.5281/zenodo.13190148",
+    "doi_url": "https://doi.org/10.5281/zenodo.13190149",
+    "metadata": {
+     "title": "Fig. 13 All scales represent 100 in Taxonomic Record Of The Oligocene Benthic Foraminifera From The Vima Formation (Transylvanian Basin, Romania)",
+     "doi": "10.5281/zenodo.13190149",
+     "publication_date": "2015-08-26",
+     "description": "Fig. 13 All scales represent 100 μm.1. Uvigerina moravia Boersma. Same specimen, a. apertural view, b. lateral view, same scale, sample F4, Rupelian. 2-5. Uvigerina popescui Rögl. 2a-b. same specimen, a. lateral view, b. lateral view, same scale, sample F6, Rupelian; 3a-b. same specimen, a. apertural view, b. apertural view, same scale, sample F6, Rupelian; 4a-b. same specimen, a. apertural view, b. lateral view, same scale, sample FB20, Chattian; 5a-b. same specimen, a. apertural view, b. lateral view, same scale, sample F5, Rupelian. 6. Uvigerina vicksburgensis Cushman &amp; Ellisor. Same specimen, a. apertural view, b. lateral view, same scale, sample F14, Rupelian. 7. Uvigerina steyri Papp. Same specimen, a. apertural view, b. lateral view, same scale, sample FB21, Chattian. 8. Uvigerina gracilis Reuss. Same specimen, a. apertural view, b. lateral view, same scale, sample FB21, Chattian. 9. Angulogerina globosa (Stoltz). Same specimen, a. apertural view, b. lateral view, same scale, sample F5, Rupelian. 10,13. Angulogerina angulosa (Williamson). 10a-b. same specimen, a. apertural view, b. lateral view, same scale, sample F14, Rupelian; 13a-b. same specimen, a. apertural view, b. lateral view, same scale, sample F9, Rupelian.11. Uvigerina tenuistriata schlichti Schudack &amp; Nuglisch. Sample F3, Rupelian. 12. Uvigerina gracilis var. oligocaenica (Andreae). Sample F34,",
+     "access_right": "open",
+     "creators": [
+      {
+       "name": "Székely, Szabolcs-Flavius",
+       "affiliation": "BabeȘ-Bolyai University, Department of Geology, Str. Kogălniceanu 1, 400084, Cluj Napoca, Romania, szekelyflavius@gmail.com, sorin.filipescu@ubbcluj.ro"
+      },
+      {
+       "name": "Introduction, Sorin Filipescu",
+       "affiliation": null
+      }
+     ],
+     "keywords": [
+      "Biodiversity",
+      "Taxonomy",
+      "Chromista",
+      "Foraminifera",
+      "Globothalamea",
+      "Rotaliida",
+      "Uvigerinidae",
+      "Uvigerina",
+      "Angulogerina"
+     ],
+     "related_identifiers": [
+      {
+       "identifier": "10.5281/zenodo.13190119",
+       "relation": "isPartOf",
+       "resource_type": "publication-article",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "urn:lsid:plazi.org:pub:4D703B5A924C8E69FFE6C71A9A58FFBD",
+       "relation": "isPartOf",
+       "resource_type": "publication-article",
+       "scheme": "lsid"
+      },
+      {
+       "identifier": "http://publication.plazi.org/id/4D703B5A924C8E69FFE6C71A9A58FFBD",
+       "relation": "isPartOf",
+       "resource_type": "publication-article",
+       "scheme": "url"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/B149432292558E70FEF7C32F9AA0FB5B",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/B149432292558E70FEC2C2169AA1FA23",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/B149432292558E70FED0C2DE98BCF96C",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/B149432292558E70FEC3C06B9FDFFEF3",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.13189928",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/B149432292558E70FC9FC4869F38FB5B",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/B149432292558E70FC46C21699CAF98A",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      }
+     ],
+     "resource_type": {
+      "title": "Figure",
+      "type": "image",
+      "subtype": "figure"
+     },
+     "journal": {
+      "issue": "1",
+      "pages": "25-62",
+      "title": "Acta Palaeontologica Romaniae",
+      "volume": "11"
+     },
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "communities": [
+      {
+       "id": "biosyslit"
+      }
+     ],
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "13190148"
+        }
+       }
+      ]
+     },
+     "notes": "Published as part of <i>Székely, Szabolcs-Flavius &amp; Introduction, Sorin Filipescu, 2015, Taxonomic Record Of The Oligocene Benthic Foraminifera From The Vima Formation (Transylvanian Basin, Romania), pp. 25-62 in Acta Palaeontologica Romaniae 11 (1)</i> on page 49, DOI: <a href=\"http://zenodo.org/record/13190119\">10.5281/zenodo.13190119</a>"
+    },
+    "title": "Fig. 13 All scales represent 100 in Taxonomic Record Of The Oligocene Benthic Foraminifera From The Vima Formation (Transylvanian Basin, Romania)",
+    "links": {
+     "self": "https://zenodo.org/api/records/13190149",
+     "self_html": "https://zenodo.org/records/13190149",
+     "preview_html": "https://zenodo.org/records/13190149?preview=1",
+     "doi": "https://doi.org/10.5281/zenodo.13190149",
+     "self_doi": "https://doi.org/10.5281/zenodo.13190149",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13190149",
+     "reserve_doi": "https://zenodo.org/api/records/13190149/draft/pids/doi",
+     "parent": "https://zenodo.org/api/records/13190148",
+     "parent_html": "https://zenodo.org/records/13190148",
+     "parent_doi": "https://doi.org/10.5281/zenodo.13190148",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13190148",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:13190149/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:13190149/sequence/default",
+     "files": "https://zenodo.org/api/records/13190149/files",
+     "media_files": "https://zenodo.org/api/records/13190149/media-files",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:13190149:figure.png/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:13190149:figure.png/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:13190149:figure.png/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:13190149:figure.png/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:13190149:figure.png/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:13190149:figure.png/full/%5E1200,/0/default.jpg"
+     },
+     "archive": "https://zenodo.org/api/records/13190149/files-archive",
+     "archive_media": "https://zenodo.org/api/records/13190149/media-files-archive",
+     "latest": "https://zenodo.org/api/records/13190149/versions/latest",
+     "latest_html": "https://zenodo.org/records/13190149/latest",
+     "versions": "https://zenodo.org/api/records/13190149/versions",
+     "draft": "https://zenodo.org/api/records/13190149/draft",
+     "access_links": "https://zenodo.org/api/records/13190149/access/links",
+     "access_grants": "https://zenodo.org/api/records/13190149/access/grants",
+     "access_users": "https://zenodo.org/api/records/13190149/access/users",
+     "access_request": "https://zenodo.org/api/records/13190149/access/request",
+     "access": "https://zenodo.org/api/records/13190149/access",
+     "communities": "https://zenodo.org/api/records/13190149/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/13190149/communities-suggestions",
+     "request_deletion": "https://zenodo.org/api/records/13190149/request-deletion",
+     "file_modification": "https://zenodo.org/api/records/13190149/file-modification",
+     "quota_increase": "https://zenodo.org/api/records/13190149/quota-increase",
+     "requests": "https://zenodo.org/api/records/13190149/requests"
+    },
+    "updated": "2024-08-03T08:10:07.872479+00:00",
+    "recid": "13190149",
+    "revision": 7,
+    "files": [
+     {
+      "id": "4a9db69a-3d08-4156-bfb3-def41a245744",
+      "key": "figure.png",
+      "size": 521246,
+      "checksum": "md5:0548dc65171ec7a10fe667920336c01f",
+      "links": {
+       "self": "https://zenodo.org/api/records/13190149/files/figure.png/content"
+      }
+     }
+    ],
+    "swh": null,
+    "owners": [
+     {
+      "id": "1161"
+     }
+    ],
+    "status": "published",
+    "stats": {
+     "downloads": 37,
+     "unique_downloads": 37,
+     "views": 64,
+     "unique_views": 64,
+     "version_downloads": 37,
+     "version_unique_downloads": 37,
+     "version_unique_views": 64,
+     "version_views": 64
+    },
+    "state": "done",
+    "submitted": true
+   },
+   {
+    "created": "2024-08-19T16:59:26.135681+00:00",
+    "modified": "2024-08-19T16:59:26.519334+00:00",
+    "id": 13344303,
+    "conceptrecid": "13344302",
+    "doi": "10.5281/zenodo.13344303",
+    "conceptdoi": "10.5281/zenodo.13344302",
+    "doi_url": "https://doi.org/10.5281/zenodo.13344303",
+    "metadata": {
+     "title": "FIGURE 11 in Pleistocene to Holocene benthic foraminiferal assemblages from the Peruvian continental margin",
+     "doi": "10.5281/zenodo.13344303",
+     "publication_date": "2017-07-31",
+     "description": "FIGURE 11. SEM images; scale bar equals 200 μm. 1. Bolivina interjuncta 47-2; 168 cm, 2. Bolivina plicata microspheric form 416; 200 cm, 3. Bolivina plicata macrospheric form 416; 100 cm, 4. Bolivina spissa 52-2; 520 cm, 5. Uvigerina peregrina 416; 200 cm (different specimen depicted in optical microscope and SEM image), 6. Praeglobobulimina spinescens 47-2; 168 cm, 7. Stainforthia complanata 50-4; 210 cm, 8. Uvigerina auberiana 50-4; 350 cm, 9. Uvigerina semiornata 52-2; 230 cm, 10. Bolivina alata 50-4; 110 cm, 11. Buliminella cf. curta 50-4; 100 cm, 12.-13 Bulimina exilis 50-4; 100 cm &amp; 350 cm, 14. Uvigerina striata 416; 200 cm, 15. Hoeglundina elegans 52-2; 500 cm, 16. Globobulimina pacifica 52-2; 230 cm, 17. Cassidulina delicata 47-2; 128 cm, 18. Cassidulina crassa 52-2; 520 cm, 19. Cassidulina auka 416; 100 cm.",
+     "access_right": "open",
+     "creators": [
+      {
+       "name": "Erdem, Zeynep",
+       "affiliation": null
+      },
+      {
+       "name": "Schönfeld, Joachim",
+       "affiliation": null
+      }
+     ],
+     "keywords": [
+      "Biodiversity",
+      "Taxonomy",
+      "Chromista",
+      "Foraminifera",
+      "Nodosariata",
+      "Nodosariida",
+      "Nodosariidae",
+      "Dentalina"
+     ],
+     "related_identifiers": [
+      {
+       "identifier": "10.26879/764",
+       "relation": "isPartOf",
+       "resource_type": "publication-article",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "urn:lsid:plazi.org:pub:3B76FFB55B0BFFE8E351FFB73F306139",
+       "relation": "isPartOf",
+       "resource_type": "publication-article",
+       "scheme": "lsid"
+      },
+      {
+       "identifier": "http://publication.plazi.org/id/3B76FFB55B0BFFE8E351FFB73F306139",
+       "relation": "isPartOf",
+       "resource_type": "publication-article",
+       "scheme": "url"
+      },
+      {
+       "identifier": "https://zenodo.org/record/13344275",
+       "relation": "isPartOf",
+       "resource_type": "publication-article",
+       "scheme": "url"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/C74F87CD5B18FFFCE391FF1E3C896551",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      }
+     ],
+     "resource_type": {
+      "title": "Figure",
+      "type": "image",
+      "subtype": "figure"
+     },
+     "journal": {
+      "issue": "15",
+      "pages": "1-32",
+      "title": "Palaeontologia Electronica",
+      "volume": "16"
+     },
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "communities": [
+      {
+       "id": "biosyslit"
+      }
+     ],
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "13344302"
+        }
+       }
+      ]
+     },
+     "notes": "Published as part of <i>Erdem, Zeynep &amp; Schönfeld, Joachim, 2017, Pleistocene to Holocene benthic foraminiferal assemblages from the Peruvian continental margin, pp. 1-32 in Palaeontologia Electronica 16 (15)</i> on page 16, DOI: 10.26879/764, <a href=\"http://zenodo.org/record/13344275\">http://zenodo.org/record/13344275</a>"
+    },
+    "title": "FIGURE 11 in Pleistocene to Holocene benthic foraminiferal assemblages from the Peruvian continental margin",
+    "links": {
+     "self": "https://zenodo.org/api/records/13344303",
+     "self_html": "https://zenodo.org/records/13344303",
+     "preview_html": "https://zenodo.org/records/13344303?preview=1",
+     "doi": "https://doi.org/10.5281/zenodo.13344303",
+     "self_doi": "https://doi.org/10.5281/zenodo.13344303",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13344303",
+     "reserve_doi": "https://zenodo.org/api/records/13344303/draft/pids/doi",
+     "parent": "https://zenodo.org/api/records/13344302",
+     "parent_html": "https://zenodo.org/records/13344302",
+     "parent_doi": "https://doi.org/10.5281/zenodo.13344302",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13344302",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:13344303/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:13344303/sequence/default",
+     "files": "https://zenodo.org/api/records/13344303/files",
+     "media_files": "https://zenodo.org/api/records/13344303/media-files",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:13344303:figure.png/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:13344303:figure.png/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:13344303:figure.png/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:13344303:figure.png/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:13344303:figure.png/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:13344303:figure.png/full/%5E1200,/0/default.jpg"
+     },
+     "archive": "https://zenodo.org/api/records/13344303/files-archive",
+     "archive_media": "https://zenodo.org/api/records/13344303/media-files-archive",
+     "latest": "https://zenodo.org/api/records/13344303/versions/latest",
+     "latest_html": "https://zenodo.org/records/13344303/latest",
+     "versions": "https://zenodo.org/api/records/13344303/versions",
+     "draft": "https://zenodo.org/api/records/13344303/draft",
+     "access_links": "https://zenodo.org/api/records/13344303/access/links",
+     "access_grants": "https://zenodo.org/api/records/13344303/access/grants",
+     "access_users": "https://zenodo.org/api/records/13344303/access/users",
+     "access_request": "https://zenodo.org/api/records/13344303/access/request",
+     "access": "https://zenodo.org/api/records/13344303/access",
+     "communities": "https://zenodo.org/api/records/13344303/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/13344303/communities-suggestions",
+     "request_deletion": "https://zenodo.org/api/records/13344303/request-deletion",
+     "file_modification": "https://zenodo.org/api/records/13344303/file-modification",
+     "quota_increase": "https://zenodo.org/api/records/13344303/quota-increase",
+     "requests": "https://zenodo.org/api/records/13344303/requests"
+    },
+    "updated": "2024-08-19T16:59:26.519334+00:00",
+    "recid": "13344303",
+    "revision": 5,
+    "files": [
+     {
+      "id": "a32347a6-8c48-42eb-9d20-95efe8ad98ae",
+      "key": "figure.png",
+      "size": 2488443,
+      "checksum": "md5:5a5bf0309e1767aa571d1293ba5e960f",
+      "links": {
+       "self": "https://zenodo.org/api/records/13344303/files/figure.png/content"
+      }
+     }
+    ],
+    "swh": null,
+    "owners": [
+     {
+      "id": "1161"
+     }
+    ],
+    "status": "published",
+    "stats": {
+     "downloads": 48,
+     "unique_downloads": 44,
+     "views": 38,
+     "unique_views": 33,
+     "version_downloads": 48,
+     "version_unique_downloads": 44,
+     "version_unique_views": 33,
+     "version_views": 38
+    },
+    "state": "done",
+    "submitted": true
+   },
+   {
+    "created": "2024-04-11T17:23:50.597167+00:00",
+    "modified": "2024-07-06T12:40:17.303115+00:00",
+    "id": 10961674,
+    "conceptrecid": "10961673",
+    "doi": "10.5281/zenodo.10961674",
+    "conceptdoi": "10.5281/zenodo.10961673",
+    "doi_url": "https://doi.org/10.5281/zenodo.10961674",
+    "metadata": {
+     "title": "FIGURE 9. 1-2 in Taxonomic notes on Recent Foraminifera from the Continental Shelf-Slope Region of Southwestern Bay of Bengal, East Coast of India",
+     "doi": "10.5281/zenodo.10961674",
+     "publication_date": "2019-09-30",
+     "description": "FIGURE 9. 1-2, Poroeponides lateralis (Terquem, 1878) in dorsal view (scale equals 1 mm) (1) and in ventral view (scale equals 500 μm) (2). 3-4, Rosalina bradyi (Cushman, 1915) in dorsal view (scale equals 200 μm) (3) and in ventral view (scale equals 200 μm) (4). 5-6, Rosalina floridana (Cushman, 1922a) in dorsal view (scale equals 100 μm) (5) and in ventral view (scale equals 100 μm) (6). 7-8, Rosalina globularis d'Orbigny, 1826 in dorsal view (scale equals 200 μm) (7) and in ventral view (scale equals 100 μm) (8). 9-10, Discorbinella bertheloti (d'Orbigny, 1839b) in dorsal view (scale equals 200 μm) (9) and in ventral view (scale equals 200 μm) (10). 11, Stilostomelloides virgula (Brady, 1879b) in dorsal view (scale equals 200 μm). 12, Rectuvigerina phlegeri Le Calvez, 1959 in dorsal view (scale equals 200 μm). 13, Uvigerina asperula Cžjžek, 1848 in dorsal view (scale equals 300 μm). 14, Uvigerina akitaensis Asano, 1950 in dorsal view (scale equals 300 μm). 15, Uvigerina auberiana d'Orbigny, 1839 in dorsal view (scale equals 200 μm). 16, Uvigerina ex gr. semiornata d'Orbigny, 1846 in dorsal view (scale equals 300 μm). 17, Uvigerina mediterranea Hofker, 1932 in dorsal view (scale equals 200 μm). 18, Uvigerina peregrina Cushman, 1923 in dorsal view (scale equals 200 μm). 19, Uvigerina pygmaea d'Orbigny, 1826 in dorsal view (scale equals 100 μm). 20, Siphouvigerina porrecta (Brady, 1879b) in dorsal view (scale equals 200 μm). 21-22, Siphouvigerina proboscidea (Schwager, 1866) in dorsal view (scale equals 100 μm) (21) and in apertural view (scale equals 100 μm) (22). 23, Trifarina angulosa (Williamson, 1858) in dorsal view (scale equals 200 μm).",
+     "access_right": "open",
+     "creators": [
+      {
+       "name": "Symphonia, Tabita K.",
+       "affiliation": null
+      },
+      {
+       "name": "Senthil, Nathan D.",
+       "affiliation": null
+      }
+     ],
+     "keywords": [
+      "Biodiversity",
+      "Taxonomy",
+      "Chromista",
+      "Foraminifera",
+      "Globothalamea",
+      "Rotaliida",
+      "Nummulitidae",
+      "Lenticulina",
+      "Nodosariata",
+      "Nodosariida",
+      "Nodosariidae",
+      "Pseudolingulina",
+      "Lituolida",
+      "Lituolidae",
+      "Ammobaculites",
+      "Ammoniidae",
+      "Ammonia",
+      "Asterorotalia",
+      "Rotalidium",
+      "Rotalinoides",
+      "Calcarinidae",
+      "Pararotalia",
+      "Calcarina",
+      "Elphidiidae",
+      "Elphidium",
+      "Amphisteginidae",
+      "Amphistegina",
+      "Cancrisidae",
+      "Cancris",
+      "Discorbidae",
+      "Neoeponides",
+      "Eponididae",
+      "Eponides",
+      "Poroeponides",
+      "Rosalinidae",
+      "Rosalina",
+      "Discorbinellidae",
+      "Discorbinella",
+      "Siphogenerinoididae",
+      "Stilostomelloides",
+      "Rectuvigerina",
+      "Uvigerinidae",
+      "Uvigerina",
+      "Siphouvigerina",
+      "Trifarina"
+     ],
+     "related_identifiers": [
+      {
+       "identifier": "10.26879/811",
+       "relation": "isPartOf",
+       "resource_type": "publication-article",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "urn:lsid:plazi.org:pub:FFCEFFD3FFEAFFB56B03FF99FFF85C78",
+       "relation": "isPartOf",
+       "resource_type": "publication-article",
+       "scheme": "lsid"
+      },
+      {
+       "identifier": "http://publication.plazi.org/id/FFCEFFD3FFEAFFB56B03FF99FFF85C78",
+       "relation": "isPartOf",
+       "resource_type": "publication-article",
+       "scheme": "url"
+      },
+      {
+       "identifier": "https://zenodo.org/record/10961656",
+       "relation": "isPartOf",
+       "resource_type": "publication-article",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073473",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFE2FFBD689EFADAFB425ADF",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073485",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFE0FFBF6A11F9C2FAC15C87",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073531",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFE7FFBA6899F967FEF45DDA",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073561",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFFBFFA46BEFFB30FE6D5AB4",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073563",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFFBFFA46A22F947FC8B5EDA",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073567",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFFBFFA46863FD4AFB4058CC",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073569",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFFBFFA46883FB5FFB525A92",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073571",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFFBFFA668ADF962FD395E7A",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073573",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFF9FFA66BD1FDAAFE78584C",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073575",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFF9FFA66BEBFBFFFF035A11",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073585",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFF9FFA06875F907FCF95E1A",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073587",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFFFFFA06A1BFDEAFEAF58EF",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073589",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFFFFFA06A25FB30FDA25AB2",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073591",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFFFFFA06A38F882FC4E5E1F",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073618",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFFDFFA26A14FECAFF015F2F",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073631",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFFDFFA26897FDAAFBEB58EA",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073649",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFF0FFAF6BE3FCC8FCED5A4A",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073686",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFF5FFAA6BE1FCF1FD9559D2",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073690",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFF5FFAA6A2AFA22FB865DFA",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073694",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFF5FFAA6888FE4AFA8F5FC2",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073698",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFF5FFAA684AFBB2FB455A17",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073700",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFF5FF956871F918FEA85EE7",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073702",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFCAFF956A00FD48FD84588C",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073704",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFCAFF956A26FADFFA9A5D07",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073708",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFCAFF956894FE08FB005FAC",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073714",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFCAFF9568A0FC7FFC675B32",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073718",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFCBFF946BF7FCE7FEE45A3A",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073720",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFCBFF946A00F88AFBBF5EFC",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073724",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFCBFF946888FD4FFB52590C",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073726",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFCBFF9768B7FA7FFEE75C87",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073728",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFC8FF976A25FE88FD575ECC",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073732",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFC8FF976A0EFD5FFE905952",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073734",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFC8FF976BEAFAA2FE735AA7",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073736",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFC8FF976A11F968FBEE5E24",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073738",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFC8FF97689DFDF7FBA6596A",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073740",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFC8FF9768A2FABAFB585A9F",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073742",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFC8FF91688EF881FDBD5D87",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073744",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFCEFF916BD8FD89FD50584C",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      },
+      {
+       "identifier": "10.5281/zenodo.11073746",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/03F787ABFFCEFF916A13FB1FFEDF5B52",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      }
+     ],
+     "resource_type": {
+      "title": "Figure",
+      "type": "image",
+      "subtype": "figure"
+     },
+     "journal": {
+      "issue": "3",
+      "pages": "1-89",
+      "title": "Palaeontologia Electronica",
+      "volume": "22"
+     },
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "communities": [
+      {
+       "id": "biosyslit"
+      }
+     ],
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "10961673"
+        }
+       }
+      ]
+     },
+     "notes": "Published as part of <i>Symphonia, Tabita K. &amp; Senthil, Nathan D., 2019, Taxonomic notes on Recent Foraminifera from the Continental Shelf-Slope Region of Southwestern Bay of Bengal, East Coast of India, pp. 1-89 in Palaeontologia Electronica (55A) 22 (3)</i> on page 31, DOI: 10.26879/811, <a href=\"http://zenodo.org/record/10961656\">http://zenodo.org/record/10961656</a>"
+    },
+    "title": "FIGURE 9. 1-2 in Taxonomic notes on Recent Foraminifera from the Continental Shelf-Slope Region of Southwestern Bay of Bengal, East Coast of India",
+    "links": {
+     "self": "https://zenodo.org/api/records/10961674",
+     "self_html": "https://zenodo.org/records/10961674",
+     "preview_html": "https://zenodo.org/records/10961674?preview=1",
+     "doi": "https://doi.org/10.5281/zenodo.10961674",
+     "self_doi": "https://doi.org/10.5281/zenodo.10961674",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.10961674",
+     "reserve_doi": "https://zenodo.org/api/records/10961674/draft/pids/doi",
+     "parent": "https://zenodo.org/api/records/10961673",
+     "parent_html": "https://zenodo.org/records/10961673",
+     "parent_doi": "https://doi.org/10.5281/zenodo.10961673",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.10961673",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:10961674/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:10961674/sequence/default",
+     "files": "https://zenodo.org/api/records/10961674/files",
+     "media_files": "https://zenodo.org/api/records/10961674/media-files",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:10961674:figure.png/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:10961674:figure.png/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:10961674:figure.png/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:10961674:figure.png/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:10961674:figure.png/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:10961674:figure.png/full/%5E1200,/0/default.jpg"
+     },
+     "archive": "https://zenodo.org/api/records/10961674/files-archive",
+     "archive_media": "https://zenodo.org/api/records/10961674/media-files-archive",
+     "latest": "https://zenodo.org/api/records/10961674/versions/latest",
+     "latest_html": "https://zenodo.org/records/10961674/latest",
+     "versions": "https://zenodo.org/api/records/10961674/versions",
+     "draft": "https://zenodo.org/api/records/10961674/draft",
+     "access_links": "https://zenodo.org/api/records/10961674/access/links",
+     "access_grants": "https://zenodo.org/api/records/10961674/access/grants",
+     "access_users": "https://zenodo.org/api/records/10961674/access/users",
+     "access_request": "https://zenodo.org/api/records/10961674/access/request",
+     "access": "https://zenodo.org/api/records/10961674/access",
+     "communities": "https://zenodo.org/api/records/10961674/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/10961674/communities-suggestions",
+     "request_deletion": "https://zenodo.org/api/records/10961674/request-deletion",
+     "file_modification": "https://zenodo.org/api/records/10961674/file-modification",
+     "quota_increase": "https://zenodo.org/api/records/10961674/quota-increase",
+     "requests": "https://zenodo.org/api/records/10961674/requests"
+    },
+    "updated": "2024-07-06T12:40:17.303115+00:00",
+    "recid": "10961674",
+    "revision": 11,
+    "files": [
+     {
+      "id": "70903f46-d8a7-465a-b449-38c637f9c476",
+      "key": "figure.png",
+      "size": 1942956,
+      "checksum": "md5:c57ab97273fa4551904e134ae4fc4e41",
+      "links": {
+       "self": "https://zenodo.org/api/records/10961674/files/figure.png/content"
+      }
+     }
+    ],
+    "swh": null,
+    "owners": [
+     {
+      "id": "1161"
+     }
+    ],
+    "status": "published",
+    "stats": {
+     "downloads": 2104,
+     "unique_downloads": 2061,
+     "views": 75,
+     "unique_views": 69,
+     "version_downloads": 2104,
+     "version_unique_downloads": 2061,
+     "version_unique_views": 69,
+     "version_views": 75
+    },
+    "state": "done",
+    "submitted": true
+   },
+   {
+    "created": "2024-08-19T16:59:17.607961+00:00",
+    "modified": "2024-08-19T16:59:18.146712+00:00",
+    "id": 13344295,
+    "conceptrecid": "13344294",
+    "doi": "10.5281/zenodo.13344295",
+    "conceptdoi": "10.5281/zenodo.13344294",
+    "doi_url": "https://doi.org/10.5281/zenodo.13344295",
+    "metadata": {
+     "title": "FIGURE 9 in Pleistocene to Holocene benthic foraminiferal assemblages from the Peruvian continental margin",
+     "doi": "10.5281/zenodo.13344295",
+     "publication_date": "2017-07-31",
+     "description": "FIGURE 9. Optical microscope images; scale bar equals 200 μm. 1. Planulina limbata umbilical view 416; 100 cm, 2. Epistominella pacifica 416; 200 cm, 3. Epistominella pacifica umbilical view 416; 200 cm, 4. Angulogerina angulosa 50-4; 100 cm, 5. Epistominella smithi spiral view 50-4; 210 cm, 6. Uvigerina striata 416; 200 cm, 7. Uvigerina hispida 52-2; 120 cm, 8. Epistominella afueraensis spiral view 416; 200 cm, 9. Epistominella afueraensis umbilical view 416; 200 cm, 10. Gyroidina rothwelli umbilical view 416; 100 cm, 11. Gyroidina rothwelli spiral view 416; 100 cm.",
+     "access_right": "open",
+     "creators": [
+      {
+       "name": "Erdem, Zeynep",
+       "affiliation": null
+      },
+      {
+       "name": "Schönfeld, Joachim",
+       "affiliation": null
+      }
+     ],
+     "keywords": [
+      "Biodiversity",
+      "Taxonomy",
+      "Chromista",
+      "Foraminifera",
+      "Nodosariata",
+      "Nodosariida",
+      "Nodosariidae",
+      "Dentalina"
+     ],
+     "related_identifiers": [
+      {
+       "identifier": "10.26879/764",
+       "relation": "isPartOf",
+       "resource_type": "publication-article",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "urn:lsid:plazi.org:pub:3B76FFB55B0BFFE8E351FFB73F306139",
+       "relation": "isPartOf",
+       "resource_type": "publication-article",
+       "scheme": "lsid"
+      },
+      {
+       "identifier": "http://publication.plazi.org/id/3B76FFB55B0BFFE8E351FFB73F306139",
+       "relation": "isPartOf",
+       "resource_type": "publication-article",
+       "scheme": "url"
+      },
+      {
+       "identifier": "https://zenodo.org/record/13344275",
+       "relation": "isPartOf",
+       "resource_type": "publication-article",
+       "scheme": "url"
+      },
+      {
+       "identifier": "http://treatment.plazi.org/id/C74F87CD5B18FFFCE391FF1E3C896551",
+       "relation": "isCitedBy",
+       "resource_type": "publication-taxonomictreatment",
+       "scheme": "url"
+      }
+     ],
+     "resource_type": {
+      "title": "Figure",
+      "type": "image",
+      "subtype": "figure"
+     },
+     "journal": {
+      "issue": "15",
+      "pages": "1-32",
+      "title": "Palaeontologia Electronica",
+      "volume": "16"
+     },
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "communities": [
+      {
+       "id": "biosyslit"
+      }
+     ],
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "13344294"
+        }
+       }
+      ]
+     },
+     "notes": "Published as part of <i>Erdem, Zeynep &amp; Schönfeld, Joachim, 2017, Pleistocene to Holocene benthic foraminiferal assemblages from the Peruvian continental margin, pp. 1-32 in Palaeontologia Electronica 16 (15)</i> on page 14, DOI: 10.26879/764, <a href=\"http://zenodo.org/record/13344275\">http://zenodo.org/record/13344275</a>"
+    },
+    "title": "FIGURE 9 in Pleistocene to Holocene benthic foraminiferal assemblages from the Peruvian continental margin",
+    "links": {
+     "self": "https://zenodo.org/api/records/13344295",
+     "self_html": "https://zenodo.org/records/13344295",
+     "preview_html": "https://zenodo.org/records/13344295?preview=1",
+     "doi": "https://doi.org/10.5281/zenodo.13344295",
+     "self_doi": "https://doi.org/10.5281/zenodo.13344295",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13344295",
+     "reserve_doi": "https://zenodo.org/api/records/13344295/draft/pids/doi",
+     "parent": "https://zenodo.org/api/records/13344294",
+     "parent_html": "https://zenodo.org/records/13344294",
+     "parent_doi": "https://doi.org/10.5281/zenodo.13344294",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13344294",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:13344295/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:13344295/sequence/default",
+     "files": "https://zenodo.org/api/records/13344295/files",
+     "media_files": "https://zenodo.org/api/records/13344295/media-files",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:13344295:figure.png/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:13344295:figure.png/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:13344295:figure.png/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:13344295:figure.png/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:13344295:figure.png/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:13344295:figure.png/full/%5E1200,/0/default.jpg"
+     },
+     "archive": "https://zenodo.org/api/records/13344295/files-archive",
+     "archive_media": "https://zenodo.org/api/records/13344295/media-files-archive",
+     "latest": "https://zenodo.org/api/records/13344295/versions/latest",
+     "latest_html": "https://zenodo.org/records/13344295/latest",
+     "versions": "https://zenodo.org/api/records/13344295/versions",
+     "draft": "https://zenodo.org/api/records/13344295/draft",
+     "access_links": "https://zenodo.org/api/records/13344295/access/links",
+     "access_grants": "https://zenodo.org/api/records/13344295/access/grants",
+     "access_users": "https://zenodo.org/api/records/13344295/access/users",
+     "access_request": "https://zenodo.org/api/records/13344295/access/request",
+     "access": "https://zenodo.org/api/records/13344295/access",
+     "communities": "https://zenodo.org/api/records/13344295/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/13344295/communities-suggestions",
+     "request_deletion": "https://zenodo.org/api/records/13344295/request-deletion",
+     "file_modification": "https://zenodo.org/api/records/13344295/file-modification",
+     "quota_increase": "https://zenodo.org/api/records/13344295/quota-increase",
+     "requests": "https://zenodo.org/api/records/13344295/requests"
+    },
+    "updated": "2024-08-19T16:59:18.146712+00:00",
+    "recid": "13344295",
+    "revision": 5,
+    "files": [
+     {
+      "id": "c61ac19d-452b-484a-8f04-1eeca7747cbe",
+      "key": "figure.png",
+      "size": 9693307,
+      "checksum": "md5:97abcd2491657c034480d7848f2c9bb8",
+      "links": {
+       "self": "https://zenodo.org/api/records/13344295/files/figure.png/content"
+      }
+     }
+    ],
+    "swh": null,
+    "owners": [
+     {
+      "id": "1161"
+     }
+    ],
+    "status": "published",
+    "stats": {
+     "downloads": 52,
+     "unique_downloads": 45,
+     "views": 40,
+     "unique_views": 37,
+     "version_downloads": 52,
+     "version_unique_downloads": 45,
+     "version_unique_views": 37,
+     "version_views": 40
+    },
+    "state": "done",
+    "submitted": true
+   }
+  ],
+  "total": 15
+ },
+ "aggregations": {
+  "publication_date": {
+   "buckets": [
+    {
+     "key": "2015",
+     "doc_count": 4,
+     "label": "2015",
+     "is_selected": false
+    },
+    {
+     "key": "2016",
+     "doc_count": 2,
+     "label": "2016",
+     "is_selected": false
+    },
+    {
+     "key": "2017",
+     "doc_count": 4,
+     "label": "2017",
+     "is_selected": false
+    },
+    {
+     "key": "2018",
+     "doc_count": 0,
+     "label": "2018",
+     "is_selected": false
+    },
+    {
+     "key": "2019",
+     "doc_count": 1,
+     "label": "2019",
+     "is_selected": false
+    },
+    {
+     "key": "2020",
+     "doc_count": 1,
+     "label": "2020",
+     "is_selected": false
+    },
+    {
+     "key": "2021",
+     "doc_count": 0,
+     "label": "2021",
+     "is_selected": false
+    },
+    {
+     "key": "2022",
+     "doc_count": 2,
+     "label": "2022",
+     "is_selected": false
+    },
+    {
+     "key": "2023",
+     "doc_count": 1,
+     "label": "2023",
+     "is_selected": false
+    }
+   ],
+   "label": "Publication date"
+  },
+  "access_status": {
+   "buckets": [
+    {
+     "key": "open",
+     "doc_count": 15,
+     "label": "Open",
+     "is_selected": false
+    }
+   ],
+   "label": "Access status"
+  },
+  "resource_type": {
+   "buckets": [
+    {
+     "key": "image",
+     "doc_count": 15,
+     "label": "Image",
+     "is_selected": false,
+     "inner": {
+      "buckets": [
+       {
+        "key": "image-figure",
+        "doc_count": 15,
+        "label": "Figure",
+        "is_selected": false
+       }
+      ]
+     }
+    }
+   ],
+   "label": "Resource types"
+  },
+  "subject": {
+   "buckets": [
+    {
+     "key": "Biodiversity",
+     "doc_count": 15,
+     "label": "Biodiversity",
+     "is_selected": false
+    },
+    {
+     "key": "Taxonomy",
+     "doc_count": 15,
+     "label": "Taxonomy",
+     "is_selected": false
+    },
+    {
+     "key": "Chromista",
+     "doc_count": 11,
+     "label": "Chromista",
+     "is_selected": false
+    },
+    {
+     "key": "Foraminifera",
+     "doc_count": 11,
+     "label": "Foraminifera",
+     "is_selected": false
+    },
+    {
+     "key": "Globothalamea",
+     "doc_count": 8,
+     "label": "Globothalamea",
+     "is_selected": false
+    },
+    {
+     "key": "Rotaliida",
+     "doc_count": 6,
+     "label": "Rotaliida",
+     "is_selected": false
+    },
+    {
+     "key": "Uvigerinidae",
+     "doc_count": 6,
+     "label": "Uvigerinidae",
+     "is_selected": false
+    },
+    {
+     "key": "Nodosariata",
+     "doc_count": 5,
+     "label": "Nodosariata",
+     "is_selected": false
+    },
+    {
+     "key": "Discorbidae",
+     "doc_count": 4,
+     "label": "Discorbidae",
+     "is_selected": false
+    },
+    {
+     "key": "Nodosariida",
+     "doc_count": 4,
+     "label": "Nodosariida",
+     "is_selected": false
+    }
+   ],
+   "label": "Subjects"
+  },
+  "file_type": {
+   "buckets": [
+    {
+     "key": "png",
+     "doc_count": 15,
+     "label": "PNG",
+     "is_selected": false
+    }
+   ],
+   "label": "File type"
+  }
+ },
+ "links": {
+  "self": "https://zenodo.org/api/records?page=1&q=Uvigerina&size=5&sort=bestmatch&type=image",
+  "next": "https://zenodo.org/api/records?page=2&q=Uvigerina&size=5&sort=bestmatch&type=image"
+ }
+}

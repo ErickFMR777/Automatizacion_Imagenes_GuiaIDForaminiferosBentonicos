@@ -1,0 +1,156 @@
+{
+ "genero": "Glaucoammina",
+ "fecha_verificacion": "2026-07-29T23:43:33-05:00",
+ "elegido": {
+  "genero": "Glaucoammina",
+  "nombre_buscado": "Glaucoammina",
+  "especie": "Reophax trilateralis",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=10955242&h=2000",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/d2ea93bb-ba9a-4a27-99ca-fddbd664a32e",
+  "titulo": "Reophax trilateralis USNM PP 26181 holotype",
+  "autor": "Loren Petruny",
+  "descripcion": "Reophax trilateralis USNM PP 26181 holotype",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 2326,
+  "alto": 1722,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "d2ea93bb-ba9a-4a27-99ca-fddbd664a32e",
+   "type": "mediarecords",
+   "etag": "afdbf74798eb6110f298552e6c5f7e81aac88191",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "1722",
+    "dc:creator": "Loren Petruny",
+    "dc:type": "image",
+    "dcterms:title": "Reophax trilateralis USNM PP 26181 holotype",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/3a14ef61c-e907-46cb-8ce2-453e7d863950",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m3d5c38022-9ffc-4399-b576-9b23c5b45560",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Reophax trilateralis USNM PP 26181 holotype",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10955242&h=2000",
+    "exif:PixelYDimension": "2326",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Reophax trilateralis",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 2326,
+    "uuid": "d2ea93bb-ba9a-4a27-99ca-fddbd664a32e",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 1722,
+    "records": [
+     "4d6f8b23-24cb-4adb-b473-11cc55aa5cf6"
+    ],
+    "etag": "afdbf74798eb6110f298552e6c5f7e81aac88191",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "2326",
+     "coreid": "http://n2t.net/ark:/65665/3a14ef61c-e907-46cb-8ce2-453e7d863950",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3d5c38022-9ffc-4399-b576-9b23c5b45560",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3d5c38022-9ffc-4399-b576-9b23c5b45560"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Reophax trilateralis USNM PP 26181 holotype",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Loren Petruny",
+     "dcterms:title": "Reophax trilateralis USNM PP 26181 holotype",
+     "exif:PixelXDimension": "1722",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "4d6f8b23-24cb-4adb-b473-11cc55aa5cf6"
+      ]
+     },
+     "idigbio:etag": "afdbf74798eb6110f298552e6c5f7e81aac88191",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10955242&h=2000",
+     "dwc:scientificName": "Reophax trilateralis",
+     "idigbio:uuid": "d2ea93bb-ba9a-4a27-99ca-fddbd664a32e",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3d5c38022-9ffc-4399-b576-9b23c5b45560"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=10955242&h=2000"
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:34-05:00",
+  "snapshot_nota": "pendiente de archivar (ejecutar paso5b_archivar.py)",
+  "obs_extra": [
+   "el ejemplar está etiquetado como «Reophax trilateralis» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Glaucoammina. Citar la imagen indicando ambas denominaciones"
+  ],
+  "taxon_fuente": {
+   "genero_api": "Glaucoammina",
+   "nombre_vigente": "Reophax trilateralis",
+   "etiqueta": "Reophax trilateralis",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  },
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/d2ea93bb-ba9a-4a27-99ca-fddbd664a32e"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Glaucoammina",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10955242&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/d2ea93bb-ba9a-4a27-99ca-fddbd664a32e",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "correcciones": [
+  {
+   "fecha": "2026-07-30T12:09:08-05:00",
+   "motivo": "se corrigió la página fuente para que declare la licencia de la imagen (paso 18b)",
+   "campos": {
+    "url_licencia_api": {
+     "antes": null,
+     "ahora": "https://search.idigbio.org/v2/view/mediarecords/d2ea93bb-ba9a-4a27-99ca-fddbd664a32e"
+    }
+   }
+  }
+ ]
+}

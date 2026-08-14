@@ -1,0 +1,40 @@
+{
+ "genero": "Storthosphaera",
+ "fecha_verificacion": "2026-07-29T23:33:46-05:00",
+ "elegido": null,
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Storthosphaera",
+   "especie": "Storthosphaera",
+   "url_imagen": "https://data.nhm.ac.uk/media/00bd01b0-c60b-4fcd-9676-877af7639476",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/2cc3db61-6734-4968-92aa-e2f79553a78f",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Storthosphaera",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/045e2444-4242-4e40-b606-99394dea93fd",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/2898daf7-93a5-459d-986e-cbb66d4aa0a7",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Storthosphaera",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/17a68db4-7830-4939-8bc9-c59c5871fc42",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/c2411e60-80be-4fe3-9027-6a9c62171b30",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  }
+ ]
+}

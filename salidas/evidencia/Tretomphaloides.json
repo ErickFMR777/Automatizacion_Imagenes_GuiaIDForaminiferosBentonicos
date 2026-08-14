@@ -1,0 +1,198 @@
+{
+ "genero": "Tretomphaloides",
+ "fecha_verificacion": "2026-07-28T23:47:38-05:00",
+ "elegido": {
+  "genero": "Tretomphaloides",
+  "nombre_buscado": "Tretomphaloides",
+  "especie": "Tretomphaloides concinnus",
+  "fuente": "GBIF",
+  "institucion": "NHMUK",
+  "url_imagen": "https://data.nhm.ac.uk/media/ec3e1adc-a98b-4777-9c30-8dfaa975323d",
+  "url_pagina": "https://www.gbif.org/occurrence/1825751187",
+  "titulo": "NHM-UK_P_DF118_04_16_0299",
+  "autor": "The Trustees of the Natural History Museum, London",
+  "descripcion": "",
+  "lic_texto": "http://creativecommons.org/licenses/by/4.0/",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "",
+  "_crudo": {
+   "occurrence_key": 1825751187,
+   "basisOfRecord": "FOSSIL_SPECIMEN",
+   "scientificName": "Neoconorbina concinna (Brady, 1884)",
+   "datasetKey": "7e380070-f762-11e1-a439-00145eb45e9a",
+   "license_occurrence": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+   "media": {
+    "type": "StillImage",
+    "format": "image/jp2",
+    "title": "NHM-UK_P_DF118_04_16_0299",
+    "created": "2014-10-02T23:43:15.000+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "rightsHolder": "The Trustees of the Natural History Museum, London",
+    "identifier": "https://data.nhm.ac.uk/media/ec3e1adc-a98b-4777-9c30-8dfaa975323d"
+   }
+  },
+  "lic_id": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 2,
+  "requiere_atribucion": "Si",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-28T23:41:23-05:00",
+  "snapshot_nota": "pendiente de archivar (ejecutar paso5b_archivar.py)",
+  "obs_extra": [
+   "el ejemplar está etiquetado como «Neoconorbina concinna» (combinación original); GBIF acceptedScientificName/species lo sitúa en el género Tretomphaloides. Citar la imagen indicando ambas denominaciones"
+  ],
+  "taxon_fuente": {
+   "genero_api": "Tretomphaloides",
+   "nombre_vigente": "Tretomphaloides concinnus",
+   "etiqueta": "Neoconorbina concinna (Brady, 1884)",
+   "estado": "SYNONYM",
+   "campo": "GBIF acceptedScientificName/species"
+  }
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "GBIF",
+   "nombre_buscado": "Tretomphaloides",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/ec3e1adc-a98b-4777-9c30-8dfaa975323d",
+   "url_pagina": "https://www.gbif.org/occurrence/1825751187",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "GBIF",
+   "nombre_buscado": "Tretomphaloides",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/ec3e1adc-a98b-4777-9c30-8dfaa975323d",
+   "url_pagina": "https://www.gbif.org/occurrence/1825750896",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "GBIF",
+   "nombre_buscado": "Tretomphaloides",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/ec3e1adc-a98b-4777-9c30-8dfaa975323d",
+   "url_pagina": "https://www.gbif.org/occurrence/1825751002",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "GBIF",
+   "nombre_buscado": "Tretomphaloides",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/ec3e1adc-a98b-4777-9c30-8dfaa975323d",
+   "url_pagina": "https://www.gbif.org/occurrence/1825751420",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "GBIF",
+   "nombre_buscado": "Tretomphaloides",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/ec3e1adc-a98b-4777-9c30-8dfaa975323d",
+   "url_pagina": "https://www.gbif.org/occurrence/1825751466",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "GBIF",
+   "nombre_buscado": "Tretomphaloides",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/d0dfca29-b17d-474d-8f9b-513bbaecfbb6",
+   "url_pagina": "https://www.gbif.org/occurrence/1056403766",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "GBIF",
+   "nombre_buscado": "Tretomphaloides",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/776ec974-62df-4e63-a345-e5574d2dafa8",
+   "url_pagina": "https://www.gbif.org/occurrence/1056403766",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "GBIF",
+   "nombre_buscado": "Tretomphaloides",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/06b04d78-7360-4ac5-91c1-625f2b2ea224",
+   "url_pagina": "https://www.gbif.org/occurrence/1055598065",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "GBIF",
+   "nombre_buscado": "Tretomphaloides",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/ec3e1adc-a98b-4777-9c30-8dfaa975323d",
+   "url_pagina": "https://www.gbif.org/occurrence/1055598065",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "GBIF",
+   "nombre_buscado": "Tretomphaloides",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/28bc2f08-b612-492b-bbe4-2e3e8b978c13",
+   "url_pagina": "https://www.gbif.org/occurrence/1825862341",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "GBIF",
+   "nombre_buscado": "Tretomphaloides",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/7f5e086f-2c40-468b-bbc0-18463fd043c5",
+   "url_pagina": "https://www.gbif.org/occurrence/1825848246",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "GBIF",
+   "nombre_buscado": "Tretomphaloides",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/1748f4e6-1dde-4c26-9a8b-5dd717181f33",
+   "url_pagina": "https://www.gbif.org/occurrence/1825848623",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ]
+}

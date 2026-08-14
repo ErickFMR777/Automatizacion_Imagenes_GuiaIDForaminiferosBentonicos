@@ -1,0 +1,1668 @@
+{
+ "genero": "Planorbulina",
+ "fecha_verificacion": "2026-08-12T14:57:17-05:00",
+ "elegido": {
+  "genero": "Planorbulina",
+  "nombre_buscado": "Planorbulina",
+  "especie": "Planorbulina (Planorbulinella) guayabalensis",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=10884741&h=2000",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/e8e077e3-eb9a-49c0-bf0a-6c9f6a0106a9",
+  "titulo": "Planorbulina guayabalensis USNM CC 59530 syntypes",
+  "autor": "Jennifer Jett",
+  "descripcion": "Planorbulina guayabalensis USNM CC 59530 syntypes sections",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 1600,
+  "alto": 2000,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "e8e077e3-eb9a-49c0-bf0a-6c9f6a0106a9",
+   "type": "mediarecords",
+   "etag": "41e46dc229a5f9dfa18907076a26e33e8757b1dc",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "12501",
+    "dc:creator": "Jennifer Jett",
+    "dc:type": "image",
+    "dcterms:title": "Planorbulina guayabalensis USNM CC 59530 syntypes",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/30ae01ecd-4e1c-4c0b-bc22-4b6aad7b6a9b",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m3e72cea16-6357-48c0-a2c0-d480e10b6228",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Planorbulina guayabalensis USNM CC 59530 syntypes sections",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10884741&h=2000",
+    "exif:PixelYDimension": "15626",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Planorbulina (Planorbulinella) guayabalensis",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 15626,
+    "uuid": "e8e077e3-eb9a-49c0-bf0a-6c9f6a0106a9",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 12501,
+    "records": [
+     "4d2e0ff5-cff9-4cea-bdd2-9c2924d99d7e"
+    ],
+    "etag": "41e46dc229a5f9dfa18907076a26e33e8757b1dc",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "15626",
+     "coreid": "http://n2t.net/ark:/65665/30ae01ecd-4e1c-4c0b-bc22-4b6aad7b6a9b",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3e72cea16-6357-48c0-a2c0-d480e10b6228",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3e72cea16-6357-48c0-a2c0-d480e10b6228"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Planorbulina guayabalensis USNM CC 59530 syntypes sections",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Jennifer Jett",
+     "dcterms:title": "Planorbulina guayabalensis USNM CC 59530 syntypes",
+     "exif:PixelXDimension": "12501",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "4d2e0ff5-cff9-4cea-bdd2-9c2924d99d7e"
+      ]
+     },
+     "idigbio:etag": "41e46dc229a5f9dfa18907076a26e33e8757b1dc",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10884741&h=2000",
+     "dwc:scientificName": "Planorbulina (Planorbulinella) guayabalensis",
+     "idigbio:uuid": "e8e077e3-eb9a-49c0-bf0a-6c9f6a0106a9",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3e72cea16-6357-48c0-a2c0-d480e10b6228"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=10884741&h=2000"
+   },
+   "attribution": {
+    "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "name": "NMNH Paleobiology Specimen Records (USNM)",
+    "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+    "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+    "url": "http://collections.nmnh.si.edu/search/paleo/",
+    "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+    "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+    "contacts": [
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics Office",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Holly",
+      "last_name": "Little",
+      "role": "Collections Management",
+      "email": "littleh@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     }
+    ],
+    "data_rights": "CC0",
+    "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+    "totalCount": 743561
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (12501x15626) en https://ids.si.edu/ids/download?id=NMNH-PlanorbulinaguayabalensisUSNMCC59530syntypes.tif",
+  "fecha_verificacion": "2026-07-30T20:42:02-05:00",
+  "alt_meb_url": "https://zenodo.org/api/records/12583368/files/figure.png/content",
+  "alt_meb_pagina": "https://zenodo.org/records/12583368",
+  "alt_meb_lic": "CC BY 4.0",
+  "alt_meb_titulo": "Fig. 8 in Ponto-Caspian And Mediterranean Faunal And Floral Records Of Upper Pleistocene-Holocene Sediments From The İzmit Gulf (Marmara Sea, Turkey)",
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/e8e077e3-eb9a-49c0-bf0a-6c9f6a0106a9",
+  "snapshot": "",
+  "snapshot_nota": "pendiente de archivar",
+  "_crudo_smithsonian": {
+   "id": "ld1-1643414675818-1643414700493-1",
+   "title": "Planorbulina (Planorbulinella) guayabalensis Nuttall, 1930",
+   "media": {
+    "id": "media:NMNH-PlanorbulinaguayabalensisUSNMCC59530syntypes",
+    "guid": "http://n2t.net/ark:/65665/m3e72cea16-6357-48c0-a2c0-d480e10b6228",
+    "type": "Images",
+    "idsId": "ark:/65665/m3e72cea16635748c0a2c0d480e10b6228",
+    "usage": {
+     "access": "CC0"
+    },
+    "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3e72cea16635748c0a2c0d480e10b6228",
+    "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3e72cea16635748c0a2c0d480e10b6228/90",
+    "altTextAccessibility": "",
+    "extDescrAccessibility": "",
+    "resources": [
+     {
+      "label": "High-resolution TIFF",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-PlanorbulinaguayabalensisUSNMCC59530syntypes.tif",
+      "width": 12501,
+      "height": 15626,
+      "dimensions": "12501x15626"
+     },
+     {
+      "label": "High-resolution JPEG",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-PlanorbulinaguayabalensisUSNMCC59530syntypes.jpg",
+      "width": 12501,
+      "height": 15626,
+      "dimensions": "12501x15626"
+     },
+     {
+      "label": "Screen Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-PlanorbulinaguayabalensisUSNMCC59530syntypes_screen"
+     },
+     {
+      "label": "Thumbnail Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-PlanorbulinaguayabalensisUSNMCC59530syntypes_thumb"
+     }
+    ]
+   },
+   "metadata_usage": {
+    "access": "CC0"
+   }
+  },
+  "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-PlanorbulinaguayabalensisUSNMCC59530syntypes.tif",
+  "vistas_requeridas": 2,
+  "vistas_clase": "planiespiral",
+  "vistas_paneles": "3",
+  "vistas_estado": "suficiente",
+  "obs_extra": [
+   "el ejemplar está etiquetado como «Planorbulina (Planorbulinella) guayabalensis» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Eulinderina. Citar la imagen indicando ambas denominaciones",
+   "REVISAR: el género declarado por la fuente (Eulinderina) no coincide con Planorbulina ni con sus sinónimos en WoRMS; confirmar la determinación antes de publicar"
+  ],
+  "taxon_fuente": {
+   "genero_api": "Eulinderina",
+   "nombre_vigente": "Planorbulina (Planorbulinella) guayabalensis",
+   "etiqueta": "Planorbulina (Planorbulinella) guayabalensis",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  },
+  "especie_vigente": "Planorbulina guayabalensis",
+  "especie_etiqueta": "Planorbulina guayabalensis",
+  "especie_autor": "",
+  "especie_estado": "no_resoluble",
+  "especie_nota": "WoRMS no reconoce «Planorbulina guayabalensis»; se conserva el nombre de la ficha",
+  "paneles": [
+   {
+    "genero": "Planorbulina",
+    "nombre_buscado": "Planorbulina",
+    "especie": "Planorbulina (Planorbulinella) guayabalensis",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10884741&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/e8e077e3-eb9a-49c0-bf0a-6c9f6a0106a9",
+    "titulo": "Planorbulina guayabalensis USNM CC 59530 syntypes",
+    "autor": "Jennifer Jett",
+    "descripcion": "Planorbulina guayabalensis USNM CC 59530 syntypes sections",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 1600,
+    "alto": 2000,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "e8e077e3-eb9a-49c0-bf0a-6c9f6a0106a9",
+     "type": "mediarecords",
+     "etag": "41e46dc229a5f9dfa18907076a26e33e8757b1dc",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "12501",
+      "dc:creator": "Jennifer Jett",
+      "dc:type": "image",
+      "dcterms:title": "Planorbulina guayabalensis USNM CC 59530 syntypes",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/30ae01ecd-4e1c-4c0b-bc22-4b6aad7b6a9b",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3e72cea16-6357-48c0-a2c0-d480e10b6228",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Planorbulina guayabalensis USNM CC 59530 syntypes sections",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10884741&h=2000",
+      "exif:PixelYDimension": "15626",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Planorbulina (Planorbulinella) guayabalensis",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 15626,
+      "uuid": "e8e077e3-eb9a-49c0-bf0a-6c9f6a0106a9",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 12501,
+      "records": [
+       "4d2e0ff5-cff9-4cea-bdd2-9c2924d99d7e"
+      ],
+      "etag": "41e46dc229a5f9dfa18907076a26e33e8757b1dc",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "15626",
+       "coreid": "http://n2t.net/ark:/65665/30ae01ecd-4e1c-4c0b-bc22-4b6aad7b6a9b",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3e72cea16-6357-48c0-a2c0-d480e10b6228",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3e72cea16-6357-48c0-a2c0-d480e10b6228"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Planorbulina guayabalensis USNM CC 59530 syntypes sections",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Jennifer Jett",
+       "dcterms:title": "Planorbulina guayabalensis USNM CC 59530 syntypes",
+       "exif:PixelXDimension": "12501",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "4d2e0ff5-cff9-4cea-bdd2-9c2924d99d7e"
+        ]
+       },
+       "idigbio:etag": "41e46dc229a5f9dfa18907076a26e33e8757b1dc",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10884741&h=2000",
+       "dwc:scientificName": "Planorbulina (Planorbulinella) guayabalensis",
+       "idigbio:uuid": "e8e077e3-eb9a-49c0-bf0a-6c9f6a0106a9",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3e72cea16-6357-48c0-a2c0-d480e10b6228"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10884741&h=2000"
+     },
+     "attribution": {
+      "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "name": "NMNH Paleobiology Specimen Records (USNM)",
+      "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+      "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+      "url": "http://collections.nmnh.si.edu/search/paleo/",
+      "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+      "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+      "contacts": [
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics and Data Science Center - Digital Stewardship",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       },
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics Office",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       },
+       {
+        "first_name": "Holly",
+        "last_name": "Little",
+        "role": "Collections Management",
+        "email": "littleh@si.edu"
+       },
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics and Data Science Center - Digital Stewardship",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       }
+      ],
+      "data_rights": "CC0",
+      "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+      "totalCount": 743561
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (12501x15626) en https://ids.si.edu/ids/download?id=NMNH-PlanorbulinaguayabalensisUSNMCC59530syntypes.tif",
+    "fecha_verificacion": "2026-07-30T20:42:02-05:00",
+    "alt_meb_url": "https://zenodo.org/api/records/12583368/files/figure.png/content",
+    "alt_meb_pagina": "https://zenodo.org/records/12583368",
+    "alt_meb_lic": "CC BY 4.0",
+    "alt_meb_titulo": "Fig. 8 in Ponto-Caspian And Mediterranean Faunal And Floral Records Of Upper Pleistocene-Holocene Sediments From The İzmit Gulf (Marmara Sea, Turkey)",
+    "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/e8e077e3-eb9a-49c0-bf0a-6c9f6a0106a9",
+    "snapshot": "",
+    "snapshot_nota": "pendiente de archivar",
+    "_crudo_smithsonian": {
+     "id": "ld1-1643414675818-1643414700493-1",
+     "title": "Planorbulina (Planorbulinella) guayabalensis Nuttall, 1930",
+     "media": {
+      "id": "media:NMNH-PlanorbulinaguayabalensisUSNMCC59530syntypes",
+      "guid": "http://n2t.net/ark:/65665/m3e72cea16-6357-48c0-a2c0-d480e10b6228",
+      "type": "Images",
+      "idsId": "ark:/65665/m3e72cea16635748c0a2c0d480e10b6228",
+      "usage": {
+       "access": "CC0"
+      },
+      "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3e72cea16635748c0a2c0d480e10b6228",
+      "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3e72cea16635748c0a2c0d480e10b6228/90",
+      "altTextAccessibility": "",
+      "extDescrAccessibility": "",
+      "resources": [
+       {
+        "label": "High-resolution TIFF",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-PlanorbulinaguayabalensisUSNMCC59530syntypes.tif",
+        "width": 12501,
+        "height": 15626,
+        "dimensions": "12501x15626"
+       },
+       {
+        "label": "High-resolution JPEG",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-PlanorbulinaguayabalensisUSNMCC59530syntypes.jpg",
+        "width": 12501,
+        "height": 15626,
+        "dimensions": "12501x15626"
+       },
+       {
+        "label": "Screen Image",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-PlanorbulinaguayabalensisUSNMCC59530syntypes_screen"
+       },
+       {
+        "label": "Thumbnail Image",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-PlanorbulinaguayabalensisUSNMCC59530syntypes_thumb"
+       }
+      ]
+     },
+     "metadata_usage": {
+      "access": "CC0"
+     }
+    },
+    "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-PlanorbulinaguayabalensisUSNMCC59530syntypes.tif",
+    "obs_extra": [
+     "el ejemplar está etiquetado como «Planorbulina (Planorbulinella) guayabalensis» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Eulinderina. Citar la imagen indicando ambas denominaciones",
+     "REVISAR: el género declarado por la fuente (Eulinderina) no coincide con Planorbulina ni con sus sinónimos en WoRMS; confirmar la determinación antes de publicar"
+    ],
+    "taxon_fuente": {
+     "genero_api": "Eulinderina",
+     "nombre_vigente": "Planorbulina (Planorbulinella) guayabalensis",
+     "etiqueta": "Planorbulina (Planorbulinella) guayabalensis",
+     "estado": "",
+     "campo": "iDigBio indexTerms.genus del registro de espécimen"
+    },
+    "especie_vigente": "Planorbulina guayabalensis",
+    "especie_etiqueta": "Planorbulina guayabalensis",
+    "especie_autor": "",
+    "especie_estado": "no_resoluble",
+    "especie_nota": "WoRMS no reconoce «Planorbulina guayabalensis»; se conserva el nombre de la ficha",
+    "etiqueta": "a",
+    "rol": "principal"
+   },
+   {
+    "genero": "Planorbulina",
+    "nombre_buscado": "Planorbulina",
+    "especie": "Planorbulina macphersoni",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=12773638&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/89ab4749-e53d-4efe-aad5-3495bd31639a",
+    "titulo": "Planorbulina macphersoni USNM MO 689044 paratype",
+    "autor": "Jennifer Jett",
+    "descripcion": "Planorbulina macphersoni USNM MO 689044 paratype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2292,
+    "alto": 3879,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "89ab4749-e53d-4efe-aad5-3495bd31639a",
+     "type": "mediarecords",
+     "etag": "9650dea0517b717214c1bdb00abf629264d3e0f8",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "3879",
+      "dc:creator": "Jennifer Jett",
+      "dc:type": "image",
+      "dcterms:title": "Planorbulina macphersoni USNM MO 689044 paratype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/3309ed820-b19f-44f6-92f6-9382505e6fe6",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m39817b3eb-d3c4-4b8f-811f-2c60fbed3e24",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Planorbulina macphersoni USNM MO 689044 paratype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12773638&h=2000",
+      "exif:PixelYDimension": "2292",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Planorbulina macphersoni",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2292,
+      "uuid": "89ab4749-e53d-4efe-aad5-3495bd31639a",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 3879,
+      "records": [
+       "d96080c2-f796-4543-ac22-af03430c5a9e"
+      ],
+      "etag": "9650dea0517b717214c1bdb00abf629264d3e0f8",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2292",
+       "coreid": "http://n2t.net/ark:/65665/3309ed820-b19f-44f6-92f6-9382505e6fe6",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m39817b3eb-d3c4-4b8f-811f-2c60fbed3e24",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m39817b3eb-d3c4-4b8f-811f-2c60fbed3e24"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Planorbulina macphersoni USNM MO 689044 paratype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Jennifer Jett",
+       "dcterms:title": "Planorbulina macphersoni USNM MO 689044 paratype",
+       "exif:PixelXDimension": "3879",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "d96080c2-f796-4543-ac22-af03430c5a9e"
+        ]
+       },
+       "idigbio:etag": "9650dea0517b717214c1bdb00abf629264d3e0f8",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12773638&h=2000",
+       "dwc:scientificName": "Planorbulina macphersoni",
+       "idigbio:uuid": "89ab4749-e53d-4efe-aad5-3495bd31639a",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m39817b3eb-d3c4-4b8f-811f-2c60fbed3e24"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=12773638&h=2000"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:22-05:00",
+    "etiqueta": "b",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Planorbulina",
+    "nombre_buscado": "Planorbulina",
+    "especie": "Planorbulina dominicana",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=12755988&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/68c4306c-5729-4ad5-b7c5-fa386058b27d",
+    "titulo": "Planorbulina dominicana USNM CC 63419 holotype and CC 63420 paratypes",
+    "autor": "Jennifer Jett",
+    "descripcion": "Planorbulina dominicana USNM CC 63419 holotype and CC 63420 paratypes",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2336,
+    "alto": 1920,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "68c4306c-5729-4ad5-b7c5-fa386058b27d",
+     "type": "mediarecords",
+     "etag": "38eea02ff6ad0e0868c5f3abedadd02bf703e342",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "1920",
+      "dc:creator": "Jennifer Jett",
+      "dc:type": "image",
+      "dcterms:title": "Planorbulina dominicana USNM CC 63419 holotype and CC 63420 paratypes",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/3da24e80d-0235-48a2-a202-62524ebb1e9d",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3b6dc3ef8-5698-4283-ba9d-4cd097af82df",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Planorbulina dominicana USNM CC 63419 holotype and CC 63420 paratypes",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12755988&h=2000",
+      "exif:PixelYDimension": "2336",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Planorbulina dominicana",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2336,
+      "uuid": "68c4306c-5729-4ad5-b7c5-fa386058b27d",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 1920,
+      "records": [
+       "f79ce0e1-3911-4d6b-adb5-13953a8ea00e"
+      ],
+      "etag": "38eea02ff6ad0e0868c5f3abedadd02bf703e342",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2336",
+       "coreid": "http://n2t.net/ark:/65665/3da24e80d-0235-48a2-a202-62524ebb1e9d",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3b6dc3ef8-5698-4283-ba9d-4cd097af82df",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3b6dc3ef8-5698-4283-ba9d-4cd097af82df"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Planorbulina dominicana USNM CC 63419 holotype and CC 63420 paratypes",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Jennifer Jett",
+       "dcterms:title": "Planorbulina dominicana USNM CC 63419 holotype and CC 63420 paratypes",
+       "exif:PixelXDimension": "1920",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "f79ce0e1-3911-4d6b-adb5-13953a8ea00e"
+        ]
+       },
+       "idigbio:etag": "38eea02ff6ad0e0868c5f3abedadd02bf703e342",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12755988&h=2000",
+       "dwc:scientificName": "Planorbulina dominicana",
+       "idigbio:uuid": "68c4306c-5729-4ad5-b7c5-fa386058b27d",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3b6dc3ef8-5698-4283-ba9d-4cd097af82df"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=12755988&h=2000"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:22-05:00",
+    "etiqueta": "c",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Planorbulina",
+    "nombre_buscado": "Planorbulina",
+    "especie": "Planorbulina dominicana",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=12756036&h=1941",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/8fecc01f-6439-4ca9-b0c3-4215d0ca8b1b",
+    "titulo": "Planorbulina dominicana USNM CC 63419 holotype",
+    "autor": "Jennifer Jett",
+    "descripcion": "Planorbulina dominicana USNM CC 63419 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 1941,
+    "alto": 1824,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "8fecc01f-6439-4ca9-b0c3-4215d0ca8b1b",
+     "type": "mediarecords",
+     "etag": "3db27149eb73f67d823a49c7df58caf03202a405",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "1824",
+      "dc:creator": "Jennifer Jett",
+      "dc:type": "image",
+      "dcterms:title": "Planorbulina dominicana USNM CC 63419 holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/3da24e80d-0235-48a2-a202-62524ebb1e9d",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3687950ad-119d-4424-8c95-d67a2a61269e",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Planorbulina dominicana USNM CC 63419 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12756036&h=1941",
+      "exif:PixelYDimension": "1941",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Planorbulina dominicana",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 1941,
+      "uuid": "8fecc01f-6439-4ca9-b0c3-4215d0ca8b1b",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 1824,
+      "records": [
+       "f79ce0e1-3911-4d6b-adb5-13953a8ea00e"
+      ],
+      "etag": "3db27149eb73f67d823a49c7df58caf03202a405",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "1941",
+       "coreid": "http://n2t.net/ark:/65665/3da24e80d-0235-48a2-a202-62524ebb1e9d",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3687950ad-119d-4424-8c95-d67a2a61269e",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3687950ad-119d-4424-8c95-d67a2a61269e"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Planorbulina dominicana USNM CC 63419 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Jennifer Jett",
+       "dcterms:title": "Planorbulina dominicana USNM CC 63419 holotype",
+       "exif:PixelXDimension": "1824",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "f79ce0e1-3911-4d6b-adb5-13953a8ea00e"
+        ]
+       },
+       "idigbio:etag": "3db27149eb73f67d823a49c7df58caf03202a405",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12756036&h=1941",
+       "dwc:scientificName": "Planorbulina dominicana",
+       "idigbio:uuid": "8fecc01f-6439-4ca9-b0c3-4215d0ca8b1b",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3687950ad-119d-4424-8c95-d67a2a61269e"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=12756036&h=1941"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:22-05:00",
+    "etiqueta": "d",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Planorbulina",
+    "nombre_buscado": "Planorbulina",
+    "especie": "Planorbulina aff",
+    "fuente": "Zenodo",
+    "institucion": "Zenodo",
+    "url_imagen": "https://zenodo.org/api/records/13345757/files/figure.png/content",
+    "url_pagina": "https://zenodo.org/records/13345757",
+    "titulo": "Fig.8 in Palaeoecological significance of coral-encrusting foraminiferan associations: A case-study from the Upper Eocene of northern Italy",
+    "autor": "R.Bosellini, Francesca, A.Papazzoni, Cesare",
+    "descripcion": "Fig.8.Encrusting foraminiferans of Facies 3. A.IPUM 27832, Solenomeris sp.encrusting the lower surface of the coral Actinacis rollei. B.IPUM 27833, Carpenteria sp.encrusting the upper surface of the coral Actinacisrollei. C.IPUM 27834, Acervulinalinearis Hanzawa, 1947 encrusting the upper surface of the coral Actinacisrollei. D.IPUM 27835, foralgal crust with Miniacina sp.1 on the upper surface of the coral Actinacisrollei. E.IPUM 27836, foralgal crust with Planorbulina aff. uva Scheibner, 1968 (a), Miniacina aff. multiformis Scheibner, 1968 (b), and Victoriellidae (c) on the upper surface of ",
+    "lic_texto": "cc-by-4.0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "2003",
+    "_crudo": {
+     "id": 13345757,
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "title": "Fig.8 in Palaeoecological significance of coral-encrusting foraminiferan associations: A case-study from the Upper Eocene of northern Italy",
+     "creators": [
+      {
+       "name": "R.Bosellini, Francesca",
+       "affiliation": null
+      },
+      {
+       "name": "A.Papazzoni, Cesare",
+       "affiliation": null
+      }
+     ],
+     "file": "figure.png"
+    },
+    "lic_id": "CC BY 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 2,
+    "requiere_atribucion": "Si",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:35-05:00",
+    "etiqueta": "e",
+    "rol": "alternativa"
+   }
+  ],
+  "nota_alternativas": "4 imagen(es) alternativa(s) del mismo género, verificadas con los mismos criterios, para elegir la mejor al ilustrar: b) Planorbulina macphersoni [iDigBio, CC0 1.0]; c) Planorbulina dominicana [iDigBio, CC0 1.0]; d) Planorbulina dominicana [iDigBio, CC0 1.0]; e) Planorbulina aff [Zenodo, CC BY 4.0]. Se publica UNA; la elegida es la que hay que acreditar"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Planorbulina",
+   "especie": "Planorbulina mediterranensis",
+   "url_imagen": "https://zenodo.org/api/records/12583368/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/12583368",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Planorbulina",
+   "especie": "Planorbulina",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-PlanorbulinaguayabalensisUSNMCC59530syntypes.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/30ae01ecd-4e1c-4c0b-bc22-4b6aad7b6a9b",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Planorbulina",
+   "especie": "Planorbulina macphersoni",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=12773638&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/89ab4749-e53d-4efe-aad5-3495bd31639a",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Planorbulina",
+   "especie": "Planorbulina macphersoni",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-PlanorbulinamacphersoniMO689044paraa.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3309ed820-b19f-44f6-92f6-9382505e6fe6",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Planorbulina",
+   "especie": "Planorbulina",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-PlanorbulinaguayabalensisCC59529syna.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/340a4ec62-48b3-4fa8-b099-504cc526bd8a",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Planorbulina",
+   "especie": "Planorbulina vulgaris",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-Planorbulinavulgarislarvata371311para.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3cfa2fb88-19f3-45a9-90cc-2025b71b4040",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Planorbulina",
+   "especie": "Planorbulina dominicana",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=12755988&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/68c4306c-5729-4ad5-b7c5-fa386058b27d",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Planorbulina",
+   "especie": "Planorbulina dominicana",
+   "url_imagen": "http://n2t.net/http://n2t.net/ark:/65665/m3b6dc3ef8-5698-4283-ba9d-4cd097af82df",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/d9a8f853-d95d-4f16-aa94-f17cdc9c11ac",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Planorbulina",
+   "especie": "Planorbulina dominicana",
+   "url_imagen": "http://n2t.net/ark:/65665/m3b6dc3ef8-5698-4283-ba9d-4cd097af82df",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/d9a8f853-d95d-4f16-aa94-f17cdc9c11ac",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Planorbulina",
+   "especie": "Planorbulina dominicana",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-PlanorbulinadominicanaCC63419holo63420para.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3b19968a5-f29f-4e07-a977-c51fedca2f8f",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Planorbulina",
+   "especie": "Planorbulina dominicana",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-PlanorbulinadominicanaCC63419holo63420para.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3da24e80d-0235-48a2-a202-62524ebb1e9d",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Planorbulina",
+   "especie": "Planorbulina mabahethi",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-PlanorbulinamabahethiCC55697holo.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/392af9a6b-fdfd-4104-badb-7c89d12462a6",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "paneles": [
+  {
+   "genero": "Planorbulina",
+   "nombre_buscado": "Planorbulina",
+   "especie": "Planorbulina (Planorbulinella) guayabalensis",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10884741&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/e8e077e3-eb9a-49c0-bf0a-6c9f6a0106a9",
+   "titulo": "Planorbulina guayabalensis USNM CC 59530 syntypes",
+   "autor": "Jennifer Jett",
+   "descripcion": "Planorbulina guayabalensis USNM CC 59530 syntypes sections",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 1600,
+   "alto": 2000,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "e8e077e3-eb9a-49c0-bf0a-6c9f6a0106a9",
+    "type": "mediarecords",
+    "etag": "41e46dc229a5f9dfa18907076a26e33e8757b1dc",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "12501",
+     "dc:creator": "Jennifer Jett",
+     "dc:type": "image",
+     "dcterms:title": "Planorbulina guayabalensis USNM CC 59530 syntypes",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/30ae01ecd-4e1c-4c0b-bc22-4b6aad7b6a9b",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3e72cea16-6357-48c0-a2c0-d480e10b6228",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Planorbulina guayabalensis USNM CC 59530 syntypes sections",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10884741&h=2000",
+     "exif:PixelYDimension": "15626",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Planorbulina (Planorbulinella) guayabalensis",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 15626,
+     "uuid": "e8e077e3-eb9a-49c0-bf0a-6c9f6a0106a9",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 12501,
+     "records": [
+      "4d2e0ff5-cff9-4cea-bdd2-9c2924d99d7e"
+     ],
+     "etag": "41e46dc229a5f9dfa18907076a26e33e8757b1dc",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "15626",
+      "coreid": "http://n2t.net/ark:/65665/30ae01ecd-4e1c-4c0b-bc22-4b6aad7b6a9b",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3e72cea16-6357-48c0-a2c0-d480e10b6228",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3e72cea16-6357-48c0-a2c0-d480e10b6228"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Planorbulina guayabalensis USNM CC 59530 syntypes sections",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Jennifer Jett",
+      "dcterms:title": "Planorbulina guayabalensis USNM CC 59530 syntypes",
+      "exif:PixelXDimension": "12501",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "4d2e0ff5-cff9-4cea-bdd2-9c2924d99d7e"
+       ]
+      },
+      "idigbio:etag": "41e46dc229a5f9dfa18907076a26e33e8757b1dc",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10884741&h=2000",
+      "dwc:scientificName": "Planorbulina (Planorbulinella) guayabalensis",
+      "idigbio:uuid": "e8e077e3-eb9a-49c0-bf0a-6c9f6a0106a9",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3e72cea16-6357-48c0-a2c0-d480e10b6228"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10884741&h=2000"
+    },
+    "attribution": {
+     "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "name": "NMNH Paleobiology Specimen Records (USNM)",
+     "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+     "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+     "url": "http://collections.nmnh.si.edu/search/paleo/",
+     "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+     "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+     "contacts": [
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics and Data Science Center - Digital Stewardship",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      },
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics Office",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      },
+      {
+       "first_name": "Holly",
+       "last_name": "Little",
+       "role": "Collections Management",
+       "email": "littleh@si.edu"
+      },
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics and Data Science Center - Digital Stewardship",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      }
+     ],
+     "data_rights": "CC0",
+     "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+     "totalCount": 743561
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (12501x15626) en https://ids.si.edu/ids/download?id=NMNH-PlanorbulinaguayabalensisUSNMCC59530syntypes.tif",
+   "fecha_verificacion": "2026-07-30T20:42:02-05:00",
+   "alt_meb_url": "https://zenodo.org/api/records/12583368/files/figure.png/content",
+   "alt_meb_pagina": "https://zenodo.org/records/12583368",
+   "alt_meb_lic": "CC BY 4.0",
+   "alt_meb_titulo": "Fig. 8 in Ponto-Caspian And Mediterranean Faunal And Floral Records Of Upper Pleistocene-Holocene Sediments From The İzmit Gulf (Marmara Sea, Turkey)",
+   "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/e8e077e3-eb9a-49c0-bf0a-6c9f6a0106a9",
+   "snapshot": "",
+   "snapshot_nota": "pendiente de archivar",
+   "_crudo_smithsonian": {
+    "id": "ld1-1643414675818-1643414700493-1",
+    "title": "Planorbulina (Planorbulinella) guayabalensis Nuttall, 1930",
+    "media": {
+     "id": "media:NMNH-PlanorbulinaguayabalensisUSNMCC59530syntypes",
+     "guid": "http://n2t.net/ark:/65665/m3e72cea16-6357-48c0-a2c0-d480e10b6228",
+     "type": "Images",
+     "idsId": "ark:/65665/m3e72cea16635748c0a2c0d480e10b6228",
+     "usage": {
+      "access": "CC0"
+     },
+     "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3e72cea16635748c0a2c0d480e10b6228",
+     "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3e72cea16635748c0a2c0d480e10b6228/90",
+     "altTextAccessibility": "",
+     "extDescrAccessibility": "",
+     "resources": [
+      {
+       "label": "High-resolution TIFF",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-PlanorbulinaguayabalensisUSNMCC59530syntypes.tif",
+       "width": 12501,
+       "height": 15626,
+       "dimensions": "12501x15626"
+      },
+      {
+       "label": "High-resolution JPEG",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-PlanorbulinaguayabalensisUSNMCC59530syntypes.jpg",
+       "width": 12501,
+       "height": 15626,
+       "dimensions": "12501x15626"
+      },
+      {
+       "label": "Screen Image",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-PlanorbulinaguayabalensisUSNMCC59530syntypes_screen"
+      },
+      {
+       "label": "Thumbnail Image",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-PlanorbulinaguayabalensisUSNMCC59530syntypes_thumb"
+      }
+     ]
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   },
+   "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-PlanorbulinaguayabalensisUSNMCC59530syntypes.tif",
+   "obs_extra": [
+    "el ejemplar está etiquetado como «Planorbulina (Planorbulinella) guayabalensis» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Eulinderina. Citar la imagen indicando ambas denominaciones",
+    "REVISAR: el género declarado por la fuente (Eulinderina) no coincide con Planorbulina ni con sus sinónimos en WoRMS; confirmar la determinación antes de publicar"
+   ],
+   "taxon_fuente": {
+    "genero_api": "Eulinderina",
+    "nombre_vigente": "Planorbulina (Planorbulinella) guayabalensis",
+    "etiqueta": "Planorbulina (Planorbulinella) guayabalensis",
+    "estado": "",
+    "campo": "iDigBio indexTerms.genus del registro de espécimen"
+   },
+   "especie_vigente": "Planorbulina guayabalensis",
+   "especie_etiqueta": "Planorbulina guayabalensis",
+   "especie_autor": "",
+   "especie_estado": "no_resoluble",
+   "especie_nota": "WoRMS no reconoce «Planorbulina guayabalensis»; se conserva el nombre de la ficha",
+   "etiqueta": "a",
+   "rol": "principal"
+  },
+  {
+   "genero": "Planorbulina",
+   "nombre_buscado": "Planorbulina",
+   "especie": "Planorbulina macphersoni",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=12773638&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/89ab4749-e53d-4efe-aad5-3495bd31639a",
+   "titulo": "Planorbulina macphersoni USNM MO 689044 paratype",
+   "autor": "Jennifer Jett",
+   "descripcion": "Planorbulina macphersoni USNM MO 689044 paratype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2292,
+   "alto": 3879,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "89ab4749-e53d-4efe-aad5-3495bd31639a",
+    "type": "mediarecords",
+    "etag": "9650dea0517b717214c1bdb00abf629264d3e0f8",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "3879",
+     "dc:creator": "Jennifer Jett",
+     "dc:type": "image",
+     "dcterms:title": "Planorbulina macphersoni USNM MO 689044 paratype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/3309ed820-b19f-44f6-92f6-9382505e6fe6",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m39817b3eb-d3c4-4b8f-811f-2c60fbed3e24",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Planorbulina macphersoni USNM MO 689044 paratype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12773638&h=2000",
+     "exif:PixelYDimension": "2292",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Planorbulina macphersoni",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2292,
+     "uuid": "89ab4749-e53d-4efe-aad5-3495bd31639a",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 3879,
+     "records": [
+      "d96080c2-f796-4543-ac22-af03430c5a9e"
+     ],
+     "etag": "9650dea0517b717214c1bdb00abf629264d3e0f8",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2292",
+      "coreid": "http://n2t.net/ark:/65665/3309ed820-b19f-44f6-92f6-9382505e6fe6",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m39817b3eb-d3c4-4b8f-811f-2c60fbed3e24",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m39817b3eb-d3c4-4b8f-811f-2c60fbed3e24"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Planorbulina macphersoni USNM MO 689044 paratype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Jennifer Jett",
+      "dcterms:title": "Planorbulina macphersoni USNM MO 689044 paratype",
+      "exif:PixelXDimension": "3879",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "d96080c2-f796-4543-ac22-af03430c5a9e"
+       ]
+      },
+      "idigbio:etag": "9650dea0517b717214c1bdb00abf629264d3e0f8",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12773638&h=2000",
+      "dwc:scientificName": "Planorbulina macphersoni",
+      "idigbio:uuid": "89ab4749-e53d-4efe-aad5-3495bd31639a",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m39817b3eb-d3c4-4b8f-811f-2c60fbed3e24"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=12773638&h=2000"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:22-05:00",
+   "etiqueta": "b",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Planorbulina",
+   "nombre_buscado": "Planorbulina",
+   "especie": "Planorbulina dominicana",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=12755988&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/68c4306c-5729-4ad5-b7c5-fa386058b27d",
+   "titulo": "Planorbulina dominicana USNM CC 63419 holotype and CC 63420 paratypes",
+   "autor": "Jennifer Jett",
+   "descripcion": "Planorbulina dominicana USNM CC 63419 holotype and CC 63420 paratypes",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2336,
+   "alto": 1920,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "68c4306c-5729-4ad5-b7c5-fa386058b27d",
+    "type": "mediarecords",
+    "etag": "38eea02ff6ad0e0868c5f3abedadd02bf703e342",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "1920",
+     "dc:creator": "Jennifer Jett",
+     "dc:type": "image",
+     "dcterms:title": "Planorbulina dominicana USNM CC 63419 holotype and CC 63420 paratypes",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/3da24e80d-0235-48a2-a202-62524ebb1e9d",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3b6dc3ef8-5698-4283-ba9d-4cd097af82df",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Planorbulina dominicana USNM CC 63419 holotype and CC 63420 paratypes",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12755988&h=2000",
+     "exif:PixelYDimension": "2336",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Planorbulina dominicana",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2336,
+     "uuid": "68c4306c-5729-4ad5-b7c5-fa386058b27d",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 1920,
+     "records": [
+      "f79ce0e1-3911-4d6b-adb5-13953a8ea00e"
+     ],
+     "etag": "38eea02ff6ad0e0868c5f3abedadd02bf703e342",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2336",
+      "coreid": "http://n2t.net/ark:/65665/3da24e80d-0235-48a2-a202-62524ebb1e9d",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3b6dc3ef8-5698-4283-ba9d-4cd097af82df",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3b6dc3ef8-5698-4283-ba9d-4cd097af82df"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Planorbulina dominicana USNM CC 63419 holotype and CC 63420 paratypes",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Jennifer Jett",
+      "dcterms:title": "Planorbulina dominicana USNM CC 63419 holotype and CC 63420 paratypes",
+      "exif:PixelXDimension": "1920",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "f79ce0e1-3911-4d6b-adb5-13953a8ea00e"
+       ]
+      },
+      "idigbio:etag": "38eea02ff6ad0e0868c5f3abedadd02bf703e342",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12755988&h=2000",
+      "dwc:scientificName": "Planorbulina dominicana",
+      "idigbio:uuid": "68c4306c-5729-4ad5-b7c5-fa386058b27d",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3b6dc3ef8-5698-4283-ba9d-4cd097af82df"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=12755988&h=2000"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:22-05:00",
+   "etiqueta": "c",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Planorbulina",
+   "nombre_buscado": "Planorbulina",
+   "especie": "Planorbulina dominicana",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=12756036&h=1941",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/8fecc01f-6439-4ca9-b0c3-4215d0ca8b1b",
+   "titulo": "Planorbulina dominicana USNM CC 63419 holotype",
+   "autor": "Jennifer Jett",
+   "descripcion": "Planorbulina dominicana USNM CC 63419 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 1941,
+   "alto": 1824,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "8fecc01f-6439-4ca9-b0c3-4215d0ca8b1b",
+    "type": "mediarecords",
+    "etag": "3db27149eb73f67d823a49c7df58caf03202a405",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "1824",
+     "dc:creator": "Jennifer Jett",
+     "dc:type": "image",
+     "dcterms:title": "Planorbulina dominicana USNM CC 63419 holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/3da24e80d-0235-48a2-a202-62524ebb1e9d",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3687950ad-119d-4424-8c95-d67a2a61269e",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Planorbulina dominicana USNM CC 63419 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12756036&h=1941",
+     "exif:PixelYDimension": "1941",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Planorbulina dominicana",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 1941,
+     "uuid": "8fecc01f-6439-4ca9-b0c3-4215d0ca8b1b",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 1824,
+     "records": [
+      "f79ce0e1-3911-4d6b-adb5-13953a8ea00e"
+     ],
+     "etag": "3db27149eb73f67d823a49c7df58caf03202a405",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "1941",
+      "coreid": "http://n2t.net/ark:/65665/3da24e80d-0235-48a2-a202-62524ebb1e9d",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3687950ad-119d-4424-8c95-d67a2a61269e",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3687950ad-119d-4424-8c95-d67a2a61269e"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Planorbulina dominicana USNM CC 63419 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Jennifer Jett",
+      "dcterms:title": "Planorbulina dominicana USNM CC 63419 holotype",
+      "exif:PixelXDimension": "1824",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "f79ce0e1-3911-4d6b-adb5-13953a8ea00e"
+       ]
+      },
+      "idigbio:etag": "3db27149eb73f67d823a49c7df58caf03202a405",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12756036&h=1941",
+      "dwc:scientificName": "Planorbulina dominicana",
+      "idigbio:uuid": "8fecc01f-6439-4ca9-b0c3-4215d0ca8b1b",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3687950ad-119d-4424-8c95-d67a2a61269e"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=12756036&h=1941"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:22-05:00",
+   "etiqueta": "d",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Planorbulina",
+   "nombre_buscado": "Planorbulina",
+   "especie": "Planorbulina aff",
+   "fuente": "Zenodo",
+   "institucion": "Zenodo",
+   "url_imagen": "https://zenodo.org/api/records/13345757/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13345757",
+   "titulo": "Fig.8 in Palaeoecological significance of coral-encrusting foraminiferan associations: A case-study from the Upper Eocene of northern Italy",
+   "autor": "R.Bosellini, Francesca, A.Papazzoni, Cesare",
+   "descripcion": "Fig.8.Encrusting foraminiferans of Facies 3. A.IPUM 27832, Solenomeris sp.encrusting the lower surface of the coral Actinacis rollei. B.IPUM 27833, Carpenteria sp.encrusting the upper surface of the coral Actinacisrollei. C.IPUM 27834, Acervulinalinearis Hanzawa, 1947 encrusting the upper surface of the coral Actinacisrollei. D.IPUM 27835, foralgal crust with Miniacina sp.1 on the upper surface of the coral Actinacisrollei. E.IPUM 27836, foralgal crust with Planorbulina aff. uva Scheibner, 1968 (a), Miniacina aff. multiformis Scheibner, 1968 (b), and Victoriellidae (c) on the upper surface of ",
+   "lic_texto": "cc-by-4.0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "2003",
+   "_crudo": {
+    "id": 13345757,
+    "license": {
+     "id": "cc-by-4.0"
+    },
+    "title": "Fig.8 in Palaeoecological significance of coral-encrusting foraminiferan associations: A case-study from the Upper Eocene of northern Italy",
+    "creators": [
+     {
+      "name": "R.Bosellini, Francesca",
+      "affiliation": null
+     },
+     {
+      "name": "A.Papazzoni, Cesare",
+      "affiliation": null
+     }
+    ],
+    "file": "figure.png"
+   },
+   "lic_id": "CC BY 4.0",
+   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 2,
+   "requiere_atribucion": "Si",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:35-05:00",
+   "etiqueta": "e",
+   "rol": "alternativa"
+  }
+ ],
+ "nota_paneles": "cada panel es una imagen distinta con su propia licencia y su propia respuesta cruda en _crudo; los de rol «alternativa» son opciones para elegir, no partes de una misma figura"
+}

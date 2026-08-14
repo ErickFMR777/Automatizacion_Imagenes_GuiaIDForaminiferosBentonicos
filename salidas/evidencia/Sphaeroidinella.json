@@ -1,0 +1,1787 @@
+{
+ "genero": "Sphaeroidinella",
+ "fecha_verificacion": "2026-08-12T14:57:18-05:00",
+ "elegido": {
+  "genero": "Sphaeroidinella",
+  "nombre_buscado": "Sphaeroidinella",
+  "especie": "Sphaeroidinella dehiscens",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=11064130&h=960",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/d02c0985-3823-41ad-968f-32725e2721f4",
+  "titulo": "IRN 3148028",
+  "autor": "Jo Ann Sanner",
+  "descripcion": "Sphaeroidinella dehiscens, holotype",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 960,
+  "alto": 433,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "d02c0985-3823-41ad-968f-32725e2721f4",
+   "type": "mediarecords",
+   "etag": "1e90fc5cd80609294d3c4b940da3d3f2fd3a0f78",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "2128",
+    "dc:creator": "Jo Ann Sanner",
+    "dc:type": "image",
+    "dcterms:title": "IRN 3148028",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/352ceb7c2-f4aa-4343-b080-4a849132a6ae",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m3bdc1a06e-9037-4987-8273-806a53c4ad93",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Sphaeroidinella dehiscens, holotype",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=11064130&h=960",
+    "exif:PixelYDimension": "960",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Sphaeroidinella dehiscens subdehiscens",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 960,
+    "uuid": "d02c0985-3823-41ad-968f-32725e2721f4",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 2128,
+    "records": [
+     "f99a966a-8175-48a5-82cc-e224809befeb"
+    ],
+    "etag": "1e90fc5cd80609294d3c4b940da3d3f2fd3a0f78",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "960",
+     "coreid": "http://n2t.net/ark:/65665/352ceb7c2-f4aa-4343-b080-4a849132a6ae",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3bdc1a06e-9037-4987-8273-806a53c4ad93",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3bdc1a06e-9037-4987-8273-806a53c4ad93"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Sphaeroidinella dehiscens, holotype",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Jo Ann Sanner",
+     "dcterms:title": "IRN 3148028",
+     "exif:PixelXDimension": "2128",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "f99a966a-8175-48a5-82cc-e224809befeb"
+      ]
+     },
+     "idigbio:etag": "1e90fc5cd80609294d3c4b940da3d3f2fd3a0f78",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=11064130&h=960",
+     "dwc:scientificName": "Sphaeroidinella dehiscens subdehiscens",
+     "idigbio:uuid": "d02c0985-3823-41ad-968f-32725e2721f4",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3bdc1a06e-9037-4987-8273-806a53c4ad93"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=11064130&h=960"
+   },
+   "attribution": {
+    "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "name": "NMNH Paleobiology Specimen Records (USNM)",
+    "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+    "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+    "url": "http://collections.nmnh.si.edu/search/paleo/",
+    "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+    "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+    "contacts": [
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics Office",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Holly",
+      "last_name": "Little",
+      "role": "Collections Management",
+      "email": "littleh@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     }
+    ],
+    "data_rights": "CC0",
+    "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+    "totalCount": 743561
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (2128x960) en https://ids.si.edu/ids/download?id=NMNH-USNMMO625705.tif",
+  "fecha_verificacion": "2026-08-11T01:52:59-05:00",
+  "alt_vista_unica_url": "https://collections.nmnh.si.edu/media/?i=10808880&h=1905",
+  "alt_vista_unica_nivel": 2,
+  "alt_vista_unica_lic": "CC0 1.0",
+  "vistas_requeridas": 3,
+  "vistas_clase": "trocoespiral",
+  "vistas_paneles": 3,
+  "vistas_prueba": "imagen",
+  "vistas_estado": "suficiente",
+  "nota_vistas": "imagen elegida por mostrar las 3 vistas que requiere una forma trocoespiral; sustituye a una de vista única",
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/d02c0985-3823-41ad-968f-32725e2721f4",
+  "snapshot_nota": "pendiente de archivar",
+  "_crudo_smithsonian": {
+   "id": "ld1-1643414855765-1643414877179-1",
+   "title": "Sphaeroidinella dehiscens subdehiscens Blow, 1959",
+   "media": {
+    "id": "media:NMNH-USNMMO625705",
+    "guid": "http://n2t.net/ark:/65665/m3bdc1a06e-9037-4987-8273-806a53c4ad93",
+    "type": "Images",
+    "idsId": "ark:/65665/m3bdc1a06e903749878273806a53c4ad93",
+    "usage": {
+     "access": "CC0"
+    },
+    "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3bdc1a06e903749878273806a53c4ad93",
+    "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3bdc1a06e903749878273806a53c4ad93/90",
+    "altTextAccessibility": "",
+    "extDescrAccessibility": "",
+    "resources": [
+     {
+      "label": "High-resolution TIFF",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-USNMMO625705.tif",
+      "width": 2128,
+      "height": 960,
+      "dimensions": "2128x960"
+     },
+     {
+      "label": "High-resolution JPEG",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-USNMMO625705.jpg",
+      "width": 2128,
+      "height": 960,
+      "dimensions": "2128x960"
+     },
+     {
+      "label": "Screen Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-USNMMO625705_screen"
+     },
+     {
+      "label": "Thumbnail Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-USNMMO625705_thumb"
+     }
+    ]
+   },
+   "metadata_usage": {
+    "access": "CC0"
+   }
+  },
+  "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-USNMMO625705.tif",
+  "snapshot": "",
+  "especie_vigente": "Sphaeroidinella dehiscens (Parker & Jones, 1865)",
+  "especie_etiqueta": "Sphaeroidinella dehiscens (Parker & Jones, 1865)",
+  "especie_autor": "(Parker & Jones, 1865)",
+  "especie_estado": "aceptado",
+  "especie_nota": "",
+  "obs_extra": [
+   "el ejemplar está etiquetado como «Sphaeroidinella dehiscens» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Sphaeroidinellopsis. Citar la imagen indicando ambas denominaciones",
+   "REVISAR: el género declarado por la fuente (Sphaeroidinellopsis) no coincide con Sphaeroidinella ni con sus sinónimos en WoRMS; confirmar la determinación antes de publicar"
+  ],
+  "taxon_fuente": {
+   "genero_api": "Sphaeroidinellopsis",
+   "nombre_vigente": "Sphaeroidinella dehiscens subdehiscens",
+   "etiqueta": "Sphaeroidinella dehiscens subdehiscens",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  },
+  "paneles": [
+   {
+    "genero": "Sphaeroidinella",
+    "nombre_buscado": "Sphaeroidinella",
+    "especie": "Sphaeroidinella dehiscens",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=11064130&h=960",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/d02c0985-3823-41ad-968f-32725e2721f4",
+    "titulo": "IRN 3148028",
+    "autor": "Jo Ann Sanner",
+    "descripcion": "Sphaeroidinella dehiscens, holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 960,
+    "alto": 433,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "d02c0985-3823-41ad-968f-32725e2721f4",
+     "type": "mediarecords",
+     "etag": "1e90fc5cd80609294d3c4b940da3d3f2fd3a0f78",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "2128",
+      "dc:creator": "Jo Ann Sanner",
+      "dc:type": "image",
+      "dcterms:title": "IRN 3148028",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/352ceb7c2-f4aa-4343-b080-4a849132a6ae",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3bdc1a06e-9037-4987-8273-806a53c4ad93",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Sphaeroidinella dehiscens, holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=11064130&h=960",
+      "exif:PixelYDimension": "960",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Sphaeroidinella dehiscens subdehiscens",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 960,
+      "uuid": "d02c0985-3823-41ad-968f-32725e2721f4",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 2128,
+      "records": [
+       "f99a966a-8175-48a5-82cc-e224809befeb"
+      ],
+      "etag": "1e90fc5cd80609294d3c4b940da3d3f2fd3a0f78",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "960",
+       "coreid": "http://n2t.net/ark:/65665/352ceb7c2-f4aa-4343-b080-4a849132a6ae",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3bdc1a06e-9037-4987-8273-806a53c4ad93",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3bdc1a06e-9037-4987-8273-806a53c4ad93"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Sphaeroidinella dehiscens, holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Jo Ann Sanner",
+       "dcterms:title": "IRN 3148028",
+       "exif:PixelXDimension": "2128",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "f99a966a-8175-48a5-82cc-e224809befeb"
+        ]
+       },
+       "idigbio:etag": "1e90fc5cd80609294d3c4b940da3d3f2fd3a0f78",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=11064130&h=960",
+       "dwc:scientificName": "Sphaeroidinella dehiscens subdehiscens",
+       "idigbio:uuid": "d02c0985-3823-41ad-968f-32725e2721f4",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3bdc1a06e-9037-4987-8273-806a53c4ad93"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=11064130&h=960"
+     },
+     "attribution": {
+      "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "name": "NMNH Paleobiology Specimen Records (USNM)",
+      "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+      "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+      "url": "http://collections.nmnh.si.edu/search/paleo/",
+      "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+      "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+      "contacts": [
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics and Data Science Center - Digital Stewardship",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       },
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics Office",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       },
+       {
+        "first_name": "Holly",
+        "last_name": "Little",
+        "role": "Collections Management",
+        "email": "littleh@si.edu"
+       },
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics and Data Science Center - Digital Stewardship",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       }
+      ],
+      "data_rights": "CC0",
+      "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+      "totalCount": 743561
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (2128x960) en https://ids.si.edu/ids/download?id=NMNH-USNMMO625705.tif",
+    "fecha_verificacion": "2026-08-11T01:52:59-05:00",
+    "alt_vista_unica_url": "https://collections.nmnh.si.edu/media/?i=10808880&h=1905",
+    "alt_vista_unica_nivel": 2,
+    "alt_vista_unica_lic": "CC0 1.0",
+    "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/d02c0985-3823-41ad-968f-32725e2721f4",
+    "snapshot_nota": "pendiente de archivar",
+    "_crudo_smithsonian": {
+     "id": "ld1-1643414855765-1643414877179-1",
+     "title": "Sphaeroidinella dehiscens subdehiscens Blow, 1959",
+     "media": {
+      "id": "media:NMNH-USNMMO625705",
+      "guid": "http://n2t.net/ark:/65665/m3bdc1a06e-9037-4987-8273-806a53c4ad93",
+      "type": "Images",
+      "idsId": "ark:/65665/m3bdc1a06e903749878273806a53c4ad93",
+      "usage": {
+       "access": "CC0"
+      },
+      "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3bdc1a06e903749878273806a53c4ad93",
+      "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3bdc1a06e903749878273806a53c4ad93/90",
+      "altTextAccessibility": "",
+      "extDescrAccessibility": "",
+      "resources": [
+       {
+        "label": "High-resolution TIFF",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-USNMMO625705.tif",
+        "width": 2128,
+        "height": 960,
+        "dimensions": "2128x960"
+       },
+       {
+        "label": "High-resolution JPEG",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-USNMMO625705.jpg",
+        "width": 2128,
+        "height": 960,
+        "dimensions": "2128x960"
+       },
+       {
+        "label": "Screen Image",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-USNMMO625705_screen"
+       },
+       {
+        "label": "Thumbnail Image",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-USNMMO625705_thumb"
+       }
+      ]
+     },
+     "metadata_usage": {
+      "access": "CC0"
+     }
+    },
+    "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-USNMMO625705.tif",
+    "snapshot": "",
+    "especie_vigente": "Sphaeroidinella dehiscens (Parker & Jones, 1865)",
+    "especie_etiqueta": "Sphaeroidinella dehiscens (Parker & Jones, 1865)",
+    "especie_autor": "(Parker & Jones, 1865)",
+    "especie_estado": "aceptado",
+    "especie_nota": "",
+    "obs_extra": [
+     "el ejemplar está etiquetado como «Sphaeroidinella dehiscens» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Sphaeroidinellopsis. Citar la imagen indicando ambas denominaciones",
+     "REVISAR: el género declarado por la fuente (Sphaeroidinellopsis) no coincide con Sphaeroidinella ni con sus sinónimos en WoRMS; confirmar la determinación antes de publicar"
+    ],
+    "taxon_fuente": {
+     "genero_api": "Sphaeroidinellopsis",
+     "nombre_vigente": "Sphaeroidinella dehiscens subdehiscens",
+     "etiqueta": "Sphaeroidinella dehiscens subdehiscens",
+     "estado": "",
+     "campo": "iDigBio indexTerms.genus del registro de espécimen"
+    },
+    "etiqueta": "a",
+    "rol": "principal"
+   },
+   {
+    "genero": "Sphaeroidinella",
+    "nombre_buscado": "Sphaeroidinella",
+    "especie": "Sphaeroidinella dehiscens",
+    "fuente": "iDigBio",
+    "institucion": "",
+    "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:f72e65c9-6aa8-4c1c-9f27-0ccc68347283/full/!1920,1920/0/default.jpg",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/c5c5822c-cbea-4a8c-b35d-f81ebb790ea0",
+    "titulo": "Sphaeroidinella dehiscens (YPM IP 309195). Digital Image: Yale Peabody Museum; photo by Janet Burke 2018",
+    "autor": "Janet Burke",
+    "descripcion": "",
+    "lic_texto": "CC0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "c5c5822c-cbea-4a8c-b35d-f81ebb790ea0",
+     "type": "mediarecords",
+     "etag": "340344506042f1395b42d69b0450f8365321aab7",
+     "data": {
+      "dcterms:type": "StillImage",
+      "ac:providerManagedID": "urn:uuid:f72e65c9-6aa8-4c1c-9f27-0ccc68347283",
+      "dc:creator": "Janet Burke",
+      "dc:type": "StillImage",
+      "dcterms:title": "Sphaeroidinella dehiscens (YPM IP 309195). Digital Image: Yale Peabody Museum; photo by Janet Burke 2018",
+      "ac:comments": "irn:670264",
+      "ac:digitizationDate": "2018",
+      "dcterms:format": "image/jpeg",
+      "dc:format": "image/jpeg",
+      "coreid": "urn:uuid:b6278fc7-96b0-40e4-a843-a6b35800b8e8",
+      "dcterms:identifier": "urn:uuid:f72e65c9-6aa8-4c1c-9f27-0ccc68347283",
+      "ac:metadataLanguage": "en",
+      "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:f72e65c9-6aa8-4c1c-9f27-0ccc68347283/full/!1920,1920/0/default.jpg",
+      "xmp:MetadataDate": "2020-03-21T18:10:24Z",
+      "dcterms:creator": "Janet Burke",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "uuid": "c5c5822c-cbea-4a8c-b35d-f81ebb790ea0",
+      "format": "image/jpeg",
+      "recordset": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+      "dqs": 0.5454545454545454,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "records": [
+       "c3f998b2-e38b-466f-bcc5-77fc5270838a"
+      ],
+      "etag": "340344506042f1395b42d69b0450f8365321aab7",
+      "flags": [
+       "dwc_basisofrecord_invalid"
+      ],
+      "indexData": {
+       "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+       "dc:type": "StillImage",
+       "idigbio:etag": "340344506042f1395b42d69b0450f8365321aab7",
+       "idigbio:uuid": "c5c5822c-cbea-4a8c-b35d-f81ebb790ea0",
+       "ac:comments": "irn:670264",
+       "coreid": "urn:uuid:b6278fc7-96b0-40e4-a843-a6b35800b8e8",
+       "dcterms:identifier": "urn:uuid:f72e65c9-6aa8-4c1c-9f27-0ccc68347283",
+       "idigbio:recordIds": [
+        "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:f72e65c9-6aa8-4c1c-9f27-0ccc68347283"
+       ],
+       "idigbio:dateModified": "2022-12-06T21:22:39.577182",
+       "ac:metadataLanguage": "en",
+       "dcterms:creator": "Janet Burke",
+       "idigbio:parent": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+       "dcterms:type": "StillImage",
+       "ac:providerManagedID": "urn:uuid:f72e65c9-6aa8-4c1c-9f27-0ccc68347283",
+       "dc:creator": "Janet Burke",
+       "dcterms:title": "Sphaeroidinella dehiscens (YPM IP 309195). Digital Image: Yale Peabody Museum; photo by Janet Burke 2018",
+       "ac:digitizationDate": "2018",
+       "dcterms:format": "image/jpeg",
+       "dc:format": "image/jpeg",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:f72e65c9-6aa8-4c1c-9f27-0ccc68347283/full/!1920,1920/0/default.jpg",
+       "xmp:MetadataDate": "2020-03-21T18:10:24Z",
+       "idigbio:siblings": {
+        "record": [
+         "c3f998b2-e38b-466f-bcc5-77fc5270838a"
+        ]
+       },
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:f72e65c9-6aa8-4c1c-9f27-0ccc68347283"
+      ],
+      "type": "stillimage",
+      "datemodified": "2022-12-06T21:22:39.577182+00:00",
+      "accessuri": "https://images.collections.yale.edu/iiif/2/ypm:f72e65c9-6aa8-4c1c-9f27-0ccc68347283/full/!1920,1920/0/default.jpg"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:26-05:00",
+    "etiqueta": "b",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Sphaeroidinella",
+    "nombre_buscado": "Sphaeroidinella",
+    "especie": "Sphaeroidinella dehiscens",
+    "fuente": "iDigBio",
+    "institucion": "",
+    "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:d335b10c-c041-4b1e-a1a0-9f0dd3ff46c0/full/!1920,1920/0/default.jpg",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/2be3724c-f54a-4757-b9f2-6bbe43500074",
+    "titulo": "Sphaeroidinella dehiscens (YPM IP 309324). Digital Image: Yale Peabody Museum; photo by Janet Burke 2018",
+    "autor": "Janet Burke",
+    "descripcion": "",
+    "lic_texto": "CC0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "2be3724c-f54a-4757-b9f2-6bbe43500074",
+     "type": "mediarecords",
+     "etag": "1efbcd7c51aed3cceff1645d6f558c16fdbc3d0b",
+     "data": {
+      "dcterms:type": "StillImage",
+      "ac:providerManagedID": "urn:uuid:d335b10c-c041-4b1e-a1a0-9f0dd3ff46c0",
+      "dc:creator": "Janet Burke",
+      "dc:type": "StillImage",
+      "dcterms:title": "Sphaeroidinella dehiscens (YPM IP 309324). Digital Image: Yale Peabody Museum; photo by Janet Burke 2018",
+      "ac:comments": "irn:670622",
+      "ac:digitizationDate": "2018",
+      "dcterms:format": "image/jpeg",
+      "dc:format": "image/jpeg",
+      "coreid": "urn:uuid:37ea34b5-d82b-4c40-a7dd-45928cef807c",
+      "dcterms:identifier": "urn:uuid:d335b10c-c041-4b1e-a1a0-9f0dd3ff46c0",
+      "ac:metadataLanguage": "en",
+      "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:d335b10c-c041-4b1e-a1a0-9f0dd3ff46c0/full/!1920,1920/0/default.jpg",
+      "xmp:MetadataDate": "2020-03-21T18:10:20Z",
+      "dcterms:creator": "Janet Burke",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "uuid": "2be3724c-f54a-4757-b9f2-6bbe43500074",
+      "format": "image/jpeg",
+      "recordset": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+      "dqs": 0.5454545454545454,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "records": [
+       "86491fb9-3a26-4098-9b1a-206067ff94f2"
+      ],
+      "etag": "1efbcd7c51aed3cceff1645d6f558c16fdbc3d0b",
+      "flags": [
+       "dwc_basisofrecord_invalid"
+      ],
+      "indexData": {
+       "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+       "dc:type": "StillImage",
+       "idigbio:etag": "1efbcd7c51aed3cceff1645d6f558c16fdbc3d0b",
+       "idigbio:uuid": "2be3724c-f54a-4757-b9f2-6bbe43500074",
+       "ac:comments": "irn:670622",
+       "coreid": "urn:uuid:37ea34b5-d82b-4c40-a7dd-45928cef807c",
+       "dcterms:identifier": "urn:uuid:d335b10c-c041-4b1e-a1a0-9f0dd3ff46c0",
+       "idigbio:recordIds": [
+        "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:d335b10c-c041-4b1e-a1a0-9f0dd3ff46c0"
+       ],
+       "idigbio:dateModified": "2022-12-06T21:22:39.577182",
+       "ac:metadataLanguage": "en",
+       "dcterms:creator": "Janet Burke",
+       "idigbio:parent": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+       "dcterms:type": "StillImage",
+       "ac:providerManagedID": "urn:uuid:d335b10c-c041-4b1e-a1a0-9f0dd3ff46c0",
+       "dc:creator": "Janet Burke",
+       "dcterms:title": "Sphaeroidinella dehiscens (YPM IP 309324). Digital Image: Yale Peabody Museum; photo by Janet Burke 2018",
+       "ac:digitizationDate": "2018",
+       "dcterms:format": "image/jpeg",
+       "dc:format": "image/jpeg",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:d335b10c-c041-4b1e-a1a0-9f0dd3ff46c0/full/!1920,1920/0/default.jpg",
+       "xmp:MetadataDate": "2020-03-21T18:10:20Z",
+       "idigbio:siblings": {
+        "record": [
+         "86491fb9-3a26-4098-9b1a-206067ff94f2"
+        ]
+       },
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:d335b10c-c041-4b1e-a1a0-9f0dd3ff46c0"
+      ],
+      "type": "stillimage",
+      "datemodified": "2022-12-06T21:22:39.577182+00:00",
+      "accessuri": "https://images.collections.yale.edu/iiif/2/ypm:d335b10c-c041-4b1e-a1a0-9f0dd3ff46c0/full/!1920,1920/0/default.jpg"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:26-05:00",
+    "etiqueta": "c",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Sphaeroidinella",
+    "nombre_buscado": "Sphaeroidinella",
+    "especie": "Sphaeroidinella dehiscens",
+    "fuente": "iDigBio",
+    "institucion": "",
+    "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:2c86fb04-1986-4513-aec0-27bf7a07a211/full/full/0/default.jpg",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/84c8aa76-988e-471a-8d2e-a5b4de53bd76",
+    "titulo": "Sphaeroidinella dehiscens (YPM IP 309324). Digital Image: Yale Peabody Museum; photo by Janet Burke 2018",
+    "autor": "Janet Burke",
+    "descripcion": "",
+    "lic_texto": "CC0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "84c8aa76-988e-471a-8d2e-a5b4de53bd76",
+     "type": "mediarecords",
+     "etag": "35c83351896e9a0789d0d69d7063ee1db9ffa4f4",
+     "data": {
+      "dcterms:type": "StillImage",
+      "ac:providerManagedID": "urn:uuid:2c86fb04-1986-4513-aec0-27bf7a07a211",
+      "dc:creator": "Janet Burke",
+      "dc:type": "StillImage",
+      "dcterms:title": "Sphaeroidinella dehiscens (YPM IP 309324). Digital Image: Yale Peabody Museum; photo by Janet Burke 2018",
+      "ac:comments": "irn:672808",
+      "ac:digitizationDate": "2018",
+      "dcterms:format": "image/jpeg",
+      "dc:format": "image/jpeg",
+      "coreid": "urn:uuid:37ea34b5-d82b-4c40-a7dd-45928cef807c",
+      "dcterms:identifier": "urn:uuid:2c86fb04-1986-4513-aec0-27bf7a07a211",
+      "ac:metadataLanguage": "en",
+      "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:2c86fb04-1986-4513-aec0-27bf7a07a211/full/full/0/default.jpg",
+      "xmp:MetadataDate": "2020-03-21T18:10:55Z",
+      "dcterms:creator": "Janet Burke",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "uuid": "84c8aa76-988e-471a-8d2e-a5b4de53bd76",
+      "format": "image/jpeg",
+      "recordset": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+      "dqs": 0.5454545454545454,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "records": [
+       "86491fb9-3a26-4098-9b1a-206067ff94f2"
+      ],
+      "etag": "35c83351896e9a0789d0d69d7063ee1db9ffa4f4",
+      "flags": [
+       "dwc_basisofrecord_invalid"
+      ],
+      "indexData": {
+       "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+       "dc:type": "StillImage",
+       "idigbio:etag": "35c83351896e9a0789d0d69d7063ee1db9ffa4f4",
+       "idigbio:uuid": "84c8aa76-988e-471a-8d2e-a5b4de53bd76",
+       "ac:comments": "irn:672808",
+       "coreid": "urn:uuid:37ea34b5-d82b-4c40-a7dd-45928cef807c",
+       "dcterms:identifier": "urn:uuid:2c86fb04-1986-4513-aec0-27bf7a07a211",
+       "idigbio:recordIds": [
+        "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:2c86fb04-1986-4513-aec0-27bf7a07a211"
+       ],
+       "idigbio:dateModified": "2022-12-06T21:22:39.577182",
+       "ac:metadataLanguage": "en",
+       "dcterms:creator": "Janet Burke",
+       "idigbio:parent": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+       "dcterms:type": "StillImage",
+       "ac:providerManagedID": "urn:uuid:2c86fb04-1986-4513-aec0-27bf7a07a211",
+       "dc:creator": "Janet Burke",
+       "dcterms:title": "Sphaeroidinella dehiscens (YPM IP 309324). Digital Image: Yale Peabody Museum; photo by Janet Burke 2018",
+       "ac:digitizationDate": "2018",
+       "dcterms:format": "image/jpeg",
+       "dc:format": "image/jpeg",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:2c86fb04-1986-4513-aec0-27bf7a07a211/full/full/0/default.jpg",
+       "xmp:MetadataDate": "2020-03-21T18:10:55Z",
+       "idigbio:siblings": {
+        "record": [
+         "86491fb9-3a26-4098-9b1a-206067ff94f2"
+        ]
+       },
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:2c86fb04-1986-4513-aec0-27bf7a07a211"
+      ],
+      "type": "stillimage",
+      "datemodified": "2022-12-06T21:22:39.577182+00:00",
+      "accessuri": "https://images.collections.yale.edu/iiif/2/ypm:2c86fb04-1986-4513-aec0-27bf7a07a211/full/full/0/default.jpg"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:26-05:00",
+    "etiqueta": "d",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Sphaeroidinella",
+    "nombre_buscado": "Sphaeroidinella",
+    "especie": "Sphaeroidinella dehiscens",
+    "fuente": "iDigBio",
+    "institucion": "",
+    "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:efd824c7-ee35-425e-a659-759ecc61afd9/full/full/0/default.jpg",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/3e07a014-3342-4ce3-b19b-a92ea2b21eb3",
+    "titulo": "Sphaeroidinella dehiscens (YPM IP 727096). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+    "autor": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+    "descripcion": "",
+    "lic_texto": "CC0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "3e07a014-3342-4ce3-b19b-a92ea2b21eb3",
+     "type": "mediarecords",
+     "etag": "faf1f0d83778be1c2d899ace1192a2b162952e8f",
+     "data": {
+      "dcterms:type": "StillImage",
+      "ac:providerManagedID": "urn:uuid:efd824c7-ee35-425e-a659-759ecc61afd9",
+      "dc:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+      "dc:type": "StillImage",
+      "dcterms:title": "Sphaeroidinella dehiscens (YPM IP 727096). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+      "ac:comments": "irn:162441",
+      "ac:digitizationDate": "2018",
+      "dcterms:format": "image/jpeg",
+      "dc:format": "image/jpeg",
+      "coreid": "urn:uuid:72973ee6-8a01-4551-a668-bbcf7cc45037",
+      "dcterms:identifier": "urn:uuid:efd824c7-ee35-425e-a659-759ecc61afd9",
+      "ac:metadataLanguage": "en",
+      "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:efd824c7-ee35-425e-a659-759ecc61afd9/full/full/0/default.jpg",
+      "xmp:MetadataDate": "2020-03-21T18:28:50Z",
+      "dcterms:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "uuid": "3e07a014-3342-4ce3-b19b-a92ea2b21eb3",
+      "format": "image/jpeg",
+      "recordset": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+      "dqs": 0.5454545454545454,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "records": [
+       "5e55ce9e-d472-4cbc-bc56-abf2754dbb57"
+      ],
+      "etag": "faf1f0d83778be1c2d899ace1192a2b162952e8f",
+      "flags": [
+       "dwc_basisofrecord_invalid"
+      ],
+      "indexData": {
+       "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+       "dc:type": "StillImage",
+       "idigbio:etag": "faf1f0d83778be1c2d899ace1192a2b162952e8f",
+       "idigbio:uuid": "3e07a014-3342-4ce3-b19b-a92ea2b21eb3",
+       "ac:comments": "irn:162441",
+       "coreid": "urn:uuid:72973ee6-8a01-4551-a668-bbcf7cc45037",
+       "dcterms:identifier": "urn:uuid:efd824c7-ee35-425e-a659-759ecc61afd9",
+       "idigbio:recordIds": [
+        "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:efd824c7-ee35-425e-a659-759ecc61afd9"
+       ],
+       "idigbio:dateModified": "2022-12-06T21:22:39.577182",
+       "ac:metadataLanguage": "en",
+       "dcterms:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+       "idigbio:parent": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+       "dcterms:type": "StillImage",
+       "ac:providerManagedID": "urn:uuid:efd824c7-ee35-425e-a659-759ecc61afd9",
+       "dc:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+       "dcterms:title": "Sphaeroidinella dehiscens (YPM IP 727096). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+       "ac:digitizationDate": "2018",
+       "dcterms:format": "image/jpeg",
+       "dc:format": "image/jpeg",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:efd824c7-ee35-425e-a659-759ecc61afd9/full/full/0/default.jpg",
+       "xmp:MetadataDate": "2020-03-21T18:28:50Z",
+       "idigbio:siblings": {
+        "record": [
+         "5e55ce9e-d472-4cbc-bc56-abf2754dbb57"
+        ]
+       },
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:efd824c7-ee35-425e-a659-759ecc61afd9"
+      ],
+      "type": "stillimage",
+      "datemodified": "2022-12-06T21:22:39.577182+00:00",
+      "accessuri": "https://images.collections.yale.edu/iiif/2/ypm:efd824c7-ee35-425e-a659-759ecc61afd9/full/full/0/default.jpg"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:26-05:00",
+    "etiqueta": "e",
+    "rol": "alternativa"
+   }
+  ],
+  "nota_alternativas": "4 imagen(es) alternativa(s) del mismo género, verificadas con los mismos criterios, para elegir la mejor al ilustrar: b) Sphaeroidinella dehiscens [iDigBio, CC0 1.0]; c) Sphaeroidinella dehiscens [iDigBio, CC0 1.0]; d) Sphaeroidinella dehiscens [iDigBio, CC0 1.0]; e) Sphaeroidinella dehiscens [iDigBio, CC0 1.0]. Se publica UNA; la elegida es la que hay que acreditar"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Sphaeroidinella",
+   "especie": "Sphaeroidinella dehiscens",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-SphaeroidinelladehiscenssubdehiscensMO625705.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/352ceb7c2-f4aa-4343-b080-4a849132a6ae",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Sphaeroidinella",
+   "especie": "Sphaeroidinella rutschi",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-SphaeroidinellarutschiCC35914.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/34759dfb8-28f8-45c3-9c9e-baf018784254",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Sphaeroidinella",
+   "especie": "Sphaeroidinella dehiscens",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-USNMMO625705.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/352ceb7c2-f4aa-4343-b080-4a849132a6ae",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Sphaeroidinella",
+   "especie": "Sphaeroidinella dehiscens",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:f72e65c9-6aa8-4c1c-9f27-0ccc68347283/full/!1920,1920/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/c5c5822c-cbea-4a8c-b35d-f81ebb790ea0",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Sphaeroidinella",
+   "especie": "Sphaeroidinella dehiscens",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:d335b10c-c041-4b1e-a1a0-9f0dd3ff46c0/full/!1920,1920/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/2be3724c-f54a-4757-b9f2-6bbe43500074",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Sphaeroidinella",
+   "especie": "Sphaeroidinella dehiscens",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:2c86fb04-1986-4513-aec0-27bf7a07a211/full/full/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/84c8aa76-988e-471a-8d2e-a5b4de53bd76",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Sphaeroidinella",
+   "especie": "Sphaeroidinella dehiscens",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:efd824c7-ee35-425e-a659-759ecc61afd9/full/full/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/3e07a014-3342-4ce3-b19b-a92ea2b21eb3",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Sphaeroidinella",
+   "especie": "Sphaeroidinella dehiscens",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:2f732659-350e-4bce-8713-8c9352b3d0d9/full/full/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/85fae7f2-06c3-431f-b851-048f73ad93ae",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Sphaeroidinella",
+   "especie": "Sphaeroidinella dehiscens",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:6df733ec-bd38-4807-bfbb-f145c67ace4d/full/full/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/4b409aa2-e3dc-46ce-a2f1-8f85c9d6e56e",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Sphaeroidinella",
+   "especie": "Sphaeroidinella dehiscens",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:c6deede1-ee26-4a63-83a6-c2117e1404a8/full/full/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/0d2f0dbd-3ffc-4340-bc56-628d8e5bbd0f",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Sphaeroidinella",
+   "especie": "Sphaeroidinella dehiscens",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:522a9c1f-9a4c-42db-b488-c5438e42068d/full/!1920,1920/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/27659be6-76db-46a9-adbf-e8429f7cb35a",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Sphaeroidinella",
+   "especie": "Sphaeroidinella dehiscens",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:6e4008a9-44e3-46f6-98cb-f211206f47c0/full/!1920,1920/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/494da1c5-f21d-499d-b141-036efd3e8cf9",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "paneles": [
+  {
+   "genero": "Sphaeroidinella",
+   "nombre_buscado": "Sphaeroidinella",
+   "especie": "Sphaeroidinella dehiscens",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=11064130&h=960",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/d02c0985-3823-41ad-968f-32725e2721f4",
+   "titulo": "IRN 3148028",
+   "autor": "Jo Ann Sanner",
+   "descripcion": "Sphaeroidinella dehiscens, holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 960,
+   "alto": 433,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "d02c0985-3823-41ad-968f-32725e2721f4",
+    "type": "mediarecords",
+    "etag": "1e90fc5cd80609294d3c4b940da3d3f2fd3a0f78",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "2128",
+     "dc:creator": "Jo Ann Sanner",
+     "dc:type": "image",
+     "dcterms:title": "IRN 3148028",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/352ceb7c2-f4aa-4343-b080-4a849132a6ae",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3bdc1a06e-9037-4987-8273-806a53c4ad93",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Sphaeroidinella dehiscens, holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=11064130&h=960",
+     "exif:PixelYDimension": "960",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Sphaeroidinella dehiscens subdehiscens",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 960,
+     "uuid": "d02c0985-3823-41ad-968f-32725e2721f4",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 2128,
+     "records": [
+      "f99a966a-8175-48a5-82cc-e224809befeb"
+     ],
+     "etag": "1e90fc5cd80609294d3c4b940da3d3f2fd3a0f78",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "960",
+      "coreid": "http://n2t.net/ark:/65665/352ceb7c2-f4aa-4343-b080-4a849132a6ae",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3bdc1a06e-9037-4987-8273-806a53c4ad93",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3bdc1a06e-9037-4987-8273-806a53c4ad93"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Sphaeroidinella dehiscens, holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Jo Ann Sanner",
+      "dcterms:title": "IRN 3148028",
+      "exif:PixelXDimension": "2128",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "f99a966a-8175-48a5-82cc-e224809befeb"
+       ]
+      },
+      "idigbio:etag": "1e90fc5cd80609294d3c4b940da3d3f2fd3a0f78",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=11064130&h=960",
+      "dwc:scientificName": "Sphaeroidinella dehiscens subdehiscens",
+      "idigbio:uuid": "d02c0985-3823-41ad-968f-32725e2721f4",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3bdc1a06e-9037-4987-8273-806a53c4ad93"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=11064130&h=960"
+    },
+    "attribution": {
+     "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "name": "NMNH Paleobiology Specimen Records (USNM)",
+     "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+     "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+     "url": "http://collections.nmnh.si.edu/search/paleo/",
+     "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+     "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+     "contacts": [
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics and Data Science Center - Digital Stewardship",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      },
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics Office",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      },
+      {
+       "first_name": "Holly",
+       "last_name": "Little",
+       "role": "Collections Management",
+       "email": "littleh@si.edu"
+      },
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics and Data Science Center - Digital Stewardship",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      }
+     ],
+     "data_rights": "CC0",
+     "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+     "totalCount": 743561
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (2128x960) en https://ids.si.edu/ids/download?id=NMNH-USNMMO625705.tif",
+   "fecha_verificacion": "2026-08-11T01:52:59-05:00",
+   "alt_vista_unica_url": "https://collections.nmnh.si.edu/media/?i=10808880&h=1905",
+   "alt_vista_unica_nivel": 2,
+   "alt_vista_unica_lic": "CC0 1.0",
+   "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/d02c0985-3823-41ad-968f-32725e2721f4",
+   "snapshot_nota": "pendiente de archivar",
+   "_crudo_smithsonian": {
+    "id": "ld1-1643414855765-1643414877179-1",
+    "title": "Sphaeroidinella dehiscens subdehiscens Blow, 1959",
+    "media": {
+     "id": "media:NMNH-USNMMO625705",
+     "guid": "http://n2t.net/ark:/65665/m3bdc1a06e-9037-4987-8273-806a53c4ad93",
+     "type": "Images",
+     "idsId": "ark:/65665/m3bdc1a06e903749878273806a53c4ad93",
+     "usage": {
+      "access": "CC0"
+     },
+     "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3bdc1a06e903749878273806a53c4ad93",
+     "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3bdc1a06e903749878273806a53c4ad93/90",
+     "altTextAccessibility": "",
+     "extDescrAccessibility": "",
+     "resources": [
+      {
+       "label": "High-resolution TIFF",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-USNMMO625705.tif",
+       "width": 2128,
+       "height": 960,
+       "dimensions": "2128x960"
+      },
+      {
+       "label": "High-resolution JPEG",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-USNMMO625705.jpg",
+       "width": 2128,
+       "height": 960,
+       "dimensions": "2128x960"
+      },
+      {
+       "label": "Screen Image",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-USNMMO625705_screen"
+      },
+      {
+       "label": "Thumbnail Image",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-USNMMO625705_thumb"
+      }
+     ]
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   },
+   "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-USNMMO625705.tif",
+   "snapshot": "",
+   "especie_vigente": "Sphaeroidinella dehiscens (Parker & Jones, 1865)",
+   "especie_etiqueta": "Sphaeroidinella dehiscens (Parker & Jones, 1865)",
+   "especie_autor": "(Parker & Jones, 1865)",
+   "especie_estado": "aceptado",
+   "especie_nota": "",
+   "obs_extra": [
+    "el ejemplar está etiquetado como «Sphaeroidinella dehiscens» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Sphaeroidinellopsis. Citar la imagen indicando ambas denominaciones",
+    "REVISAR: el género declarado por la fuente (Sphaeroidinellopsis) no coincide con Sphaeroidinella ni con sus sinónimos en WoRMS; confirmar la determinación antes de publicar"
+   ],
+   "taxon_fuente": {
+    "genero_api": "Sphaeroidinellopsis",
+    "nombre_vigente": "Sphaeroidinella dehiscens subdehiscens",
+    "etiqueta": "Sphaeroidinella dehiscens subdehiscens",
+    "estado": "",
+    "campo": "iDigBio indexTerms.genus del registro de espécimen"
+   },
+   "etiqueta": "a",
+   "rol": "principal"
+  },
+  {
+   "genero": "Sphaeroidinella",
+   "nombre_buscado": "Sphaeroidinella",
+   "especie": "Sphaeroidinella dehiscens",
+   "fuente": "iDigBio",
+   "institucion": "",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:f72e65c9-6aa8-4c1c-9f27-0ccc68347283/full/!1920,1920/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/c5c5822c-cbea-4a8c-b35d-f81ebb790ea0",
+   "titulo": "Sphaeroidinella dehiscens (YPM IP 309195). Digital Image: Yale Peabody Museum; photo by Janet Burke 2018",
+   "autor": "Janet Burke",
+   "descripcion": "",
+   "lic_texto": "CC0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "c5c5822c-cbea-4a8c-b35d-f81ebb790ea0",
+    "type": "mediarecords",
+    "etag": "340344506042f1395b42d69b0450f8365321aab7",
+    "data": {
+     "dcterms:type": "StillImage",
+     "ac:providerManagedID": "urn:uuid:f72e65c9-6aa8-4c1c-9f27-0ccc68347283",
+     "dc:creator": "Janet Burke",
+     "dc:type": "StillImage",
+     "dcterms:title": "Sphaeroidinella dehiscens (YPM IP 309195). Digital Image: Yale Peabody Museum; photo by Janet Burke 2018",
+     "ac:comments": "irn:670264",
+     "ac:digitizationDate": "2018",
+     "dcterms:format": "image/jpeg",
+     "dc:format": "image/jpeg",
+     "coreid": "urn:uuid:b6278fc7-96b0-40e4-a843-a6b35800b8e8",
+     "dcterms:identifier": "urn:uuid:f72e65c9-6aa8-4c1c-9f27-0ccc68347283",
+     "ac:metadataLanguage": "en",
+     "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:f72e65c9-6aa8-4c1c-9f27-0ccc68347283/full/!1920,1920/0/default.jpg",
+     "xmp:MetadataDate": "2020-03-21T18:10:24Z",
+     "dcterms:creator": "Janet Burke",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "uuid": "c5c5822c-cbea-4a8c-b35d-f81ebb790ea0",
+     "format": "image/jpeg",
+     "recordset": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+     "dqs": 0.5454545454545454,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "records": [
+      "c3f998b2-e38b-466f-bcc5-77fc5270838a"
+     ],
+     "etag": "340344506042f1395b42d69b0450f8365321aab7",
+     "flags": [
+      "dwc_basisofrecord_invalid"
+     ],
+     "indexData": {
+      "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+      "dc:type": "StillImage",
+      "idigbio:etag": "340344506042f1395b42d69b0450f8365321aab7",
+      "idigbio:uuid": "c5c5822c-cbea-4a8c-b35d-f81ebb790ea0",
+      "ac:comments": "irn:670264",
+      "coreid": "urn:uuid:b6278fc7-96b0-40e4-a843-a6b35800b8e8",
+      "dcterms:identifier": "urn:uuid:f72e65c9-6aa8-4c1c-9f27-0ccc68347283",
+      "idigbio:recordIds": [
+       "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:f72e65c9-6aa8-4c1c-9f27-0ccc68347283"
+      ],
+      "idigbio:dateModified": "2022-12-06T21:22:39.577182",
+      "ac:metadataLanguage": "en",
+      "dcterms:creator": "Janet Burke",
+      "idigbio:parent": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+      "dcterms:type": "StillImage",
+      "ac:providerManagedID": "urn:uuid:f72e65c9-6aa8-4c1c-9f27-0ccc68347283",
+      "dc:creator": "Janet Burke",
+      "dcterms:title": "Sphaeroidinella dehiscens (YPM IP 309195). Digital Image: Yale Peabody Museum; photo by Janet Burke 2018",
+      "ac:digitizationDate": "2018",
+      "dcterms:format": "image/jpeg",
+      "dc:format": "image/jpeg",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:f72e65c9-6aa8-4c1c-9f27-0ccc68347283/full/!1920,1920/0/default.jpg",
+      "xmp:MetadataDate": "2020-03-21T18:10:24Z",
+      "idigbio:siblings": {
+       "record": [
+        "c3f998b2-e38b-466f-bcc5-77fc5270838a"
+       ]
+      },
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:f72e65c9-6aa8-4c1c-9f27-0ccc68347283"
+     ],
+     "type": "stillimage",
+     "datemodified": "2022-12-06T21:22:39.577182+00:00",
+     "accessuri": "https://images.collections.yale.edu/iiif/2/ypm:f72e65c9-6aa8-4c1c-9f27-0ccc68347283/full/!1920,1920/0/default.jpg"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:26-05:00",
+   "etiqueta": "b",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Sphaeroidinella",
+   "nombre_buscado": "Sphaeroidinella",
+   "especie": "Sphaeroidinella dehiscens",
+   "fuente": "iDigBio",
+   "institucion": "",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:d335b10c-c041-4b1e-a1a0-9f0dd3ff46c0/full/!1920,1920/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/2be3724c-f54a-4757-b9f2-6bbe43500074",
+   "titulo": "Sphaeroidinella dehiscens (YPM IP 309324). Digital Image: Yale Peabody Museum; photo by Janet Burke 2018",
+   "autor": "Janet Burke",
+   "descripcion": "",
+   "lic_texto": "CC0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "2be3724c-f54a-4757-b9f2-6bbe43500074",
+    "type": "mediarecords",
+    "etag": "1efbcd7c51aed3cceff1645d6f558c16fdbc3d0b",
+    "data": {
+     "dcterms:type": "StillImage",
+     "ac:providerManagedID": "urn:uuid:d335b10c-c041-4b1e-a1a0-9f0dd3ff46c0",
+     "dc:creator": "Janet Burke",
+     "dc:type": "StillImage",
+     "dcterms:title": "Sphaeroidinella dehiscens (YPM IP 309324). Digital Image: Yale Peabody Museum; photo by Janet Burke 2018",
+     "ac:comments": "irn:670622",
+     "ac:digitizationDate": "2018",
+     "dcterms:format": "image/jpeg",
+     "dc:format": "image/jpeg",
+     "coreid": "urn:uuid:37ea34b5-d82b-4c40-a7dd-45928cef807c",
+     "dcterms:identifier": "urn:uuid:d335b10c-c041-4b1e-a1a0-9f0dd3ff46c0",
+     "ac:metadataLanguage": "en",
+     "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:d335b10c-c041-4b1e-a1a0-9f0dd3ff46c0/full/!1920,1920/0/default.jpg",
+     "xmp:MetadataDate": "2020-03-21T18:10:20Z",
+     "dcterms:creator": "Janet Burke",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "uuid": "2be3724c-f54a-4757-b9f2-6bbe43500074",
+     "format": "image/jpeg",
+     "recordset": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+     "dqs": 0.5454545454545454,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "records": [
+      "86491fb9-3a26-4098-9b1a-206067ff94f2"
+     ],
+     "etag": "1efbcd7c51aed3cceff1645d6f558c16fdbc3d0b",
+     "flags": [
+      "dwc_basisofrecord_invalid"
+     ],
+     "indexData": {
+      "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+      "dc:type": "StillImage",
+      "idigbio:etag": "1efbcd7c51aed3cceff1645d6f558c16fdbc3d0b",
+      "idigbio:uuid": "2be3724c-f54a-4757-b9f2-6bbe43500074",
+      "ac:comments": "irn:670622",
+      "coreid": "urn:uuid:37ea34b5-d82b-4c40-a7dd-45928cef807c",
+      "dcterms:identifier": "urn:uuid:d335b10c-c041-4b1e-a1a0-9f0dd3ff46c0",
+      "idigbio:recordIds": [
+       "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:d335b10c-c041-4b1e-a1a0-9f0dd3ff46c0"
+      ],
+      "idigbio:dateModified": "2022-12-06T21:22:39.577182",
+      "ac:metadataLanguage": "en",
+      "dcterms:creator": "Janet Burke",
+      "idigbio:parent": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+      "dcterms:type": "StillImage",
+      "ac:providerManagedID": "urn:uuid:d335b10c-c041-4b1e-a1a0-9f0dd3ff46c0",
+      "dc:creator": "Janet Burke",
+      "dcterms:title": "Sphaeroidinella dehiscens (YPM IP 309324). Digital Image: Yale Peabody Museum; photo by Janet Burke 2018",
+      "ac:digitizationDate": "2018",
+      "dcterms:format": "image/jpeg",
+      "dc:format": "image/jpeg",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:d335b10c-c041-4b1e-a1a0-9f0dd3ff46c0/full/!1920,1920/0/default.jpg",
+      "xmp:MetadataDate": "2020-03-21T18:10:20Z",
+      "idigbio:siblings": {
+       "record": [
+        "86491fb9-3a26-4098-9b1a-206067ff94f2"
+       ]
+      },
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:d335b10c-c041-4b1e-a1a0-9f0dd3ff46c0"
+     ],
+     "type": "stillimage",
+     "datemodified": "2022-12-06T21:22:39.577182+00:00",
+     "accessuri": "https://images.collections.yale.edu/iiif/2/ypm:d335b10c-c041-4b1e-a1a0-9f0dd3ff46c0/full/!1920,1920/0/default.jpg"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:26-05:00",
+   "etiqueta": "c",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Sphaeroidinella",
+   "nombre_buscado": "Sphaeroidinella",
+   "especie": "Sphaeroidinella dehiscens",
+   "fuente": "iDigBio",
+   "institucion": "",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:2c86fb04-1986-4513-aec0-27bf7a07a211/full/full/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/84c8aa76-988e-471a-8d2e-a5b4de53bd76",
+   "titulo": "Sphaeroidinella dehiscens (YPM IP 309324). Digital Image: Yale Peabody Museum; photo by Janet Burke 2018",
+   "autor": "Janet Burke",
+   "descripcion": "",
+   "lic_texto": "CC0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "84c8aa76-988e-471a-8d2e-a5b4de53bd76",
+    "type": "mediarecords",
+    "etag": "35c83351896e9a0789d0d69d7063ee1db9ffa4f4",
+    "data": {
+     "dcterms:type": "StillImage",
+     "ac:providerManagedID": "urn:uuid:2c86fb04-1986-4513-aec0-27bf7a07a211",
+     "dc:creator": "Janet Burke",
+     "dc:type": "StillImage",
+     "dcterms:title": "Sphaeroidinella dehiscens (YPM IP 309324). Digital Image: Yale Peabody Museum; photo by Janet Burke 2018",
+     "ac:comments": "irn:672808",
+     "ac:digitizationDate": "2018",
+     "dcterms:format": "image/jpeg",
+     "dc:format": "image/jpeg",
+     "coreid": "urn:uuid:37ea34b5-d82b-4c40-a7dd-45928cef807c",
+     "dcterms:identifier": "urn:uuid:2c86fb04-1986-4513-aec0-27bf7a07a211",
+     "ac:metadataLanguage": "en",
+     "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:2c86fb04-1986-4513-aec0-27bf7a07a211/full/full/0/default.jpg",
+     "xmp:MetadataDate": "2020-03-21T18:10:55Z",
+     "dcterms:creator": "Janet Burke",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "uuid": "84c8aa76-988e-471a-8d2e-a5b4de53bd76",
+     "format": "image/jpeg",
+     "recordset": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+     "dqs": 0.5454545454545454,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "records": [
+      "86491fb9-3a26-4098-9b1a-206067ff94f2"
+     ],
+     "etag": "35c83351896e9a0789d0d69d7063ee1db9ffa4f4",
+     "flags": [
+      "dwc_basisofrecord_invalid"
+     ],
+     "indexData": {
+      "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+      "dc:type": "StillImage",
+      "idigbio:etag": "35c83351896e9a0789d0d69d7063ee1db9ffa4f4",
+      "idigbio:uuid": "84c8aa76-988e-471a-8d2e-a5b4de53bd76",
+      "ac:comments": "irn:672808",
+      "coreid": "urn:uuid:37ea34b5-d82b-4c40-a7dd-45928cef807c",
+      "dcterms:identifier": "urn:uuid:2c86fb04-1986-4513-aec0-27bf7a07a211",
+      "idigbio:recordIds": [
+       "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:2c86fb04-1986-4513-aec0-27bf7a07a211"
+      ],
+      "idigbio:dateModified": "2022-12-06T21:22:39.577182",
+      "ac:metadataLanguage": "en",
+      "dcterms:creator": "Janet Burke",
+      "idigbio:parent": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+      "dcterms:type": "StillImage",
+      "ac:providerManagedID": "urn:uuid:2c86fb04-1986-4513-aec0-27bf7a07a211",
+      "dc:creator": "Janet Burke",
+      "dcterms:title": "Sphaeroidinella dehiscens (YPM IP 309324). Digital Image: Yale Peabody Museum; photo by Janet Burke 2018",
+      "ac:digitizationDate": "2018",
+      "dcterms:format": "image/jpeg",
+      "dc:format": "image/jpeg",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:2c86fb04-1986-4513-aec0-27bf7a07a211/full/full/0/default.jpg",
+      "xmp:MetadataDate": "2020-03-21T18:10:55Z",
+      "idigbio:siblings": {
+       "record": [
+        "86491fb9-3a26-4098-9b1a-206067ff94f2"
+       ]
+      },
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:2c86fb04-1986-4513-aec0-27bf7a07a211"
+     ],
+     "type": "stillimage",
+     "datemodified": "2022-12-06T21:22:39.577182+00:00",
+     "accessuri": "https://images.collections.yale.edu/iiif/2/ypm:2c86fb04-1986-4513-aec0-27bf7a07a211/full/full/0/default.jpg"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:26-05:00",
+   "etiqueta": "d",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Sphaeroidinella",
+   "nombre_buscado": "Sphaeroidinella",
+   "especie": "Sphaeroidinella dehiscens",
+   "fuente": "iDigBio",
+   "institucion": "",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:efd824c7-ee35-425e-a659-759ecc61afd9/full/full/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/3e07a014-3342-4ce3-b19b-a92ea2b21eb3",
+   "titulo": "Sphaeroidinella dehiscens (YPM IP 727096). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+   "autor": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+   "descripcion": "",
+   "lic_texto": "CC0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "3e07a014-3342-4ce3-b19b-a92ea2b21eb3",
+    "type": "mediarecords",
+    "etag": "faf1f0d83778be1c2d899ace1192a2b162952e8f",
+    "data": {
+     "dcterms:type": "StillImage",
+     "ac:providerManagedID": "urn:uuid:efd824c7-ee35-425e-a659-759ecc61afd9",
+     "dc:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+     "dc:type": "StillImage",
+     "dcterms:title": "Sphaeroidinella dehiscens (YPM IP 727096). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+     "ac:comments": "irn:162441",
+     "ac:digitizationDate": "2018",
+     "dcterms:format": "image/jpeg",
+     "dc:format": "image/jpeg",
+     "coreid": "urn:uuid:72973ee6-8a01-4551-a668-bbcf7cc45037",
+     "dcterms:identifier": "urn:uuid:efd824c7-ee35-425e-a659-759ecc61afd9",
+     "ac:metadataLanguage": "en",
+     "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:efd824c7-ee35-425e-a659-759ecc61afd9/full/full/0/default.jpg",
+     "xmp:MetadataDate": "2020-03-21T18:28:50Z",
+     "dcterms:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "uuid": "3e07a014-3342-4ce3-b19b-a92ea2b21eb3",
+     "format": "image/jpeg",
+     "recordset": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+     "dqs": 0.5454545454545454,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "records": [
+      "5e55ce9e-d472-4cbc-bc56-abf2754dbb57"
+     ],
+     "etag": "faf1f0d83778be1c2d899ace1192a2b162952e8f",
+     "flags": [
+      "dwc_basisofrecord_invalid"
+     ],
+     "indexData": {
+      "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+      "dc:type": "StillImage",
+      "idigbio:etag": "faf1f0d83778be1c2d899ace1192a2b162952e8f",
+      "idigbio:uuid": "3e07a014-3342-4ce3-b19b-a92ea2b21eb3",
+      "ac:comments": "irn:162441",
+      "coreid": "urn:uuid:72973ee6-8a01-4551-a668-bbcf7cc45037",
+      "dcterms:identifier": "urn:uuid:efd824c7-ee35-425e-a659-759ecc61afd9",
+      "idigbio:recordIds": [
+       "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:efd824c7-ee35-425e-a659-759ecc61afd9"
+      ],
+      "idigbio:dateModified": "2022-12-06T21:22:39.577182",
+      "ac:metadataLanguage": "en",
+      "dcterms:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+      "idigbio:parent": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+      "dcterms:type": "StillImage",
+      "ac:providerManagedID": "urn:uuid:efd824c7-ee35-425e-a659-759ecc61afd9",
+      "dc:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+      "dcterms:title": "Sphaeroidinella dehiscens (YPM IP 727096). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+      "ac:digitizationDate": "2018",
+      "dcterms:format": "image/jpeg",
+      "dc:format": "image/jpeg",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:efd824c7-ee35-425e-a659-759ecc61afd9/full/full/0/default.jpg",
+      "xmp:MetadataDate": "2020-03-21T18:28:50Z",
+      "idigbio:siblings": {
+       "record": [
+        "5e55ce9e-d472-4cbc-bc56-abf2754dbb57"
+       ]
+      },
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:efd824c7-ee35-425e-a659-759ecc61afd9"
+     ],
+     "type": "stillimage",
+     "datemodified": "2022-12-06T21:22:39.577182+00:00",
+     "accessuri": "https://images.collections.yale.edu/iiif/2/ypm:efd824c7-ee35-425e-a659-759ecc61afd9/full/full/0/default.jpg"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:26-05:00",
+   "etiqueta": "e",
+   "rol": "alternativa"
+  }
+ ],
+ "nota_paneles": "cada panel es una imagen distinta con su propia licencia y su propia respuesta cruda en _crudo; los de rol «alternativa» son opciones para elegir, no partes de una misma figura"
+}

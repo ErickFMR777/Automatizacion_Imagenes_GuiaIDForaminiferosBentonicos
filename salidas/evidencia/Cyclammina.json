@@ -1,0 +1,1362 @@
+{
+ "genero": "Cyclammina",
+ "fecha_verificacion": "2026-08-12T14:57:16-05:00",
+ "elegido": {
+  "genero": "Cyclammina",
+  "nombre_buscado": "Cyclammina",
+  "especie": "Cyclammina haydeni",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=10867393&h=2000",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/64df3482-2ea0-45c1-ba9a-84d4ee317ecb",
+  "titulo": "Cyclammina haydeni USNM MO 687712 holotype",
+  "autor": "Kris Hooks",
+  "descripcion": "Cyclammina haydeni USNM MO 687712 holotype",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 2501,
+  "alto": 2869,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "64df3482-2ea0-45c1-ba9a-84d4ee317ecb",
+   "type": "mediarecords",
+   "etag": "306beba4c76b440473553391b4cd8ca39f30cb20",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "2869",
+    "dc:creator": "Kris Hooks",
+    "dc:type": "image",
+    "dcterms:title": "Cyclammina haydeni USNM MO 687712 holotype",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/35a546f73-f439-466f-b9ec-1308ba91890f",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m3e0b3da09-4756-45d8-b57e-072d5df5ecd3",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Cyclammina haydeni USNM MO 687712 holotype",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10867393&h=2000",
+    "exif:PixelYDimension": "2501",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Cyclammina haydeni",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 2501,
+    "uuid": "64df3482-2ea0-45c1-ba9a-84d4ee317ecb",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 2869,
+    "records": [
+     "9f3d1435-6fcc-4d53-a28a-ba5b1f7895b1"
+    ],
+    "etag": "306beba4c76b440473553391b4cd8ca39f30cb20",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "2501",
+     "coreid": "http://n2t.net/ark:/65665/35a546f73-f439-466f-b9ec-1308ba91890f",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3e0b3da09-4756-45d8-b57e-072d5df5ecd3",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3e0b3da09-4756-45d8-b57e-072d5df5ecd3"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Cyclammina haydeni USNM MO 687712 holotype",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Kris Hooks",
+     "dcterms:title": "Cyclammina haydeni USNM MO 687712 holotype",
+     "exif:PixelXDimension": "2869",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "9f3d1435-6fcc-4d53-a28a-ba5b1f7895b1"
+      ]
+     },
+     "idigbio:etag": "306beba4c76b440473553391b4cd8ca39f30cb20",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10867393&h=2000",
+     "dwc:scientificName": "Cyclammina haydeni",
+     "idigbio:uuid": "64df3482-2ea0-45c1-ba9a-84d4ee317ecb",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3e0b3da09-4756-45d8-b57e-072d5df5ecd3"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=10867393&h=2000"
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:11:56-05:00",
+  "alt_vista_unica_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Cyclammina-pusilla_hg.jpg",
+  "alt_vista_unica_nivel": 1,
+  "alt_vista_unica_lic": "CC BY 3.0",
+  "vistas_requeridas": 2,
+  "vistas_clase": "planiespiral",
+  "vistas_paneles": 2,
+  "vistas_prueba": "imagen",
+  "vistas_estado": "suficiente",
+  "nota_vistas": "imagen elegida por mostrar las 2 vistas que requiere una forma planiespiral; sustituye a una de vista única",
+  "obs_extra": [],
+  "taxon_fuente": {
+   "genero_api": "Cyclammina",
+   "nombre_vigente": "Cyclammina haydeni",
+   "etiqueta": "Cyclammina haydeni",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  },
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/64df3482-2ea0-45c1-ba9a-84d4ee317ecb",
+  "especie_vigente": "Cyclammina haydeni",
+  "especie_etiqueta": "Cyclammina haydeni",
+  "especie_autor": "",
+  "especie_estado": "no_resoluble",
+  "especie_nota": "WoRMS no reconoce «Cyclammina haydeni»; se conserva el nombre de la ficha",
+  "paneles": [
+   {
+    "genero": "Cyclammina",
+    "nombre_buscado": "Cyclammina",
+    "especie": "Cyclammina haydeni",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10867393&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/64df3482-2ea0-45c1-ba9a-84d4ee317ecb",
+    "titulo": "Cyclammina haydeni USNM MO 687712 holotype",
+    "autor": "Kris Hooks",
+    "descripcion": "Cyclammina haydeni USNM MO 687712 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2501,
+    "alto": 2869,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "64df3482-2ea0-45c1-ba9a-84d4ee317ecb",
+     "type": "mediarecords",
+     "etag": "306beba4c76b440473553391b4cd8ca39f30cb20",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "2869",
+      "dc:creator": "Kris Hooks",
+      "dc:type": "image",
+      "dcterms:title": "Cyclammina haydeni USNM MO 687712 holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/35a546f73-f439-466f-b9ec-1308ba91890f",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3e0b3da09-4756-45d8-b57e-072d5df5ecd3",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Cyclammina haydeni USNM MO 687712 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10867393&h=2000",
+      "exif:PixelYDimension": "2501",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Cyclammina haydeni",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2501,
+      "uuid": "64df3482-2ea0-45c1-ba9a-84d4ee317ecb",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 2869,
+      "records": [
+       "9f3d1435-6fcc-4d53-a28a-ba5b1f7895b1"
+      ],
+      "etag": "306beba4c76b440473553391b4cd8ca39f30cb20",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2501",
+       "coreid": "http://n2t.net/ark:/65665/35a546f73-f439-466f-b9ec-1308ba91890f",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3e0b3da09-4756-45d8-b57e-072d5df5ecd3",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3e0b3da09-4756-45d8-b57e-072d5df5ecd3"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Cyclammina haydeni USNM MO 687712 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Kris Hooks",
+       "dcterms:title": "Cyclammina haydeni USNM MO 687712 holotype",
+       "exif:PixelXDimension": "2869",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "9f3d1435-6fcc-4d53-a28a-ba5b1f7895b1"
+        ]
+       },
+       "idigbio:etag": "306beba4c76b440473553391b4cd8ca39f30cb20",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10867393&h=2000",
+       "dwc:scientificName": "Cyclammina haydeni",
+       "idigbio:uuid": "64df3482-2ea0-45c1-ba9a-84d4ee317ecb",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3e0b3da09-4756-45d8-b57e-072d5df5ecd3"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10867393&h=2000"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:11:56-05:00",
+    "alt_vista_unica_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Cyclammina-pusilla_hg.jpg",
+    "alt_vista_unica_nivel": 1,
+    "alt_vista_unica_lic": "CC BY 3.0",
+    "obs_extra": [],
+    "taxon_fuente": {
+     "genero_api": "Cyclammina",
+     "nombre_vigente": "Cyclammina haydeni",
+     "etiqueta": "Cyclammina haydeni",
+     "estado": "",
+     "campo": "iDigBio indexTerms.genus del registro de espécimen"
+    },
+    "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/64df3482-2ea0-45c1-ba9a-84d4ee317ecb",
+    "especie_vigente": "Cyclammina haydeni",
+    "especie_etiqueta": "Cyclammina haydeni",
+    "especie_autor": "",
+    "especie_estado": "no_resoluble",
+    "especie_nota": "WoRMS no reconoce «Cyclammina haydeni»; se conserva el nombre de la ficha",
+    "etiqueta": "a",
+    "rol": "principal"
+   },
+   {
+    "genero": "Cyclammina",
+    "nombre_buscado": "Cyclammina",
+    "especie": "Cyclammina pusilla",
+    "fuente": "Wikimedia Commons",
+    "institucion": "Own work",
+    "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Cyclammina-pusilla_hg.jpg",
+    "url_pagina": "https://commons.wikimedia.org/wiki/File:Cyclammina-pusilla_hg.jpg",
+    "titulo": "Cyclammina-pusilla hg",
+    "autor": "Hannes Grobe",
+    "descripcion": "Foraminifera Cyclammina pusilla",
+    "lic_texto": "CC BY 3.0",
+    "ancho": 2586,
+    "alto": 2076,
+    "anio_obra": "",
+    "_crudo": {
+     "title": "File:Cyclammina-pusilla hg.jpg",
+     "imageinfo": {
+      "user": "Hgrobe",
+      "size": 1437462,
+      "width": 2586,
+      "height": 2076,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Cyclammina-pusilla_hg.jpg",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Cyclammina-pusilla_hg.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=29362112",
+      "extmetadata": {
+       "DateTime": {
+        "value": "2013-11-02 19:42:14",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+       },
+       "ObjectName": {
+        "value": "Cyclammina-pusilla hg",
+        "source": "mediawiki-metadata"
+       },
+       "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+       },
+       "Categories": {
+        "value": "Cyclammina|Scanning electron microscopic images of Foraminifera",
+        "source": "commons-categories",
+        "hidden": ""
+       },
+       "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+       },
+       "ImageDescription": {
+        "value": "Foraminifera <i>Cyclammina pusilla</i>",
+        "source": "commons-desc-page"
+       },
+       "DateTimeOriginal": {
+        "value": "2013-10-09 08:52:34",
+        "source": "commons-desc-page"
+       },
+       "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+       },
+       "Artist": {
+        "value": "Hannes Grobe",
+        "source": "commons-desc-page"
+       },
+       "LicenseShortName": {
+        "value": "CC BY 3.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "UsageTerms": {
+        "value": "Creative Commons Attribution 3.0",
+        "source": "commons-desc-page"
+       },
+       "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by/3.0",
+        "source": "commons-desc-page"
+       },
+       "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "License": {
+        "value": "cc-by-3.0",
+        "source": "commons-templates",
+        "hidden": ""
+       }
+      },
+      "mime": "image/jpeg"
+     }
+    },
+    "lic_id": "CC BY 3.0",
+    "lic_url": "https://creativecommons.org/licenses/by/3.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 2,
+    "requiere_atribucion": "Si",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 1,
+    "tipo_imagen": "MEB / SEM",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:11:59-05:00",
+    "etiqueta": "b",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Cyclammina",
+    "nombre_buscado": "Cyclammina",
+    "especie": "Cyclammina cancellata",
+    "fuente": "Zenodo",
+    "institucion": "Zenodo",
+    "url_imagen": "https://zenodo.org/api/records/13343445/files/figure.png/content",
+    "url_pagina": "https://zenodo.org/records/13343445",
+    "titulo": "FIGURE 21 in Eocene/Oligocene deep-water agglutinated foraminifers (DWAF) assemblages from the Madonie Mountains (Sicily, Southern Italy)",
+    "autor": "Benedetti, A",
+    "descripcion": "FIGURE 21. Scanning electron micrographs of Cyclamminidae from the Caltavuturo Formation cropping out at Portella Colla. 1-3, Reticulophragmium acutidorsatum (Hantken, 1868), PC3. 4-7, Reticulophragmium amplectens (Grzybowski, 1898), PC3. 8-10, Reticulophragmium rotundidorsatum (Hantken, 1875), PC060624. 11-12, Cyclammina cancellata Brady, 1879, PC22. 13-14, Reticulophragmium projectum Schröder-Adams and McNeil, 1994, PC060624. 15, Cyclammina placenta (Reuss, 1851), PC11. Scale bar equals 0.5 mm.",
+    "lic_texto": "cc-by-4.0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "2017",
+    "_crudo": {
+     "id": 13343445,
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "title": "FIGURE 21 in Eocene/Oligocene deep-water agglutinated foraminifers (DWAF) assemblages from the Madonie Mountains (Sicily, Southern Italy)",
+     "creators": [
+      {
+       "name": "Benedetti, A",
+       "affiliation": null
+      }
+     ],
+     "file": "figure.png"
+    },
+    "lic_id": "CC BY 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 2,
+    "requiere_atribucion": "Si",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 1,
+    "tipo_imagen": "MEB / SEM",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:02-05:00",
+    "etiqueta": "c",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Cyclammina",
+    "nombre_buscado": "Cyclammina",
+    "especie": "Cyclammina watersi",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10867395&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/96d01111-0d32-47dd-ad31-f310bebd1978",
+    "titulo": "Cyclammina watersi USNM MO 559690 holotype",
+    "autor": "Kris Hooks",
+    "descripcion": "Cyclammina watersi USNM MO 559690 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2190,
+    "alto": 2932,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "96d01111-0d32-47dd-ad31-f310bebd1978",
+     "type": "mediarecords",
+     "etag": "a4009eadf4fc980f95415f7822b811f3cff48892",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "2932",
+      "dc:creator": "Kris Hooks",
+      "dc:type": "image",
+      "dcterms:title": "Cyclammina watersi USNM MO 559690 holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/3e6b34083-193a-4ce9-b493-1b1139aab60d",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m34b5f1978-b8ae-44d7-a5ef-032b68856d95",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Cyclammina watersi USNM MO 559690 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10867395&h=2000",
+      "exif:PixelYDimension": "2190",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Cyclammina watersi",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2190,
+      "uuid": "96d01111-0d32-47dd-ad31-f310bebd1978",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 2932,
+      "records": [
+       "4bbe06d2-a0d1-41cc-8f22-f342751bc64a"
+      ],
+      "etag": "a4009eadf4fc980f95415f7822b811f3cff48892",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2190",
+       "coreid": "http://n2t.net/ark:/65665/3e6b34083-193a-4ce9-b493-1b1139aab60d",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m34b5f1978-b8ae-44d7-a5ef-032b68856d95",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m34b5f1978-b8ae-44d7-a5ef-032b68856d95"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Cyclammina watersi USNM MO 559690 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Kris Hooks",
+       "dcterms:title": "Cyclammina watersi USNM MO 559690 holotype",
+       "exif:PixelXDimension": "2932",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "4bbe06d2-a0d1-41cc-8f22-f342751bc64a"
+        ]
+       },
+       "idigbio:etag": "a4009eadf4fc980f95415f7822b811f3cff48892",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10867395&h=2000",
+       "dwc:scientificName": "Cyclammina watersi",
+       "idigbio:uuid": "96d01111-0d32-47dd-ad31-f310bebd1978",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m34b5f1978-b8ae-44d7-a5ef-032b68856d95"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10867395&h=2000"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:11:56-05:00",
+    "etiqueta": "d",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Cyclammina",
+    "nombre_buscado": "Cyclammina",
+    "especie": "Cyclammina elegans",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10867388&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/1a9c99aa-c24a-4208-8fcc-329410aaaea9",
+    "titulo": "Cyclammina elegans USNM CC 15280 holotype",
+    "autor": "Kris Hooks",
+    "descripcion": "Cyclammina elegans USNM CC 15280 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2087,
+    "alto": 2414,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "1a9c99aa-c24a-4208-8fcc-329410aaaea9",
+     "type": "mediarecords",
+     "etag": "082ae171100bf23e8552901b2a50e3625e2cd041",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "2414",
+      "dc:creator": "Kris Hooks",
+      "dc:type": "image",
+      "dcterms:title": "Cyclammina elegans USNM CC 15280 holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/3245f1775-196b-42b9-bf21-d18fa5770875",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3e4ca355b-9b32-4cca-a0de-a9e37554f2a5",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Cyclammina elegans USNM CC 15280 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10867388&h=2000",
+      "exif:PixelYDimension": "2087",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Cyclammina elegans",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2087,
+      "uuid": "1a9c99aa-c24a-4208-8fcc-329410aaaea9",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 2414,
+      "records": [
+       "4f5443bc-1668-4cbe-8b22-a91688de7cbe"
+      ],
+      "etag": "082ae171100bf23e8552901b2a50e3625e2cd041",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2087",
+       "coreid": "http://n2t.net/ark:/65665/3245f1775-196b-42b9-bf21-d18fa5770875",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3e4ca355b-9b32-4cca-a0de-a9e37554f2a5",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3e4ca355b-9b32-4cca-a0de-a9e37554f2a5"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Cyclammina elegans USNM CC 15280 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Kris Hooks",
+       "dcterms:title": "Cyclammina elegans USNM CC 15280 holotype",
+       "exif:PixelXDimension": "2414",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "4f5443bc-1668-4cbe-8b22-a91688de7cbe"
+        ]
+       },
+       "idigbio:etag": "082ae171100bf23e8552901b2a50e3625e2cd041",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10867388&h=2000",
+       "dwc:scientificName": "Cyclammina elegans",
+       "idigbio:uuid": "1a9c99aa-c24a-4208-8fcc-329410aaaea9",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3e4ca355b-9b32-4cca-a0de-a9e37554f2a5"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10867388&h=2000"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:11:56-05:00",
+    "etiqueta": "e",
+    "rol": "alternativa"
+   }
+  ],
+  "nota_alternativas": "4 imagen(es) alternativa(s) del mismo género, verificadas con los mismos criterios, para elegir la mejor al ilustrar: b) Cyclammina pusilla [Wikimedia Commons, CC BY 3.0]; c) Cyclammina cancellata [Zenodo, CC BY 4.0]; d) Cyclammina watersi [iDigBio, CC0 1.0]; e) Cyclammina elegans [iDigBio, CC0 1.0]. Se publica UNA; la elegida es la que hay que acreditar"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Wikimedia Commons",
+   "nombre_buscado": "Cyclammina",
+   "especie": "Cyclammina pusilla",
+   "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Cyclammina-pusilla_hg.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Cyclammina-pusilla_hg.jpg",
+   "lic_id": "CC BY 3.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "Europe PMC (PMC OA)",
+   "nombre_buscado": "Cyclammina",
+   "especie": "Cyclammina incisa",
+   "url_imagen": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4cc4/12672564/06540b65250a/41598_2025_26923_Fig4_HTML.jpg",
+   "url_pagina": "https://europepmc.org/article/PMC/PMC12672564",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Cyclammina",
+   "especie": "Cyclammina cancellata",
+   "url_imagen": "https://zenodo.org/api/records/13343445/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13343445",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Cyclammina",
+   "especie": "Cyclammina haydeni",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10867393&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/64df3482-2ea0-45c1-ba9a-84d4ee317ecb",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Cyclammina",
+   "especie": "Cyclammina haydeni",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-CyclamminahaydeniMO687712holo1.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/35a546f73-f439-466f-b9ec-1308ba91890f",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Cyclammina",
+   "especie": "Cyclammina watersi",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10867395&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/96d01111-0d32-47dd-ad31-f310bebd1978",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Cyclammina",
+   "especie": "Cyclammina watersi",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-CyclamminawatersiMO559690holo1.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3e6b34083-193a-4ce9-b493-1b1139aab60d",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Cyclammina",
+   "especie": "Cyclammina elegans",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10867388&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/1a9c99aa-c24a-4208-8fcc-329410aaaea9",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Cyclammina",
+   "especie": "Cyclammina elegans",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-CyclamminaelegansCC15280holo1.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3245f1775-196b-42b9-bf21-d18fa5770875",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Cyclammina",
+   "especie": "Cyclammina bradyi",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10866089&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/00198f28-4318-43c8-966b-b3e270674a82",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Cyclammina",
+   "especie": "Cyclammina bradyi",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-CyclamminabradyiPP8212holo.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3f1ec8ebe-b430-4bd2-a1d9-f226a4559c92",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Cyclammina",
+   "especie": "Cyclammina constrictimargo",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10866090&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/55096f31-7076-464f-a510-cd40bf32a56c",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "paneles": [
+  {
+   "genero": "Cyclammina",
+   "nombre_buscado": "Cyclammina",
+   "especie": "Cyclammina haydeni",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10867393&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/64df3482-2ea0-45c1-ba9a-84d4ee317ecb",
+   "titulo": "Cyclammina haydeni USNM MO 687712 holotype",
+   "autor": "Kris Hooks",
+   "descripcion": "Cyclammina haydeni USNM MO 687712 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2501,
+   "alto": 2869,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "64df3482-2ea0-45c1-ba9a-84d4ee317ecb",
+    "type": "mediarecords",
+    "etag": "306beba4c76b440473553391b4cd8ca39f30cb20",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "2869",
+     "dc:creator": "Kris Hooks",
+     "dc:type": "image",
+     "dcterms:title": "Cyclammina haydeni USNM MO 687712 holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/35a546f73-f439-466f-b9ec-1308ba91890f",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3e0b3da09-4756-45d8-b57e-072d5df5ecd3",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Cyclammina haydeni USNM MO 687712 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10867393&h=2000",
+     "exif:PixelYDimension": "2501",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Cyclammina haydeni",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2501,
+     "uuid": "64df3482-2ea0-45c1-ba9a-84d4ee317ecb",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 2869,
+     "records": [
+      "9f3d1435-6fcc-4d53-a28a-ba5b1f7895b1"
+     ],
+     "etag": "306beba4c76b440473553391b4cd8ca39f30cb20",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2501",
+      "coreid": "http://n2t.net/ark:/65665/35a546f73-f439-466f-b9ec-1308ba91890f",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3e0b3da09-4756-45d8-b57e-072d5df5ecd3",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3e0b3da09-4756-45d8-b57e-072d5df5ecd3"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Cyclammina haydeni USNM MO 687712 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Kris Hooks",
+      "dcterms:title": "Cyclammina haydeni USNM MO 687712 holotype",
+      "exif:PixelXDimension": "2869",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "9f3d1435-6fcc-4d53-a28a-ba5b1f7895b1"
+       ]
+      },
+      "idigbio:etag": "306beba4c76b440473553391b4cd8ca39f30cb20",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10867393&h=2000",
+      "dwc:scientificName": "Cyclammina haydeni",
+      "idigbio:uuid": "64df3482-2ea0-45c1-ba9a-84d4ee317ecb",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3e0b3da09-4756-45d8-b57e-072d5df5ecd3"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10867393&h=2000"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:11:56-05:00",
+   "alt_vista_unica_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Cyclammina-pusilla_hg.jpg",
+   "alt_vista_unica_nivel": 1,
+   "alt_vista_unica_lic": "CC BY 3.0",
+   "obs_extra": [],
+   "taxon_fuente": {
+    "genero_api": "Cyclammina",
+    "nombre_vigente": "Cyclammina haydeni",
+    "etiqueta": "Cyclammina haydeni",
+    "estado": "",
+    "campo": "iDigBio indexTerms.genus del registro de espécimen"
+   },
+   "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/64df3482-2ea0-45c1-ba9a-84d4ee317ecb",
+   "especie_vigente": "Cyclammina haydeni",
+   "especie_etiqueta": "Cyclammina haydeni",
+   "especie_autor": "",
+   "especie_estado": "no_resoluble",
+   "especie_nota": "WoRMS no reconoce «Cyclammina haydeni»; se conserva el nombre de la ficha",
+   "etiqueta": "a",
+   "rol": "principal"
+  },
+  {
+   "genero": "Cyclammina",
+   "nombre_buscado": "Cyclammina",
+   "especie": "Cyclammina pusilla",
+   "fuente": "Wikimedia Commons",
+   "institucion": "Own work",
+   "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Cyclammina-pusilla_hg.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Cyclammina-pusilla_hg.jpg",
+   "titulo": "Cyclammina-pusilla hg",
+   "autor": "Hannes Grobe",
+   "descripcion": "Foraminifera Cyclammina pusilla",
+   "lic_texto": "CC BY 3.0",
+   "ancho": 2586,
+   "alto": 2076,
+   "anio_obra": "",
+   "_crudo": {
+    "title": "File:Cyclammina-pusilla hg.jpg",
+    "imageinfo": {
+     "user": "Hgrobe",
+     "size": 1437462,
+     "width": 2586,
+     "height": 2076,
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Cyclammina-pusilla_hg.jpg",
+     "descriptionurl": "https://commons.wikimedia.org/wiki/File:Cyclammina-pusilla_hg.jpg",
+     "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=29362112",
+     "extmetadata": {
+      "DateTime": {
+       "value": "2013-11-02 19:42:14",
+       "source": "mediawiki-metadata",
+       "hidden": ""
+      },
+      "ObjectName": {
+       "value": "Cyclammina-pusilla hg",
+       "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+       "value": 1.2,
+       "source": "extension",
+       "hidden": ""
+      },
+      "Categories": {
+       "value": "Cyclammina|Scanning electron microscopic images of Foraminifera",
+       "source": "commons-categories",
+       "hidden": ""
+      },
+      "Assessments": {
+       "value": "",
+       "source": "commons-categories",
+       "hidden": ""
+      },
+      "ImageDescription": {
+       "value": "Foraminifera <i>Cyclammina pusilla</i>",
+       "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+       "value": "2013-10-09 08:52:34",
+       "source": "commons-desc-page"
+      },
+      "Credit": {
+       "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+       "source": "commons-desc-page"
+      },
+      "Artist": {
+       "value": "Hannes Grobe",
+       "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+       "value": "CC BY 3.0",
+       "source": "commons-desc-page",
+       "hidden": ""
+      },
+      "UsageTerms": {
+       "value": "Creative Commons Attribution 3.0",
+       "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+       "value": "true",
+       "source": "commons-desc-page",
+       "hidden": ""
+      },
+      "LicenseUrl": {
+       "value": "https://creativecommons.org/licenses/by/3.0",
+       "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+       "value": "True",
+       "source": "commons-desc-page",
+       "hidden": ""
+      },
+      "Restrictions": {
+       "value": "",
+       "source": "commons-desc-page",
+       "hidden": ""
+      },
+      "License": {
+       "value": "cc-by-3.0",
+       "source": "commons-templates",
+       "hidden": ""
+      }
+     },
+     "mime": "image/jpeg"
+    }
+   },
+   "lic_id": "CC BY 3.0",
+   "lic_url": "https://creativecommons.org/licenses/by/3.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 2,
+   "requiere_atribucion": "Si",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 1,
+   "tipo_imagen": "MEB / SEM",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:11:59-05:00",
+   "etiqueta": "b",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Cyclammina",
+   "nombre_buscado": "Cyclammina",
+   "especie": "Cyclammina cancellata",
+   "fuente": "Zenodo",
+   "institucion": "Zenodo",
+   "url_imagen": "https://zenodo.org/api/records/13343445/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13343445",
+   "titulo": "FIGURE 21 in Eocene/Oligocene deep-water agglutinated foraminifers (DWAF) assemblages from the Madonie Mountains (Sicily, Southern Italy)",
+   "autor": "Benedetti, A",
+   "descripcion": "FIGURE 21. Scanning electron micrographs of Cyclamminidae from the Caltavuturo Formation cropping out at Portella Colla. 1-3, Reticulophragmium acutidorsatum (Hantken, 1868), PC3. 4-7, Reticulophragmium amplectens (Grzybowski, 1898), PC3. 8-10, Reticulophragmium rotundidorsatum (Hantken, 1875), PC060624. 11-12, Cyclammina cancellata Brady, 1879, PC22. 13-14, Reticulophragmium projectum Schröder-Adams and McNeil, 1994, PC060624. 15, Cyclammina placenta (Reuss, 1851), PC11. Scale bar equals 0.5 mm.",
+   "lic_texto": "cc-by-4.0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "2017",
+   "_crudo": {
+    "id": 13343445,
+    "license": {
+     "id": "cc-by-4.0"
+    },
+    "title": "FIGURE 21 in Eocene/Oligocene deep-water agglutinated foraminifers (DWAF) assemblages from the Madonie Mountains (Sicily, Southern Italy)",
+    "creators": [
+     {
+      "name": "Benedetti, A",
+      "affiliation": null
+     }
+    ],
+    "file": "figure.png"
+   },
+   "lic_id": "CC BY 4.0",
+   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 2,
+   "requiere_atribucion": "Si",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 1,
+   "tipo_imagen": "MEB / SEM",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:02-05:00",
+   "etiqueta": "c",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Cyclammina",
+   "nombre_buscado": "Cyclammina",
+   "especie": "Cyclammina watersi",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10867395&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/96d01111-0d32-47dd-ad31-f310bebd1978",
+   "titulo": "Cyclammina watersi USNM MO 559690 holotype",
+   "autor": "Kris Hooks",
+   "descripcion": "Cyclammina watersi USNM MO 559690 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2190,
+   "alto": 2932,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "96d01111-0d32-47dd-ad31-f310bebd1978",
+    "type": "mediarecords",
+    "etag": "a4009eadf4fc980f95415f7822b811f3cff48892",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "2932",
+     "dc:creator": "Kris Hooks",
+     "dc:type": "image",
+     "dcterms:title": "Cyclammina watersi USNM MO 559690 holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/3e6b34083-193a-4ce9-b493-1b1139aab60d",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m34b5f1978-b8ae-44d7-a5ef-032b68856d95",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Cyclammina watersi USNM MO 559690 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10867395&h=2000",
+     "exif:PixelYDimension": "2190",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Cyclammina watersi",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2190,
+     "uuid": "96d01111-0d32-47dd-ad31-f310bebd1978",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 2932,
+     "records": [
+      "4bbe06d2-a0d1-41cc-8f22-f342751bc64a"
+     ],
+     "etag": "a4009eadf4fc980f95415f7822b811f3cff48892",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2190",
+      "coreid": "http://n2t.net/ark:/65665/3e6b34083-193a-4ce9-b493-1b1139aab60d",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m34b5f1978-b8ae-44d7-a5ef-032b68856d95",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m34b5f1978-b8ae-44d7-a5ef-032b68856d95"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Cyclammina watersi USNM MO 559690 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Kris Hooks",
+      "dcterms:title": "Cyclammina watersi USNM MO 559690 holotype",
+      "exif:PixelXDimension": "2932",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "4bbe06d2-a0d1-41cc-8f22-f342751bc64a"
+       ]
+      },
+      "idigbio:etag": "a4009eadf4fc980f95415f7822b811f3cff48892",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10867395&h=2000",
+      "dwc:scientificName": "Cyclammina watersi",
+      "idigbio:uuid": "96d01111-0d32-47dd-ad31-f310bebd1978",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m34b5f1978-b8ae-44d7-a5ef-032b68856d95"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10867395&h=2000"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:11:56-05:00",
+   "etiqueta": "d",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Cyclammina",
+   "nombre_buscado": "Cyclammina",
+   "especie": "Cyclammina elegans",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10867388&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/1a9c99aa-c24a-4208-8fcc-329410aaaea9",
+   "titulo": "Cyclammina elegans USNM CC 15280 holotype",
+   "autor": "Kris Hooks",
+   "descripcion": "Cyclammina elegans USNM CC 15280 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2087,
+   "alto": 2414,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "1a9c99aa-c24a-4208-8fcc-329410aaaea9",
+    "type": "mediarecords",
+    "etag": "082ae171100bf23e8552901b2a50e3625e2cd041",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "2414",
+     "dc:creator": "Kris Hooks",
+     "dc:type": "image",
+     "dcterms:title": "Cyclammina elegans USNM CC 15280 holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/3245f1775-196b-42b9-bf21-d18fa5770875",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3e4ca355b-9b32-4cca-a0de-a9e37554f2a5",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Cyclammina elegans USNM CC 15280 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10867388&h=2000",
+     "exif:PixelYDimension": "2087",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Cyclammina elegans",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2087,
+     "uuid": "1a9c99aa-c24a-4208-8fcc-329410aaaea9",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 2414,
+     "records": [
+      "4f5443bc-1668-4cbe-8b22-a91688de7cbe"
+     ],
+     "etag": "082ae171100bf23e8552901b2a50e3625e2cd041",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2087",
+      "coreid": "http://n2t.net/ark:/65665/3245f1775-196b-42b9-bf21-d18fa5770875",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3e4ca355b-9b32-4cca-a0de-a9e37554f2a5",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3e4ca355b-9b32-4cca-a0de-a9e37554f2a5"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Cyclammina elegans USNM CC 15280 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Kris Hooks",
+      "dcterms:title": "Cyclammina elegans USNM CC 15280 holotype",
+      "exif:PixelXDimension": "2414",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "4f5443bc-1668-4cbe-8b22-a91688de7cbe"
+       ]
+      },
+      "idigbio:etag": "082ae171100bf23e8552901b2a50e3625e2cd041",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10867388&h=2000",
+      "dwc:scientificName": "Cyclammina elegans",
+      "idigbio:uuid": "1a9c99aa-c24a-4208-8fcc-329410aaaea9",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3e4ca355b-9b32-4cca-a0de-a9e37554f2a5"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10867388&h=2000"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:11:56-05:00",
+   "etiqueta": "e",
+   "rol": "alternativa"
+  }
+ ],
+ "nota_paneles": "cada panel es una imagen distinta con su propia licencia y su propia respuesta cruda en _crudo; los de rol «alternativa» son opciones para elegir, no partes de una misma figura"
+}

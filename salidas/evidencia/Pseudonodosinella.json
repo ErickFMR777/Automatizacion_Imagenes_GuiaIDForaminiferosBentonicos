@@ -1,0 +1,143 @@
+{
+ "genero": "Pseudonodosinella",
+ "fecha_verificacion": "2026-08-11T01:53:58-05:00",
+ "elegido": {
+  "genero": "Pseudonodosinella",
+  "nombre_buscado": "Pseudonodosinella",
+  "especie": "Pseudonodosinella nodulosa",
+  "fuente": "Zenodo",
+  "institucion": "Zenodo",
+  "url_imagen": "https://zenodo.org/api/records/12764073/files/figure.png/content",
+  "url_pagina": "https://zenodo.org/records/12764073",
+  "titulo": "Figure 7 in Albian to Turonian agglutinated foraminiferal assemblages of the Lower Saxony Cretaceous sub-basins - implications for sequence stratigraphy and paleoenvironmental interpretation",
+  "autor": "Besen, Richard M., Struck, Ulrich, Seibertz, Ekbert",
+  "descripcion": "Figure 7. Late Albian to Turonian agglutinated foraminifers from the Lower Saxonian Cretaceous; scale bars are 100 µm. (a) Reophax subfusiformis, Wunstorf Wu2010/1, 54.00 m. (b) Pseudonodosinella nodulosa, Wunstorf Wu2010/4, 48.20 m. (c) Pseudonodosinella parvula, Wunstorf Wu2010/4, 48.20 m. (d) Pseudonodosinella troyeri, Baddeckenstedt section, 39.00 m. (e) Haplophragmoides suborbicularis, Wunstorf Wu2010/3, 70.50 m. (f) Haplophragmoides walteri, Wunstorf Wu2010/4, 48.95 m. (g) Ammobaculites agglutinans, Söhlde section, 31.00 m. (h) Ammobaculites wenonahae, Wunstorf Wu2010/1, 19.05 m. (i) Bul",
+  "lic_texto": "cc-by-4.0",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "2021",
+  "_crudo": {
+   "id": 12764073,
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "title": "Figure 7 in Albian to Turonian agglutinated foraminiferal assemblages of the Lower Saxony Cretaceous sub-basins - implications for sequence stratigraphy and paleoenvironmental interpretation",
+   "creators": [
+    {
+     "name": "Besen, Richard M.",
+     "affiliation": "Ulrich Struck & Ekbert Seibertz & Department of Earth Sciences, Institute of Geological Sciences, Freie Universität Berlin,"
+    },
+    {
+     "name": "Struck, Ulrich",
+     "affiliation": "Ulrich Struck & Ekbert Seibertz & Department of Earth Sciences, Institute of Geological Sciences, Freie Universität Berlin, & Ekbert Seibertz & Museum für Naturkunde Berlin, Leibniz Institute for Evolution and Biodiversity Science,"
+    },
+    {
+     "name": "Seibertz, Ekbert",
+     "affiliation": "Institute of Geoecology, University of Braunschweig, Langer Kamp 19c, 38106 Braunschweig, Germany"
+    }
+   ],
+   "file": "figure.png"
+  },
+  "lic_id": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 2,
+  "requiere_atribucion": "Si",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:42-05:00",
+  "alt_vista_unica_url": "https://collections.nmnh.si.edu/media/?i=10955241&h=2000",
+  "alt_vista_unica_nivel": 2,
+  "alt_vista_unica_lic": "CC0 1.0",
+  "vistas_requeridas": 1,
+  "vistas_clase": "irregular",
+  "vistas_paneles": 1,
+  "vistas_prueba": "pie de figura",
+  "vistas_estado": "lamina_por_recortar",
+  "nota_vistas": "lámina de varios taxones: su pie declara 1 o más vistas. Localizar en el pie las figuras de Pseudonodosinella y recortar EL GRUPO COMPLETO de sus vistas, no una sola; comprobar a ojo antes de publicar",
+  "url_licencia_api": "https://zenodo.org/api/records/12764073",
+  "licencia_2a_pagina": "https://web.archive.org/web/20260811204314/https://zenodo.org/records/12764073",
+  "licencia_2a_nota": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Pseudonodosinella",
+   "especie": "Pseudonodosinella elongata",
+   "url_imagen": "https://zenodo.org/api/records/13343433/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13343433",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pseudonodosinella",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10955241&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/6acaf22c-afe7-49d4-a2ec-cdb763fd6ed4",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Pseudonodosinella",
+   "especie": "Pseudonodosinella nodulosa",
+   "url_imagen": "https://zenodo.org/api/records/12764073/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/12764073",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Pseudonodosinella",
+   "especie": "Pseudonodosinella elongata",
+   "url_imagen": "https://zenodo.org/api/records/13190125/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13190125",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "correcciones": [
+  {
+   "fecha": "2026-08-11T01:54:11-05:00",
+   "motivo": "la selección cambió después de escribir esta evidencia; se sincronizan los campos afectados",
+   "campos": {
+    "url_licencia_api": {
+     "antes": null,
+     "ahora": "https://zenodo.org/api/records/12764073"
+    }
+   }
+  },
+  {
+   "fecha": "2026-08-11T16:22:56-05:00",
+   "motivo": "la selección cambió después de escribir esta evidencia; se sincronizan los campos afectados",
+   "campos": {
+    "licencia_2a_pagina": {
+     "antes": null,
+     "ahora": "https://web.archive.org/web/20260811204314/https://zenodo.org/records/12764073"
+    },
+    "licencia_2a_nota": {
+     "antes": null,
+     "ahora": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)"
+    }
+   }
+  }
+ ]
+}

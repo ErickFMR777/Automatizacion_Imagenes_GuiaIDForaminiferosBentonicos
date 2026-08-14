@@ -1,0 +1,38 @@
+{
+ "Cibicides": {
+  "estado": "corroborado",
+  "catalogo": "CC62861",
+  "uuid": "de61ffc9-f502-4fdf-9b21-829134e89b76",
+  "pagina": "https://portal.idigbio.org/portal/mediarecords/de61ffc9-f502-4fdf-9b21-829134e89b76",
+  "endpoint": "https://search.idigbio.org/v2/view/mediarecords/de61ffc9-f502-4fdf-9b21-829134e89b76",
+  "titulo": "Cibicides yaguatensis USNM CC 62861 holotype",
+  "lic_id": "CC0 1.0",
+  "px": "4774x2409",
+  "imagen_idigbio": "https://collections.nmnh.si.edu/media/?i=11207587&h=2000",
+  "proveedor": "Smithsonian Institution, NMNH, Paleobiology"
+ },
+ "Pulleniatina": {
+  "estado": "corroborado",
+  "catalogo": "PAL219448",
+  "uuid": "0ea6e43f-cbad-45a9-842f-71494220a8f5",
+  "pagina": "https://portal.idigbio.org/portal/mediarecords/0ea6e43f-cbad-45a9-842f-71494220a8f5",
+  "endpoint": "https://search.idigbio.org/v2/view/mediarecords/0ea6e43f-cbad-45a9-842f-71494220a8f5",
+  "titulo": "Pulleniatina praepulleniatina USNM PAL 219448 holotype",
+  "lic_id": "CC0 1.0",
+  "px": "3057x1702",
+  "imagen_idigbio": "https://collections.nmnh.si.edu/media/?i=12455133&h=1702",
+  "proveedor": "Smithsonian Institution, NMNH, Paleobiology"
+ },
+ "Bigenerina": {
+  "estado": "corroborado",
+  "catalogo": "CC12508",
+  "uuid": "90ecbd92-3f1d-4b62-8725-1deea7aab59c",
+  "pagina": "https://portal.idigbio.org/portal/mediarecords/90ecbd92-3f1d-4b62-8725-1deea7aab59c",
+  "endpoint": "https://search.idigbio.org/v2/view/mediarecords/90ecbd92-3f1d-4b62-8725-1deea7aab59c",
+  "titulo": "Bigenerina wintoni CC12508 holo",
+  "lic_id": "CC0 1.0",
+  "px": "1920x2560",
+  "imagen_idigbio": "https://collections.nmnh.si.edu/media/?i=10702646&h=2000",
+  "proveedor": "Smithsonian Institution, NMNH, Paleobiology"
+ }
+}

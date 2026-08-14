@@ -1,0 +1,146 @@
+{
+ "genero": "Praeglobobulimina",
+ "fecha_verificacion": "2026-08-11T02:01:17-05:00",
+ "elegido": {
+  "genero": "Praeglobobulimina",
+  "nombre_buscado": "Praeglobobulimina",
+  "especie": "Praeglobobulimina spinescens",
+  "fuente": "Zenodo",
+  "institucion": "Zenodo",
+  "url_imagen": "https://zenodo.org/api/records/13344301/files/figure.png/content",
+  "url_pagina": "https://zenodo.org/records/13344301",
+  "titulo": "FIGURE 10 in Pleistocene to Holocene benthic foraminiferal assemblages from the Peruvian continental margin",
+  "autor": "Erdem, Zeynep, Schönfeld, Joachim",
+  "descripcion": "FIGURE 10. Optical microscope images; scale bar equals 200 μm. 1. Bolivina interjuncta 47-2; 168 cm, 2. Bolivina subadvena 47-2; 113 cm, 3. Bolivina plicata microspheric form 416; 200 cm, 4. Bolivina plicata macrospheric form 416; 100 cm, 5. Bolivina argentea 50-4; 350 cm, 6. Praeglobobulimina spinescens 47-2; 168 cm, 7. Bolivina spissa macrospheric form 52-2; 520 cm, 8. Bolivina spissa microspheric form 47-2; 128 cm, 9. Stainforthia complanata 50-4; 210 cm, 10. Bolivina alata 50-4; 110 cm, 11. Buliminella tenuata 50-4; 100 cm, 12. Globobulimina pacifica 52-2; 230 cm, 13. Uvigerina peregrina 4",
+  "lic_texto": "cc-by-4.0",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "2017",
+  "_crudo": {
+   "id": 13344301,
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "title": "FIGURE 10 in Pleistocene to Holocene benthic foraminiferal assemblages from the Peruvian continental margin",
+   "creators": [
+    {
+     "name": "Erdem, Zeynep",
+     "affiliation": null
+    },
+    {
+     "name": "Schönfeld, Joachim",
+     "affiliation": null
+    }
+   ],
+   "file": "figure.png"
+  },
+  "lic_id": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 2,
+  "requiere_atribucion": "Si",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "micrografía óptica",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:19-05:00",
+  "vistas_requeridas": 2,
+  "vistas_clase": "rectilineo",
+  "vistas_estado": "lamina_por_recortar",
+  "nota_vistas": "lámina de varios taxones: su pie declara 2 o más vistas. Localizar en el pie las figuras de Praeglobobulimina y recortar EL GRUPO COMPLETO de sus vistas, no una sola; comprobar a ojo antes de publicar",
+  "nota_genero": "sustituida: el ejemplar anterior («Praeglobobulimina pupoides») no es una especie aceptada de Praeglobobulimina",
+  "url_licencia_api": "https://zenodo.org/api/records/13344301",
+  "licencia_2a_pagina": "https://web.archive.org/web/20260811204056/https://zenodo.org/records/13344301",
+  "licencia_2a_nota": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Praeglobobulimina",
+   "especie": "Praeglobobulimina spinescens",
+   "url_imagen": "https://zenodo.org/api/records/13344303/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13344303",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Praeglobobulimina",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10773554&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/0ee960ee-5e4f-4bdd-9878-6be90cadb695",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Praeglobobulimina",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10773555&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/0165cd3a-d1da-456a-be77-58a765c0b729",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Praeglobobulimina",
+   "especie": "Praeglobobulimina spinescens",
+   "url_imagen": "https://zenodo.org/api/records/13344301/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13344301",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Praeglobobulimina",
+   "especie": "Praeglobobulimina pupoides",
+   "url_imagen": "https://zenodo.org/api/records/13190147/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13190147",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "correcciones": [
+  {
+   "fecha": "2026-08-11T02:09:41-05:00",
+   "motivo": "la selección cambió después de escribir esta evidencia; se sincronizan los campos afectados",
+   "campos": {
+    "url_licencia_api": {
+     "antes": null,
+     "ahora": "https://zenodo.org/api/records/13344301"
+    }
+   }
+  },
+  {
+   "fecha": "2026-08-11T16:22:56-05:00",
+   "motivo": "la selección cambió después de escribir esta evidencia; se sincronizan los campos afectados",
+   "campos": {
+    "licencia_2a_pagina": {
+     "antes": null,
+     "ahora": "https://web.archive.org/web/20260811204056/https://zenodo.org/records/13344301"
+    },
+    "licencia_2a_nota": {
+     "antes": null,
+     "ahora": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)"
+    }
+   }
+  }
+ ]
+}

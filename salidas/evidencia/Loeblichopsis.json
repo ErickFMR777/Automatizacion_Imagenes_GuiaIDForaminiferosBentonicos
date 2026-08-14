@@ -1,0 +1,166 @@
+{
+ "genero": "Loeblichopsis",
+ "fecha_verificacion": "2026-07-28T23:47:39-05:00",
+ "elegido": {
+  "genero": "Loeblichopsis",
+  "nombre_buscado": "Loeblichopsis",
+  "especie": "Loeblichopsis cylindrica",
+  "fuente": "GBIF",
+  "institucion": "NHMUK",
+  "url_imagen": "https://data.nhm.ac.uk/media/5d717fe5-e87e-4136-95e4-d4d057938c95",
+  "url_pagina": "https://www.gbif.org/occurrence/1055351814",
+  "titulo": "ZF2264_32_7_Loeblichopsis_cylindrica.jpg",
+  "autor": "Giles Miller",
+  "descripcion": "",
+  "lic_texto": "http://creativecommons.org/licenses/by/4.0/",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "",
+  "_crudo": {
+   "occurrence_key": 1055351814,
+   "basisOfRecord": "FOSSIL_SPECIMEN",
+   "scientificName": "Reophax cylindrica Brady, 1884",
+   "datasetKey": "7e380070-f762-11e1-a439-00145eb45e9a",
+   "license_occurrence": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+   "media": {
+    "type": "StillImage",
+    "format": "image/jpeg",
+    "title": "ZF2264_32_7_Loeblichopsis_cylindrica.jpg",
+    "created": "2014-03-31T19:01:50.000+00:00",
+    "creator": "Giles Miller",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "rightsHolder": "The Trustees of the Natural History Museum, London",
+    "identifier": "https://data.nhm.ac.uk/media/5d717fe5-e87e-4136-95e4-d4d057938c95"
+   }
+  },
+  "lic_id": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 2,
+  "requiere_atribucion": "Si",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-28T23:41:29-05:00",
+  "snapshot_nota": "pendiente de archivar (ejecutar paso5b_archivar.py)",
+  "obs_extra": [
+   "el ejemplar está etiquetado como «Reophax cylindrica» (combinación original); GBIF acceptedScientificName/species lo sitúa en el género Loeblichopsis. Citar la imagen indicando ambas denominaciones"
+  ],
+  "taxon_fuente": {
+   "genero_api": "Loeblichopsis",
+   "nombre_vigente": "Loeblichopsis cylindrica",
+   "etiqueta": "Reophax cylindrica Brady, 1884",
+   "estado": "SYNONYM",
+   "campo": "GBIF acceptedScientificName/species"
+  }
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "GBIF",
+   "nombre_buscado": "Loeblichopsis",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/5d717fe5-e87e-4136-95e4-d4d057938c95",
+   "url_pagina": "https://www.gbif.org/occurrence/1055351814",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "GBIF",
+   "nombre_buscado": "Loeblichopsis",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/b12e465c-fa28-492d-8295-e398674ca673",
+   "url_pagina": "https://www.gbif.org/occurrence/1055351814",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "GBIF",
+   "nombre_buscado": "Loeblichopsis",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/12e5aa15-9d8d-4eae-80e6-1d1d6a61dc0b",
+   "url_pagina": "https://www.gbif.org/occurrence/1057558724",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "GBIF",
+   "nombre_buscado": "Loeblichopsis",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/b12e465c-fa28-492d-8295-e398674ca673",
+   "url_pagina": "https://www.gbif.org/occurrence/1057558724",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "GBIF",
+   "nombre_buscado": "Loeblichopsis",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/8e3d574d-5701-4db5-9ae6-678838b03046",
+   "url_pagina": "https://www.gbif.org/occurrence/1825857350",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "GBIF",
+   "nombre_buscado": "Loeblichopsis",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/2e81738b-c2b2-4766-95b6-75f0f8e664b6",
+   "url_pagina": "https://www.gbif.org/occurrence/1825846463",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "GBIF",
+   "nombre_buscado": "Loeblichopsis",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/2e81738b-c2b2-4766-95b6-75f0f8e664b6",
+   "url_pagina": "https://www.gbif.org/occurrence/1825846607",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "GBIF",
+   "nombre_buscado": "Loeblichopsis",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/8e3d574d-5701-4db5-9ae6-678838b03046",
+   "url_pagina": "https://www.gbif.org/occurrence/1825857339",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "GBIF",
+   "nombre_buscado": "Loeblichopsis",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/c731845d-94a0-4e75-ad54-a3fa63aa4494",
+   "url_pagina": "https://www.gbif.org/occurrence/1825862177",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ]
+}

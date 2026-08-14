@@ -1,0 +1,73 @@
+{
+ "genero": "Wiesnerella",
+ "fecha_verificacion": "2026-07-29T23:33:51-05:00",
+ "elegido": null,
+ "alternativas_consideradas": [
+  {
+   "fuente": "Europe PMC (PMC OA)",
+   "nombre_buscado": "Wiesnerella",
+   "especie": "Wiesnerella denudata",
+   "url_imagen": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/79a5/7782009/2da80d96f3eb/TMDN_A_1800431_F0001_B.jpg",
+   "url_pagina": "https://europepmc.org/article/PMC/PMC7782009",
+   "lic_id": "CC BY-NC 4.0",
+   "estado_final": "nc",
+   "nivel": 3,
+   "motivo": "NoComercial: fuera del entregable principal"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Wiesnerella",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/02606a11-575e-494a-b4f9-de310b506d0e",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/cb0b2e31-a27a-4184-90aa-9f25890e9865",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Wiesnerella",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/b3139078-99a2-4921-8748-e73f40c49f69",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/f6434408-d20b-4c7a-8bc8-1a0cc9406868",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Wiesnerella",
+   "especie": "Wiesnerella denudata",
+   "url_imagen": "https://zenodo.org/api/records/15426823/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/15426823",
+   "lic_id": "",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "licencia no reconocida: 'notspecified'"
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Wiesnerella",
+   "especie": "Wiesnerella denudata",
+   "url_imagen": "https://zenodo.org/api/records/16977012/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/16977012",
+   "lic_id": "",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "licencia no reconocida: 'notspecified'"
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Wiesnerella",
+   "especie": "Wiesnerella auriculata",
+   "url_imagen": "https://zenodo.org/api/records/272928/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/272928",
+   "lic_id": "",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "licencia no reconocida: 'notspecified'"
+  }
+ ]
+}

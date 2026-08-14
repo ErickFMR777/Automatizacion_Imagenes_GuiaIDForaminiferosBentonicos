@@ -1,0 +1,90 @@
+{
+ "genero": "Conglophragmium",
+ "fecha_verificacion": "2026-07-29T23:43:31-05:00",
+ "elegido": {
+  "genero": "Conglophragmium",
+  "nombre_buscado": "Conglophragmium",
+  "especie": "Conglophragmium irregulare",
+  "fuente": "Zenodo",
+  "institucion": "Zenodo",
+  "url_imagen": "https://zenodo.org/api/records/13343435/files/figure.png/content",
+  "url_pagina": "https://zenodo.org/records/13343435",
+  "titulo": "FIGURE 17 in Eocene/Oligocene deep-water agglutinated foraminifers (DWAF) assemblages from the Madonie Mountains (Sicily, Southern Italy)",
+  "autor": "Benedetti, A",
+  "descripcion": "FIGURE 17. Scanning electron micrographs of Lituotubidae (1-3, 7, 9, 11-12) and Trochamminoidae (4-6, 8, 10) from the Caltavuturo Formation cropping out at Portella Colla. 1-2, Paratrochamminoides heteromorphus (Grzybowski, 1898), MM12 (1) and MM14 (2). 3, Conglophragmium irregulare (White, 1928), PCs0. 4, Trochamminoides coronatus (Brady, 1879), MM14. 5, Trochamminoides grzybowskii Kaminski and Geroch, 1992, MM1. 6, Trochamminoides subcoronatus (Grzybowski, 1896), MM1. 7, Paratrochamminoides cf. olszewskii (Grzybowski, 1898), PC060615. 8, Trochamminoides dubius (Grzybowski, 1901), PC060611. 9",
+  "lic_texto": "cc-by-4.0",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "2017",
+  "_crudo": {
+   "id": 13343435,
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "title": "FIGURE 17 in Eocene/Oligocene deep-water agglutinated foraminifers (DWAF) assemblages from the Madonie Mountains (Sicily, Southern Italy)",
+   "creators": [
+    {
+     "name": "Benedetti, A",
+     "affiliation": null
+    }
+   ],
+   "file": "figure.png"
+  },
+  "lic_id": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 2,
+  "requiere_atribucion": "Si",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 1,
+  "tipo_imagen": "MEB / SEM",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:11:57-05:00",
+  "snapshot": "http://web.archive.org/web/20250725211146/https://zenodo.org/records/13343435",
+  "snapshot_nota": "instantánea previa de 20250725211146",
+  "url_licencia_api": "https://zenodo.org/api/records/13343435"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Conglophragmium",
+   "especie": "Conglophragmium irregulare",
+   "url_imagen": "https://zenodo.org/api/records/13343435/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13343435",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Conglophragmium",
+   "especie": "Conglophragmium deforme",
+   "url_imagen": "https://zenodo.org/api/records/13343433/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13343433",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  }
+ ],
+ "correcciones": [
+  {
+   "fecha": "2026-07-30T12:09:07-05:00",
+   "motivo": "se corrigió la página fuente para que declare la licencia de la imagen (paso 18b)",
+   "campos": {
+    "url_licencia_api": {
+     "antes": null,
+     "ahora": "https://zenodo.org/api/records/13343435"
+    }
+   }
+  }
+ ]
+}

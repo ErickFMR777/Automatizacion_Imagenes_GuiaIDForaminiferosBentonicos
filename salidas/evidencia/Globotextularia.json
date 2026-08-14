@@ -1,0 +1,40 @@
+{
+ "genero": "Globotextularia",
+ "fecha_verificacion": "2026-07-29T23:33:49-05:00",
+ "elegido": null,
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Globotextularia",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/e2616e0a-49b4-499d-ace5-7ead851f4dca",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/820d9561-c29e-4245-9e2c-ede90fca419a",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Globotextularia",
+   "especie": "Globotextularia",
+   "url_imagen": "https://data.nhm.ac.uk/media/a9da2ed5-c47d-4e75-a58e-b78c75a6d0ae",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/7ed962a3-82d9-4d9e-814e-260e3ac7b1c0",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Globotextularia",
+   "especie": "Globotextularia",
+   "url_imagen": "https://data.nhm.ac.uk/media/a68e2f3f-ed2b-45d4-a691-9004164aeab4",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/82ead6b1-7f2a-4bc5-94a2-b1bceffba5d2",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  }
+ ]
+}

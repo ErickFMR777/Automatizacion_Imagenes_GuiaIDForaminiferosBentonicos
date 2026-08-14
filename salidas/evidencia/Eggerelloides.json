@@ -1,0 +1,590 @@
+{
+ "genero": "Eggerelloides",
+ "fecha_verificacion": "2026-08-12T14:57:16-05:00",
+ "elegido": {
+  "genero": "Eggerelloides",
+  "nombre_buscado": "Eggerelloides",
+  "especie": "Eggerella advena",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=10180628&h=1912",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/56490eb0-4f47-4770-89cd-e26ce5644633",
+  "titulo": "Eggerella advena CC1138",
+  "autor": "Jennifer Jett",
+  "descripcion": "Eggerella advena CC1138 lectotype specimen broken",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 1912,
+  "alto": 2551,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "56490eb0-4f47-4770-89cd-e26ce5644633",
+   "type": "mediarecords",
+   "etag": "570c1dfdd0009c06f85c8aa94db6230ce259dd44",
+   "data": {
+    "dc:source": "Specimen from Department of Paleobiology, NMNH, Smithsonian Institution",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "2551",
+    "dc:creator": "Jennifer Jett",
+    "dc:type": "image",
+    "dcterms:title": "Eggerella advena CC1138",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/349d6fcbf-2594-476f-8a2e-547998f8fcf3",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m3fd1d3430-f595-4302-ba9d-e80776fe82df",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Eggerella advena CC1138 lectotype specimen broken",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10180628&h=1912",
+    "exif:PixelYDimension": "1912",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Eggerella advena",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 1912,
+    "uuid": "56490eb0-4f47-4770-89cd-e26ce5644633",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 2551,
+    "records": [
+     "66fdc986-873a-4aec-a9c8-89621bdb3af5"
+    ],
+    "etag": "570c1dfdd0009c06f85c8aa94db6230ce259dd44",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "1912",
+     "coreid": "http://n2t.net/ark:/65665/349d6fcbf-2594-476f-8a2e-547998f8fcf3",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3fd1d3430-f595-4302-ba9d-e80776fe82df",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3fd1d3430-f595-4302-ba9d-e80776fe82df"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Eggerella advena CC1138 lectotype specimen broken",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Paleobiology, NMNH, Smithsonian Institution",
+     "dc:creator": "Jennifer Jett",
+     "dcterms:title": "Eggerella advena CC1138",
+     "exif:PixelXDimension": "2551",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "66fdc986-873a-4aec-a9c8-89621bdb3af5"
+      ]
+     },
+     "idigbio:etag": "570c1dfdd0009c06f85c8aa94db6230ce259dd44",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10180628&h=1912",
+     "dwc:scientificName": "Eggerella advena",
+     "idigbio:uuid": "56490eb0-4f47-4770-89cd-e26ce5644633",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3fd1d3430-f595-4302-ba9d-e80776fe82df"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=10180628&h=1912"
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:11:56-05:00",
+  "vistas_requeridas": 2,
+  "vistas_clase": "rectilineo",
+  "vistas_estado": "lamina_por_recortar",
+  "nota_vistas": "lámina de varios taxones: su pie declara 2 o más vistas. Localizar en el pie las figuras de Eggerelloides y recortar EL GRUPO COMPLETO de sus vistas, no una sola; comprobar a ojo antes de publicar",
+  "nota_genero": "sustituida: la página de Zenodo no acredita la licencia al lector; la de iDigBio sí",
+  "obs_extra": [
+   "el ejemplar está etiquetado como «Eggerella advena» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Eggerelloides. Citar la imagen indicando ambas denominaciones"
+  ],
+  "taxon_fuente": {
+   "genero_api": "Eggerelloides",
+   "nombre_vigente": "Eggerella advena",
+   "etiqueta": "Eggerella advena",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  },
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/56490eb0-4f47-4770-89cd-e26ce5644633",
+  "especie_vigente": "Eggerelloides advena (Cushman, 1922)",
+  "especie_etiqueta": "Eggerella advena (Cushman, 1922)",
+  "especie_autor": "(Cushman, 1922)",
+  "especie_estado": "unaccepted",
+  "especie_nota": "el nombre de la etiqueta está unaccepted en WoRMS; la combinación vigente es «Eggerelloides advena (Cushman, 1922)»",
+  "paneles": [
+   {
+    "genero": "Eggerelloides",
+    "nombre_buscado": "Eggerelloides",
+    "especie": "Eggerella advena",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10180628&h=1912",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/56490eb0-4f47-4770-89cd-e26ce5644633",
+    "titulo": "Eggerella advena CC1138",
+    "autor": "Jennifer Jett",
+    "descripcion": "Eggerella advena CC1138 lectotype specimen broken",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 1912,
+    "alto": 2551,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "56490eb0-4f47-4770-89cd-e26ce5644633",
+     "type": "mediarecords",
+     "etag": "570c1dfdd0009c06f85c8aa94db6230ce259dd44",
+     "data": {
+      "dc:source": "Specimen from Department of Paleobiology, NMNH, Smithsonian Institution",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "2551",
+      "dc:creator": "Jennifer Jett",
+      "dc:type": "image",
+      "dcterms:title": "Eggerella advena CC1138",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/349d6fcbf-2594-476f-8a2e-547998f8fcf3",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3fd1d3430-f595-4302-ba9d-e80776fe82df",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Eggerella advena CC1138 lectotype specimen broken",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10180628&h=1912",
+      "exif:PixelYDimension": "1912",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Eggerella advena",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 1912,
+      "uuid": "56490eb0-4f47-4770-89cd-e26ce5644633",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 2551,
+      "records": [
+       "66fdc986-873a-4aec-a9c8-89621bdb3af5"
+      ],
+      "etag": "570c1dfdd0009c06f85c8aa94db6230ce259dd44",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "1912",
+       "coreid": "http://n2t.net/ark:/65665/349d6fcbf-2594-476f-8a2e-547998f8fcf3",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3fd1d3430-f595-4302-ba9d-e80776fe82df",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3fd1d3430-f595-4302-ba9d-e80776fe82df"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Eggerella advena CC1138 lectotype specimen broken",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Paleobiology, NMNH, Smithsonian Institution",
+       "dc:creator": "Jennifer Jett",
+       "dcterms:title": "Eggerella advena CC1138",
+       "exif:PixelXDimension": "2551",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "66fdc986-873a-4aec-a9c8-89621bdb3af5"
+        ]
+       },
+       "idigbio:etag": "570c1dfdd0009c06f85c8aa94db6230ce259dd44",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10180628&h=1912",
+       "dwc:scientificName": "Eggerella advena",
+       "idigbio:uuid": "56490eb0-4f47-4770-89cd-e26ce5644633",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3fd1d3430-f595-4302-ba9d-e80776fe82df"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10180628&h=1912"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:11:56-05:00",
+    "nota_genero": "sustituida: la página de Zenodo no acredita la licencia al lector; la de iDigBio sí",
+    "obs_extra": [
+     "el ejemplar está etiquetado como «Eggerella advena» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Eggerelloides. Citar la imagen indicando ambas denominaciones"
+    ],
+    "taxon_fuente": {
+     "genero_api": "Eggerelloides",
+     "nombre_vigente": "Eggerella advena",
+     "etiqueta": "Eggerella advena",
+     "estado": "",
+     "campo": "iDigBio indexTerms.genus del registro de espécimen"
+    },
+    "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/56490eb0-4f47-4770-89cd-e26ce5644633",
+    "especie_vigente": "Eggerelloides advena (Cushman, 1922)",
+    "especie_etiqueta": "Eggerella advena (Cushman, 1922)",
+    "especie_autor": "(Cushman, 1922)",
+    "especie_estado": "unaccepted",
+    "especie_nota": "el nombre de la etiqueta está unaccepted en WoRMS; la combinación vigente es «Eggerelloides advena (Cushman, 1922)»",
+    "etiqueta": "a",
+    "rol": "principal"
+   },
+   {
+    "genero": "Eggerelloides",
+    "nombre_buscado": "Eggerelloides",
+    "especie": "Eggerelloides scaber",
+    "fuente": "Zenodo",
+    "institucion": "Zenodo",
+    "url_imagen": "https://zenodo.org/api/records/13305647/files/figure.png/content",
+    "url_pagina": "https://zenodo.org/records/13305647",
+    "titulo": "FIGURE 3 in Taxonomy, ecology and biogeographical trends of dominant benthic foraminifera species from an Atlantic-Mediterranean estuary (the Guadiana, southeast Portugal)",
+    "autor": "Camacho, S, Moura, D, Connor, S, Scott, DB, Boski, T",
+    "descripcion": "FIGURE 3. Scanning electron and light microscope micrographs of the foraminifera specimens. Scale bar equals 100 µm except where noted otherwhise; 1-2- Jadammina macrescens (Brady, 1870); 1- supplementary apertures view; 2- detail of supplementary apertures (scale bar = 50 µm); 3-4- Lepidodeuterammina plymouthensis Brönnimann and Whittaker, 1990; 3- dorsal view; 4- ventral view; 5-8- Lepidodeuterammina ochracea (Williamson, 1858); 5- dorsal view; 6- ventral view; 7- dorsal view of a smaller specimen; 8- ventral view of a smaller specimen; 9-10- Portatrochammina sp.; 9- dorsal view; 10- ventral",
+    "lic_texto": "cc-by-4.0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "2015",
+    "_crudo": {
+     "id": 13305647,
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "title": "FIGURE 3 in Taxonomy, ecology and biogeographical trends of dominant benthic foraminifera species from an Atlantic-Mediterranean estuary (the Guadiana, southeast Portugal)",
+     "creators": [
+      {
+       "name": "Camacho, S",
+       "affiliation": null
+      },
+      {
+       "name": "Moura, D",
+       "affiliation": null
+      },
+      {
+       "name": "Connor, S",
+       "affiliation": null
+      },
+      {
+       "name": "Scott, DB",
+       "affiliation": null
+      },
+      {
+       "name": "Boski, T",
+       "affiliation": null
+      }
+     ],
+     "file": "figure.png"
+    },
+    "lic_id": "CC BY 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 2,
+    "requiere_atribucion": "Si",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 1,
+    "tipo_imagen": "MEB / SEM",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:01-05:00",
+    "etiqueta": "b",
+    "rol": "alternativa"
+   }
+  ],
+  "nota_alternativas": "1 imagen(es) alternativa(s) del mismo género, verificadas con los mismos criterios, para elegir la mejor al ilustrar: b) Eggerelloides scaber [Zenodo, CC BY 4.0]. Se publica UNA; la elegida es la que hay que acreditar"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Eggerelloides",
+   "especie": "Eggerelloides scaber",
+   "url_imagen": "https://zenodo.org/api/records/13305647/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13305647",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Eggerelloides",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10180628&h=1912",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/56490eb0-4f47-4770-89cd-e26ce5644633",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Europe PMC (PMC OA)",
+   "nombre_buscado": "Eggerelloides",
+   "especie": "Eggerelloides scaber",
+   "url_imagen": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1aa3/7144591/f2c2b412d372/peerj-08-8839-g006.jpg",
+   "url_pagina": "https://europepmc.org/article/PMC/PMC7144591",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Eggerelloides",
+   "especie": "Eggerelloides scaber",
+   "url_imagen": "https://zenodo.org/api/records/10961662/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10961662",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "paneles": [
+  {
+   "genero": "Eggerelloides",
+   "nombre_buscado": "Eggerelloides",
+   "especie": "Eggerella advena",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10180628&h=1912",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/56490eb0-4f47-4770-89cd-e26ce5644633",
+   "titulo": "Eggerella advena CC1138",
+   "autor": "Jennifer Jett",
+   "descripcion": "Eggerella advena CC1138 lectotype specimen broken",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 1912,
+   "alto": 2551,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "56490eb0-4f47-4770-89cd-e26ce5644633",
+    "type": "mediarecords",
+    "etag": "570c1dfdd0009c06f85c8aa94db6230ce259dd44",
+    "data": {
+     "dc:source": "Specimen from Department of Paleobiology, NMNH, Smithsonian Institution",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "2551",
+     "dc:creator": "Jennifer Jett",
+     "dc:type": "image",
+     "dcterms:title": "Eggerella advena CC1138",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/349d6fcbf-2594-476f-8a2e-547998f8fcf3",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3fd1d3430-f595-4302-ba9d-e80776fe82df",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Eggerella advena CC1138 lectotype specimen broken",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10180628&h=1912",
+     "exif:PixelYDimension": "1912",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Eggerella advena",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 1912,
+     "uuid": "56490eb0-4f47-4770-89cd-e26ce5644633",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 2551,
+     "records": [
+      "66fdc986-873a-4aec-a9c8-89621bdb3af5"
+     ],
+     "etag": "570c1dfdd0009c06f85c8aa94db6230ce259dd44",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "1912",
+      "coreid": "http://n2t.net/ark:/65665/349d6fcbf-2594-476f-8a2e-547998f8fcf3",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3fd1d3430-f595-4302-ba9d-e80776fe82df",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3fd1d3430-f595-4302-ba9d-e80776fe82df"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Eggerella advena CC1138 lectotype specimen broken",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Paleobiology, NMNH, Smithsonian Institution",
+      "dc:creator": "Jennifer Jett",
+      "dcterms:title": "Eggerella advena CC1138",
+      "exif:PixelXDimension": "2551",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "66fdc986-873a-4aec-a9c8-89621bdb3af5"
+       ]
+      },
+      "idigbio:etag": "570c1dfdd0009c06f85c8aa94db6230ce259dd44",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10180628&h=1912",
+      "dwc:scientificName": "Eggerella advena",
+      "idigbio:uuid": "56490eb0-4f47-4770-89cd-e26ce5644633",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3fd1d3430-f595-4302-ba9d-e80776fe82df"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10180628&h=1912"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:11:56-05:00",
+   "nota_genero": "sustituida: la página de Zenodo no acredita la licencia al lector; la de iDigBio sí",
+   "obs_extra": [
+    "el ejemplar está etiquetado como «Eggerella advena» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Eggerelloides. Citar la imagen indicando ambas denominaciones"
+   ],
+   "taxon_fuente": {
+    "genero_api": "Eggerelloides",
+    "nombre_vigente": "Eggerella advena",
+    "etiqueta": "Eggerella advena",
+    "estado": "",
+    "campo": "iDigBio indexTerms.genus del registro de espécimen"
+   },
+   "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/56490eb0-4f47-4770-89cd-e26ce5644633",
+   "especie_vigente": "Eggerelloides advena (Cushman, 1922)",
+   "especie_etiqueta": "Eggerella advena (Cushman, 1922)",
+   "especie_autor": "(Cushman, 1922)",
+   "especie_estado": "unaccepted",
+   "especie_nota": "el nombre de la etiqueta está unaccepted en WoRMS; la combinación vigente es «Eggerelloides advena (Cushman, 1922)»",
+   "etiqueta": "a",
+   "rol": "principal"
+  },
+  {
+   "genero": "Eggerelloides",
+   "nombre_buscado": "Eggerelloides",
+   "especie": "Eggerelloides scaber",
+   "fuente": "Zenodo",
+   "institucion": "Zenodo",
+   "url_imagen": "https://zenodo.org/api/records/13305647/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13305647",
+   "titulo": "FIGURE 3 in Taxonomy, ecology and biogeographical trends of dominant benthic foraminifera species from an Atlantic-Mediterranean estuary (the Guadiana, southeast Portugal)",
+   "autor": "Camacho, S, Moura, D, Connor, S, Scott, DB, Boski, T",
+   "descripcion": "FIGURE 3. Scanning electron and light microscope micrographs of the foraminifera specimens. Scale bar equals 100 µm except where noted otherwhise; 1-2- Jadammina macrescens (Brady, 1870); 1- supplementary apertures view; 2- detail of supplementary apertures (scale bar = 50 µm); 3-4- Lepidodeuterammina plymouthensis Brönnimann and Whittaker, 1990; 3- dorsal view; 4- ventral view; 5-8- Lepidodeuterammina ochracea (Williamson, 1858); 5- dorsal view; 6- ventral view; 7- dorsal view of a smaller specimen; 8- ventral view of a smaller specimen; 9-10- Portatrochammina sp.; 9- dorsal view; 10- ventral",
+   "lic_texto": "cc-by-4.0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "2015",
+   "_crudo": {
+    "id": 13305647,
+    "license": {
+     "id": "cc-by-4.0"
+    },
+    "title": "FIGURE 3 in Taxonomy, ecology and biogeographical trends of dominant benthic foraminifera species from an Atlantic-Mediterranean estuary (the Guadiana, southeast Portugal)",
+    "creators": [
+     {
+      "name": "Camacho, S",
+      "affiliation": null
+     },
+     {
+      "name": "Moura, D",
+      "affiliation": null
+     },
+     {
+      "name": "Connor, S",
+      "affiliation": null
+     },
+     {
+      "name": "Scott, DB",
+      "affiliation": null
+     },
+     {
+      "name": "Boski, T",
+      "affiliation": null
+     }
+    ],
+    "file": "figure.png"
+   },
+   "lic_id": "CC BY 4.0",
+   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 2,
+   "requiere_atribucion": "Si",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 1,
+   "tipo_imagen": "MEB / SEM",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:01-05:00",
+   "etiqueta": "b",
+   "rol": "alternativa"
+  }
+ ],
+ "nota_paneles": "cada panel es una imagen distinta con su propia licencia y su propia respuesta cruda en _crudo; los de rol «alternativa» son opciones para elegir, no partes de una misma figura"
+}

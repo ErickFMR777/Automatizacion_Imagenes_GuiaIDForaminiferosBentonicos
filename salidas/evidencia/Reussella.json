@@ -1,0 +1,1795 @@
+{
+ "genero": "Reussella",
+ "fecha_verificacion": "2026-08-12T14:57:18-05:00",
+ "elegido": {
+  "genero": "Reussella",
+  "nombre_buscado": "Reussella",
+  "especie": "Reussella minima",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=10955220&h=1716",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/261a9aff-da69-4758-b65a-31439c3e6c43",
+  "titulo": "Reussella minima USNM CC 25664 syntypes",
+  "autor": "Loren Petruny",
+  "descripcion": "Reussella minima USNM CC 25664 syntypes",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 1716,
+  "alto": 1220,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "261a9aff-da69-4758-b65a-31439c3e6c43",
+   "type": "mediarecords",
+   "etag": "f07be842553ab19a2ddb6f50cb6f30f798ae5f94",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "2415",
+    "dc:creator": "Loren Petruny",
+    "dc:type": "image",
+    "dcterms:title": "Reussella minima USNM CC 25664 syntypes",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/33a86fe91-4373-4322-b1d6-70ffa5a1ac44",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m328839ecb-02ab-4a55-999e-6d4c702172b9",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Reussella minima USNM CC 25664 syntypes",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10955220&h=1716",
+    "exif:PixelYDimension": "1716",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Reussella minima",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 1716,
+    "uuid": "261a9aff-da69-4758-b65a-31439c3e6c43",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 2415,
+    "records": [
+     "aaaf8943-911e-4a2c-b8fe-35c3f608eece"
+    ],
+    "etag": "f07be842553ab19a2ddb6f50cb6f30f798ae5f94",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "1716",
+     "coreid": "http://n2t.net/ark:/65665/33a86fe91-4373-4322-b1d6-70ffa5a1ac44",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m328839ecb-02ab-4a55-999e-6d4c702172b9",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m328839ecb-02ab-4a55-999e-6d4c702172b9"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Reussella minima USNM CC 25664 syntypes",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Loren Petruny",
+     "dcterms:title": "Reussella minima USNM CC 25664 syntypes",
+     "exif:PixelXDimension": "2415",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "aaaf8943-911e-4a2c-b8fe-35c3f608eece"
+      ]
+     },
+     "idigbio:etag": "f07be842553ab19a2ddb6f50cb6f30f798ae5f94",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10955220&h=1716",
+     "dwc:scientificName": "Reussella minima",
+     "idigbio:uuid": "261a9aff-da69-4758-b65a-31439c3e6c43",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m328839ecb-02ab-4a55-999e-6d4c702172b9"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=10955220&h=1716"
+   },
+   "attribution": {
+    "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "name": "NMNH Paleobiology Specimen Records (USNM)",
+    "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+    "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+    "url": "http://collections.nmnh.si.edu/search/paleo/",
+    "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+    "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+    "contacts": [
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics Office",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Holly",
+      "last_name": "Little",
+      "role": "Collections Management",
+      "email": "littleh@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     }
+    ],
+    "data_rights": "CC0",
+    "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+    "totalCount": 743561
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (2415x1716) en https://ids.si.edu/ids/download?id=NMNH-ReussellaminimaCC25664syn.tif",
+  "fecha_verificacion": "2026-08-11T01:52:55-05:00",
+  "alt_vista_unica_url": "https://collections.nmnh.si.edu/media/?i=10700975&h=2000",
+  "alt_vista_unica_nivel": 2,
+  "alt_vista_unica_lic": "CC0 1.0",
+  "vistas_requeridas": 2,
+  "vistas_clase": "rectilineo",
+  "vistas_paneles": 2,
+  "vistas_prueba": "imagen",
+  "vistas_estado": "suficiente",
+  "nota_vistas": "imagen elegida por mostrar las 2 vistas que requiere una forma rectilineo; sustituye a una de vista única",
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/261a9aff-da69-4758-b65a-31439c3e6c43",
+  "snapshot_nota": "pendiente de archivar",
+  "_crudo_smithsonian": {
+   "id": "ld1-1643414855765-1643414873894-2",
+   "title": "Reussella minima Brotzen, 1936",
+   "media": {
+    "id": "media:NMNH-ReussellaminimaCC25664syn",
+    "guid": "http://n2t.net/ark:/65665/m328839ecb-02ab-4a55-999e-6d4c702172b9",
+    "type": "Images",
+    "idsId": "ark:/65665/m328839ecb02ab4a55999e6d4c702172b9",
+    "usage": {
+     "access": "CC0"
+    },
+    "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m328839ecb02ab4a55999e6d4c702172b9",
+    "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m328839ecb02ab4a55999e6d4c702172b9/90",
+    "altTextAccessibility": "",
+    "extDescrAccessibility": "",
+    "resources": [
+     {
+      "label": "High-resolution TIFF",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-ReussellaminimaCC25664syn.tif",
+      "width": 2415,
+      "height": 1716,
+      "dimensions": "2415x1716"
+     },
+     {
+      "label": "High-resolution JPEG",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-ReussellaminimaCC25664syn.jpg",
+      "width": 2415,
+      "height": 1716,
+      "dimensions": "2415x1716"
+     },
+     {
+      "label": "Screen Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-ReussellaminimaCC25664syn_screen"
+     },
+     {
+      "label": "Thumbnail Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-ReussellaminimaCC25664syn_thumb"
+     }
+    ]
+   },
+   "metadata_usage": {
+    "access": "CC0"
+   }
+  },
+  "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-ReussellaminimaCC25664syn.tif",
+  "snapshot": "",
+  "especie_vigente": "Reussella minima",
+  "especie_etiqueta": "Reussella minima",
+  "especie_autor": "",
+  "especie_estado": "no_resoluble",
+  "especie_nota": "WoRMS no reconoce «Reussella minima»; se conserva el nombre de la ficha",
+  "obs_extra": [
+   "el ejemplar está etiquetado como «Reussella minima» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Pyramidina. Citar la imagen indicando ambas denominaciones",
+   "REVISAR: el género declarado por la fuente (Pyramidina) no coincide con Reussella ni con sus sinónimos en WoRMS; confirmar la determinación antes de publicar"
+  ],
+  "taxon_fuente": {
+   "genero_api": "Pyramidina",
+   "nombre_vigente": "Reussella minima",
+   "etiqueta": "Reussella minima",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  },
+  "paneles": [
+   {
+    "genero": "Reussella",
+    "nombre_buscado": "Reussella",
+    "especie": "Reussella minima",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10955220&h=1716",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/261a9aff-da69-4758-b65a-31439c3e6c43",
+    "titulo": "Reussella minima USNM CC 25664 syntypes",
+    "autor": "Loren Petruny",
+    "descripcion": "Reussella minima USNM CC 25664 syntypes",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 1716,
+    "alto": 1220,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "261a9aff-da69-4758-b65a-31439c3e6c43",
+     "type": "mediarecords",
+     "etag": "f07be842553ab19a2ddb6f50cb6f30f798ae5f94",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "2415",
+      "dc:creator": "Loren Petruny",
+      "dc:type": "image",
+      "dcterms:title": "Reussella minima USNM CC 25664 syntypes",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/33a86fe91-4373-4322-b1d6-70ffa5a1ac44",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m328839ecb-02ab-4a55-999e-6d4c702172b9",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Reussella minima USNM CC 25664 syntypes",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10955220&h=1716",
+      "exif:PixelYDimension": "1716",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Reussella minima",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 1716,
+      "uuid": "261a9aff-da69-4758-b65a-31439c3e6c43",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 2415,
+      "records": [
+       "aaaf8943-911e-4a2c-b8fe-35c3f608eece"
+      ],
+      "etag": "f07be842553ab19a2ddb6f50cb6f30f798ae5f94",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "1716",
+       "coreid": "http://n2t.net/ark:/65665/33a86fe91-4373-4322-b1d6-70ffa5a1ac44",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m328839ecb-02ab-4a55-999e-6d4c702172b9",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m328839ecb-02ab-4a55-999e-6d4c702172b9"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Reussella minima USNM CC 25664 syntypes",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Loren Petruny",
+       "dcterms:title": "Reussella minima USNM CC 25664 syntypes",
+       "exif:PixelXDimension": "2415",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "aaaf8943-911e-4a2c-b8fe-35c3f608eece"
+        ]
+       },
+       "idigbio:etag": "f07be842553ab19a2ddb6f50cb6f30f798ae5f94",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10955220&h=1716",
+       "dwc:scientificName": "Reussella minima",
+       "idigbio:uuid": "261a9aff-da69-4758-b65a-31439c3e6c43",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m328839ecb-02ab-4a55-999e-6d4c702172b9"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10955220&h=1716"
+     },
+     "attribution": {
+      "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "name": "NMNH Paleobiology Specimen Records (USNM)",
+      "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+      "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+      "url": "http://collections.nmnh.si.edu/search/paleo/",
+      "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+      "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+      "contacts": [
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics and Data Science Center - Digital Stewardship",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       },
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics Office",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       },
+       {
+        "first_name": "Holly",
+        "last_name": "Little",
+        "role": "Collections Management",
+        "email": "littleh@si.edu"
+       },
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics and Data Science Center - Digital Stewardship",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       }
+      ],
+      "data_rights": "CC0",
+      "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+      "totalCount": 743561
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (2415x1716) en https://ids.si.edu/ids/download?id=NMNH-ReussellaminimaCC25664syn.tif",
+    "fecha_verificacion": "2026-08-11T01:52:55-05:00",
+    "alt_vista_unica_url": "https://collections.nmnh.si.edu/media/?i=10700975&h=2000",
+    "alt_vista_unica_nivel": 2,
+    "alt_vista_unica_lic": "CC0 1.0",
+    "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/261a9aff-da69-4758-b65a-31439c3e6c43",
+    "snapshot_nota": "pendiente de archivar",
+    "_crudo_smithsonian": {
+     "id": "ld1-1643414855765-1643414873894-2",
+     "title": "Reussella minima Brotzen, 1936",
+     "media": {
+      "id": "media:NMNH-ReussellaminimaCC25664syn",
+      "guid": "http://n2t.net/ark:/65665/m328839ecb-02ab-4a55-999e-6d4c702172b9",
+      "type": "Images",
+      "idsId": "ark:/65665/m328839ecb02ab4a55999e6d4c702172b9",
+      "usage": {
+       "access": "CC0"
+      },
+      "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m328839ecb02ab4a55999e6d4c702172b9",
+      "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m328839ecb02ab4a55999e6d4c702172b9/90",
+      "altTextAccessibility": "",
+      "extDescrAccessibility": "",
+      "resources": [
+       {
+        "label": "High-resolution TIFF",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-ReussellaminimaCC25664syn.tif",
+        "width": 2415,
+        "height": 1716,
+        "dimensions": "2415x1716"
+       },
+       {
+        "label": "High-resolution JPEG",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-ReussellaminimaCC25664syn.jpg",
+        "width": 2415,
+        "height": 1716,
+        "dimensions": "2415x1716"
+       },
+       {
+        "label": "Screen Image",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-ReussellaminimaCC25664syn_screen"
+       },
+       {
+        "label": "Thumbnail Image",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-ReussellaminimaCC25664syn_thumb"
+       }
+      ]
+     },
+     "metadata_usage": {
+      "access": "CC0"
+     }
+    },
+    "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-ReussellaminimaCC25664syn.tif",
+    "snapshot": "",
+    "especie_vigente": "Reussella minima",
+    "especie_etiqueta": "Reussella minima",
+    "especie_autor": "",
+    "especie_estado": "no_resoluble",
+    "especie_nota": "WoRMS no reconoce «Reussella minima»; se conserva el nombre de la ficha",
+    "obs_extra": [
+     "el ejemplar está etiquetado como «Reussella minima» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Pyramidina. Citar la imagen indicando ambas denominaciones",
+     "REVISAR: el género declarado por la fuente (Pyramidina) no coincide con Reussella ni con sus sinónimos en WoRMS; confirmar la determinación antes de publicar"
+    ],
+    "taxon_fuente": {
+     "genero_api": "Pyramidina",
+     "nombre_vigente": "Reussella minima",
+     "etiqueta": "Reussella minima",
+     "estado": "",
+     "campo": "iDigBio indexTerms.genus del registro de espécimen"
+    },
+    "etiqueta": "a",
+    "rol": "principal"
+   },
+   {
+    "genero": "Reussella",
+    "nombre_buscado": "Reussella",
+    "especie": "Reussella finlayi",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10955224&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/1e4c0369-c213-4997-baec-0dd30a0f2cbd",
+    "titulo": "Reussella finlayi USNM CC 64173 holotype",
+    "autor": "Loren Petruny",
+    "descripcion": "Reussella finlayi USNM CC 64173 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2461,
+    "alto": 1748,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "1e4c0369-c213-4997-baec-0dd30a0f2cbd",
+     "type": "mediarecords",
+     "etag": "59fb93c9bd8fee3ccc32a7ea043004e88e3d436f",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "1748",
+      "dc:creator": "Loren Petruny",
+      "dc:type": "image",
+      "dcterms:title": "Reussella finlayi USNM CC 64173 holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/3c17d7bba-3ee7-479a-beb5-36baf8042c80",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3c3a6b327-d257-464d-b93b-c31c126ff425",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Reussella finlayi USNM CC 64173 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10955224&h=2000",
+      "exif:PixelYDimension": "2461",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Reussella finlayi",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2461,
+      "uuid": "1e4c0369-c213-4997-baec-0dd30a0f2cbd",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 1748,
+      "records": [
+       "5fb80fa5-0a2b-4010-a02f-77a87db21f56"
+      ],
+      "etag": "59fb93c9bd8fee3ccc32a7ea043004e88e3d436f",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2461",
+       "coreid": "http://n2t.net/ark:/65665/3c17d7bba-3ee7-479a-beb5-36baf8042c80",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3c3a6b327-d257-464d-b93b-c31c126ff425",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3c3a6b327-d257-464d-b93b-c31c126ff425"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Reussella finlayi USNM CC 64173 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Loren Petruny",
+       "dcterms:title": "Reussella finlayi USNM CC 64173 holotype",
+       "exif:PixelXDimension": "1748",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "5fb80fa5-0a2b-4010-a02f-77a87db21f56"
+        ]
+       },
+       "idigbio:etag": "59fb93c9bd8fee3ccc32a7ea043004e88e3d436f",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10955224&h=2000",
+       "dwc:scientificName": "Reussella finlayi",
+       "idigbio:uuid": "1e4c0369-c213-4997-baec-0dd30a0f2cbd",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3c3a6b327-d257-464d-b93b-c31c126ff425"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10955224&h=2000"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:10-05:00",
+    "etiqueta": "b",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Reussella",
+    "nombre_buscado": "Reussella",
+    "especie": "Reussella spinulosa",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10955212&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/59545b3e-a856-4e61-9cce-557a2b418a6d",
+    "titulo": "Reussella spinulosa var. atlantica USNM CC 49169 holotype",
+    "autor": "Loren Petruny",
+    "descripcion": "Reussella spinulosa var. atlantica USNM CC 49169 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2478,
+    "alto": 1573,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "59545b3e-a856-4e61-9cce-557a2b418a6d",
+     "type": "mediarecords",
+     "etag": "c5fb12388beae1b34fd0a135132cacc4c6207200",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "1573",
+      "dc:creator": "Loren Petruny",
+      "dc:type": "image",
+      "dcterms:title": "Reussella spinulosa var. atlantica USNM CC 49169 holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/324dd1fd8-7959-4ba1-ac46-efe50960a07b",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3d3bcfafd-de60-4a02-89d6-512e7c9b96b2",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Reussella spinulosa var. atlantica USNM CC 49169 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10955212&h=2000",
+      "exif:PixelYDimension": "2478",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Reussella spinulosa var. atlantica",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2478,
+      "uuid": "59545b3e-a856-4e61-9cce-557a2b418a6d",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 1573,
+      "records": [
+       "ab52ab9f-5e66-4c75-a5b0-c251bd17a380"
+      ],
+      "etag": "c5fb12388beae1b34fd0a135132cacc4c6207200",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2478",
+       "coreid": "http://n2t.net/ark:/65665/324dd1fd8-7959-4ba1-ac46-efe50960a07b",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3d3bcfafd-de60-4a02-89d6-512e7c9b96b2",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3d3bcfafd-de60-4a02-89d6-512e7c9b96b2"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Reussella spinulosa var. atlantica USNM CC 49169 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Loren Petruny",
+       "dcterms:title": "Reussella spinulosa var. atlantica USNM CC 49169 holotype",
+       "exif:PixelXDimension": "1573",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "ab52ab9f-5e66-4c75-a5b0-c251bd17a380"
+        ]
+       },
+       "idigbio:etag": "c5fb12388beae1b34fd0a135132cacc4c6207200",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10955212&h=2000",
+       "dwc:scientificName": "Reussella spinulosa var. atlantica",
+       "idigbio:uuid": "59545b3e-a856-4e61-9cce-557a2b418a6d",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3d3bcfafd-de60-4a02-89d6-512e7c9b96b2"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10955212&h=2000"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:10-05:00",
+    "etiqueta": "c",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Reussella",
+    "nombre_buscado": "Reussella",
+    "especie": "Reussella pulchra",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10955216&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/f05bf223-c1f2-499b-b01a-8c93b8b50748",
+    "titulo": "Reussella pulchra USNM CC 44160 holotype",
+    "autor": "Loren Petruny",
+    "descripcion": "Reussella pulchra USNM CC 44160 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2242,
+    "alto": 1722,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "f05bf223-c1f2-499b-b01a-8c93b8b50748",
+     "type": "mediarecords",
+     "etag": "bfc2d7ef824f42be2c4756f3c1d50a3f05f6f0de",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "1722",
+      "dc:creator": "Loren Petruny",
+      "dc:type": "image",
+      "dcterms:title": "Reussella pulchra USNM CC 44160 holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/3fd7dd091-c0e2-4d58-bd3d-7a61c6145c66",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3ddaf6244-f466-463c-8466-9f050422b3a0",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Reussella pulchra USNM CC 44160 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10955216&h=2000",
+      "exif:PixelYDimension": "2242",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Reussella pulchra",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2242,
+      "uuid": "f05bf223-c1f2-499b-b01a-8c93b8b50748",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 1722,
+      "records": [
+       "c612fceb-af0d-47f7-b1eb-cc46f7e7734c"
+      ],
+      "etag": "bfc2d7ef824f42be2c4756f3c1d50a3f05f6f0de",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2242",
+       "coreid": "http://n2t.net/ark:/65665/3fd7dd091-c0e2-4d58-bd3d-7a61c6145c66",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3ddaf6244-f466-463c-8466-9f050422b3a0",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3ddaf6244-f466-463c-8466-9f050422b3a0"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Reussella pulchra USNM CC 44160 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Loren Petruny",
+       "dcterms:title": "Reussella pulchra USNM CC 44160 holotype",
+       "exif:PixelXDimension": "1722",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "c612fceb-af0d-47f7-b1eb-cc46f7e7734c"
+        ]
+       },
+       "idigbio:etag": "bfc2d7ef824f42be2c4756f3c1d50a3f05f6f0de",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10955216&h=2000",
+       "dwc:scientificName": "Reussella pulchra",
+       "idigbio:uuid": "f05bf223-c1f2-499b-b01a-8c93b8b50748",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3ddaf6244-f466-463c-8466-9f050422b3a0"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10955216&h=2000"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:10-05:00",
+    "etiqueta": "d",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Reussella",
+    "nombre_buscado": "Reussella",
+    "especie": "Reussella rectimargo",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10955214&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/9752d69f-9b83-42bf-8ec1-37ca6f18b5ad",
+    "titulo": "Reussella rectimargo var. hebetata USNM CC 1205 holotype 1",
+    "autor": "Loren Petruny",
+    "descripcion": "Reussella rectimargo var. hebetata USNM CC 1205 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2329,
+    "alto": 1616,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "9752d69f-9b83-42bf-8ec1-37ca6f18b5ad",
+     "type": "mediarecords",
+     "etag": "45ebef86969767ccd64517919c65a48b0b2c1802",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "1616",
+      "dc:creator": "Loren Petruny",
+      "dc:type": "image",
+      "dcterms:title": "Reussella rectimargo var. hebetata USNM CC 1205 holotype 1",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/3ec56e40b-cdb8-4e63-94f1-b875335af8af",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m35d2dd041-7724-46ac-bf5b-f99e9125e68e",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Reussella rectimargo var. hebetata USNM CC 1205 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10955214&h=2000",
+      "exif:PixelYDimension": "2329",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Reussella rectimargo var. hebetata",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2329,
+      "uuid": "9752d69f-9b83-42bf-8ec1-37ca6f18b5ad",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 1616,
+      "records": [
+       "baacf29a-5da7-4da2-84d8-616a8317e6ee"
+      ],
+      "etag": "45ebef86969767ccd64517919c65a48b0b2c1802",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2329",
+       "coreid": "http://n2t.net/ark:/65665/3ec56e40b-cdb8-4e63-94f1-b875335af8af",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m35d2dd041-7724-46ac-bf5b-f99e9125e68e",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m35d2dd041-7724-46ac-bf5b-f99e9125e68e"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Reussella rectimargo var. hebetata USNM CC 1205 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Loren Petruny",
+       "dcterms:title": "Reussella rectimargo var. hebetata USNM CC 1205 holotype 1",
+       "exif:PixelXDimension": "1616",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "baacf29a-5da7-4da2-84d8-616a8317e6ee"
+        ]
+       },
+       "idigbio:etag": "45ebef86969767ccd64517919c65a48b0b2c1802",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10955214&h=2000",
+       "dwc:scientificName": "Reussella rectimargo var. hebetata",
+       "idigbio:uuid": "9752d69f-9b83-42bf-8ec1-37ca6f18b5ad",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m35d2dd041-7724-46ac-bf5b-f99e9125e68e"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10955214&h=2000"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:10-05:00",
+    "etiqueta": "e",
+    "rol": "alternativa"
+   }
+  ],
+  "nota_alternativas": "4 imagen(es) alternativa(s) del mismo género, verificadas con los mismos criterios, para elegir la mejor al ilustrar: b) Reussella finlayi [iDigBio, CC0 1.0]; c) Reussella spinulosa [iDigBio, CC0 1.0]; d) Reussella pulchra [iDigBio, CC0 1.0]; e) Reussella rectimargo [iDigBio, CC0 1.0]. Se publica UNA; la elegida es la que hay que acreditar"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Reussella",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10700975&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/f20485ef-544c-4dda-8e27-14db064b7abc",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Reussella",
+   "especie": "Reussella finlayi",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10955224&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/1e4c0369-c213-4997-baec-0dd30a0f2cbd",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Reussella",
+   "especie": "Reussella finlayi",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-ReussellafinlayiCC64173holo1.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3c17d7bba-3ee7-479a-beb5-36baf8042c80",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Reussella",
+   "especie": "Reussella minima",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-ReussellaminimaCC25664syn.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/33a86fe91-4373-4322-b1d6-70ffa5a1ac44",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Reussella",
+   "especie": "Reussella spinulosa",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10955212&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/59545b3e-a856-4e61-9cce-557a2b418a6d",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Reussella",
+   "especie": "Reussella spinulosa",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-ReussellaspinulosaatlanticaCC49169holo1.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/324dd1fd8-7959-4ba1-ac46-efe50960a07b",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Reussella",
+   "especie": "Reussella pulchra",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10955216&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/f05bf223-c1f2-499b-b01a-8c93b8b50748",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Reussella",
+   "especie": "Reussella pulchra",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-ReussellapulchraCC44160holo1.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3fd7dd091-c0e2-4d58-bd3d-7a61c6145c66",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Reussella",
+   "especie": "Reussella rectimargo",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10955214&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/9752d69f-9b83-42bf-8ec1-37ca6f18b5ad",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Reussella",
+   "especie": "Reussella rectimargo",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-ReussellarectimargohebetataCC1205holo1.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3ec56e40b-cdb8-4e63-94f1-b875335af8af",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Reussella",
+   "especie": "Reussella californica",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10955229&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/08831e2c-b7a2-4168-9f72-97b5391de606",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Reussella",
+   "especie": "Reussella californica",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-ReussellacalifornicaCC42252holo1.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/302e08a5b-f326-4f50-859d-6088c0cbd0c0",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "paneles": [
+  {
+   "genero": "Reussella",
+   "nombre_buscado": "Reussella",
+   "especie": "Reussella minima",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10955220&h=1716",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/261a9aff-da69-4758-b65a-31439c3e6c43",
+   "titulo": "Reussella minima USNM CC 25664 syntypes",
+   "autor": "Loren Petruny",
+   "descripcion": "Reussella minima USNM CC 25664 syntypes",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 1716,
+   "alto": 1220,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "261a9aff-da69-4758-b65a-31439c3e6c43",
+    "type": "mediarecords",
+    "etag": "f07be842553ab19a2ddb6f50cb6f30f798ae5f94",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "2415",
+     "dc:creator": "Loren Petruny",
+     "dc:type": "image",
+     "dcterms:title": "Reussella minima USNM CC 25664 syntypes",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/33a86fe91-4373-4322-b1d6-70ffa5a1ac44",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m328839ecb-02ab-4a55-999e-6d4c702172b9",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Reussella minima USNM CC 25664 syntypes",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10955220&h=1716",
+     "exif:PixelYDimension": "1716",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Reussella minima",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 1716,
+     "uuid": "261a9aff-da69-4758-b65a-31439c3e6c43",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 2415,
+     "records": [
+      "aaaf8943-911e-4a2c-b8fe-35c3f608eece"
+     ],
+     "etag": "f07be842553ab19a2ddb6f50cb6f30f798ae5f94",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "1716",
+      "coreid": "http://n2t.net/ark:/65665/33a86fe91-4373-4322-b1d6-70ffa5a1ac44",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m328839ecb-02ab-4a55-999e-6d4c702172b9",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m328839ecb-02ab-4a55-999e-6d4c702172b9"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Reussella minima USNM CC 25664 syntypes",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Loren Petruny",
+      "dcterms:title": "Reussella minima USNM CC 25664 syntypes",
+      "exif:PixelXDimension": "2415",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "aaaf8943-911e-4a2c-b8fe-35c3f608eece"
+       ]
+      },
+      "idigbio:etag": "f07be842553ab19a2ddb6f50cb6f30f798ae5f94",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10955220&h=1716",
+      "dwc:scientificName": "Reussella minima",
+      "idigbio:uuid": "261a9aff-da69-4758-b65a-31439c3e6c43",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m328839ecb-02ab-4a55-999e-6d4c702172b9"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10955220&h=1716"
+    },
+    "attribution": {
+     "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "name": "NMNH Paleobiology Specimen Records (USNM)",
+     "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+     "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+     "url": "http://collections.nmnh.si.edu/search/paleo/",
+     "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+     "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+     "contacts": [
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics and Data Science Center - Digital Stewardship",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      },
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics Office",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      },
+      {
+       "first_name": "Holly",
+       "last_name": "Little",
+       "role": "Collections Management",
+       "email": "littleh@si.edu"
+      },
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics and Data Science Center - Digital Stewardship",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      }
+     ],
+     "data_rights": "CC0",
+     "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+     "totalCount": 743561
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (2415x1716) en https://ids.si.edu/ids/download?id=NMNH-ReussellaminimaCC25664syn.tif",
+   "fecha_verificacion": "2026-08-11T01:52:55-05:00",
+   "alt_vista_unica_url": "https://collections.nmnh.si.edu/media/?i=10700975&h=2000",
+   "alt_vista_unica_nivel": 2,
+   "alt_vista_unica_lic": "CC0 1.0",
+   "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/261a9aff-da69-4758-b65a-31439c3e6c43",
+   "snapshot_nota": "pendiente de archivar",
+   "_crudo_smithsonian": {
+    "id": "ld1-1643414855765-1643414873894-2",
+    "title": "Reussella minima Brotzen, 1936",
+    "media": {
+     "id": "media:NMNH-ReussellaminimaCC25664syn",
+     "guid": "http://n2t.net/ark:/65665/m328839ecb-02ab-4a55-999e-6d4c702172b9",
+     "type": "Images",
+     "idsId": "ark:/65665/m328839ecb02ab4a55999e6d4c702172b9",
+     "usage": {
+      "access": "CC0"
+     },
+     "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m328839ecb02ab4a55999e6d4c702172b9",
+     "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m328839ecb02ab4a55999e6d4c702172b9/90",
+     "altTextAccessibility": "",
+     "extDescrAccessibility": "",
+     "resources": [
+      {
+       "label": "High-resolution TIFF",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-ReussellaminimaCC25664syn.tif",
+       "width": 2415,
+       "height": 1716,
+       "dimensions": "2415x1716"
+      },
+      {
+       "label": "High-resolution JPEG",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-ReussellaminimaCC25664syn.jpg",
+       "width": 2415,
+       "height": 1716,
+       "dimensions": "2415x1716"
+      },
+      {
+       "label": "Screen Image",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-ReussellaminimaCC25664syn_screen"
+      },
+      {
+       "label": "Thumbnail Image",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-ReussellaminimaCC25664syn_thumb"
+      }
+     ]
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   },
+   "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-ReussellaminimaCC25664syn.tif",
+   "snapshot": "",
+   "especie_vigente": "Reussella minima",
+   "especie_etiqueta": "Reussella minima",
+   "especie_autor": "",
+   "especie_estado": "no_resoluble",
+   "especie_nota": "WoRMS no reconoce «Reussella minima»; se conserva el nombre de la ficha",
+   "obs_extra": [
+    "el ejemplar está etiquetado como «Reussella minima» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Pyramidina. Citar la imagen indicando ambas denominaciones",
+    "REVISAR: el género declarado por la fuente (Pyramidina) no coincide con Reussella ni con sus sinónimos en WoRMS; confirmar la determinación antes de publicar"
+   ],
+   "taxon_fuente": {
+    "genero_api": "Pyramidina",
+    "nombre_vigente": "Reussella minima",
+    "etiqueta": "Reussella minima",
+    "estado": "",
+    "campo": "iDigBio indexTerms.genus del registro de espécimen"
+   },
+   "etiqueta": "a",
+   "rol": "principal"
+  },
+  {
+   "genero": "Reussella",
+   "nombre_buscado": "Reussella",
+   "especie": "Reussella finlayi",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10955224&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/1e4c0369-c213-4997-baec-0dd30a0f2cbd",
+   "titulo": "Reussella finlayi USNM CC 64173 holotype",
+   "autor": "Loren Petruny",
+   "descripcion": "Reussella finlayi USNM CC 64173 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2461,
+   "alto": 1748,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "1e4c0369-c213-4997-baec-0dd30a0f2cbd",
+    "type": "mediarecords",
+    "etag": "59fb93c9bd8fee3ccc32a7ea043004e88e3d436f",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "1748",
+     "dc:creator": "Loren Petruny",
+     "dc:type": "image",
+     "dcterms:title": "Reussella finlayi USNM CC 64173 holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/3c17d7bba-3ee7-479a-beb5-36baf8042c80",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3c3a6b327-d257-464d-b93b-c31c126ff425",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Reussella finlayi USNM CC 64173 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10955224&h=2000",
+     "exif:PixelYDimension": "2461",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Reussella finlayi",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2461,
+     "uuid": "1e4c0369-c213-4997-baec-0dd30a0f2cbd",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 1748,
+     "records": [
+      "5fb80fa5-0a2b-4010-a02f-77a87db21f56"
+     ],
+     "etag": "59fb93c9bd8fee3ccc32a7ea043004e88e3d436f",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2461",
+      "coreid": "http://n2t.net/ark:/65665/3c17d7bba-3ee7-479a-beb5-36baf8042c80",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3c3a6b327-d257-464d-b93b-c31c126ff425",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3c3a6b327-d257-464d-b93b-c31c126ff425"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Reussella finlayi USNM CC 64173 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Loren Petruny",
+      "dcterms:title": "Reussella finlayi USNM CC 64173 holotype",
+      "exif:PixelXDimension": "1748",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "5fb80fa5-0a2b-4010-a02f-77a87db21f56"
+       ]
+      },
+      "idigbio:etag": "59fb93c9bd8fee3ccc32a7ea043004e88e3d436f",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10955224&h=2000",
+      "dwc:scientificName": "Reussella finlayi",
+      "idigbio:uuid": "1e4c0369-c213-4997-baec-0dd30a0f2cbd",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3c3a6b327-d257-464d-b93b-c31c126ff425"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10955224&h=2000"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:10-05:00",
+   "etiqueta": "b",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Reussella",
+   "nombre_buscado": "Reussella",
+   "especie": "Reussella spinulosa",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10955212&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/59545b3e-a856-4e61-9cce-557a2b418a6d",
+   "titulo": "Reussella spinulosa var. atlantica USNM CC 49169 holotype",
+   "autor": "Loren Petruny",
+   "descripcion": "Reussella spinulosa var. atlantica USNM CC 49169 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2478,
+   "alto": 1573,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "59545b3e-a856-4e61-9cce-557a2b418a6d",
+    "type": "mediarecords",
+    "etag": "c5fb12388beae1b34fd0a135132cacc4c6207200",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "1573",
+     "dc:creator": "Loren Petruny",
+     "dc:type": "image",
+     "dcterms:title": "Reussella spinulosa var. atlantica USNM CC 49169 holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/324dd1fd8-7959-4ba1-ac46-efe50960a07b",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3d3bcfafd-de60-4a02-89d6-512e7c9b96b2",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Reussella spinulosa var. atlantica USNM CC 49169 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10955212&h=2000",
+     "exif:PixelYDimension": "2478",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Reussella spinulosa var. atlantica",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2478,
+     "uuid": "59545b3e-a856-4e61-9cce-557a2b418a6d",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 1573,
+     "records": [
+      "ab52ab9f-5e66-4c75-a5b0-c251bd17a380"
+     ],
+     "etag": "c5fb12388beae1b34fd0a135132cacc4c6207200",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2478",
+      "coreid": "http://n2t.net/ark:/65665/324dd1fd8-7959-4ba1-ac46-efe50960a07b",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3d3bcfafd-de60-4a02-89d6-512e7c9b96b2",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3d3bcfafd-de60-4a02-89d6-512e7c9b96b2"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Reussella spinulosa var. atlantica USNM CC 49169 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Loren Petruny",
+      "dcterms:title": "Reussella spinulosa var. atlantica USNM CC 49169 holotype",
+      "exif:PixelXDimension": "1573",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "ab52ab9f-5e66-4c75-a5b0-c251bd17a380"
+       ]
+      },
+      "idigbio:etag": "c5fb12388beae1b34fd0a135132cacc4c6207200",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10955212&h=2000",
+      "dwc:scientificName": "Reussella spinulosa var. atlantica",
+      "idigbio:uuid": "59545b3e-a856-4e61-9cce-557a2b418a6d",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3d3bcfafd-de60-4a02-89d6-512e7c9b96b2"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10955212&h=2000"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:10-05:00",
+   "etiqueta": "c",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Reussella",
+   "nombre_buscado": "Reussella",
+   "especie": "Reussella pulchra",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10955216&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/f05bf223-c1f2-499b-b01a-8c93b8b50748",
+   "titulo": "Reussella pulchra USNM CC 44160 holotype",
+   "autor": "Loren Petruny",
+   "descripcion": "Reussella pulchra USNM CC 44160 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2242,
+   "alto": 1722,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "f05bf223-c1f2-499b-b01a-8c93b8b50748",
+    "type": "mediarecords",
+    "etag": "bfc2d7ef824f42be2c4756f3c1d50a3f05f6f0de",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "1722",
+     "dc:creator": "Loren Petruny",
+     "dc:type": "image",
+     "dcterms:title": "Reussella pulchra USNM CC 44160 holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/3fd7dd091-c0e2-4d58-bd3d-7a61c6145c66",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3ddaf6244-f466-463c-8466-9f050422b3a0",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Reussella pulchra USNM CC 44160 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10955216&h=2000",
+     "exif:PixelYDimension": "2242",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Reussella pulchra",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2242,
+     "uuid": "f05bf223-c1f2-499b-b01a-8c93b8b50748",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 1722,
+     "records": [
+      "c612fceb-af0d-47f7-b1eb-cc46f7e7734c"
+     ],
+     "etag": "bfc2d7ef824f42be2c4756f3c1d50a3f05f6f0de",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2242",
+      "coreid": "http://n2t.net/ark:/65665/3fd7dd091-c0e2-4d58-bd3d-7a61c6145c66",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3ddaf6244-f466-463c-8466-9f050422b3a0",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3ddaf6244-f466-463c-8466-9f050422b3a0"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Reussella pulchra USNM CC 44160 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Loren Petruny",
+      "dcterms:title": "Reussella pulchra USNM CC 44160 holotype",
+      "exif:PixelXDimension": "1722",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "c612fceb-af0d-47f7-b1eb-cc46f7e7734c"
+       ]
+      },
+      "idigbio:etag": "bfc2d7ef824f42be2c4756f3c1d50a3f05f6f0de",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10955216&h=2000",
+      "dwc:scientificName": "Reussella pulchra",
+      "idigbio:uuid": "f05bf223-c1f2-499b-b01a-8c93b8b50748",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3ddaf6244-f466-463c-8466-9f050422b3a0"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10955216&h=2000"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:10-05:00",
+   "etiqueta": "d",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Reussella",
+   "nombre_buscado": "Reussella",
+   "especie": "Reussella rectimargo",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10955214&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/9752d69f-9b83-42bf-8ec1-37ca6f18b5ad",
+   "titulo": "Reussella rectimargo var. hebetata USNM CC 1205 holotype 1",
+   "autor": "Loren Petruny",
+   "descripcion": "Reussella rectimargo var. hebetata USNM CC 1205 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2329,
+   "alto": 1616,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "9752d69f-9b83-42bf-8ec1-37ca6f18b5ad",
+    "type": "mediarecords",
+    "etag": "45ebef86969767ccd64517919c65a48b0b2c1802",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "1616",
+     "dc:creator": "Loren Petruny",
+     "dc:type": "image",
+     "dcterms:title": "Reussella rectimargo var. hebetata USNM CC 1205 holotype 1",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/3ec56e40b-cdb8-4e63-94f1-b875335af8af",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m35d2dd041-7724-46ac-bf5b-f99e9125e68e",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Reussella rectimargo var. hebetata USNM CC 1205 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10955214&h=2000",
+     "exif:PixelYDimension": "2329",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Reussella rectimargo var. hebetata",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2329,
+     "uuid": "9752d69f-9b83-42bf-8ec1-37ca6f18b5ad",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 1616,
+     "records": [
+      "baacf29a-5da7-4da2-84d8-616a8317e6ee"
+     ],
+     "etag": "45ebef86969767ccd64517919c65a48b0b2c1802",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2329",
+      "coreid": "http://n2t.net/ark:/65665/3ec56e40b-cdb8-4e63-94f1-b875335af8af",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m35d2dd041-7724-46ac-bf5b-f99e9125e68e",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m35d2dd041-7724-46ac-bf5b-f99e9125e68e"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Reussella rectimargo var. hebetata USNM CC 1205 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Loren Petruny",
+      "dcterms:title": "Reussella rectimargo var. hebetata USNM CC 1205 holotype 1",
+      "exif:PixelXDimension": "1616",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "baacf29a-5da7-4da2-84d8-616a8317e6ee"
+       ]
+      },
+      "idigbio:etag": "45ebef86969767ccd64517919c65a48b0b2c1802",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10955214&h=2000",
+      "dwc:scientificName": "Reussella rectimargo var. hebetata",
+      "idigbio:uuid": "9752d69f-9b83-42bf-8ec1-37ca6f18b5ad",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m35d2dd041-7724-46ac-bf5b-f99e9125e68e"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10955214&h=2000"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:10-05:00",
+   "etiqueta": "e",
+   "rol": "alternativa"
+  }
+ ],
+ "nota_paneles": "cada panel es una imagen distinta con su propia licencia y su propia respuesta cruda en _crudo; los de rol «alternativa» son opciones para elegir, no partes de una misma figura"
+}

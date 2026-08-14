@@ -1,0 +1,138 @@
+{
+ "genero": "Discammina",
+ "fecha_verificacion": "2026-07-29T23:43:31-05:00",
+ "elegido": {
+  "genero": "Discammina",
+  "nombre_buscado": "Discammina",
+  "especie": "Discammina eocenica",
+  "fuente": "iDigBio",
+  "institucion": "",
+  "url_imagen": "http://calphotos.berkeley.edu/imgs/512x768/0000_0000/0405/0983.jpeg",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/5ae2d341-7283-4ef1-a5b5-aed3f830c8e5",
+  "titulo": "Photograph of specimen.",
+  "autor": "University of California Museum of Paleontology",
+  "descripcion": "Photograph of specimen.",
+  "lic_texto": "",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "5ae2d341-7283-4ef1-a5b5-aed3f830c8e5",
+   "type": "mediarecords",
+   "etag": "236516082b4da130b677db90eddd7cb6960cea19",
+   "data": {
+    "ac:furtherInformationURL": "http://calphotos.berkeley.edu/cgi/img_query?seq_num=162412&one=T",
+    "dc:creator": "University of California Museum of Paleontology",
+    "dc:type": "image",
+    "dcterms:title": "Photograph of specimen.",
+    "ac:digitizationDate": "2005-04-20",
+    "dc:format": "image/jpeg",
+    "coreid": "urn:catalog:UCMP:M:41031",
+    "dcterms:identifier": "urn:CalPhotos:UCMP:0000+0000+0405+0983",
+    "xmpRights:Owner": "University of California Museum of Paleontology",
+    "dcterms:rights": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "dcterms:description": "Photograph of specimen.",
+    "ac:accessURI": "http://calphotos.berkeley.edu/imgs/512x768/0000_0000/0405/0983.jpeg"
+   },
+   "indexTerms": {
+    "hasSpecimen": true,
+    "uuid": "5ae2d341-7283-4ef1-a5b5-aed3f830c8e5",
+    "format": "image/jpeg",
+    "recordset": "5ab348ab-439a-4697-925c-d6abe0c09b92",
+    "dqs": 0.2727272727272727,
+    "mediatype": "images",
+    "records": [
+     "3cfb5faa-0a4f-4f36-a916-2d74b7e13fc2"
+    ],
+    "etag": "236516082b4da130b677db90eddd7cb6960cea19",
+    "flags": [
+     "dwc_basisofrecord_invalid"
+    ],
+    "indexData": {
+     "idigbio:parent": "5ab348ab-439a-4697-925c-d6abe0c09b92",
+     "ac:furtherInformationURL": "http://calphotos.berkeley.edu/cgi/img_query?seq_num=162412&one=T",
+     "dc:creator": "University of California Museum of Paleontology",
+     "dc:type": "image",
+     "dcterms:title": "Photograph of specimen.",
+     "idigbio:uuid": "5ae2d341-7283-4ef1-a5b5-aed3f830c8e5",
+     "ac:digitizationDate": "2005-04-20",
+     "dc:format": "image/jpeg",
+     "coreid": "urn:catalog:UCMP:M:41031",
+     "dcterms:identifier": "urn:CalPhotos:UCMP:0000+0000+0405+0983",
+     "xmpRights:Owner": "University of California Museum of Paleontology",
+     "idigbio:etag": "236516082b4da130b677db90eddd7cb6960cea19",
+     "dcterms:rights": "https://creativecommons.org/licenses/by/4.0/legalcode",
+     "idigbio:dateModified": "2023-01-11T01:00:56.855069",
+     "dcterms:description": "Photograph of specimen.",
+     "ac:accessURI": "http://calphotos.berkeley.edu/imgs/512x768/0000_0000/0405/0983.jpeg",
+     "idigbio:recordIds": [
+      "5ab348ab-439a-4697-925c-d6abe0c09b92\\media\\urn:calphotos:ucmp:0000+0000+0405+0983"
+     ],
+     "idigbio:siblings": {
+      "record": [
+       "3cfb5faa-0a4f-4f36-a916-2d74b7e13fc2"
+      ]
+     }
+    },
+    "recordids": [
+     "5ab348ab-439a-4697-925c-d6abe0c09b92\\media\\urn:calphotos:ucmp:0000+0000+0405+0983"
+    ],
+    "type": "image",
+    "datemodified": "2023-01-11T01:00:56.855069+00:00",
+    "accessuri": "http://calphotos.berkeley.edu/imgs/512x768/0000_0000/0405/0983.jpeg"
+   }
+  },
+  "lic_id": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 2,
+  "requiere_atribucion": "Si",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:11:54-05:00",
+  "snapshot": "https://web.archive.org/web/20260729035928/https://www.gbif.org/occurrence/1061166826",
+  "snapshot_nota": "instantánea solicitada en esta verificación",
+  "taxon_fuente": {
+   "genero_api": "Discammina",
+   "nombre_vigente": "Discammina eocenica",
+   "etiqueta": "Discammina eocenica",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  },
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/5ae2d341-7283-4ef1-a5b5-aed3f830c8e5"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Discammina",
+   "especie": "",
+   "url_imagen": "http://calphotos.berkeley.edu/imgs/512x768/0000_0000/0405/0983.jpeg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/5ae2d341-7283-4ef1-a5b5-aed3f830c8e5",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "correcciones": [
+  {
+   "fecha": "2026-07-30T12:09:07-05:00",
+   "motivo": "se corrigió la página fuente para que declare la licencia de la imagen (paso 18b)",
+   "campos": {
+    "url_licencia_api": {
+     "antes": null,
+     "ahora": "https://search.idigbio.org/v2/view/mediarecords/5ae2d341-7283-4ef1-a5b5-aed3f830c8e5"
+    }
+   }
+  }
+ ]
+}

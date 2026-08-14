@@ -1,0 +1,1656 @@
+{
+ "offset": 0,
+ "limit": 5,
+ "endOfRecords": false,
+ "count": 847,
+ "results": [
+  {
+   "key": 5909089309,
+   "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+   "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+   "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+   "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+   "publishingCountry": "NZ",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-07-23T01:15:24.946+00:00",
+   "lastParsed": "2026-07-23T15:22:23.353+00:00",
+   "crawlId": 601,
+   "extensions": {
+    "http://rs.gbif.org/terms/1.0/Multimedia": [
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/creator": "D. J. King",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "531159875",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/rightsHolder": "D. J. King",
+      "http://purl.org/dc/terms/created": "2025-07-05T03:00:49Z",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/531159875",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/531159875/original.jpg",
+      "http://purl.org/dc/terms/format": "image/jpeg"
+     },
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/creator": "D. J. King",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "531159895",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/rightsHolder": "D. J. King",
+      "http://purl.org/dc/terms/created": "2025-07-05T03:00:49Z",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/531159895",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/531159895/original.jpg",
+      "http://purl.org/dc/terms/format": "image/jpeg"
+     },
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/creator": "D. J. King",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "531159912",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/rightsHolder": "D. J. King",
+      "http://purl.org/dc/terms/created": "2025-07-05T03:00:49Z",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/531159912",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/531159912/original.jpg",
+      "http://purl.org/dc/terms/format": "image/jpeg"
+     },
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/creator": "D. J. King",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "531159927",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/rightsHolder": "D. J. King",
+      "http://purl.org/dc/terms/created": "2025-07-05T03:00:49Z",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/531159927",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/531159927/original.jpg",
+      "http://purl.org/dc/terms/format": "image/jpeg"
+     },
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/creator": "D. J. King",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "531159936",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/rightsHolder": "D. J. King",
+      "http://purl.org/dc/terms/created": "2025-07-05T03:00:49Z",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/531159936",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/531159936/original.jpg",
+      "http://purl.org/dc/terms/format": "image/jpeg"
+     }
+    ]
+   },
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "occurrenceStatus": "PRESENT",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "7F822",
+      "name": "Uvigerina peregrina Cushman, 1923",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "authorship": "Cushman, 1923",
+      "genericName": "Uvigerina",
+      "specificEpithet": "peregrina",
+      "formattedName": "<i>Uvigerina</i> <i>peregrina</i> Cushman, 1923"
+     },
+     "acceptedUsage": {
+      "key": "7F822",
+      "name": "Uvigerina peregrina Cushman, 1923",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "authorship": "Cushman, 1923",
+      "genericName": "Uvigerina",
+      "specificEpithet": "peregrina",
+      "formattedName": "<i>Uvigerina</i> <i>peregrina</i> Cushman, 1923"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "C",
+       "name": "Chromista",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "D3MRQ",
+       "name": "Harosa",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "D3N3C",
+       "name": "Rhizaria",
+       "rank": "INFRAKINGDOM"
+      },
+      {
+       "key": "B8VD3",
+       "name": "Foraminifera",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7NFS5",
+       "name": "Globothalamea",
+       "rank": "CLASS"
+      },
+      {
+       "key": "7ZSTR",
+       "name": "Rotaliana",
+       "rank": "SUBCLASS"
+      },
+      {
+       "key": "BW9TB",
+       "name": "Rotaliida",
+       "rank": "ORDER"
+      },
+      {
+       "key": "7NGKC",
+       "name": "Cassidulinoidea",
+       "rank": "SUPERFAMILY"
+      },
+      {
+       "key": "7NLHL",
+       "name": "Uvigerinidae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "7ZTCT",
+       "name": "Uvigerininae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "7Q622",
+       "name": "Uvigerina",
+       "rank": "GENUS"
+      },
+      {
+       "key": "7F822",
+       "name": "Uvigerina peregrina",
+       "rank": "SPECIES"
+      }
+     ],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "7519513",
+      "name": "Uvigerina peregrina Cushman, 1923",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "authorship": "Cushman, 1923",
+      "genericName": "Uvigerina",
+      "specificEpithet": "peregrina",
+      "formattedName": "<i>Uvigerina</i> <i>peregrina</i> Cushman, 1923"
+     },
+     "acceptedUsage": {
+      "key": "7519513",
+      "name": "Uvigerina peregrina Cushman, 1923",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "authorship": "Cushman, 1923",
+      "genericName": "Uvigerina",
+      "specificEpithet": "peregrina",
+      "formattedName": "<i>Uvigerina</i> <i>peregrina</i> Cushman, 1923"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "4",
+       "name": "Chromista",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "8376456",
+       "name": "Foraminifera",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7434778",
+       "name": "Globothalamea",
+       "rank": "CLASS"
+      },
+      {
+       "key": "7692889",
+       "name": "Rotaliida",
+       "rank": "ORDER"
+      },
+      {
+       "key": "8277186",
+       "name": "Uvigerinidae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "8059326",
+       "name": "Uvigerina",
+       "rank": "GENUS"
+      },
+      {
+       "key": "7519513",
+       "name": "Uvigerina peregrina",
+       "rank": "SPECIES"
+      }
+     ],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 7519513,
+   "kingdomKey": 4,
+   "phylumKey": 8376456,
+   "classKey": 7434778,
+   "orderKey": 7692889,
+   "familyKey": 8277186,
+   "genusKey": 8059326,
+   "speciesKey": 7519513,
+   "acceptedTaxonKey": 7519513,
+   "scientificName": "Uvigerina peregrina Cushman, 1923",
+   "scientificNameAuthorship": "Cushman, 1923",
+   "acceptedScientificName": "Uvigerina peregrina Cushman, 1923",
+   "kingdom": "Chromista",
+   "phylum": "Foraminifera",
+   "order": "Rotaliida",
+   "family": "Uvigerinidae",
+   "genus": "Uvigerina",
+   "species": "Uvigerina peregrina",
+   "genericName": "Uvigerina",
+   "specificEpithet": "peregrina",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "dateIdentified": "2025-07-04T09:55:51",
+   "decimalLatitude": 56.937109,
+   "decimalLongitude": -136.137894,
+   "coordinateUncertaintyInMeters": 9842.0,
+   "gadm": {},
+   "year": 2025,
+   "month": 7,
+   "day": 4,
+   "eventDate": "2025-07-04T19:00:49",
+   "startDayOfYear": 185,
+   "endDayOfYear": 185,
+   "issues": [
+    "COORDINATE_ROUNDED",
+    "COUNTRY_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND"
+   ],
+   "modified": "2025-11-30T23:03:32.000+00:00",
+   "lastInterpreted": "2026-07-23T15:22:23.353+00:00",
+   "references": "https://www.inaturalist.org/observations/295066461",
+   "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "295066461"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/531159875",
+     "created": "2025-07-05T03:00:49.000+00:00",
+     "creator": "D. J. King",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "rightsHolder": "D. J. King",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/531159875/original.jpg"
+    },
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/531159895",
+     "created": "2025-07-05T03:00:49.000+00:00",
+     "creator": "D. J. King",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "rightsHolder": "D. J. King",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/531159895/original.jpg"
+    },
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/531159912",
+     "created": "2025-07-05T03:00:49.000+00:00",
+     "creator": "D. J. King",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "rightsHolder": "D. J. King",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/531159912/original.jpg"
+    },
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/531159927",
+     "created": "2025-07-05T03:00:49.000+00:00",
+     "creator": "D. J. King",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "rightsHolder": "D. J. King",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/531159927/original.jpg"
+    },
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/531159936",
+     "created": "2025-07-05T03:00:49.000+00:00",
+     "creator": "D. J. King",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "rightsHolder": "D. J. King",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/531159936/original.jpg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "isInCluster": false,
+   "datasetName": "iNaturalist research-grade observations",
+   "recordedBy": "D. J. King",
+   "identifiedBy": "D. J. King",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Globothalamea",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "OCEANIA",
+   "rightsHolder": "D. J. King",
+   "identifier": "295066461",
+   "http://unknown.org/nick": "dr_dj_king",
+   "verbatimEventDate": "2025-07-04 19:00:49",
+   "http://unknown.org/crawl_attempt": "601",
+   "http://unknown.org/status": "not_reviewed",
+   "gbifID": "5909089309",
+   "collectionCode": "Observations",
+   "verbatimLocality": "Sitka, AK, USA",
+   "occurrenceID": "https://www.inaturalist.org/observations/295066461",
+   "taxonID": "1361896",
+   "http://unknown.org/captive_cultivated": "wild",
+   "catalogNumber": "295066461",
+   "institutionCode": "iNaturalist",
+   "eventTime": "19:00:49-08:00",
+   "occurrenceRemarks": "Location very approximate. Depth 690 m",
+   "identificationID": "659353112"
+  },
+  {
+   "key": 3759218867,
+   "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+   "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+   "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+   "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-07-23T01:15:24.946+00:00",
+   "lastParsed": "2026-07-23T15:51:18.366+00:00",
+   "crawlId": 601,
+   "projectId": "https://www.inaturalist.org/projects/alaska-marine-life",
+   "extensions": {
+    "http://rs.gbif.org/terms/1.0/Multimedia": [
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/creator": "Karen L. Johnson",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "181202794",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/rightsHolder": "Karen L. Johnson",
+      "http://purl.org/dc/terms/created": "2022-02-26T20:21:41-08:00",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/181202794",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/181202794/original.jpeg",
+      "http://purl.org/dc/terms/format": "image/jpeg"
+     },
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/creator": "Karen L. Johnson",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "181202962",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/rightsHolder": "Karen L. Johnson",
+      "http://purl.org/dc/terms/created": "2022-02-26T20:21:41-08:00",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/181202962",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/181202962/original.jpeg",
+      "http://purl.org/dc/terms/format": "image/jpeg"
+     },
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/creator": "Karen L. Johnson",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "181202987",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/rightsHolder": "Karen L. Johnson",
+      "http://purl.org/dc/terms/created": "2022-02-26T20:19:12-08:00",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/181202987",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/181202987/original.jpeg",
+      "http://purl.org/dc/terms/format": "image/jpeg"
+     }
+    ]
+   },
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "occurrenceStatus": "PRESENT",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "7F822",
+      "name": "Uvigerina peregrina Cushman, 1923",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "authorship": "Cushman, 1923",
+      "genericName": "Uvigerina",
+      "specificEpithet": "peregrina",
+      "formattedName": "<i>Uvigerina</i> <i>peregrina</i> Cushman, 1923"
+     },
+     "acceptedUsage": {
+      "key": "7F822",
+      "name": "Uvigerina peregrina Cushman, 1923",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "authorship": "Cushman, 1923",
+      "genericName": "Uvigerina",
+      "specificEpithet": "peregrina",
+      "formattedName": "<i>Uvigerina</i> <i>peregrina</i> Cushman, 1923"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "C",
+       "name": "Chromista",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "D3MRQ",
+       "name": "Harosa",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "D3N3C",
+       "name": "Rhizaria",
+       "rank": "INFRAKINGDOM"
+      },
+      {
+       "key": "B8VD3",
+       "name": "Foraminifera",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7NFS5",
+       "name": "Globothalamea",
+       "rank": "CLASS"
+      },
+      {
+       "key": "7ZSTR",
+       "name": "Rotaliana",
+       "rank": "SUBCLASS"
+      },
+      {
+       "key": "BW9TB",
+       "name": "Rotaliida",
+       "rank": "ORDER"
+      },
+      {
+       "key": "7NGKC",
+       "name": "Cassidulinoidea",
+       "rank": "SUPERFAMILY"
+      },
+      {
+       "key": "7NLHL",
+       "name": "Uvigerinidae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "7ZTCT",
+       "name": "Uvigerininae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "7Q622",
+       "name": "Uvigerina",
+       "rank": "GENUS"
+      },
+      {
+       "key": "7F822",
+       "name": "Uvigerina peregrina",
+       "rank": "SPECIES"
+      }
+     ],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "7519513",
+      "name": "Uvigerina peregrina Cushman, 1923",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "authorship": "Cushman, 1923",
+      "genericName": "Uvigerina",
+      "specificEpithet": "peregrina",
+      "formattedName": "<i>Uvigerina</i> <i>peregrina</i> Cushman, 1923"
+     },
+     "acceptedUsage": {
+      "key": "7519513",
+      "name": "Uvigerina peregrina Cushman, 1923",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "authorship": "Cushman, 1923",
+      "genericName": "Uvigerina",
+      "specificEpithet": "peregrina",
+      "formattedName": "<i>Uvigerina</i> <i>peregrina</i> Cushman, 1923"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "4",
+       "name": "Chromista",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "8376456",
+       "name": "Foraminifera",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7434778",
+       "name": "Globothalamea",
+       "rank": "CLASS"
+      },
+      {
+       "key": "7692889",
+       "name": "Rotaliida",
+       "rank": "ORDER"
+      },
+      {
+       "key": "8277186",
+       "name": "Uvigerinidae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "8059326",
+       "name": "Uvigerina",
+       "rank": "GENUS"
+      },
+      {
+       "key": "7519513",
+       "name": "Uvigerina peregrina",
+       "rank": "SPECIES"
+      }
+     ],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 7519513,
+   "kingdomKey": 4,
+   "phylumKey": 8376456,
+   "classKey": 7434778,
+   "orderKey": 7692889,
+   "familyKey": 8277186,
+   "genusKey": 8059326,
+   "speciesKey": 7519513,
+   "acceptedTaxonKey": 7519513,
+   "scientificName": "Uvigerina peregrina Cushman, 1923",
+   "scientificNameAuthorship": "Cushman, 1923",
+   "acceptedScientificName": "Uvigerina peregrina Cushman, 1923",
+   "kingdom": "Chromista",
+   "phylum": "Foraminifera",
+   "order": "Rotaliida",
+   "family": "Uvigerinidae",
+   "genus": "Uvigerina",
+   "species": "Uvigerina peregrina",
+   "genericName": "Uvigerina",
+   "specificEpithet": "peregrina",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "dateIdentified": "2022-04-02T08:22:51",
+   "decimalLatitude": 58.160371,
+   "decimalLongitude": -136.756368,
+   "coordinateUncertaintyInMeters": 15196.0,
+   "continent": "NORTH_AMERICA",
+   "gadm": {},
+   "year": 2021,
+   "month": 4,
+   "day": 15,
+   "eventDate": "2021-04-15T17:00",
+   "startDayOfYear": 105,
+   "endDayOfYear": 105,
+   "issues": [
+    "COORDINATE_ROUNDED",
+    "COUNTRY_DERIVED_FROM_COORDINATES",
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND"
+   ],
+   "modified": "2022-04-02T15:40:54.000+00:00",
+   "lastInterpreted": "2026-07-23T15:51:18.366+00:00",
+   "references": "https://www.inaturalist.org/observations/107706257",
+   "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "107706257"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/181202794",
+     "created": "2022-02-27T04:21:41.000+00:00",
+     "creator": "Karen L. Johnson",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "rightsHolder": "Karen L. Johnson",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/181202794/original.jpeg"
+    },
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/181202962",
+     "created": "2022-02-27T04:21:41.000+00:00",
+     "creator": "Karen L. Johnson",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "rightsHolder": "Karen L. Johnson",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/181202962/original.jpeg"
+    },
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/181202987",
+     "created": "2022-02-27T04:19:12.000+00:00",
+     "creator": "Karen L. Johnson",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "rightsHolder": "Karen L. Johnson",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/181202987/original.jpeg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "isInCluster": false,
+   "datasetName": "iNaturalist research-grade observations",
+   "recordedBy": "Karen L. Johnson",
+   "identifiedBy": "Michael Hesemann",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Globothalamea",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "rightsHolder": "Karen L. Johnson",
+   "identifier": "107706257",
+   "http://unknown.org/nick": "kljinsitka",
+   "verbatimEventDate": "2021/04/15 5:00 PM AKST",
+   "http://unknown.org/crawl_attempt": "601",
+   "http://unknown.org/status": "not_reviewed",
+   "gbifID": "3759218867",
+   "collectionCode": "Observations",
+   "verbatimLocality": "Cross Sound, United States",
+   "occurrenceID": "https://www.inaturalist.org/observations/107706257",
+   "taxonID": "1361896",
+   "http://unknown.org/captive_cultivated": "wild",
+   "catalogNumber": "107706257",
+   "institutionCode": "iNaturalist",
+   "eventTime": "17:00:00-08:00",
+   "occurrenceRemarks": "Extracted from mud on sash weights that we used longlining. Depth approximately 128m",
+   "identificationID": "246105915"
+  },
+  {
+   "key": 5008380816,
+   "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+   "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+   "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+   "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-07-23T01:15:24.946+00:00",
+   "lastParsed": "2026-07-23T15:33:03.485+00:00",
+   "crawlId": 601,
+   "projectId": "https://www.inaturalist.org/projects/alaska-marine-life",
+   "extensions": {
+    "http://rs.gbif.org/terms/1.0/Multimedia": [
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/creator": "Karen L. Johnson",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "459241868",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/rightsHolder": "Karen L. Johnson",
+      "http://purl.org/dc/terms/created": "2024-08-08T21:00:00Z",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/459241868",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/459241868/original.jpg",
+      "http://purl.org/dc/terms/format": "image/jpeg"
+     },
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/creator": "Karen L. Johnson",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "459241881",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/rightsHolder": "Karen L. Johnson",
+      "http://purl.org/dc/terms/created": "2024-08-08T21:00:00Z",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/459241881",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/459241881/original.jpg",
+      "http://purl.org/dc/terms/format": "image/jpeg"
+     },
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/creator": "Karen L. Johnson",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "459241892",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/rightsHolder": "Karen L. Johnson",
+      "http://purl.org/dc/terms/created": "2024-08-08T21:00:00Z",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/459241892",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/459241892/original.jpg",
+      "http://purl.org/dc/terms/format": "image/jpeg"
+     }
+    ]
+   },
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "occurrenceStatus": "PRESENT",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "7F825",
+      "name": "Uvigerina mediterranea Hofker, 1932",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "authorship": "Hofker, 1932",
+      "genericName": "Uvigerina",
+      "specificEpithet": "mediterranea",
+      "formattedName": "<i>Uvigerina</i> <i>mediterranea</i> Hofker, 1932"
+     },
+     "acceptedUsage": {
+      "key": "7F825",
+      "name": "Uvigerina mediterranea Hofker, 1932",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "authorship": "Hofker, 1932",
+      "genericName": "Uvigerina",
+      "specificEpithet": "mediterranea",
+      "formattedName": "<i>Uvigerina</i> <i>mediterranea</i> Hofker, 1932"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "C",
+       "name": "Chromista",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "D3MRQ",
+       "name": "Harosa",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "D3N3C",
+       "name": "Rhizaria",
+       "rank": "INFRAKINGDOM"
+      },
+      {
+       "key": "B8VD3",
+       "name": "Foraminifera",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7NFS5",
+       "name": "Globothalamea",
+       "rank": "CLASS"
+      },
+      {
+       "key": "7ZSTR",
+       "name": "Rotaliana",
+       "rank": "SUBCLASS"
+      },
+      {
+       "key": "BW9TB",
+       "name": "Rotaliida",
+       "rank": "ORDER"
+      },
+      {
+       "key": "7NGKC",
+       "name": "Cassidulinoidea",
+       "rank": "SUPERFAMILY"
+      },
+      {
+       "key": "7NLHL",
+       "name": "Uvigerinidae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "7ZTCT",
+       "name": "Uvigerininae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "7Q622",
+       "name": "Uvigerina",
+       "rank": "GENUS"
+      },
+      {
+       "key": "7F825",
+       "name": "Uvigerina mediterranea",
+       "rank": "SPECIES"
+      }
+     ],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "8237567",
+      "name": "Uvigerina mediterranea Hofker, 1932",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "authorship": "Hofker, 1932",
+      "genericName": "Uvigerina",
+      "specificEpithet": "mediterranea",
+      "formattedName": "<i>Uvigerina</i> <i>mediterranea</i> Hofker, 1932"
+     },
+     "acceptedUsage": {
+      "key": "8237567",
+      "name": "Uvigerina mediterranea Hofker, 1932",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "authorship": "Hofker, 1932",
+      "genericName": "Uvigerina",
+      "specificEpithet": "mediterranea",
+      "formattedName": "<i>Uvigerina</i> <i>mediterranea</i> Hofker, 1932"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "4",
+       "name": "Chromista",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "8376456",
+       "name": "Foraminifera",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7434778",
+       "name": "Globothalamea",
+       "rank": "CLASS"
+      },
+      {
+       "key": "7692889",
+       "name": "Rotaliida",
+       "rank": "ORDER"
+      },
+      {
+       "key": "8277186",
+       "name": "Uvigerinidae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "8059326",
+       "name": "Uvigerina",
+       "rank": "GENUS"
+      },
+      {
+       "key": "8237567",
+       "name": "Uvigerina mediterranea",
+       "rank": "SPECIES"
+      }
+     ],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 8237567,
+   "kingdomKey": 4,
+   "phylumKey": 8376456,
+   "classKey": 7434778,
+   "orderKey": 7692889,
+   "familyKey": 8277186,
+   "genusKey": 8059326,
+   "speciesKey": 8237567,
+   "acceptedTaxonKey": 8237567,
+   "scientificName": "Uvigerina mediterranea Hofker, 1932",
+   "scientificNameAuthorship": "Hofker, 1932",
+   "acceptedScientificName": "Uvigerina mediterranea Hofker, 1932",
+   "kingdom": "Chromista",
+   "phylum": "Foraminifera",
+   "order": "Rotaliida",
+   "family": "Uvigerinidae",
+   "genus": "Uvigerina",
+   "species": "Uvigerina mediterranea",
+   "genericName": "Uvigerina",
+   "specificEpithet": "mediterranea",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "dateIdentified": "2024-12-27T06:29:35",
+   "decimalLatitude": 57.144715,
+   "decimalLongitude": -135.88068,
+   "coordinateUncertaintyInMeters": 14055.0,
+   "continent": "NORTH_AMERICA",
+   "stateProvince": "Alaska",
+   "gadm": {},
+   "year": 2024,
+   "month": 8,
+   "day": 8,
+   "eventDate": "2024-08-08T13:00",
+   "startDayOfYear": 221,
+   "endDayOfYear": 221,
+   "issues": [
+    "COORDINATE_ROUNDED",
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND"
+   ],
+   "modified": "2025-04-16T18:15:45.000+00:00",
+   "lastInterpreted": "2026-07-23T15:33:03.485+00:00",
+   "references": "https://www.inaturalist.org/observations/256173567",
+   "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "256173567"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/459241868",
+     "created": "2024-08-08T21:00:00.000+00:00",
+     "creator": "Karen L. Johnson",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "rightsHolder": "Karen L. Johnson",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/459241868/original.jpg"
+    },
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/459241881",
+     "created": "2024-08-08T21:00:00.000+00:00",
+     "creator": "Karen L. Johnson",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "rightsHolder": "Karen L. Johnson",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/459241881/original.jpg"
+    },
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/459241892",
+     "created": "2024-08-08T21:00:00.000+00:00",
+     "creator": "Karen L. Johnson",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "rightsHolder": "Karen L. Johnson",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/459241892/original.jpg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "isInCluster": false,
+   "datasetName": "iNaturalist research-grade observations",
+   "recordedBy": "Karen L. Johnson",
+   "identifiedBy": "D. J. King",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Globothalamea",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "rightsHolder": "Karen L. Johnson",
+   "identifier": "256173567",
+   "http://unknown.org/nick": "kljinsitka",
+   "verbatimEventDate": "2024-08-08 12:00:00-09:00",
+   "http://unknown.org/crawl_attempt": "601",
+   "http://unknown.org/status": "not_reviewed",
+   "gbifID": "5008380816",
+   "collectionCode": "Observations",
+   "verbatimLocality": "North Pacific Ocean, Sitka, AK, US",
+   "occurrenceID": "https://www.inaturalist.org/observations/256173567",
+   "taxonID": "1597792",
+   "http://unknown.org/captive_cultivated": "wild",
+   "catalogNumber": "256173567",
+   "institutionCode": "iNaturalist",
+   "eventTime": "13:00:00-08:00",
+   "occurrenceRemarks": "Found in mud sample off fishing gear. Depth approximately 640 meters. Sediment collected by LB",
+   "identificationID": "577487068"
+  },
+  {
+   "key": 3760295499,
+   "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+   "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+   "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+   "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+   "publishingCountry": "US",
+   "protocol": "DWC_ARCHIVE",
+   "lastCrawled": "2026-07-23T01:15:24.946+00:00",
+   "lastParsed": "2026-07-23T15:12:30.982+00:00",
+   "crawlId": 601,
+   "projectId": "https://www.inaturalist.org/projects/alaska-marine-life",
+   "extensions": {
+    "http://rs.gbif.org/terms/1.0/Multimedia": [
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/creator": "Karen L. Johnson",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "185519981",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/rightsHolder": "Karen L. Johnson",
+      "http://purl.org/dc/terms/created": "2022-03-20T05:50:00-07:00",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/185519981",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/185519981/original.jpeg",
+      "http://purl.org/dc/terms/format": "image/jpeg"
+     },
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/creator": "Karen L. Johnson",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "185520257",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/rightsHolder": "Karen L. Johnson",
+      "http://purl.org/dc/terms/created": "2022-03-20T05:52:02-07:00",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/185520257",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/185520257/original.jpeg",
+      "http://purl.org/dc/terms/format": "image/jpeg"
+     },
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/creator": "Karen L. Johnson",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "185520415",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/rightsHolder": "Karen L. Johnson",
+      "http://purl.org/dc/terms/created": "2022-03-20T05:50:24-07:00",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/185520415",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/185520415/original.jpeg",
+      "http://purl.org/dc/terms/format": "image/jpeg"
+     },
+     {
+      "http://purl.org/dc/terms/type": "StillImage",
+      "http://purl.org/dc/terms/creator": "Karen L. Johnson",
+      "http://rs.tdwg.org/dwc/terms/catalogNumber": "185520430",
+      "http://purl.org/dc/terms/publisher": "iNaturalist",
+      "http://purl.org/dc/terms/rightsHolder": "Karen L. Johnson",
+      "http://purl.org/dc/terms/created": "2022-03-20T05:54:26-07:00",
+      "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/185520430",
+      "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/185520430/original.jpeg",
+      "http://purl.org/dc/terms/format": "image/jpeg"
+     }
+    ]
+   },
+   "basisOfRecord": "HUMAN_OBSERVATION",
+   "occurrenceStatus": "PRESENT",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "7F822",
+      "name": "Uvigerina peregrina Cushman, 1923",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "authorship": "Cushman, 1923",
+      "genericName": "Uvigerina",
+      "specificEpithet": "peregrina",
+      "formattedName": "<i>Uvigerina</i> <i>peregrina</i> Cushman, 1923"
+     },
+     "acceptedUsage": {
+      "key": "7F822",
+      "name": "Uvigerina peregrina Cushman, 1923",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "authorship": "Cushman, 1923",
+      "genericName": "Uvigerina",
+      "specificEpithet": "peregrina",
+      "formattedName": "<i>Uvigerina</i> <i>peregrina</i> Cushman, 1923"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "C",
+       "name": "Chromista",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "D3MRQ",
+       "name": "Harosa",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "D3N3C",
+       "name": "Rhizaria",
+       "rank": "INFRAKINGDOM"
+      },
+      {
+       "key": "B8VD3",
+       "name": "Foraminifera",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7NFS5",
+       "name": "Globothalamea",
+       "rank": "CLASS"
+      },
+      {
+       "key": "7ZSTR",
+       "name": "Rotaliana",
+       "rank": "SUBCLASS"
+      },
+      {
+       "key": "BW9TB",
+       "name": "Rotaliida",
+       "rank": "ORDER"
+      },
+      {
+       "key": "7NGKC",
+       "name": "Cassidulinoidea",
+       "rank": "SUPERFAMILY"
+      },
+      {
+       "key": "7NLHL",
+       "name": "Uvigerinidae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "7ZTCT",
+       "name": "Uvigerininae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "7Q622",
+       "name": "Uvigerina",
+       "rank": "GENUS"
+      },
+      {
+       "key": "7F822",
+       "name": "Uvigerina peregrina",
+       "rank": "SPECIES"
+      }
+     ],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "7519513",
+      "name": "Uvigerina peregrina Cushman, 1923",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "authorship": "Cushman, 1923",
+      "genericName": "Uvigerina",
+      "specificEpithet": "peregrina",
+      "formattedName": "<i>Uvigerina</i> <i>peregrina</i> Cushman, 1923"
+     },
+     "acceptedUsage": {
+      "key": "7519513",
+      "name": "Uvigerina peregrina Cushman, 1923",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "authorship": "Cushman, 1923",
+      "genericName": "Uvigerina",
+      "specificEpithet": "peregrina",
+      "formattedName": "<i>Uvigerina</i> <i>peregrina</i> Cushman, 1923"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "4",
+       "name": "Chromista",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "8376456",
+       "name": "Foraminifera",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7434778",
+       "name": "Globothalamea",
+       "rank": "CLASS"
+      },
+      {
+       "key": "7692889",
+       "name": "Rotaliida",
+       "rank": "ORDER"
+      },
+      {
+       "key": "8277186",
+       "name": "Uvigerinidae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "8059326",
+       "name": "Uvigerina",
+       "rank": "GENUS"
+      },
+      {
+       "key": "7519513",
+       "name": "Uvigerina peregrina",
+       "rank": "SPECIES"
+      }
+     ],
+     "issues": [
+      "TAXON_ID_NOT_FOUND"
+     ]
+    }
+   },
+   "taxonKey": 7519513,
+   "kingdomKey": 4,
+   "phylumKey": 8376456,
+   "classKey": 7434778,
+   "orderKey": 7692889,
+   "familyKey": 8277186,
+   "genusKey": 8059326,
+   "speciesKey": 7519513,
+   "acceptedTaxonKey": 7519513,
+   "scientificName": "Uvigerina peregrina Cushman, 1923",
+   "scientificNameAuthorship": "Cushman, 1923",
+   "acceptedScientificName": "Uvigerina peregrina Cushman, 1923",
+   "kingdom": "Chromista",
+   "phylum": "Foraminifera",
+   "order": "Rotaliida",
+   "family": "Uvigerinidae",
+   "genus": "Uvigerina",
+   "species": "Uvigerina peregrina",
+   "genericName": "Uvigerina",
+   "specificEpithet": "peregrina",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "dateIdentified": "2022-04-02T08:15:34",
+   "decimalLatitude": 58.23708,
+   "decimalLongitude": -136.884335,
+   "coordinateUncertaintyInMeters": 42571.0,
+   "continent": "NORTH_AMERICA",
+   "gadm": {},
+   "year": 2021,
+   "month": 4,
+   "day": 15,
+   "eventDate": "2021-04-15T17:00",
+   "startDayOfYear": 105,
+   "endDayOfYear": 105,
+   "issues": [
+    "COUNTRY_DERIVED_FROM_COORDINATES",
+    "CONTINENT_DERIVED_FROM_COORDINATES",
+    "TAXON_ID_NOT_FOUND"
+   ],
+   "modified": "2026-01-11T18:50:56.000+00:00",
+   "lastInterpreted": "2026-07-23T15:12:30.982+00:00",
+   "references": "https://www.inaturalist.org/observations/110014542",
+   "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "110014542"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/185519981",
+     "created": "2022-03-20T12:50:00.000+00:00",
+     "creator": "Karen L. Johnson",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "rightsHolder": "Karen L. Johnson",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/185519981/original.jpeg"
+    },
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/185520257",
+     "created": "2022-03-20T12:52:02.000+00:00",
+     "creator": "Karen L. Johnson",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "rightsHolder": "Karen L. Johnson",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/185520257/original.jpeg"
+    },
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/185520415",
+     "created": "2022-03-20T12:50:24.000+00:00",
+     "creator": "Karen L. Johnson",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "rightsHolder": "Karen L. Johnson",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/185520415/original.jpeg"
+    },
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "references": "https://www.inaturalist.org/photos/185520430",
+     "created": "2022-03-20T12:54:26.000+00:00",
+     "creator": "Karen L. Johnson",
+     "publisher": "iNaturalist",
+     "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+     "rightsHolder": "Karen L. Johnson",
+     "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/185520430/original.jpeg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "isInCluster": false,
+   "datasetName": "iNaturalist research-grade observations",
+   "recordedBy": "Karen L. Johnson",
+   "identifiedBy": "Michael Hesemann",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "geodeticDatum": "WGS84",
+   "class": "Globothalamea",
+   "countryCode": "US",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "NORTH_AMERICA",
+   "country": "United States of America",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "rightsHolder": "Karen L. Johnson",
+   "identifier": "110014542",
+   "http://unknown.org/nick": "kljinsitka",
+   "verbatimEventDate": "2021/04/15 5:00 PM AKDT",
+   "http://unknown.org/crawl_attempt": "601",
+   "http://unknown.org/status": "not_reviewed",
+   "gbifID": "3760295499",
+   "collectionCode": "Observations",
+   "verbatimLocality": "Cross Sound, United States",
+   "occurrenceID": "https://www.inaturalist.org/observations/110014542",
+   "taxonID": "1361896",
+   "http://unknown.org/captive_cultivated": "wild",
+   "catalogNumber": "110014542",
+   "institutionCode": "iNaturalist",
+   "eventTime": "17:00:00-08:00",
+   "identificationRemarks": "see TODD, R. & D. LOW - Recent foraminifera from the Gulf of Alaska and southeastern Alaska. 1967. United States Geological Survey, Professional Paper 573-A. Plate 4 and Cushman, J.A., 1923 The Foraminifera of the North Atlantic Part 4",
+   "occurrenceRemarks": "Extracted from mud on sash weights that we used longlining. Depth approximately 128m",
+   "identificationID": "246104890"
+  },
+  {
+   "key": 1062450742,
+   "datasetKey": "1f2cfb6f-c91b-498e-80f3-8eeeec688292",
+   "publishingOrgKey": "4c1a7622-ff80-419d-b1ba-2037d61f1973",
+   "networkKeys": [
+    "68e8e67a-43e6-44a3-8817-dc0e6b70f973"
+   ],
+   "installationKey": "db7e3f20-3966-4c50-b747-4dfc7b3d3874",
+   "hostingOrganizationKey": "3c6ad080-bdbe-11da-ac59-b8a03c50a862",
+   "publishingCountry": "US",
+   "protocol": "EML",
+   "lastCrawled": "2026-07-27T17:01:45.069+00:00",
+   "lastParsed": "2026-07-27T17:06:28.849+00:00",
+   "crawlId": 501,
+   "extensions": {
+    "http://rs.tdwg.org/dwc/terms/ResourceRelationship": [
+     {
+      "http://rs.tdwg.org/dwc/terms/relationshipOfResource": "sameAs",
+      "http://rs.tdwg.org/dwc/terms/relatedResourceID": "327eaab6-0068-11e3-85b8-002219aba676"
+     }
+    ]
+   },
+   "basisOfRecord": "FOSSIL_SPECIMEN",
+   "occurrenceStatus": "PRESENT",
+   "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+     "usage": {
+      "key": "7F5XJ",
+      "name": "Uvigerina aculeata d'Orbigny, 1846",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "authorship": "d'Orbigny, 1846",
+      "genericName": "Uvigerina",
+      "specificEpithet": "aculeata",
+      "formattedName": "<i>Uvigerina</i> <i>aculeata</i> d'Orbigny, 1846"
+     },
+     "acceptedUsage": {
+      "key": "7F5XJ",
+      "name": "Uvigerina aculeata d'Orbigny, 1846",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "authorship": "d'Orbigny, 1846",
+      "genericName": "Uvigerina",
+      "specificEpithet": "aculeata",
+      "formattedName": "<i>Uvigerina</i> <i>aculeata</i> d'Orbigny, 1846"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "CS5HF",
+       "name": "Eukaryota",
+       "rank": "DOMAIN"
+      },
+      {
+       "key": "C",
+       "name": "Chromista",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "D3MRQ",
+       "name": "Harosa",
+       "rank": "SUBKINGDOM"
+      },
+      {
+       "key": "D3N3C",
+       "name": "Rhizaria",
+       "rank": "INFRAKINGDOM"
+      },
+      {
+       "key": "B8VD3",
+       "name": "Foraminifera",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7NFS5",
+       "name": "Globothalamea",
+       "rank": "CLASS"
+      },
+      {
+       "key": "7ZSTR",
+       "name": "Rotaliana",
+       "rank": "SUBCLASS"
+      },
+      {
+       "key": "BW9TB",
+       "name": "Rotaliida",
+       "rank": "ORDER"
+      },
+      {
+       "key": "7NGKC",
+       "name": "Cassidulinoidea",
+       "rank": "SUPERFAMILY"
+      },
+      {
+       "key": "7NLHL",
+       "name": "Uvigerinidae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "7ZTCT",
+       "name": "Uvigerininae",
+       "rank": "SUBFAMILY"
+      },
+      {
+       "key": "7Q622",
+       "name": "Uvigerina",
+       "rank": "GENUS"
+      },
+      {
+       "key": "7F5XJ",
+       "name": "Uvigerina aculeata",
+       "rank": "SPECIES"
+      }
+     ],
+     "issues": []
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+     "usage": {
+      "key": "7669419",
+      "name": "Uvigerina aculeata d'Orbigny, 1846",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "authorship": "d'Orbigny, 1846",
+      "genericName": "Uvigerina",
+      "specificEpithet": "aculeata",
+      "formattedName": "<i>Uvigerina</i> <i>aculeata</i> d'Orbigny, 1846"
+     },
+     "acceptedUsage": {
+      "key": "7669419",
+      "name": "Uvigerina aculeata d'Orbigny, 1846",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "authorship": "d'Orbigny, 1846",
+      "genericName": "Uvigerina",
+      "specificEpithet": "aculeata",
+      "formattedName": "<i>Uvigerina</i> <i>aculeata</i> d'Orbigny, 1846"
+     },
+     "taxonomicStatus": "ACCEPTED",
+     "classification": [
+      {
+       "key": "4",
+       "name": "Chromista",
+       "rank": "KINGDOM"
+      },
+      {
+       "key": "8376456",
+       "name": "Foraminifera",
+       "rank": "PHYLUM"
+      },
+      {
+       "key": "7434778",
+       "name": "Globothalamea",
+       "rank": "CLASS"
+      },
+      {
+       "key": "7692889",
+       "name": "Rotaliida",
+       "rank": "ORDER"
+      },
+      {
+       "key": "8277186",
+       "name": "Uvigerinidae",
+       "rank": "FAMILY"
+      },
+      {
+       "key": "8059326",
+       "name": "Uvigerina",
+       "rank": "GENUS"
+      },
+      {
+       "key": "7669419",
+       "name": "Uvigerina aculeata",
+       "rank": "SPECIES"
+      }
+     ],
+     "issues": []
+    }
+   },
+   "taxonKey": 7669419,
+   "kingdomKey": 4,
+   "phylumKey": 8376456,
+   "classKey": 7434778,
+   "orderKey": 7692889,
+   "familyKey": 8277186,
+   "genusKey": 8059326,
+   "speciesKey": 7669419,
+   "acceptedTaxonKey": 7669419,
+   "scientificName": "Uvigerina aculeata d'Orbigny, 1846",
+   "scientificNameAuthorship": "d'Orbigny, 1846",
+   "acceptedScientificName": "Uvigerina aculeata d'Orbigny, 1846",
+   "kingdom": "Chromista",
+   "phylum": "Foraminifera",
+   "order": "Rotaliida",
+   "family": "Uvigerinidae",
+   "genus": "Uvigerina",
+   "species": "Uvigerina aculeata",
+   "genericName": "Uvigerina",
+   "specificEpithet": "aculeata",
+   "taxonRank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "continent": "EUROPE",
+   "stateProvince": "Wien",
+   "gadm": {},
+   "higherGeography": "Wien (Stadt), Wien, Austria",
+   "typeStatus": "Topotype",
+   "issues": [
+    "CONTINENT_DERIVED_FROM_COUNTRY"
+   ],
+   "lastInterpreted": "2026-07-27T17:06:28.849+00:00",
+   "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+   "isSequenced": false,
+   "identifiers": [
+    {
+     "identifier": "327eaab6-0068-11e3-85b8-002219aba676"
+    }
+   ],
+   "media": [
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "identifier": "http://was.tacc.utexas.edu/fileget?coll=NPL+collections&type=O&filename=6a4c4255-3fcd-4c2a-9239-293108292bba.jpg"
+    },
+    {
+     "type": "StillImage",
+     "format": "image/jpeg",
+     "identifier": "http://was.tacc.utexas.edu/fileget?coll=NPL+collections&type=O&filename=bcb04d4c-8711-46a8-81e8-ab7432175afc.jpg"
+    }
+   ],
+   "facts": [],
+   "relations": [],
+   "isInCluster": true,
+   "earliestEraOrLowestErathem": "Cenozoic",
+   "earliestPeriodOrLowestSystem": "Neogene",
+   "earliestEpochOrLowestSeries": "Miocene",
+   "preparations": "Microfossil slide - 1",
+   "dnaSequenceID": [],
+   "nucleotideSequence": [],
+   "class": "Globothalamea",
+   "countryCode": "AT",
+   "recordedByIDs": [],
+   "identifiedByIDs": [],
+   "gbifRegion": "EUROPE",
+   "country": "Austria",
+   "publishedByGbifRegion": "NORTH_AMERICA",
+   "eventID": "945a19a3-bc56-11e4-aff7-782bcb9cd5b5",
+   "identifier": "327eaab6-0068-11e3-85b8-002219aba676",
+   "catalogNumber": "UTM00003130.000",
+   "http://unknown.org/crawl_attempt": "501",
+   "locationID": "341ac9d6-0068-11e3-85b8-002219aba676",
+   "originalNameUsage": "Uvigerina aculeata",
+   "county": "Wien (Stadt)",
+   "locality": "Loos, near Vienna",
+   "fieldNumber": "NPL1-079258",
+   "gbifID": "1062450742",
+   "verbatimLocality": "Loos, near Vienna, Austria",
+   "occurrenceID": "327eaab6-0068-11e3-85b8-002219aba676"
+  }
+ ],
+ "facets": []
+}

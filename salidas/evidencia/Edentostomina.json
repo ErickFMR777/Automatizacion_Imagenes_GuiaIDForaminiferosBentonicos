@@ -1,0 +1,108 @@
+{
+ "genero": "Edentostomina",
+ "fecha_verificacion": "2026-07-29T23:43:31-05:00",
+ "elegido": {
+  "genero": "Edentostomina",
+  "nombre_buscado": "Edentostomina",
+  "especie": "Edentostomina cultrata",
+  "fuente": "Zenodo",
+  "institucion": "Zenodo",
+  "url_imagen": "https://zenodo.org/api/records/10961700/files/figure.png/content",
+  "url_pagina": "https://zenodo.org/records/10961700",
+  "titulo": "FIGURE 22. 1-2 in Taxonomic notes on Recent Foraminifera from the Continental Shelf-Slope Region of Southwestern Bay of Bengal, East Coast of India",
+  "autor": "Symphonia, Tabita K., Senthil, Nathan D.",
+  "descripcion": "FIGURE 22. 1-2, Spiroloculina parvula Chapman, 1902 in dorsal view (scale equals 300 μm) (1); and in ventral view (scale equals 300 μm) (2). 3-4, Spiroloculina subimpressa Parr, 1950 in dorsal view (scale equals 300 μm) (3) and in ventral view (scale equals 300 μm) (4). 5, Miliolid sp. in dorsal view (scale equals 200 μm). 6, Peneroplis pertusus (Forskål, 1775) in dorsal view (scale equals 500 μm). 7, Peneroplis planatus (Fichtel and Moll, 1798) in dorsal view (scale equals 500 μm). 8, Monalysidium confusa (McCulloch, 1977) in dorsal view (scale equals 500 μm). 9-10, Edentostomina cultrata (Br",
+  "lic_texto": "cc-by-4.0",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "2019",
+  "_crudo": {
+   "id": 10961700,
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "title": "FIGURE 22. 1-2 in Taxonomic notes on Recent Foraminifera from the Continental Shelf-Slope Region of Southwestern Bay of Bengal, East Coast of India",
+   "creators": [
+    {
+     "name": "Symphonia, Tabita K.",
+     "affiliation": null
+    },
+    {
+     "name": "Senthil, Nathan D.",
+     "affiliation": null
+    }
+   ],
+   "file": "figure.png"
+  },
+  "lic_id": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 2,
+  "requiere_atribucion": "Si",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:09-05:00",
+  "url_licencia_api": "https://zenodo.org/api/records/10961700",
+  "licencia_2a_pagina": "https://web.archive.org/web/20260811203703/https://zenodo.org/records/10961700",
+  "licencia_2a_nota": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Europe PMC (PMC OA)",
+   "nombre_buscado": "Edentostomina",
+   "especie": "Edentostomina sp.",
+   "url_imagen": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4b9a/7721140/3ad4e9e1f669/pone.0243481.g011.jpg",
+   "url_pagina": "https://europepmc.org/article/PMC/PMC7721140",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Edentostomina",
+   "especie": "Edentostomina cultrata",
+   "url_imagen": "https://zenodo.org/api/records/10961700/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10961700",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "correcciones": [
+  {
+   "fecha": "2026-07-30T12:09:07-05:00",
+   "motivo": "se corrigió la página fuente para que declare la licencia de la imagen (paso 18b)",
+   "campos": {
+    "url_licencia_api": {
+     "antes": null,
+     "ahora": "https://zenodo.org/api/records/10961700"
+    }
+   }
+  },
+  {
+   "fecha": "2026-08-11T16:22:56-05:00",
+   "motivo": "la selección cambió después de escribir esta evidencia; se sincronizan los campos afectados",
+   "campos": {
+    "licencia_2a_pagina": {
+     "antes": null,
+     "ahora": "https://web.archive.org/web/20260811203703/https://zenodo.org/records/10961700"
+    },
+    "licencia_2a_nota": {
+     "antes": null,
+     "ahora": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,322 @@
+﻿genero,clase_morfologica,vistas_requeridas,regla,paneles_detectados,vistas_en_ficha,veredicto,motivo,fuente,url_imagen
+Rhizammina,irregular,1,orden Astrorhizida,,,sin_imagen,el género no tiene imagen,,
+Bathysiphon,irregular,1,orden Astrorhizida,1,,suficiente,el género se representa con una vista,iDigBio,https://collections.nmnh.si.edu/media/?i=10701168&h=2000
+Marsipella,irregular,1,orden Astrorhizida,1,,suficiente,el género se representa con una vista,iDigBio,https://collections.nmnh.si.edu/media/?i=12965034&h=2000
+Psammosiphonella,irregular,1,orden Astrorhizida,3,,suficiente,el género se representa con una vista,iDigBio,https://collections.nmnh.si.edu/media/?i=12635673&h=1464
+Rhabdammina,irregular,1,orden Astrorhizida,1,,suficiente,el género se representa con una vista,iDigBio,https://collections.nmnh.si.edu/media/?i=10945666&h=2000
+Rhabdamminella,irregular,1,orden Astrorhizida,,,sin_imagen,el género no tiene imagen,,
+Jaculella,irregular,1,orden Astrorhizida,,,sin_imagen,el género no tiene imagen,,
+Hyperammina,irregular,1,orden Astrorhizida,2,,suficiente,el género se representa con una vista,iDigBio,https://collections.nmnh.si.edu/media/?i=13053585&h=1860
+Saccorhiza,irregular,1,orden Astrorhizida,1,,suficiente,el género se representa con una vista,iDigBio,https://collections.nmnh.si.edu/media/?i=10940411&h=1648
+Psammosphaera,irregular,1,orden Astrorhizida,3,,suficiente,el género se representa con una vista,iDigBio,https://collections.nmnh.si.edu/media/?i=16534223&h=2000
+Sorosphaera,irregular,1,orden Astrorhizida,1,,suficiente,el género se representa con una vista,iDigBio,https://collections.nmnh.si.edu/media/?i=16534281&h=2000
+Storthosphaera,irregular,1,orden Astrorhizida,,,sin_imagen,el género no tiene imagen,,
+Crithionina,irregular,1,orden Astrorhizida,1,,suficiente,el género se representa con una vista,iDigBio,https://collections.nmnh.si.edu/media/?i=16534230&h=2000
+Verrucina,irregular,1,orden Astrorhizida,6,,suficiente,el género se representa con una vista,Wikimedia Commons,https://upload.wikimedia.org/wikipedia/commons/b/b0/The_foraminifera-_an_introduction_to_the_study_of_the_protozoa_%281902%29_%2814783054955%29.jpg
+Lagenammina,irregular,1,orden Astrorhizida,1,,suficiente,el género se representa con una vista,iDigBio,https://collections.nmnh.si.edu/media/?i=16534269&h=2000
+Saccammina,irregular,1,orden Astrorhizida,2,,suficiente,el género se representa con una vista,iDigBio,https://collections.nmnh.si.edu/media/?i=10940412&h=2000
+Technitella,irregular,1,orden Astrorhizida,1,,suficiente,el género se representa con una vista,iDigBio,https://collections.nmnh.si.edu/media/?i=10790680&h=2000
+Thurammina,irregular,1,orden Astrorhizida,1,,suficiente,el género se representa con una vista,iDigBio,https://collections.nmnh.si.edu/media/?i=16534240&h=2000
+Ammoscalaria,planiespiral,2,orden Lituolida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12591067&h=1632
+Discammina,planiespiral,2,orden Lituolida,2,,suficiente,2 paneles distintos en la figura,iDigBio,http://calphotos.berkeley.edu/imgs/512x768/0000_0000/0405/0983.jpeg
+Buzasina,planiespiral,2,orden Lituolida,,,sin_imagen,el género no tiene imagen,,
+Haplophragmoides,planiespiral,2,orden Lituolida,4,,suficiente,"revisado a ojo: 4 paneles. lamina de ~29 ejemplares numerados, con vistas multiples",Zenodo,https://zenodo.org/api/records/13343439/files/figure.png/content
+Labrospira,planiespiral,2,orden Lituolida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=13048926&h=2000
+Trochamminita,planiespiral,2,orden Lituolida,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10711008&h=1836
+Veleroninoides,planiespiral,2,orden Lituolida,1,,INSUFICIENTE,un solo panel; el género necesita 2 vistas,iDigBio,https://collections.nmnh.si.edu/media/?i=13064140&h=2000
+Ammoastuta,planiespiral,2,orden Lituolida,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10600147&h=1913
+Ammobaculites,planiespiral,2,orden Lituolida,1,"apertural, dorsal, lateral",INSUFICIENTE,"revisado a ojo: 1 paneles. NO es lamina: MEB de un solo ejemplar en vista lateral, a sangre sobre fondo texturado. El contador lo agrupo con los mosaicos por ocupar todo el cuadro.",Zenodo,https://zenodo.org/api/records/10961662/files/figure.png/content
+Ammomarginulina,planiespiral,2,orden Lituolida,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10670623&h=1920
+Ammotium,planiespiral,2,orden Lituolida,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10670684&h=1920
+Triplasia,planiespiral,2,orden Lituolida,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10785220&h=2000
+Conglophragmium,irregular,1,familia Lituotubidae,1,,suficiente,el género se representa con una vista,Zenodo,https://zenodo.org/api/records/13343435/files/figure.png/content
+Lituotuba,irregular,1,familia Lituotubidae,1,,suficiente,el género se representa con una vista,Zenodo,https://zenodo.org/api/records/13343433/files/figure.png/content
+Trochamminoides,planiespiral,2,orden Lituolida,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10778490&h=1911
+Ammosphaeroidina,planiespiral,2,orden Lituolida,4,,suficiente,revisado a ojo: 4 paneles. lamina de ~25 ejemplares con varias vistas,Zenodo,https://zenodo.org/api/records/13343441/files/figure.png/content
+Cribrostomoides,planiespiral,2,orden Lituolida,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10829909&h=2000
+Cystammina,planiespiral,2,orden Lituolida,,,sin_imagen,el género no tiene imagen,,
+Recurvoides,planiespiral,2,orden Lituolida,3,,suficiente,"revisado a ojo: 3 paneles. grupos A1-A3, B1-B3, C1-C3: tres vistas por ejemplar",Zenodo,https://zenodo.org/api/records/13280693/files/figure.png/content
+Geracia,planiespiral,2,orden Lituolida,,,sin_imagen,el género no tiene imagen,,
+Spiroplectammina,rectilineo,2,familia Spiroplectamminidae,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10796237&h=2000
+Spirotextularia,rectilineo,2,familia Spiroplectamminidae,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10778452&h=2000
+Vulvulina,rectilineo,2,familia Spiroplectamminidae,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10659497&h=1920
+Ammoglobigerina,trocoespiral,3,familia Trochamminidae,,,sin_imagen,el género no tiene imagen,,
+Arenoparrella,trocoespiral,3,familia Trochamminidae,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12793929&h=2000
+Deuterammina,trocoespiral,3,familia Trochamminidae,,,sin_imagen,el género no tiene imagen,,
+Paratrochammina,trocoespiral,3,familia Trochamminidae,1,,INSUFICIENTE,un solo panel; el género necesita 3 vistas,iDigBio,https://collections.nmnh.si.edu/media/?i=10717698&h=1902
+Polystomammina,trocoespiral,3,familia Trochamminidae,,,sin_imagen,el género no tiene imagen,,
+Pseudotrochammina,trocoespiral,3,familia Trochamminidae,3,,suficiente,figura compuesta de 3 paneles (3 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10661095&h=1920
+Rotaliammina,trocoespiral,3,familia Trochamminidae,2,,INSUFICIENTE,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10940432&h=1854
+Siphotrochammina,trocoespiral,3,familia Trochamminidae,2,,INSUFICIENTE,2 paneles y se necesitan 3,iDigBio,https://collections.nmnh.si.edu/media/?i=10811570&h=2000
+Tiphotrocha,trocoespiral,3,familia Trochamminidae,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12794010&h=2000
+Tritaxis,trocoespiral,3,familia Trochamminidae,,,sin_imagen,el género no tiene imagen,,
+Trochammina,trocoespiral,3,familia Trochamminidae,5,,suficiente,5 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10940410&h=1901
+Trochamminopsis,trocoespiral,3,familia Trochamminidae,,,sin_imagen,el género no tiene imagen,,
+Eggerelloides,rectilineo,2,familia Prolixoplectidae,1,,suficiente,lámina cuyo pie declara las vistas necesarias; recortar el grupo de vistas del taxón,iDigBio,https://collections.nmnh.si.edu/media/?i=10180628&h=1912
+Karrerulina,rectilineo,2,familia Prolixoplectidae,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=13048918&h=2000
+Gaudryina,rectilineo,2,familia Verneuilinidae,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=16534105&h=1022
+Globotextularia,planiespiral,2,orden Loftusiida,,,sin_imagen,el género no tiene imagen,,
+Liebusella,planiespiral,2,orden Loftusiida,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=13033423&h=2000
+Verneuilinulla,planiespiral,2,orden Loftusiida,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10924234&h=1353
+Textulariella,planiespiral,2,orden Loftusiida,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10783235&h=2000
+Alveolophragmium,planiespiral,2,orden Loftusiida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10023596&h=795
+Cyclammina,planiespiral,2,orden Loftusiida,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10867393&h=2000
+Miliammina,miliolino,3,orden Miliolida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12960284&h=1734
+Borelis,planiespiral,2,familia Alveolinidae,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10745188&h=2000
+Cornuspira,planiespiral,2,familia Cornuspiridae,4,apertural,suficiente,revisado a ojo: 4 paneles. lamina de ~29 ejemplares,Zenodo,https://zenodo.org/api/records/13305649/files/figure.png/content
+Cornuspiroides,planiespiral,2,familia Cornuspiridae,,,sin_imagen,el género no tiene imagen,,
+Adelosina,miliolino,3,orden Miliolida,1,"espiral, periferica, umbilical",suficiente,"la ficha nombra 3 vistas: espiral, periferica, umbilical",Zenodo,https://zenodo.org/api/records/12583358/files/figure.png/content
+Nummulopyrgo,planiespiral,2,familia Spiroloculinidae,,,sin_imagen,el género no tiene imagen,,
+Spiroloculina,planiespiral,2,familia Spiroloculinidae,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10802725&h=2000
+Affinetrina,miliolino,3,orden Miliolida,,,sin_imagen,el género no tiene imagen,,
+Ammomassilina,planiespiral,2,orden Lituolida,1,,INSUFICIENTE,un solo panel; el género necesita 2 vistas,iDigBio,https://collections.nmnh.si.edu/media/?i=10670628&h=1920
+Anchihauerina,miliolino,3,orden Miliolida,,,sin_imagen,el género no tiene imagen,,
+Articularia,miliolino,3,orden Miliolida,,,sin_imagen,el género no tiene imagen,,
+Articulina,miliolino,3,orden Miliolida,4,,suficiente,figura compuesta de 3 paneles (4 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10698087&h=1920
+Biloculinella,miliolino,3,orden Miliolida,1,"espiral, lateral, periferica, umbilical",suficiente,"la ficha nombra 4 vistas: espiral, lateral, periferica, umbilical",Zenodo,https://zenodo.org/api/records/12583360/files/figure.png/content
+Cribropyrgo,miliolino,3,orden Miliolida,2,,INSUFICIENTE,2 paneles y se necesitan 3,iDigBio,https://collections.nmnh.si.edu/media/?i=10829907&h=2000
+Cruciloculina,miliolino,3,orden Miliolida,2,,INSUFICIENTE,2 paneles y se necesitan 3,iDigBio,https://collections.nmnh.si.edu/media/?i=10866073&h=2000
+Cycloforina,miliolino,3,orden Miliolida,1,"apertural, espiral, lateral, periferica, umbilical",suficiente,"la ficha nombra 5 vistas: apertural, espiral, lateral, periferica, umbilical",Zenodo,https://zenodo.org/api/records/12583364/files/figure.png/content
+Dentostomina,miliolino,3,orden Miliolida,3,,suficiente,figura compuesta de 3 paneles (3 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10872568&h=2000
+Hauerina,miliolino,3,orden Miliolida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12292263&h=2000
+Lachlanella,miliolino,3,orden Miliolida,3,,suficiente,figura compuesta de 3 paneles (3 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=12965221&h=2000
+Massilina,miliolino,3,orden Miliolida,3,,suficiente,figura compuesta de 3 paneles (3 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10808909&h=2000
+Massilinoides,miliolino,3,orden Miliolida,,,sin_imagen,el género no tiene imagen,,
+Miliolinella,miliolino,3,orden Miliolida,3,,suficiente,figura compuesta de 3 paneles (3 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=12960290&h=2000
+Neopateoris,miliolino,3,orden Miliolida,,,sin_imagen,el género no tiene imagen,,
+Nummoloculina,miliolino,3,orden Miliolida,,,sin_imagen,el género no tiene imagen,,
+Parahauerina,miliolino,3,orden Miliolida,,,sin_imagen,el género no tiene imagen,,
+Parahauerinoides,miliolino,3,orden Miliolida,,,sin_imagen,el género no tiene imagen,,
+Pseudotriloculina,miliolino,3,orden Miliolida,1,"apertural, espiral, lateral, periferica, umbilical",suficiente,lámina cuyo pie declara las vistas necesarias; recortar el grupo de vistas del taxón,Zenodo,https://zenodo.org/api/records/12583368/files/figure.png/content
+Pyrgo,miliolino,3,orden Miliolida,6,,suficiente,6 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10702648&h=1920
+Pyrgoella,miliolino,3,orden Miliolida,,,sin_imagen,el género no tiene imagen,,
+Quinqueloculina,miliolino,3,orden Miliolida,3,,suficiente,figura compuesta de 3 paneles (3 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10944530&h=2000
+Rectomassilina,miliolino,3,orden Miliolida,1,,INSUFICIENTE,un solo panel; el género necesita 3 vistas,iDigBio,https://collections.nmnh.si.edu/media/?i=10962953&h=2000
+Sigmoilina,miliolino,3,orden Miliolida,5,,suficiente,5 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10845571&h=1920
+Sigmoilopsis,planiespiral,2,orden Lituolida,4,,suficiente,revisado a ojo: 4 paneles. lamina a-n con vistas multiples,Zenodo,https://zenodo.org/api/records/12583370/files/figure.png/content
+Siphonaperta,miliolino,3,orden Miliolida,3,,suficiente,figura compuesta de 3 paneles (3 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=11024799&h=2000
+Sissonia,miliolino,3,orden Miliolida,,,sin_imagen,el género no tiene imagen,,
+Spirosigmoilina,miliolino,3,orden Miliolida,3,,suficiente,revisado a ojo: 3 paneles. pares numerados X.1/X.2 por ejemplar,Zenodo,https://zenodo.org/api/records/13311118/files/figure.png/content
+Steigerina,miliolino,3,orden Miliolida,,,sin_imagen,el género no tiene imagen,,
+Subedentostomina,miliolino,3,orden Miliolida,,,sin_imagen,el género no tiene imagen,,
+Triloculina,miliolino,3,orden Miliolida,4,,suficiente,figura compuesta de 3 paneles (4 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10726421&h=2000
+Triloculinella,miliolino,3,orden Miliolida,4,,suficiente,4 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12794020&h=2000
+Tubinella,miliolino,3,orden Miliolida,1,,INSUFICIENTE,un solo panel; el género necesita 3 vistas,iDigBio,https://collections.nmnh.si.edu/media/?i=10700867&h=2000
+Vertebrasigmoilina,miliolino,3,orden Miliolida,1,,INSUFICIENTE,un solo panel; el género necesita 3 vistas,iDigBio,https://collections.nmnh.si.edu/media/?i=10698097&h=1848
+Nodobaculariella,planiespiral,2,familia Fischerinidae,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12627343&h=1882
+Vertebralina,planiespiral,2,familia Fischerinidae,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10688286&h=1919
+Wiesnerella,planiespiral,2,familia Fischerinidae,,,sin_imagen,el género no tiene imagen,,
+Calcituba,irregular,1,familia Nubeculariidae,1,,suficiente,el género se representa con una vista,iDigBio,https://collections.nmnh.si.edu/media/?i=10773965&h=2000
+Nubecularia,irregular,1,familia Nubeculariidae,1,,suficiente,el género se representa con una vista,iDigBio,https://collections.nmnh.si.edu/media/?i=12836786&h=1752
+Nubeculinita,irregular,1,familia Nubeculariidae,1,,suficiente,el género se representa con una vista,iDigBio,https://collections.nmnh.si.edu/media/?i=12802618&h=2000
+Cornuloculina,planiespiral,2,familia Ophthalmidiidae,,,sin_imagen,el género no tiene imagen,,
+Edentostomina,planiespiral,2,familia Ophthalmidiidae,1,"dorsal, ventral",suficiente,"la ficha nombra 2 vistas: dorsal, ventral",Zenodo,https://zenodo.org/api/records/10961700/files/figure.png/content
+Spirophthalmidium,planiespiral,2,familia Ophthalmidiidae,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12313635&h=1920
+Laevipeneroplis,planiespiral,2,familia Peneroplidae,2,periferica,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12292270&h=2000
+Peneroplis,planiespiral,2,familia Peneroplidae,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12754375&h=2000
+Spirolina,planiespiral,2,familia Peneroplidae,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10005696&h=2000
+Amphisorus,planiespiral,2,familia Soritidae,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10498106&h=1920
+Androsina,planiespiral,2,familia Soritidae,,,sin_imagen,el género no tiene imagen,,
+Archaias,planiespiral,2,familia Soritidae,5,,suficiente,5 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10498164&h=1920
+Cycloputeolina,planiespiral,2,familia Soritidae,,,sin_imagen,el género no tiene imagen,,
+Cyclorbiculina,planiespiral,2,familia Soritidae,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10498168&h=1920
+Marginopora,planiespiral,2,familia Soritidae,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10498170&h=1920
+Parasorites,planiespiral,2,familia Soritidae,1,,INSUFICIENTE,un solo panel; el género necesita 2 vistas,iDigBio,https://collections.nmnh.si.edu/media/?i=12773929&h=1824
+Sorites,planiespiral,2,familia Soritidae,4,apertural,suficiente,revisado a ojo: 4 paneles. paneles A-H: externas y secciones,Zenodo,https://zenodo.org/api/records/13164337/files/figure.png/content
+Hyalinonetrion,rectilineo,2,orden Nodosariida,1,"apertural, dorsal",suficiente,lámina cuyo pie declara las vistas necesarias; recortar el grupo de vistas del taxón,Zenodo,https://zenodo.org/api/records/10961660/files/figure.png/content
+Lagena,rectilineo,2,orden Nodosariida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=13048934&h=1800
+Procerolagena,rectilineo,2,orden Nodosariida,3,,suficiente,revisado a ojo: 3 paneles. grupos numerados X.1/X.2/X.3 por ejemplar,Zenodo,https://zenodo.org/api/records/13311126/files/figure.png/content
+Reussoolina,rectilineo,2,orden Nodosariida,1,"dorsal, periferica, ventral",suficiente,lámina cuyo pie declara las vistas necesarias; recortar el grupo de vistas del taxón,Zenodo,https://zenodo.org/api/records/13305635/files/figure.png/content
+Dentalina,rectilineo,2,orden Nodosariida,4,,suficiente,4 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10868318&h=2000
+Enantiodentalina,rectilineo,2,orden Nodosariida,1,,INSUFICIENTE,un solo panel; el género necesita 2 vistas,iDigBio,https://collections.nmnh.si.edu/media/?i=10924662&h=2000
+Frondicularia,rectilineo,2,orden Nodosariida,6,,suficiente,6 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10884767&h=1920
+Grigelis,rectilineo,2,orden Nodosariida,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=13103102&h=1641
+Laevidentalina,rectilineo,2,orden Nodosariida,1,,suficiente,lámina cuyo pie declara las vistas necesarias; recortar el grupo de vistas del taxón,iDigBio,https://collections.nmnh.si.edu/media/?i=12323308&h=2000
+Lingulina,rectilineo,2,orden Nodosariida,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=13034283&h=2000
+Nodosaria,rectilineo,2,orden Nodosariida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12302161&h=1920
+Pseudonodosaria,rectilineo,2,orden Nodosariida,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=12323314&h=2000
+Pyramidulina,rectilineo,2,orden Nodosariida,4,,suficiente,4 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12302157&h=2000
+Buchnerina,rectilineo,2,orden Polymorphinida,,,sin_imagen,el género no tiene imagen,,
+Cushmanina,rectilineo,2,orden Polymorphinida,4,lateral,suficiente,"revisado a ojo: 4 paneles. lamina de Haeckel, decenas de taxones en disposicion radial: hay vistas de sobra, pero hay que LOCALIZAR el taxon antes de recortar",Wikimedia Commons,https://upload.wikimedia.org/wikipedia/commons/1/17/Haeckel_Thalamphora.jpg
+Favulina,rectilineo,2,orden Polymorphinida,4,,suficiente,revisado a ojo: 4 paneles. paneles A-P con varias vistas,Zenodo,https://zenodo.org/api/records/10111304/files/figure.png/content
+Fissurina,rectilineo,2,orden Polymorphinida,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10981252&h=2000
+Homalohedra,rectilineo,2,orden Polymorphinida,4,,suficiente,"revisado a ojo: 4 paneles. paneles A-P, incluye vistas aperturales",Zenodo,https://zenodo.org/api/records/10081054/files/figure.png/content
+Lagenosolenia,rectilineo,2,orden Polymorphinida,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=13048990&h=1548
+Oolina,rectilineo,2,orden Polymorphinida,1,"espiral, lateral, ventral",suficiente,"la ficha nombra 3 vistas: espiral, lateral, ventral",Zenodo,https://zenodo.org/api/records/12753318/files/figure.png/content
+Palliolatella,rectilineo,2,orden Polymorphinida,1,,INSUFICIENTE,un solo panel; el género necesita 2 vistas,iDigBio,https://collections.nmnh.si.edu/media/?i=12778874&h=1689
+Parafissurina,rectilineo,2,orden Polymorphinida,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=12774237&h=2000
+Glandulina,rectilineo,2,orden Polymorphinida,1,,suficiente,lámina cuyo pie declara las vistas necesarias; recortar el grupo de vistas del taxón,iDigBio,https://collections.nmnh.si.edu/media/?i=12300922&h=2000
+Globulina,rectilineo,2,orden Polymorphinida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=13578699&h=1959
+Guttulina,rectilineo,2,orden Polymorphinida,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=13103148&h=2000
+Pyrulina,rectilineo,2,orden Polymorphinida,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=11015072&h=2000
+Ramulina,rectilineo,2,orden Polymorphinida,5,,suficiente,5 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10962977&h=2000
+Sigmoidella,rectilineo,2,orden Polymorphinida,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10840776&h=2000
+Ceratobulimina,trocoespiral,3,orden Robertinida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10790607&h=1920
+Lamarckina,trocoespiral,3,orden Robertinida,1,"dorsal, lateral, ventral",suficiente,"la ficha nombra 3 vistas: dorsal, lateral, ventral",Zenodo,https://zenodo.org/api/records/13305651/files/figure.png/content
+Saintclairoides,trocoespiral,3,orden Robertinida,2,,INSUFICIENTE,2 paneles y se necesitan 3,iDigBio,https://collections.nmnh.si.edu/media/?i=10858897&h=2000
+Hoeglundina,trocoespiral,3,orden Robertinida,4,,suficiente,revisado a ojo: 4 paneles. lamina de ~19 ejemplares en varias vistas,Zenodo,https://zenodo.org/api/records/13344303/files/figure.png/content
+Acervulina,irregular,1,familia Acervulinidae,1,,suficiente,el género se representa con una vista,iDigBio,https://collections.nmnh.si.edu/media/?i=10585240&h=1920
+Gypsina,irregular,1,familia Acervulinidae,,,sin_imagen,el género no tiene imagen,,
+Planogypsina,irregular,1,familia Acervulinidae,1,"dorsal, ventral",suficiente,el género se representa con una vista,Zenodo,https://zenodo.org/api/records/10961680/files/figure.png/content
+Sphaerogypsina,irregular,1,familia Acervulinidae,11,seccion,suficiente,el género se representa con una vista,Zenodo,https://zenodo.org/api/records/15187965/files/figure.png/content
+Homotrema,irregular,1,familia Homotrematidae,,,sin_imagen,el género no tiene imagen,,
+Amphistegina,trocoespiral,3,orden Rotaliida,3,seccion,suficiente,figura compuesta de 3 paneles (3 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10884630&h=2000
+Asterigerinata,trocoespiral,3,orden Rotaliida,3,,suficiente,figura compuesta de 3 paneles (3 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10698152&h=1920
+Eoeponidella,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10981310&h=1306
+Asterigerina,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10901016&h=2000
+Eponidella,trocoespiral,3,orden Rotaliida,3,,suficiente,figura compuesta de 3 paneles (3 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=11110883&h=1626
+Nuttallides,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12802627&h=2000
+Palmerinella,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12777959&h=2000
+Buliminella,rectilineo,2,familia Buliminellidae,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10773891&h=2000
+Bulimina,rectilineo,2,familia Buliminidae,2,espiral,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=16594587&h=2000
+Praeglobobulimina,rectilineo,2,familia Buliminidae,12,,suficiente,lámina cuyo pie declara las vistas necesarias; recortar el grupo de vistas del taxón,Zenodo,https://zenodo.org/api/records/13344301/files/figure.png/content
+Protoglobobulimina,rectilineo,2,familia Buliminidae,,,sin_imagen,el género no tiene imagen,,
+Pavonina,rectilineo,2,familia Pavoninidae,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=12751860&h=1920
+Reussella,rectilineo,2,familia Reussellidae,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10955220&h=1716
+Sagrinopsis,rectilineo,2,familia Siphogenerinoididae,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10701185&h=1919
+Siphogenerina,rectilineo,2,familia Siphogenerinoididae,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10808972&h=2000
+Pararotalia,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12773930&h=2000
+Siphonina,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10830219&h=2000
+Siphoninella,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10811580&h=1630
+Tosaia,trocoespiral,3,orden Rotaliida,1,,INSUFICIENTE,un solo panel; el género necesita 3 vistas,iDigBio,https://collections.nmnh.si.edu/media/?i=10737521&h=1797
+Bolivina,rectilineo,2,familia Bolivinitidae,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10011010&h=2000
+Bolivinellina,rectilineo,2,familia Bolivinitidae,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=12858065&h=1486
+Bolivinita,rectilineo,2,familia Bolivinitidae,4,espiral,suficiente,revisado a ojo: 4 paneles. lamina de ~24 ejemplares,Zenodo,https://zenodo.org/api/records/13344293/files/figure.png/content
+Coryphostoma,rectilineo,2,familia Bolivinitidae,4,,suficiente,revisado a ojo: 4 paneles. paneles A-W,Zenodo,https://zenodo.org/api/records/10111322/files/figure.png/content
+Fursenkoina,rectilineo,2,familia Bolivinitidae,1,,suficiente,lámina cuyo pie declara las vistas necesarias; recortar el grupo de vistas del taxón,iDigBio,https://collections.nmnh.si.edu/media/?i=10659441&h=1919
+Loxostomina,rectilineo,2,familia Bolivinitidae,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=13013090&h=2000
+Pseudobrizalina,rectilineo,2,familia Bolivinitidae,1,"apertural, dorsal, ventral",suficiente,"la ficha nombra 3 vistas: apertural, dorsal, ventral",Zenodo,https://zenodo.org/api/records/10961676/files/figure.png/content
+Rutherfordoides,rectilineo,2,familia Bolivinitidae,1,,suficiente,lámina cuyo pie declara las vistas necesarias; recortar el grupo de vistas del taxón,iDigBio,https://collections.nmnh.si.edu/media/?i=10661115&h=1887
+Sagrina,rectilineo,2,familia Bolivinitidae,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10725708&h=2000
+Cassidulina,planiespiral,2,familia Cassidulinidae,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10796676&h=2000
+Cassidulinoides,planiespiral,2,familia Cassidulinidae,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10790608&h=1951
+Ehrenbergina,planiespiral,2,familia Cassidulinidae,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10924256&h=2000
+Favocassidulina,planiespiral,2,familia Cassidulinidae,,,sin_imagen,el género no tiene imagen,,
+Globocassidulina,planiespiral,2,familia Cassidulinidae,9,"apertural, lateral, periferica",suficiente,lámina cuyo pie declara las vistas necesarias; recortar el grupo de vistas del taxón,Zenodo,https://zenodo.org/api/records/13305627/files/figure.png/content
+Paracassidulina,planiespiral,2,familia Cassidulinidae,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10788359&h=2000
+Globobulimina,rectilineo,2,familia Globobuliminidae,1,,suficiente,lámina cuyo pie declara las vistas necesarias; recortar el grupo de vistas del taxón,iDigBio,https://collections.nmnh.si.edu/media/?i=10773773&h=2000
+Sphaeroidina,planiespiral,2,familia Sphaeroidinidae,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10811556&h=2000
+Trifarina,rectilineo,2,familia Uvigerinidae,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12292279&h=2000
+Uvigerina,rectilineo,2,familia Uvigerinidae,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10621535&h=1920
+Alabamina,trocoespiral,3,orden Rotaliida,3,,suficiente,figura compuesta de 3 paneles (3 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10612809&h=1920
+Oridorsalis,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12793907&h=1615
+Osangularia,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12780960&h=2000
+Anomalina,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10808920&h=2000
+Anomalinoides,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10795355&h=2000
+Chilostomella,planiespiral,2,familia Chilostomellidae,4,,suficiente,4 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10790622&h=2000
+Gyroidina,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=13092543&h=2000
+Quadrimorphina,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=11024795&h=1789
+Discorbinella,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10872594&h=2000
+Hanzawaia,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=13069220&h=2000
+Laticarinina,trocoespiral,3,orden Rotaliida,2,,suficiente,lámina cuyo pie declara las vistas necesarias; recortar el grupo de vistas del taxón,iDigBio,https://collections.nmnh.si.edu/media/?i=13033378&h=2000
+Epistominella,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12607721&h=2000
+Pseudoparrella,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12607713&h=2000
+Stetsonia,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10802797&h=1134
+Baggina,trocoespiral,3,orden Rotaliida,4,,suficiente,4 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10701150&h=2000
+Bronnimannia,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10918081&h=1975
+Cancris,trocoespiral,3,orden Rotaliida,3,,suficiente,figura compuesta de 3 paneles (3 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10774027&h=2000
+Cibicorbis,trocoespiral,3,orden Rotaliida,1,"dorsal, periferica, ventral",suficiente,lámina cuyo pie declara las vistas necesarias; recortar el grupo de vistas del taxón,Zenodo,https://zenodo.org/api/records/13307287/files/figure.png/content
+Gyroidinoides,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=13076352&h=2000
+Valvulineria,trocoespiral,3,orden Rotaliida,3,,suficiente,figura compuesta de 3 paneles (3 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10688213&h=2000
+Disconorbis,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10911571&h=1373
+Discorbis,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10918075&h=2000
+Neoeponides,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12960333&h=2000
+Rotorbis,trocoespiral,3,orden Rotaliida,2,,INSUFICIENTE,2 paneles y se necesitan 3,iDigBio,https://collections.nmnh.si.edu/media/?i=10918074&h=2000
+Eponides,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=11110887&h=2000
+Gavelinopsis,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10940427&h=1995
+Neoconorbina,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12960332&h=2000
+Pseudobiarritzina,trocoespiral,3,orden Rotaliida,,,sin_imagen,el género no tiene imagen,,
+Rosalina,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10918059&h=2000
+Tretomphaloides,trocoespiral,3,orden Rotaliida,,,sin_imagen,el género no tiene imagen,,
+Bolivinella,rectilineo,2,familia Bolivinellidae,2,espiral,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=16594545&h=2000
+Buliminoides,rectilineo,2,familia Buliminoididae,,,sin_imagen,el género no tiene imagen,,
+Glabratella,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10918079&h=1950
+Heronallenia,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10918087&h=2000
+Astrononion,planiespiral,2,familia Astrononionidae,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10765035&h=1920
+Melonis,planiespiral,2,familia Melonidae,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12861633&h=2000
+Nonion,planiespiral,2,familia Nonionidae,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12872328&h=2000
+Nonionella,planiespiral,2,familia Nonionidae,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12858113&h=2000
+Nonionellina,planiespiral,2,familia Nonionidae,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12858115&h=2000
+Nonionoides,planiespiral,2,familia Nonionidae,1,"dorsal, lateral, ventral",suficiente,lámina cuyo pie declara las vistas necesarias; recortar el grupo de vistas del taxón,Zenodo,https://zenodo.org/api/records/10961670/files/figure.png/content
+Pseudononion,planiespiral,2,familia Nonionidae,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12675192&h=2000
+Pullenia,planiespiral,2,familia Pulleniidae,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12593995&h=2000
+Heterostegina,planiespiral,2,familia Nummulitidae,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=11731959&h=2000
+Nummulites,planiespiral,2,familia Nummulitidae,2,,suficiente,2 paneles distintos en la figura,iDigBio,"https://images.collections.yale.edu/iiif/2/ypm:5845842d-8b92-465e-a75e-cf29013ac14f/full/!1920,1920/0/default.jpg"
+Operculina,planiespiral,2,familia Nummulitidae,4,seccion,suficiente,4 paneles distintos en la figura,Zenodo,https://zenodo.org/api/records/5036940/files/figure.png/content
+Cibicides,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=11207587&h=2000
+Cibicidoides,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10884678&h=2000
+Dyocibicides,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10924226&h=2000
+Heterolepa,trocoespiral,3,orden Rotaliida,3,,suficiente,"revisado a ojo: 3 paneles. grupos 1.1/1.2/1.3, 2.1/2.2/2.3: tres vistas por ejemplar",Zenodo,https://zenodo.org/api/records/13311166/files/figure.png/content
+Cymbaloporetta,trocoespiral,3,orden Rotaliida,1,umbilical,suficiente,lámina cuyo pie declara las vistas necesarias; recortar el grupo de vistas del taxón,iDigBio,https://collections.nmnh.si.edu/media/?i=16594690&h=2000
+Caribeanella,planiespiral,2,familia Planorbulinidae,,,sin_imagen,el género no tiene imagen,,
+Planorbulina,planiespiral,2,familia Planorbulinidae,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10884741&h=2000
+Lobatula,trocoespiral,3,orden Rotaliida,1,,INSUFICIENTE,un solo panel; el género necesita 3 vistas,iDigBio,https://collections.nmnh.si.edu/media/?i=10710677&h=1875
+Planulina,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12773628&h=2000
+Carpenteria,irregular,1,familia Victoriellidae,1,,suficiente,el género se representa con una vista,iDigBio,https://collections.nmnh.si.edu/media/?i=10783126&h=1920
+Ammonia,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10940444&h=2000
+Cribroelphidium,planiespiral,2,familia Cribroelphidiidae,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10868265&h=2000
+Cribrononion,planiespiral,2,familia Elphidiidae,,,sin_imagen,el género no tiene imagen,,
+Elphidium,planiespiral,2,familia Elphidiidae,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10924640&h=2000
+Buccella,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10940440&h=2000
+Rotorbinella,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10940429&h=2000
+Globigerina,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=14386829&h=2000
+Globigerinella,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10796091&h=2000
+Orbulina,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=11064126&h=836
+Sphaeroidinella,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=11064130&h=960
+Trilobatus,trocoespiral,3,orden Rotaliida,4,,suficiente,figura compuesta de 2 paneles (4 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://images.collections.yale.edu/iiif/2/ypm:926567b0-d069-4e17-9ced-e8dd0f9021a4/full/full/0/default.jpg
+Turborotalita,trocoespiral,3,orden Rotaliida,3,,suficiente,"revisado a ojo: 3 paneles. la lamina rotula tres generos (Globoturborotalita woodi, Neogloboquadrina continuosa, Turborotalita quinqueloba): recortar la COLUMNA DE LA DERECHA",Zenodo,https://zenodo.org/api/records/13280866/files/figure.png/content
+Hastigerina,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=13064144&h=2000
+Hastigerinella,trocoespiral,3,orden Rotaliida,,,sin_imagen,el género no tiene imagen,,
+Candeina,trocoespiral,3,orden Rotaliida,3,,suficiente,figura compuesta de 2 paneles (3 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10783121&h=1722
+Globorotalia,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=13578663&h=2000
+Neogloboquadrina,trocoespiral,3,orden Rotaliida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12960334&h=2000
+Pulleniatina,trocoespiral,3,orden Rotaliida,2,,INSUFICIENTE,2 paneles y se necesitan 3,iDigBio,https://collections.nmnh.si.edu/media/?i=12455133&h=1702
+Ammodiscoides,planiespiral,2,orden Spirillinida,4,,suficiente,4 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10659234&h=1920
+Ammodiscus,planiespiral,2,orden Spirillinida,2,periferica,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=17054149&h=2000
+Glomospira,planiespiral,2,orden Spirillinida,4,,suficiente,revisado a ojo: 4 paneles. lamina de ~16 ejemplares,Zenodo,https://zenodo.org/api/records/13343431/files/figure.png/content
+Tolypammina,planiespiral,2,orden Spirillinida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10737479&h=1920
+Mesopatellina,trocoespiral,3,familia Patellinidae,,,sin_imagen,el género no tiene imagen,,
+Patellina,trocoespiral,3,familia Patellinidae,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12751684&h=2000
+Planispirillina,planiespiral,2,orden Spirillinida,1,"espiral, lateral, ventral",suficiente,"la ficha nombra 3 vistas: espiral, lateral, ventral",Zenodo,https://zenodo.org/api/records/12753316/files/figure.png/content
+Dorothia,rectilineo,2,orden Textulariida,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=11350689&h=2000
+Eggerella,rectilineo,2,orden Textulariida,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10924232&h=2000
+Karreriella,rectilineo,2,orden Textulariida,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=13048888&h=2000
+Martinottiella,rectilineo,2,orden Textulariida,1,,suficiente,lámina cuyo pie declara las vistas necesarias; recortar el grupo de vistas del taxón,iDigBio,https://collections.nmnh.si.edu/media/?i=10808961&h=2000
+Multifidella,rectilineo,2,orden Textulariida,,,sin_imagen,el género no tiene imagen,,
+Plotnikovina,rectilineo,2,orden Textulariida,1,,INSUFICIENTE,un solo panel; el género necesita 2 vistas,iDigBio,https://collections.nmnh.si.edu/media/?i=12675105&h=2000
+Pseudoclavulina,rectilineo,2,orden Textulariida,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12675167&h=2000
+Pseudogaudryina,rectilineo,2,orden Textulariida,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12675413&h=1218
+Siphoniferoides,rectilineo,2,orden Textulariida,,,sin_imagen,el género no tiene imagen,,
+Clavulina,rectilineo,2,orden Textulariida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=13069212&h=1920
+Cribrogoesella,rectilineo,2,orden Textulariida,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10829904&h=2000
+Cylindroclavulina,rectilineo,2,orden Textulariida,1,"apertural, dorsal, lateral, ventral",suficiente,"la ficha nombra 4 vistas: apertural, dorsal, lateral, ventral",Zenodo,https://zenodo.org/api/records/13161466/files/figure.png/content
+Valvulina,rectilineo,2,orden Textulariida,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10692415&h=2000
+Bigenerina,rectilineo,2,orden Textulariida,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10702636&h=2000
+Karrerotextularia,rectilineo,2,orden Textulariida,1,,suficiente,lámina cuyo pie declara las vistas necesarias; recortar el grupo de vistas del taxón,iDigBio,https://collections.nmnh.si.edu/media/?i=10778406&h=2000
+Planctostoma,rectilineo,2,orden Textulariida,,,sin_imagen,el género no tiene imagen,,
+Poritextularia,rectilineo,2,orden Textulariida,1,,INSUFICIENTE,un solo panel; el género necesita 2 vistas,iDigBio,https://collections.nmnh.si.edu/media/?i=12635488&h=1971
+Sahulia,rectilineo,2,orden Textulariida,3,,suficiente,3 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10858896&h=2000
+Siphotextularia,rectilineo,2,orden Textulariida,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10811572&h=2000
+Textularia,rectilineo,2,orden Textulariida,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10778421&h=2000
+Amphicoryna,rectilineo,2,orden Vaginulinida,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10670756&h=1920
+Astacolus,rectilineo,2,orden Vaginulinida,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=11207576&h=2000
+Hemirobulina,rectilineo,2,orden Vaginulinida,1,,suficiente,lámina cuyo pie declara las vistas necesarias; recortar el grupo de vistas del taxón,iDigBio,https://collections.nmnh.si.edu/media/?i=13064173&h=2000
+Lenticulina,rectilineo,2,orden Vaginulinida,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10840758&h=2000
+Marginulina,rectilineo,2,orden Vaginulinida,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=13001656&h=2000
+Marginulinopsis,rectilineo,2,orden Vaginulinida,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=12964947&h=2000
+Neolenticulina,rectilineo,2,orden Vaginulinida,1,,INSUFICIENTE,un solo panel; el género necesita 2 vistas,iDigBio,https://collections.nmnh.si.edu/media/?i=10840766&h=1941
+Planularia,rectilineo,2,orden Vaginulinida,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10945668&h=1920
+Saracenaria,rectilineo,2,orden Vaginulinida,2,,suficiente,2 paneles distintos en la figura,iDigBio,https://collections.nmnh.si.edu/media/?i=10845547&h=2000
+Vaginulina,rectilineo,2,orden Vaginulinida,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10692354&h=2000
+Vaginulinopsis,rectilineo,2,orden Vaginulinida,2,,suficiente,figura compuesta de 2 paneles (2 vistas reunidas); orientaciones por confirmar a ojo,iDigBio,https://collections.nmnh.si.edu/media/?i=10692359&h=2000
+Ammolagena,irregular,1,familia Ammolagenidae,1,,suficiente,el género se representa con una vista,iDigBio,https://collections.nmnh.si.edu/media/?i=10661097&h=2000
+Subreophax,irregular,1,familia Hormosinellidae,1,,suficiente,el género se representa con una vista,Zenodo,https://zenodo.org/api/records/13343429/files/figure.png/content
+Dusenburyina,rectilineo,2,familia Dusenburyinidae,,,sin_imagen,el género no tiene imagen,,
+Glaucoammina,irregular,1,familia Glaucoamminidae,1,,suficiente,el género se representa con una vista,iDigBio,https://collections.nmnh.si.edu/media/?i=10955242&h=2000
+Ginesina,irregular,1,familia Hormosinidae,,,sin_imagen,el género no tiene imagen,,
+Hormosina,irregular,1,familia Hormosinidae,2,,suficiente,el género se representa con una vista,iDigBio,https://collections.nmnh.si.edu/media/?i=13053558&h=1920
+Loeblichopsis,irregular,1,familia Hormosinidae,,,sin_imagen,el género no tiene imagen,,
+Pseudonodosinella,irregular,1,familia Hormosinidae,11,seccion,suficiente,lámina cuyo pie declara las vistas necesarias; recortar el grupo de vistas del taxón,Zenodo,https://zenodo.org/api/records/12764073/files/figure.png/content
+Hormosinoides,irregular,1,familia Reophacidae,,,sin_imagen,el género no tiene imagen,,
+Nodulina,irregular,1,familia Reophacidae,1,"dorsal, ventral",suficiente,el género se representa con una vista,Zenodo,https://zenodo.org/api/records/10961664/files/figure.png/content
+Reophax,irregular,1,familia Reophacidae,1,,suficiente,el género se representa con una vista,iDigBio,https://collections.nmnh.si.edu/media/?i=10962933&h=2000

@@ -1,0 +1,132 @@
+{
+ "genero": "Cibicorbis",
+ "fecha_verificacion": "2026-08-11T01:53:58-05:00",
+ "elegido": {
+  "genero": "Cibicorbis",
+  "nombre_buscado": "Cibicorbis",
+  "especie": "Cibicorbis inflata",
+  "fuente": "Zenodo",
+  "institucion": "Zenodo",
+  "url_imagen": "https://zenodo.org/api/records/13307287/files/figure.png/content",
+  "url_pagina": "https://zenodo.org/records/13307287",
+  "titulo": "FIGURE 6 in Foraminifera biostratigraphy and paleoenvironment of Well 5, OML 34, Niger Delta, Nigeria",
+  "autor": "Nwaejije, Emmanuel C., Obiosio, Enam O., Hamidu, Ibrahim",
+  "descripcion": "FIGURE 6. Photomicrographic plate of some foraminfera specie from the studied well. 1, Bolivina dilatata, (Reuss) X 100; 2-3, Ammonia beccarii (Linne), (2)Dorsal view X 200, (3) Ventral view X 200; 4, Uvigerina sp. (Cushman) X 150; 5, Hopkinsina bononiensis, (Fornasini) X 150; 6-8, Epistominella vitrea(Parker), (6) Dorsal viewX 200, (7) Edge view X 200, (8) Ventral view X 200; 9, Orbulina universa, (d'Orbigny) X 250; 10, Brizalina interjuncta, (Graham, De Klasz and Rerat) X 150; 11, Heterolepa floridana, (Cushman) X 200; 12, Orbulina suturalis, (Bronnimann) X 250; 13, Praeorbulina glomerosa, (",
+  "lic_texto": "cc-by-4.0",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "2017",
+  "_crudo": {
+   "id": 13307287,
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "title": "FIGURE 6 in Foraminifera biostratigraphy and paleoenvironment of Well 5, OML 34, Niger Delta, Nigeria",
+   "creators": [
+    {
+     "name": "Nwaejije, Emmanuel C.",
+     "affiliation": null
+    },
+    {
+     "name": "Obiosio, Enam O.",
+     "affiliation": null
+    },
+    {
+     "name": "Hamidu, Ibrahim",
+     "affiliation": null
+    }
+   ],
+   "file": "figure.png"
+  },
+  "lic_id": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 2,
+  "requiere_atribucion": "Si",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:28-05:00",
+  "alt_vista_unica_url": "https://collections.nmnh.si.edu/media/?i=10884670&h=2000",
+  "alt_vista_unica_nivel": 2,
+  "alt_vista_unica_lic": "CC0 1.0",
+  "vistas_requeridas": 3,
+  "vistas_clase": "trocoespiral",
+  "vistas_paneles": 1,
+  "vistas_prueba": "pie de figura",
+  "vistas_estado": "lamina_por_recortar",
+  "nota_vistas": "lámina de varios taxones: su pie declara 3 o más vistas. Localizar en el pie las figuras de Cibicorbis y recortar EL GRUPO COMPLETO de sus vistas, no una sola; comprobar a ojo antes de publicar",
+  "url_licencia_api": "https://zenodo.org/api/records/13307287",
+  "licencia_2a_pagina": "https://web.archive.org/web/20260811204125/https://zenodo.org/records/13307287",
+  "licencia_2a_nota": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Cibicorbis",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10944488&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/6859a856-3e9b-4901-84fc-508b35936198",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Cibicorbis",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10884670&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/24efaecd-d112-4ae4-b0e8-8f541ec5f2b4",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Cibicorbis",
+   "especie": "Cibicorbis inflata",
+   "url_imagen": "https://zenodo.org/api/records/13307287/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13307287",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "correcciones": [
+  {
+   "fecha": "2026-08-11T01:54:10-05:00",
+   "motivo": "la selección cambió después de escribir esta evidencia; se sincronizan los campos afectados",
+   "campos": {
+    "url_licencia_api": {
+     "antes": null,
+     "ahora": "https://zenodo.org/api/records/13307287"
+    }
+   }
+  },
+  {
+   "fecha": "2026-08-11T16:22:56-05:00",
+   "motivo": "la selección cambió después de escribir esta evidencia; se sincronizan los campos afectados",
+   "campos": {
+    "licencia_2a_pagina": {
+     "antes": null,
+     "ahora": "https://web.archive.org/web/20260811204125/https://zenodo.org/records/13307287"
+    },
+    "licencia_2a_nota": {
+     "antes": null,
+     "ahora": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)"
+    }
+   }
+  }
+ ]
+}

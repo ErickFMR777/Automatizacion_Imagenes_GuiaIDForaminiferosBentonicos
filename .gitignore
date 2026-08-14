@@ -1,0 +1,26 @@
+# Credencial del Smithsonian. NUNCA debe entrar en el repositorio.
+si_api_key.txt
+
+# Cache de las consultas HTTP: 300 MB y, sobre todo, guarda la URL consultada,
+# que lleva la clave de la API dentro. Se regenera sola al ejecutar la
+# canalizacion; no es evidencia de nada.
+salidas/cache/
+
+# Registros de trabajo: contienen URL con la clave y rutas locales del autor.
+salidas/errores.log
+salidas/validacion_apis_log.txt
+
+# Miniaturas y material de medicion (280 MB). Son derivadas de trabajo: se
+# reconstruyen con `paso20_vistas.py medir` y `paso12_revision_visual.py`.
+salidas/vistas/
+salidas/revision_visual/
+
+# Cosecha bruta de las APIs (20 MB). Reproducible con `paso4_cosecha.py`.
+salidas/candidatos/
+
+# Respaldos de seguridad de la seleccion, propios de la sesion de trabajo.
+salidas/elegidos.antes_*.json
+*.tmp
+
+__pycache__/
+*.pyc

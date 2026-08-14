@@ -1,0 +1,411 @@
+{
+ "Psammosiphonella": {
+  "estado": "reparado",
+  "prueba": "copia archivada + API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3150479",
+  "distintivos": [
+   "CC0"
+  ],
+  "snapshot": "https://web.archive.org/web/20260730154700/https://www.si.edu/object/nmnhpaleobiology_3150479",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "CC0"
+ },
+ "Thurammina": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3148566",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Labrospira": {
+  "estado": "reparado",
+  "prueba": "copia archivada + API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3145404",
+  "distintivos": [
+   "CC0"
+  ],
+  "snapshot": "https://web.archive.org/web/20260730163103/https://www.si.edu/object/nmnhpaleobiology_3145404",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "CC0"
+ },
+ "Saccammina": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3270447",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Trochammina": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3293938",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Spiroloculina": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3154437",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Massilina": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3153720",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Nubecularia": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3143279",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Cycloputeolina": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3150769",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Glandulina": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3154395",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Sigmoidella": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3144834",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Saintclairoides": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3153181",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Sagrina": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3152330",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Discorbinella": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3147342",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Bolivinella": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3139671",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Nonionoides": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3150656",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0",
+   "CC0",
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Rosalina": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3152970",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Lobatula": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3147150",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0",
+   "CC0",
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Cribrononion": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3572659",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Planorbulina": {
+  "estado": "reparado",
+  "prueba": "copia archivada + API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3255301",
+  "distintivos": [
+   "CC0"
+  ],
+  "snapshot": "https://web.archive.org/web/20260730165607/https://www.si.edu/object/nmnhpaleobiology_3255301",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "CC0"
+ },
+ "Sphaeroidinella": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3148028",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0",
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Hastigerina": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3149337",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Candeina": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3152621",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Pseudoclavulina": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3145480",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Bigenerina": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3139898",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Textularia": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3153775",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Hormosinoides": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3153656",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Articulina": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3144000",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Nodosaria": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3147571",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "HTTP 429"
+ },
+ "Reussella": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3142677",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Nonionella": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3140407",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Siphotextularia": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3152248",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Cibicides": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3146173",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Gaudryina": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3145477",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "HTTP 429"
+ },
+ "Pararotalia": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3147991",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ },
+ "Pulleniatina": {
+  "estado": "reparado",
+  "prueba": "sólo API",
+  "ficha": "https://www.si.edu/object/nmnhpaleobiology_3150583",
+  "distintivos": [],
+  "snapshot": "",
+  "usos_api": [
+   "CC0",
+   "CC0",
+   "CC0"
+  ],
+  "detalle": "HTTP 520"
+ }
+}

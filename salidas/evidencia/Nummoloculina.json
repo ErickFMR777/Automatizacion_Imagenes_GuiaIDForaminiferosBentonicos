@@ -1,0 +1,40 @@
+{
+ "genero": "Nummoloculina",
+ "fecha_verificacion": "2026-07-29T23:33:50-05:00",
+ "elegido": null,
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Nummoloculina",
+   "especie": "",
+   "url_imagen": "https://medialib.naturalis.nl/file/id/RGM.907756/format/large",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/7d62b8b4-3d7d-4413-9c25-ca9c7784b9c2",
+   "lic_id": "CC0 1.0",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Nummoloculina",
+   "especie": "Nummoloculina",
+   "url_imagen": "https://data.nhm.ac.uk/media/2b943934-c225-468d-b130-f27a017714a2",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/4fcb9ca5-bf08-4363-a6a4-7bc9faa831c2",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Nummoloculina",
+   "especie": "Nummoloculina",
+   "url_imagen": "https://data.nhm.ac.uk/media/d27d7709-0e23-477a-b268-1a5efcea04d3",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/7e82096b-26ce-4ae5-8299-7759c32b7398",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "genero": "Vertebrasigmoilina",
+ "fecha_verificacion": "2026-08-11T17:24:34-05:00",
+ "elegido": {
+  "genero": "Vertebrasigmoilina",
+  "nombre_buscado": "Vertebrasigmoilina",
+  "especie": "Articulina mexicana",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=10698097&h=1848",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/34390d81-2b53-4d88-85a5-608d20dd538c",
+  "titulo": "Articulina mexicana CC16839 holo",
+  "autor": "Kris Hooks",
+  "descripcion": "Articulina mexicana USNM CC 16839 holotype",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 1848,
+  "alto": 1600,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "34390d81-2b53-4d88-85a5-608d20dd538c",
+   "type": "mediarecords",
+   "etag": "1cff0c0eef2697609449273a22e0b68ba631f050",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "1600",
+    "dc:creator": "Kris Hooks",
+    "dc:type": "image",
+    "dcterms:title": "Articulina mexicana CC16839 holo",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/30baf1d48-deb0-49f9-9ca4-4fe07c33d5d9",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m315c90f1c-2958-41b1-b082-d40c595b1649",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Articulina mexicana USNM CC 16839 holotype",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10698097&h=1848",
+    "exif:PixelYDimension": "1848",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Articulina mexicana",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 1848,
+    "uuid": "34390d81-2b53-4d88-85a5-608d20dd538c",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 1600,
+    "records": [
+     "9709f1a4-1fa0-40a7-b296-0394e622926c"
+    ],
+    "etag": "1cff0c0eef2697609449273a22e0b68ba631f050",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "1848",
+     "coreid": "http://n2t.net/ark:/65665/30baf1d48-deb0-49f9-9ca4-4fe07c33d5d9",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m315c90f1c-2958-41b1-b082-d40c595b1649",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m315c90f1c-2958-41b1-b082-d40c595b1649"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Articulina mexicana USNM CC 16839 holotype",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Kris Hooks",
+     "dcterms:title": "Articulina mexicana CC16839 holo",
+     "exif:PixelXDimension": "1600",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "9709f1a4-1fa0-40a7-b296-0394e622926c"
+      ]
+     },
+     "idigbio:etag": "1cff0c0eef2697609449273a22e0b68ba631f050",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10698097&h=1848",
+     "dwc:scientificName": "Articulina mexicana",
+     "idigbio:uuid": "34390d81-2b53-4d88-85a5-608d20dd538c",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m315c90f1c-2958-41b1-b082-d40c595b1649"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=10698097&h=1848"
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:01-05:00",
+  "snapshot": "https://web.archive.org/web/20260729043314/https://portal.idigbio.org/portal/mediarecords/34390d81-2b53-4d88-85a5-608d20dd538c",
+  "snapshot_nota": "instantánea solicitada en esta verificación",
+  "obs_extra": [
+   "el ejemplar está etiquetado como «Articulina mexicana» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Vertebrasigmoilina. Citar la imagen indicando ambas denominaciones"
+  ],
+  "taxon_fuente": {
+   "genero_api": "Vertebrasigmoilina",
+   "nombre_vigente": "Articulina mexicana",
+   "etiqueta": "Articulina mexicana",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  },
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/34390d81-2b53-4d88-85a5-608d20dd538c",
+  "vistas_requeridas": 3,
+  "vistas_clase": "miliolino",
+  "vistas_estado": "sin_remedio",
+  "nota_vistas": "vista única; una forma miliolino se documenta idealmente con 3 vistas. no hay material libre para reunir 3 vistas: 0 alternativas revisadas",
+  "especie_vigente": "Vertebrasigmoilina mexicana (Cushman, 1922)",
+  "especie_etiqueta": "Articulina mexicana Cushman, 1922",
+  "especie_autor": "(Cushman, 1922)",
+  "especie_estado": "unaccepted",
+  "especie_nota": "el nombre de la etiqueta está unaccepted en WoRMS; la combinación vigente es «Vertebrasigmoilina mexicana (Cushman, 1922)»"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Vertebrasigmoilina",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10698097&h=1848",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/34390d81-2b53-4d88-85a5-608d20dd538c",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ]
+}

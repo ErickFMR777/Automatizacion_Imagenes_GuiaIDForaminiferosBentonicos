@@ -1,0 +1,115 @@
+{
+ "genero": "Coryphostoma",
+ "fecha_verificacion": "2026-07-29T23:43:32-05:00",
+ "elegido": {
+  "genero": "Coryphostoma",
+  "nombre_buscado": "Coryphostoma",
+  "especie": "Coryphostoma digitalis",
+  "fuente": "Zenodo",
+  "institucion": "Zenodo",
+  "url_imagen": "https://zenodo.org/api/records/10111322/files/figure.png/content",
+  "url_pagina": "https://zenodo.org/records/10111322",
+  "titulo": "FIG. 15. — A, B in Les foraminifères benthiques des Faluns du Miocène moyen du Blésois (Loir-et-Cher) et de Mirebeau (Vienne) dans le Centre-Ouest de la France",
+  "autor": "Margerel, Jean-Pierre",
+  "descripcion": "FIG. 15. — A, B, Lenticulina sp. B, le Mincé T'M 861; C, D, Lenticulina sp. C, le Mincé T'M 863; E, Astacolus sp., le Piziou TP 833; F, Marginulina sp. A, le Piziou TP 835; G, Marginulina sp. B, le Piziou T'P 832; H, Polymorphinella sp., le Mincé T'M 862; I-K, Saintclairoides sp., le Piziou TP 835; L, M, Bolivina fastigia var. dertonensis Gianotti, 1953, le Piziou TP 83 4; N, Bolivina laevigata (Williamson, 1858), le Mincé TM 83 3; O, Bolivina striatella Cushman, 1928, le Mincé TM 83 2; P, Bolivina sp., le Piziou TP 83 4; Q, Coryphostoma digitalis (d'Orbigny 1846), le Piziou TP 834; R, Pappina",
+  "lic_texto": "cc-zero",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "2009",
+  "_crudo": {
+   "id": 10111322,
+   "license": {
+    "id": "cc-zero"
+   },
+   "title": "FIG. 15. — A, B in Les foraminifères benthiques des Faluns du Miocène moyen du Blésois (Loir-et-Cher) et de Mirebeau (Vienne) dans le Centre-Ouest de la France",
+   "creators": [
+    {
+     "name": "Margerel, Jean-Pierre",
+     "affiliation": "Université de Provence, EA 4229 Laboratoire de Géologie des Systèmes et des Réservoirs carbonatés, Centre Saint-Charles, case 67, 4 place Victor-Hugo, F-13331 Marseille cedex 03 (France) jeanpierre.margerel@sfr.fr , ."
+    }
+   ],
+   "file": "figure.png"
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:21-05:00",
+  "url_licencia_api": "https://zenodo.org/api/records/10111322",
+  "licencia_2a_pagina": "https://web.archive.org/web/20260811204000/https://zenodo.org/records/10111322",
+  "licencia_2a_nota": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Coryphostoma",
+   "especie": "Coryphostoma digitalis",
+   "url_imagen": "https://zenodo.org/api/records/10111322/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10111322",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Coryphostoma",
+   "especie": "",
+   "url_imagen": "http://calphotos.berkeley.edu/imgs/512x768/0000_0000/0405/0967.jpeg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/b267cbd5-ea91-4b49-b175-d6be550c93ca",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Coryphostoma",
+   "especie": "",
+   "url_imagen": "http://calphotos.berkeley.edu/imgs/512x768/0000_0000/0405/0969.jpeg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/cfc69dcf-168b-4c12-b46b-587089949019",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "correcciones": [
+  {
+   "fecha": "2026-07-30T12:09:07-05:00",
+   "motivo": "se corrigió la página fuente para que declare la licencia de la imagen (paso 18b)",
+   "campos": {
+    "url_licencia_api": {
+     "antes": null,
+     "ahora": "https://zenodo.org/api/records/10111322"
+    }
+   }
+  },
+  {
+   "fecha": "2026-08-11T16:22:56-05:00",
+   "motivo": "la selección cambió después de escribir esta evidencia; se sincronizan los campos afectados",
+   "campos": {
+    "licencia_2a_pagina": {
+     "antes": null,
+     "ahora": "https://web.archive.org/web/20260811204000/https://zenodo.org/records/10111322"
+    },
+    "licencia_2a_nota": {
+     "antes": null,
+     "ahora": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)"
+    }
+   }
+  }
+ ]
+}

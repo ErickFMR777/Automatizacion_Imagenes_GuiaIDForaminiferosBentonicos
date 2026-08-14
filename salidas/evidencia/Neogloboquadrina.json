@@ -1,0 +1,1498 @@
+{
+ "genero": "Neogloboquadrina",
+ "fecha_verificacion": "2026-08-12T14:57:17-05:00",
+ "elegido": {
+  "genero": "Neogloboquadrina",
+  "nombre_buscado": "Neogloboquadrina",
+  "especie": "Neogloboquadrina inglei",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=12960334&h=2000",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/7d1d2aac-e6d3-426b-a4eb-5d432219d539",
+  "titulo": "Neogloboquadrina inglei USNM PAL 509369 holotype",
+  "autor": "Jennifer Jett",
+  "descripcion": "Neogloboquadrina inglei USNM PAL 509369 holotype",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 2225,
+  "alto": 5168,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "7d1d2aac-e6d3-426b-a4eb-5d432219d539",
+   "type": "mediarecords",
+   "etag": "aae4a28f75fecf7113ab0b6c34d43e077d47a0ba",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "5168",
+    "dc:creator": "Jennifer Jett",
+    "dc:type": "image",
+    "dcterms:title": "Neogloboquadrina inglei USNM PAL 509369 holotype",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/37a4730ba-75fc-4d5c-85ca-da5337ce2d81",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m33d27c32b-aa8d-4f3c-9d75-fc870b084781",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Neogloboquadrina inglei USNM PAL 509369 holotype",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12960334&h=2000",
+    "exif:PixelYDimension": "2225",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Neogloboquadrina inglei",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 2225,
+    "uuid": "7d1d2aac-e6d3-426b-a4eb-5d432219d539",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 5168,
+    "records": [
+     "334771be-b54e-4b27-89e2-f5e01fb06727"
+    ],
+    "etag": "aae4a28f75fecf7113ab0b6c34d43e077d47a0ba",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "2225",
+     "coreid": "http://n2t.net/ark:/65665/37a4730ba-75fc-4d5c-85ca-da5337ce2d81",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m33d27c32b-aa8d-4f3c-9d75-fc870b084781",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m33d27c32b-aa8d-4f3c-9d75-fc870b084781"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Neogloboquadrina inglei USNM PAL 509369 holotype",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Jennifer Jett",
+     "dcterms:title": "Neogloboquadrina inglei USNM PAL 509369 holotype",
+     "exif:PixelXDimension": "5168",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "334771be-b54e-4b27-89e2-f5e01fb06727"
+      ]
+     },
+     "idigbio:etag": "aae4a28f75fecf7113ab0b6c34d43e077d47a0ba",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12960334&h=2000",
+     "dwc:scientificName": "Neogloboquadrina inglei",
+     "idigbio:uuid": "7d1d2aac-e6d3-426b-a4eb-5d432219d539",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m33d27c32b-aa8d-4f3c-9d75-fc870b084781"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=12960334&h=2000"
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:27-05:00",
+  "alt_vista_unica_url": "https://collections.nmnh.si.edu/media/?i=17156417&h=2000",
+  "alt_vista_unica_nivel": 1,
+  "alt_vista_unica_lic": "CC0 1.0",
+  "vistas_requeridas": 3,
+  "vistas_clase": "trocoespiral",
+  "vistas_paneles": 3,
+  "vistas_prueba": "imagen",
+  "vistas_estado": "suficiente",
+  "nota_vistas": "imagen elegida por mostrar las 3 vistas que requiere una forma trocoespiral; sustituye a una de vista única",
+  "obs_extra": [],
+  "taxon_fuente": {
+   "genero_api": "Neogloboquadrina",
+   "nombre_vigente": "Neogloboquadrina inglei",
+   "etiqueta": "Neogloboquadrina inglei",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  },
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/7d1d2aac-e6d3-426b-a4eb-5d432219d539",
+  "especie_vigente": "Neogloboquadrina inglei",
+  "especie_etiqueta": "Neogloboquadrina inglei",
+  "especie_autor": "",
+  "especie_estado": "no_resoluble",
+  "especie_nota": "WoRMS no reconoce «Neogloboquadrina inglei»; se conserva el nombre de la ficha",
+  "paneles": [
+   {
+    "genero": "Neogloboquadrina",
+    "nombre_buscado": "Neogloboquadrina",
+    "especie": "Neogloboquadrina inglei",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=12960334&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/7d1d2aac-e6d3-426b-a4eb-5d432219d539",
+    "titulo": "Neogloboquadrina inglei USNM PAL 509369 holotype",
+    "autor": "Jennifer Jett",
+    "descripcion": "Neogloboquadrina inglei USNM PAL 509369 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2225,
+    "alto": 5168,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "7d1d2aac-e6d3-426b-a4eb-5d432219d539",
+     "type": "mediarecords",
+     "etag": "aae4a28f75fecf7113ab0b6c34d43e077d47a0ba",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "5168",
+      "dc:creator": "Jennifer Jett",
+      "dc:type": "image",
+      "dcterms:title": "Neogloboquadrina inglei USNM PAL 509369 holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/37a4730ba-75fc-4d5c-85ca-da5337ce2d81",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m33d27c32b-aa8d-4f3c-9d75-fc870b084781",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Neogloboquadrina inglei USNM PAL 509369 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12960334&h=2000",
+      "exif:PixelYDimension": "2225",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Neogloboquadrina inglei",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2225,
+      "uuid": "7d1d2aac-e6d3-426b-a4eb-5d432219d539",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 5168,
+      "records": [
+       "334771be-b54e-4b27-89e2-f5e01fb06727"
+      ],
+      "etag": "aae4a28f75fecf7113ab0b6c34d43e077d47a0ba",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2225",
+       "coreid": "http://n2t.net/ark:/65665/37a4730ba-75fc-4d5c-85ca-da5337ce2d81",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m33d27c32b-aa8d-4f3c-9d75-fc870b084781",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m33d27c32b-aa8d-4f3c-9d75-fc870b084781"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Neogloboquadrina inglei USNM PAL 509369 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Jennifer Jett",
+       "dcterms:title": "Neogloboquadrina inglei USNM PAL 509369 holotype",
+       "exif:PixelXDimension": "5168",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "334771be-b54e-4b27-89e2-f5e01fb06727"
+        ]
+       },
+       "idigbio:etag": "aae4a28f75fecf7113ab0b6c34d43e077d47a0ba",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12960334&h=2000",
+       "dwc:scientificName": "Neogloboquadrina inglei",
+       "idigbio:uuid": "7d1d2aac-e6d3-426b-a4eb-5d432219d539",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m33d27c32b-aa8d-4f3c-9d75-fc870b084781"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=12960334&h=2000"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:27-05:00",
+    "alt_vista_unica_url": "https://collections.nmnh.si.edu/media/?i=17156417&h=2000",
+    "alt_vista_unica_nivel": 1,
+    "alt_vista_unica_lic": "CC0 1.0",
+    "obs_extra": [],
+    "taxon_fuente": {
+     "genero_api": "Neogloboquadrina",
+     "nombre_vigente": "Neogloboquadrina inglei",
+     "etiqueta": "Neogloboquadrina inglei",
+     "estado": "",
+     "campo": "iDigBio indexTerms.genus del registro de espécimen"
+    },
+    "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/7d1d2aac-e6d3-426b-a4eb-5d432219d539",
+    "especie_vigente": "Neogloboquadrina inglei",
+    "especie_etiqueta": "Neogloboquadrina inglei",
+    "especie_autor": "",
+    "especie_estado": "no_resoluble",
+    "especie_nota": "WoRMS no reconoce «Neogloboquadrina inglei»; se conserva el nombre de la ficha",
+    "etiqueta": "a",
+    "rol": "principal"
+   },
+   {
+    "genero": "Neogloboquadrina",
+    "nombre_buscado": "Neogloboquadrina",
+    "especie": "Neogloboquadrina inglei",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=17156417&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/a4035782-4c28-4ed1-98d3-df6ae5ef3ac8",
+    "titulo": "USNM PAL 509370 Neogloboquadrina inglei Paratype",
+    "autor": "Department of Paleobiology",
+    "descripcion": "Fossil Foram; Neogloboquadrina inglei; Paratype; SEM Image",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 4557,
+    "alto": 5906,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "a4035782-4c28-4ed1-98d3-df6ae5ef3ac8",
+     "type": "mediarecords",
+     "etag": "467eacaffeeeed9ad3fef4fbe8b754bb8dad729c",
+     "data": {
+      "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "5906",
+      "dc:creator": "Department of Paleobiology",
+      "dc:type": "image",
+      "dcterms:title": "USNM PAL 509370 Neogloboquadrina inglei Paratype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/3e8232140-84dc-406f-a704-45e375f64785",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m30c672ead-09c3-428a-b257-24147ff0d69f",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Fossil Foram; Neogloboquadrina inglei; Paratype; SEM Image",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17156417&h=2000",
+      "exif:PixelYDimension": "4557",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Neogloboquadrina inglei",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 4557,
+      "uuid": "a4035782-4c28-4ed1-98d3-df6ae5ef3ac8",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 5906,
+      "records": [
+       "ac2dea4c-c262-4f70-bf57-63ed41956db2"
+      ],
+      "etag": "467eacaffeeeed9ad3fef4fbe8b754bb8dad729c",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "4557",
+       "coreid": "http://n2t.net/ark:/65665/3e8232140-84dc-406f-a704-45e375f64785",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m30c672ead-09c3-428a-b257-24147ff0d69f",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m30c672ead-09c3-428a-b257-24147ff0d69f"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Fossil Foram; Neogloboquadrina inglei; Paratype; SEM Image",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+       "dc:creator": "Department of Paleobiology",
+       "dcterms:title": "USNM PAL 509370 Neogloboquadrina inglei Paratype",
+       "exif:PixelXDimension": "5906",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "ac2dea4c-c262-4f70-bf57-63ed41956db2"
+        ]
+       },
+       "idigbio:etag": "467eacaffeeeed9ad3fef4fbe8b754bb8dad729c",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17156417&h=2000",
+       "dwc:scientificName": "Neogloboquadrina inglei",
+       "idigbio:uuid": "a4035782-4c28-4ed1-98d3-df6ae5ef3ac8",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m30c672ead-09c3-428a-b257-24147ff0d69f"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=17156417&h=2000"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 1,
+    "tipo_imagen": "MEB / SEM",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:27-05:00",
+    "etiqueta": "b",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Neogloboquadrina",
+    "nombre_buscado": "Neogloboquadrina",
+    "especie": "Neogloboquadrina inglei",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=17156416&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/a3c15006-43d8-4920-83aa-fe91497b7f8b",
+    "titulo": "USNM PAL 509369 Neogloboquadrina inglei Holotype",
+    "autor": "Department of Paleobiology",
+    "descripcion": "Fossil Foram; Neogloboquadrina inglei; Holotype; SEM Image",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 4490,
+    "alto": 5906,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "a3c15006-43d8-4920-83aa-fe91497b7f8b",
+     "type": "mediarecords",
+     "etag": "7de59485886fe39420f181278e8dd7ea6b163655",
+     "data": {
+      "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "5906",
+      "dc:creator": "Department of Paleobiology",
+      "dc:type": "image",
+      "dcterms:title": "USNM PAL 509369 Neogloboquadrina inglei Holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/37a4730ba-75fc-4d5c-85ca-da5337ce2d81",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3051838ba-8415-4a96-9d25-8956d9d05fc0",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Fossil Foram; Neogloboquadrina inglei; Holotype; SEM Image",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17156416&h=2000",
+      "exif:PixelYDimension": "4490",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Neogloboquadrina inglei",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 4490,
+      "uuid": "a3c15006-43d8-4920-83aa-fe91497b7f8b",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 5906,
+      "records": [
+       "334771be-b54e-4b27-89e2-f5e01fb06727"
+      ],
+      "etag": "7de59485886fe39420f181278e8dd7ea6b163655",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "4490",
+       "coreid": "http://n2t.net/ark:/65665/37a4730ba-75fc-4d5c-85ca-da5337ce2d81",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3051838ba-8415-4a96-9d25-8956d9d05fc0",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3051838ba-8415-4a96-9d25-8956d9d05fc0"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Fossil Foram; Neogloboquadrina inglei; Holotype; SEM Image",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+       "dc:creator": "Department of Paleobiology",
+       "dcterms:title": "USNM PAL 509369 Neogloboquadrina inglei Holotype",
+       "exif:PixelXDimension": "5906",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "334771be-b54e-4b27-89e2-f5e01fb06727"
+        ]
+       },
+       "idigbio:etag": "7de59485886fe39420f181278e8dd7ea6b163655",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17156416&h=2000",
+       "dwc:scientificName": "Neogloboquadrina inglei",
+       "idigbio:uuid": "a3c15006-43d8-4920-83aa-fe91497b7f8b",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3051838ba-8415-4a96-9d25-8956d9d05fc0"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=17156416&h=2000"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 1,
+    "tipo_imagen": "MEB / SEM",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:27-05:00",
+    "etiqueta": "c",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Neogloboquadrina",
+    "nombre_buscado": "Neogloboquadrina",
+    "especie": "Neogloboquadrina pachyderma",
+    "fuente": "Wikimedia Commons",
+    "institucion": "Own work",
+    "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/1/18/Neogloboquadrina-pachyderma_hg.jpg",
+    "url_pagina": "https://commons.wikimedia.org/wiki/File:Neogloboquadrina-pachyderma_hg.jpg",
+    "titulo": "Neogloboquadrina-pachyderma hg",
+    "autor": "Hannes Grobe /AWI",
+    "descripcion": "Microfossils from marine sediments - planktonic foraminifera Neogloboquadrina pachyderma",
+    "lic_texto": "CC BY 3.0",
+    "ancho": 5197,
+    "alto": 4252,
+    "anio_obra": "",
+    "_crudo": {
+     "title": "File:Neogloboquadrina-pachyderma hg.jpg",
+     "imageinfo": {
+      "user": "Hgrobe",
+      "size": 1739318,
+      "width": 5197,
+      "height": 4252,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Neogloboquadrina-pachyderma_hg.jpg",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Neogloboquadrina-pachyderma_hg.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=5735881",
+      "extmetadata": {
+       "DateTime": {
+        "value": "2009-01-17 22:47:10",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+       },
+       "ObjectName": {
+        "value": "Neogloboquadrina-pachyderma hg",
+        "source": "mediawiki-metadata"
+       },
+       "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+       },
+       "Categories": {
+        "value": "Neogloboquadrina pachyderma|Scanning electron microscopic images of Foraminifera",
+        "source": "commons-categories",
+        "hidden": ""
+       },
+       "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+       },
+       "ImageDescription": {
+        "value": "<p>Microfossils from marine sediments\n</p>\n - planktonic foraminifera <i>Neogloboquadrina pachyderma</i>",
+        "source": "commons-desc-page"
+       },
+       "DateTimeOriginal": {
+        "value": "1980",
+        "source": "commons-desc-page"
+       },
+       "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+       },
+       "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/wiki/User:Hgrobe\" title=\"User:Hgrobe\">Hannes Grobe</a>/AWI",
+        "source": "commons-desc-page"
+       },
+       "LicenseShortName": {
+        "value": "CC BY 3.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "UsageTerms": {
+        "value": "Creative Commons Attribution 3.0",
+        "source": "commons-desc-page"
+       },
+       "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by/3.0",
+        "source": "commons-desc-page"
+       },
+       "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "License": {
+        "value": "cc-by-3.0",
+        "source": "commons-templates",
+        "hidden": ""
+       }
+      },
+      "mime": "image/jpeg"
+     }
+    },
+    "lic_id": "CC BY 3.0",
+    "lic_url": "https://creativecommons.org/licenses/by/3.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 2,
+    "requiere_atribucion": "Si",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 1,
+    "tipo_imagen": "MEB / SEM",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:26-05:00",
+    "etiqueta": "d",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Neogloboquadrina",
+    "nombre_buscado": "Neogloboquadrina",
+    "especie": "",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10796095&h=1961",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/460e0c3c-2c95-4cda-af5a-9c045211a156",
+    "titulo": "Globigerina incompta USNM MO 628588 holotype",
+    "autor": "Jennifer Jett",
+    "descripcion": "Globigerina incompta USNM MO 628588 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 1961,
+    "alto": 4218,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "460e0c3c-2c95-4cda-af5a-9c045211a156",
+     "type": "mediarecords",
+     "etag": "5a21cca95a5e89d201300fae3e7ed6df17488cf8",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "4218",
+      "dc:creator": "Jennifer Jett",
+      "dc:type": "image",
+      "dcterms:title": "Globigerina incompta USNM MO 628588 holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/311e277b0-e8b7-44cf-b3e4-89ea803f8a04",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3baf86ead-cd95-4c7d-9711-12348e1b808f",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Globigerina incompta USNM MO 628588 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10796095&h=1961",
+      "exif:PixelYDimension": "1961",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Globigerina incompta",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 1961,
+      "uuid": "460e0c3c-2c95-4cda-af5a-9c045211a156",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 4218,
+      "records": [
+       "9cfc07ce-1ac3-4d7c-a24f-5ed5766eb388"
+      ],
+      "etag": "5a21cca95a5e89d201300fae3e7ed6df17488cf8",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "1961",
+       "coreid": "http://n2t.net/ark:/65665/311e277b0-e8b7-44cf-b3e4-89ea803f8a04",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3baf86ead-cd95-4c7d-9711-12348e1b808f",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3baf86ead-cd95-4c7d-9711-12348e1b808f"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Globigerina incompta USNM MO 628588 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Jennifer Jett",
+       "dcterms:title": "Globigerina incompta USNM MO 628588 holotype",
+       "exif:PixelXDimension": "4218",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "9cfc07ce-1ac3-4d7c-a24f-5ed5766eb388"
+        ]
+       },
+       "idigbio:etag": "5a21cca95a5e89d201300fae3e7ed6df17488cf8",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10796095&h=1961",
+       "dwc:scientificName": "Globigerina incompta",
+       "idigbio:uuid": "460e0c3c-2c95-4cda-af5a-9c045211a156",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3baf86ead-cd95-4c7d-9711-12348e1b808f"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10796095&h=1961"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:27-05:00",
+    "etiqueta": "e",
+    "rol": "alternativa"
+   }
+  ],
+  "nota_alternativas": "4 imagen(es) alternativa(s) del mismo género, verificadas con los mismos criterios, para elegir la mejor al ilustrar: b) Neogloboquadrina inglei [iDigBio, CC0 1.0]; c) Neogloboquadrina inglei [iDigBio, CC0 1.0]; d) Neogloboquadrina pachyderma [Wikimedia Commons, CC BY 3.0]; e) Globigerina incompta USNM MO 628588 holotype [iDigBio, CC0 1.0]. Se publica UNA; la elegida es la que hay que acreditar"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Neogloboquadrina",
+   "especie": "Neogloboquadrina inglei",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17156417&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/a4035782-4c28-4ed1-98d3-df6ae5ef3ac8",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Neogloboquadrina",
+   "especie": "Neogloboquadrina inglei",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17156416&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/a3c15006-43d8-4920-83aa-fe91497b7f8b",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Neogloboquadrina",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17156420&h=1000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/6febee52-0e2c-4d4b-b658-8c39e74d7947",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Neogloboquadrina",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17156418&h=1000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/040ab983-27b7-4922-8d93-e47bef0dbf79",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Neogloboquadrina",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17156419&h=1000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/7e1fa724-e5c8-4490-8167-360e6f33deb7",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "Wikimedia Commons",
+   "nombre_buscado": "Neogloboquadrina",
+   "especie": "",
+   "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/2/24/Planktic_Forams_Late_Pliocene.PNG",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Planktic_Forams_Late_Pliocene.PNG",
+   "lic_id": "Dominio publico",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "Wikimedia Commons",
+   "nombre_buscado": "Neogloboquadrina",
+   "especie": "Neogloboquadrina pachyderma",
+   "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/1/18/Neogloboquadrina-pachyderma_hg.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Neogloboquadrina-pachyderma_hg.jpg",
+   "lic_id": "CC BY 3.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Neogloboquadrina",
+   "especie": "Neogloboquadrina continuosa",
+   "url_imagen": "https://zenodo.org/api/records/13280866/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13280866",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Neogloboquadrina",
+   "especie": "Neogloboquadrina inglei",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-USNM_PAL_509370_Paratype.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3e8232140-84dc-406f-a704-45e375f64785",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Neogloboquadrina",
+   "especie": "Neogloboquadrina inglei",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-USNM_PAL_509369_Holotype.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/37a4730ba-75fc-4d5c-85ca-da5337ce2d81",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Neogloboquadrina",
+   "especie": "Neogloboquadrina inglei",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=12960334&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/7d1d2aac-e6d3-426b-a4eb-5d432219d539",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Neogloboquadrina",
+   "especie": "Neogloboquadrina inglei",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-NeogloboquadrinaingleiPAL509369holo1.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/37a4730ba-75fc-4d5c-85ca-da5337ce2d81",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "paneles": [
+  {
+   "genero": "Neogloboquadrina",
+   "nombre_buscado": "Neogloboquadrina",
+   "especie": "Neogloboquadrina inglei",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=12960334&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/7d1d2aac-e6d3-426b-a4eb-5d432219d539",
+   "titulo": "Neogloboquadrina inglei USNM PAL 509369 holotype",
+   "autor": "Jennifer Jett",
+   "descripcion": "Neogloboquadrina inglei USNM PAL 509369 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2225,
+   "alto": 5168,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "7d1d2aac-e6d3-426b-a4eb-5d432219d539",
+    "type": "mediarecords",
+    "etag": "aae4a28f75fecf7113ab0b6c34d43e077d47a0ba",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "5168",
+     "dc:creator": "Jennifer Jett",
+     "dc:type": "image",
+     "dcterms:title": "Neogloboquadrina inglei USNM PAL 509369 holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/37a4730ba-75fc-4d5c-85ca-da5337ce2d81",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m33d27c32b-aa8d-4f3c-9d75-fc870b084781",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Neogloboquadrina inglei USNM PAL 509369 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12960334&h=2000",
+     "exif:PixelYDimension": "2225",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Neogloboquadrina inglei",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2225,
+     "uuid": "7d1d2aac-e6d3-426b-a4eb-5d432219d539",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 5168,
+     "records": [
+      "334771be-b54e-4b27-89e2-f5e01fb06727"
+     ],
+     "etag": "aae4a28f75fecf7113ab0b6c34d43e077d47a0ba",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2225",
+      "coreid": "http://n2t.net/ark:/65665/37a4730ba-75fc-4d5c-85ca-da5337ce2d81",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m33d27c32b-aa8d-4f3c-9d75-fc870b084781",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m33d27c32b-aa8d-4f3c-9d75-fc870b084781"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Neogloboquadrina inglei USNM PAL 509369 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Jennifer Jett",
+      "dcterms:title": "Neogloboquadrina inglei USNM PAL 509369 holotype",
+      "exif:PixelXDimension": "5168",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "334771be-b54e-4b27-89e2-f5e01fb06727"
+       ]
+      },
+      "idigbio:etag": "aae4a28f75fecf7113ab0b6c34d43e077d47a0ba",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12960334&h=2000",
+      "dwc:scientificName": "Neogloboquadrina inglei",
+      "idigbio:uuid": "7d1d2aac-e6d3-426b-a4eb-5d432219d539",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m33d27c32b-aa8d-4f3c-9d75-fc870b084781"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=12960334&h=2000"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:27-05:00",
+   "alt_vista_unica_url": "https://collections.nmnh.si.edu/media/?i=17156417&h=2000",
+   "alt_vista_unica_nivel": 1,
+   "alt_vista_unica_lic": "CC0 1.0",
+   "obs_extra": [],
+   "taxon_fuente": {
+    "genero_api": "Neogloboquadrina",
+    "nombre_vigente": "Neogloboquadrina inglei",
+    "etiqueta": "Neogloboquadrina inglei",
+    "estado": "",
+    "campo": "iDigBio indexTerms.genus del registro de espécimen"
+   },
+   "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/7d1d2aac-e6d3-426b-a4eb-5d432219d539",
+   "especie_vigente": "Neogloboquadrina inglei",
+   "especie_etiqueta": "Neogloboquadrina inglei",
+   "especie_autor": "",
+   "especie_estado": "no_resoluble",
+   "especie_nota": "WoRMS no reconoce «Neogloboquadrina inglei»; se conserva el nombre de la ficha",
+   "etiqueta": "a",
+   "rol": "principal"
+  },
+  {
+   "genero": "Neogloboquadrina",
+   "nombre_buscado": "Neogloboquadrina",
+   "especie": "Neogloboquadrina inglei",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17156417&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/a4035782-4c28-4ed1-98d3-df6ae5ef3ac8",
+   "titulo": "USNM PAL 509370 Neogloboquadrina inglei Paratype",
+   "autor": "Department of Paleobiology",
+   "descripcion": "Fossil Foram; Neogloboquadrina inglei; Paratype; SEM Image",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 4557,
+   "alto": 5906,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "a4035782-4c28-4ed1-98d3-df6ae5ef3ac8",
+    "type": "mediarecords",
+    "etag": "467eacaffeeeed9ad3fef4fbe8b754bb8dad729c",
+    "data": {
+     "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "5906",
+     "dc:creator": "Department of Paleobiology",
+     "dc:type": "image",
+     "dcterms:title": "USNM PAL 509370 Neogloboquadrina inglei Paratype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/3e8232140-84dc-406f-a704-45e375f64785",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m30c672ead-09c3-428a-b257-24147ff0d69f",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Fossil Foram; Neogloboquadrina inglei; Paratype; SEM Image",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17156417&h=2000",
+     "exif:PixelYDimension": "4557",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Neogloboquadrina inglei",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 4557,
+     "uuid": "a4035782-4c28-4ed1-98d3-df6ae5ef3ac8",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 5906,
+     "records": [
+      "ac2dea4c-c262-4f70-bf57-63ed41956db2"
+     ],
+     "etag": "467eacaffeeeed9ad3fef4fbe8b754bb8dad729c",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "4557",
+      "coreid": "http://n2t.net/ark:/65665/3e8232140-84dc-406f-a704-45e375f64785",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m30c672ead-09c3-428a-b257-24147ff0d69f",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m30c672ead-09c3-428a-b257-24147ff0d69f"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Fossil Foram; Neogloboquadrina inglei; Paratype; SEM Image",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+      "dc:creator": "Department of Paleobiology",
+      "dcterms:title": "USNM PAL 509370 Neogloboquadrina inglei Paratype",
+      "exif:PixelXDimension": "5906",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "ac2dea4c-c262-4f70-bf57-63ed41956db2"
+       ]
+      },
+      "idigbio:etag": "467eacaffeeeed9ad3fef4fbe8b754bb8dad729c",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17156417&h=2000",
+      "dwc:scientificName": "Neogloboquadrina inglei",
+      "idigbio:uuid": "a4035782-4c28-4ed1-98d3-df6ae5ef3ac8",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m30c672ead-09c3-428a-b257-24147ff0d69f"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=17156417&h=2000"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 1,
+   "tipo_imagen": "MEB / SEM",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:27-05:00",
+   "etiqueta": "b",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Neogloboquadrina",
+   "nombre_buscado": "Neogloboquadrina",
+   "especie": "Neogloboquadrina inglei",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17156416&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/a3c15006-43d8-4920-83aa-fe91497b7f8b",
+   "titulo": "USNM PAL 509369 Neogloboquadrina inglei Holotype",
+   "autor": "Department of Paleobiology",
+   "descripcion": "Fossil Foram; Neogloboquadrina inglei; Holotype; SEM Image",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 4490,
+   "alto": 5906,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "a3c15006-43d8-4920-83aa-fe91497b7f8b",
+    "type": "mediarecords",
+    "etag": "7de59485886fe39420f181278e8dd7ea6b163655",
+    "data": {
+     "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "5906",
+     "dc:creator": "Department of Paleobiology",
+     "dc:type": "image",
+     "dcterms:title": "USNM PAL 509369 Neogloboquadrina inglei Holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/37a4730ba-75fc-4d5c-85ca-da5337ce2d81",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3051838ba-8415-4a96-9d25-8956d9d05fc0",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Fossil Foram; Neogloboquadrina inglei; Holotype; SEM Image",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17156416&h=2000",
+     "exif:PixelYDimension": "4490",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Neogloboquadrina inglei",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 4490,
+     "uuid": "a3c15006-43d8-4920-83aa-fe91497b7f8b",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 5906,
+     "records": [
+      "334771be-b54e-4b27-89e2-f5e01fb06727"
+     ],
+     "etag": "7de59485886fe39420f181278e8dd7ea6b163655",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "4490",
+      "coreid": "http://n2t.net/ark:/65665/37a4730ba-75fc-4d5c-85ca-da5337ce2d81",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3051838ba-8415-4a96-9d25-8956d9d05fc0",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3051838ba-8415-4a96-9d25-8956d9d05fc0"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Fossil Foram; Neogloboquadrina inglei; Holotype; SEM Image",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+      "dc:creator": "Department of Paleobiology",
+      "dcterms:title": "USNM PAL 509369 Neogloboquadrina inglei Holotype",
+      "exif:PixelXDimension": "5906",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "334771be-b54e-4b27-89e2-f5e01fb06727"
+       ]
+      },
+      "idigbio:etag": "7de59485886fe39420f181278e8dd7ea6b163655",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17156416&h=2000",
+      "dwc:scientificName": "Neogloboquadrina inglei",
+      "idigbio:uuid": "a3c15006-43d8-4920-83aa-fe91497b7f8b",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3051838ba-8415-4a96-9d25-8956d9d05fc0"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=17156416&h=2000"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 1,
+   "tipo_imagen": "MEB / SEM",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:27-05:00",
+   "etiqueta": "c",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Neogloboquadrina",
+   "nombre_buscado": "Neogloboquadrina",
+   "especie": "Neogloboquadrina pachyderma",
+   "fuente": "Wikimedia Commons",
+   "institucion": "Own work",
+   "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/1/18/Neogloboquadrina-pachyderma_hg.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Neogloboquadrina-pachyderma_hg.jpg",
+   "titulo": "Neogloboquadrina-pachyderma hg",
+   "autor": "Hannes Grobe /AWI",
+   "descripcion": "Microfossils from marine sediments - planktonic foraminifera Neogloboquadrina pachyderma",
+   "lic_texto": "CC BY 3.0",
+   "ancho": 5197,
+   "alto": 4252,
+   "anio_obra": "",
+   "_crudo": {
+    "title": "File:Neogloboquadrina-pachyderma hg.jpg",
+    "imageinfo": {
+     "user": "Hgrobe",
+     "size": 1739318,
+     "width": 5197,
+     "height": 4252,
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Neogloboquadrina-pachyderma_hg.jpg",
+     "descriptionurl": "https://commons.wikimedia.org/wiki/File:Neogloboquadrina-pachyderma_hg.jpg",
+     "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=5735881",
+     "extmetadata": {
+      "DateTime": {
+       "value": "2009-01-17 22:47:10",
+       "source": "mediawiki-metadata",
+       "hidden": ""
+      },
+      "ObjectName": {
+       "value": "Neogloboquadrina-pachyderma hg",
+       "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+       "value": 1.2,
+       "source": "extension",
+       "hidden": ""
+      },
+      "Categories": {
+       "value": "Neogloboquadrina pachyderma|Scanning electron microscopic images of Foraminifera",
+       "source": "commons-categories",
+       "hidden": ""
+      },
+      "Assessments": {
+       "value": "",
+       "source": "commons-categories",
+       "hidden": ""
+      },
+      "ImageDescription": {
+       "value": "<p>Microfossils from marine sediments\n</p>\n - planktonic foraminifera <i>Neogloboquadrina pachyderma</i>",
+       "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+       "value": "1980",
+       "source": "commons-desc-page"
+      },
+      "Credit": {
+       "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+       "source": "commons-desc-page"
+      },
+      "Artist": {
+       "value": "<a href=\"//commons.wikimedia.org/wiki/User:Hgrobe\" title=\"User:Hgrobe\">Hannes Grobe</a>/AWI",
+       "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+       "value": "CC BY 3.0",
+       "source": "commons-desc-page",
+       "hidden": ""
+      },
+      "UsageTerms": {
+       "value": "Creative Commons Attribution 3.0",
+       "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+       "value": "true",
+       "source": "commons-desc-page",
+       "hidden": ""
+      },
+      "LicenseUrl": {
+       "value": "https://creativecommons.org/licenses/by/3.0",
+       "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+       "value": "True",
+       "source": "commons-desc-page",
+       "hidden": ""
+      },
+      "Restrictions": {
+       "value": "",
+       "source": "commons-desc-page",
+       "hidden": ""
+      },
+      "License": {
+       "value": "cc-by-3.0",
+       "source": "commons-templates",
+       "hidden": ""
+      }
+     },
+     "mime": "image/jpeg"
+    }
+   },
+   "lic_id": "CC BY 3.0",
+   "lic_url": "https://creativecommons.org/licenses/by/3.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 2,
+   "requiere_atribucion": "Si",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 1,
+   "tipo_imagen": "MEB / SEM",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:26-05:00",
+   "etiqueta": "d",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Neogloboquadrina",
+   "nombre_buscado": "Neogloboquadrina",
+   "especie": "",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10796095&h=1961",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/460e0c3c-2c95-4cda-af5a-9c045211a156",
+   "titulo": "Globigerina incompta USNM MO 628588 holotype",
+   "autor": "Jennifer Jett",
+   "descripcion": "Globigerina incompta USNM MO 628588 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 1961,
+   "alto": 4218,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "460e0c3c-2c95-4cda-af5a-9c045211a156",
+    "type": "mediarecords",
+    "etag": "5a21cca95a5e89d201300fae3e7ed6df17488cf8",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "4218",
+     "dc:creator": "Jennifer Jett",
+     "dc:type": "image",
+     "dcterms:title": "Globigerina incompta USNM MO 628588 holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/311e277b0-e8b7-44cf-b3e4-89ea803f8a04",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3baf86ead-cd95-4c7d-9711-12348e1b808f",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Globigerina incompta USNM MO 628588 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10796095&h=1961",
+     "exif:PixelYDimension": "1961",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Globigerina incompta",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 1961,
+     "uuid": "460e0c3c-2c95-4cda-af5a-9c045211a156",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 4218,
+     "records": [
+      "9cfc07ce-1ac3-4d7c-a24f-5ed5766eb388"
+     ],
+     "etag": "5a21cca95a5e89d201300fae3e7ed6df17488cf8",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "1961",
+      "coreid": "http://n2t.net/ark:/65665/311e277b0-e8b7-44cf-b3e4-89ea803f8a04",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3baf86ead-cd95-4c7d-9711-12348e1b808f",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3baf86ead-cd95-4c7d-9711-12348e1b808f"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Globigerina incompta USNM MO 628588 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Jennifer Jett",
+      "dcterms:title": "Globigerina incompta USNM MO 628588 holotype",
+      "exif:PixelXDimension": "4218",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "9cfc07ce-1ac3-4d7c-a24f-5ed5766eb388"
+       ]
+      },
+      "idigbio:etag": "5a21cca95a5e89d201300fae3e7ed6df17488cf8",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10796095&h=1961",
+      "dwc:scientificName": "Globigerina incompta",
+      "idigbio:uuid": "460e0c3c-2c95-4cda-af5a-9c045211a156",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3baf86ead-cd95-4c7d-9711-12348e1b808f"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10796095&h=1961"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:27-05:00",
+   "etiqueta": "e",
+   "rol": "alternativa"
+  }
+ ],
+ "nota_paneles": "cada panel es una imagen distinta con su propia licencia y su propia respuesta cruda en _crudo; los de rol «alternativa» son opciones para elegir, no partes de una misma figura"
+}

@@ -1,0 +1,40 @@
+{
+ "genero": "Pyrgoella",
+ "fecha_verificacion": "2026-07-29T23:33:50-05:00",
+ "elegido": null,
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pyrgoella",
+   "especie": "",
+   "url_imagen": "https://medialib.naturalis.nl/file/id/RGM.907806/format/large",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/8e045eba-2173-4373-9cab-aa2be1205966",
+   "lic_id": "CC0 1.0",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pyrgoella",
+   "especie": "",
+   "url_imagen": "https://medialib.naturalis.nl/file/id/RGM.907804/format/large",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/7f9086c3-8286-4390-bd45-1b09fe61f6e8",
+   "lic_id": "CC0 1.0",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pyrgoella",
+   "especie": "",
+   "url_imagen": "https://medialib.naturalis.nl/file/id/RGM.907805/format/large",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/ea7af224-0091-4664-aba6-037c6ba4453e",
+   "lic_id": "CC0 1.0",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  }
+ ]
+}

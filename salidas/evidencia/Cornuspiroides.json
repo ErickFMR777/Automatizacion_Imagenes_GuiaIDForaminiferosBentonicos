@@ -1,0 +1,40 @@
+{
+ "genero": "Cornuspiroides",
+ "fecha_verificacion": "2026-07-29T23:33:49-05:00",
+ "elegido": null,
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Cornuspiroides",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/583a81a7-be67-491f-89d8-7cb72e17f04c",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/0dd88625-5802-426d-842c-67cee0b50577",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Cornuspiroides",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/7b30795c-7a76-4c2b-bf68-caebf0e0a9bb",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/0b05472e-cf08-43ce-8141-9f7b91119caa",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Cornuspiroides",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/84ca2f6b-37e0-4de6-9b4a-13548197d3f9",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/8bd76478-3a61-47e8-aba9-208f221b68f0",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  }
+ ]
+}

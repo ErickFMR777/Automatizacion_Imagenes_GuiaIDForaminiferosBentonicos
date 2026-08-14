@@ -1,0 +1,1498 @@
+{
+ "genero": "Oridorsalis",
+ "fecha_verificacion": "2026-08-12T14:57:17-05:00",
+ "elegido": {
+  "genero": "Oridorsalis",
+  "nombre_buscado": "Oridorsalis",
+  "especie": "Oridorsalis westi",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=12793907&h=1615",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/51d7bf72-9907-4f89-95d7-edd556949628",
+  "titulo": "Oridorsalis westi USNM MO 639581 paratypes",
+  "autor": "Jennifer Jett",
+  "descripcion": "Oridorsalis westi USNM MO 639581 paratypes",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 1615,
+  "alto": 2430,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "51d7bf72-9907-4f89-95d7-edd556949628",
+   "type": "mediarecords",
+   "etag": "adca84cf421afc607992a19a7dc9c223059017d7",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "2430",
+    "dc:creator": "Jennifer Jett",
+    "dc:type": "image",
+    "dcterms:title": "Oridorsalis westi USNM MO 639581 paratypes",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/305f3835e-76bb-4b1a-8003-4a0d9202a36d",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m302dab230-56e9-413c-aba0-ac777528dc39",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Oridorsalis westi USNM MO 639581 paratypes",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12793907&h=1615",
+    "exif:PixelYDimension": "1615",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Oridorsalis westi",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 1615,
+    "uuid": "51d7bf72-9907-4f89-95d7-edd556949628",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 2430,
+    "records": [
+     "14a89326-2d55-4bf0-93fa-78648288556d"
+    ],
+    "etag": "adca84cf421afc607992a19a7dc9c223059017d7",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "1615",
+     "coreid": "http://n2t.net/ark:/65665/305f3835e-76bb-4b1a-8003-4a0d9202a36d",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m302dab230-56e9-413c-aba0-ac777528dc39",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m302dab230-56e9-413c-aba0-ac777528dc39"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Oridorsalis westi USNM MO 639581 paratypes",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Jennifer Jett",
+     "dcterms:title": "Oridorsalis westi USNM MO 639581 paratypes",
+     "exif:PixelXDimension": "2430",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "14a89326-2d55-4bf0-93fa-78648288556d"
+      ]
+     },
+     "idigbio:etag": "adca84cf421afc607992a19a7dc9c223059017d7",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12793907&h=1615",
+     "dwc:scientificName": "Oridorsalis westi",
+     "idigbio:uuid": "51d7bf72-9907-4f89-95d7-edd556949628",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m302dab230-56e9-413c-aba0-ac777528dc39"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=12793907&h=1615"
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:15-05:00",
+  "alt_vista_unica_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Oridorsalis-umbonatus_hg.jpg",
+  "alt_vista_unica_nivel": 1,
+  "alt_vista_unica_lic": "CC BY 3.0",
+  "vistas_requeridas": 3,
+  "vistas_clase": "trocoespiral",
+  "vistas_paneles": 3,
+  "vistas_prueba": "imagen",
+  "vistas_estado": "suficiente",
+  "nota_vistas": "imagen elegida por mostrar las 3 vistas que requiere una forma trocoespiral; sustituye a una de vista única",
+  "obs_extra": [],
+  "taxon_fuente": {
+   "genero_api": "Oridorsalis",
+   "nombre_vigente": "Oridorsalis westi",
+   "etiqueta": "Oridorsalis westi",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  },
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/51d7bf72-9907-4f89-95d7-edd556949628",
+  "especie_vigente": "Oridorsalis westi Andersen, 1961",
+  "especie_etiqueta": "Oridorsalis westi Andersen, 1961",
+  "especie_autor": "Andersen, 1961",
+  "especie_estado": "aceptado",
+  "especie_nota": "",
+  "paneles": [
+   {
+    "genero": "Oridorsalis",
+    "nombre_buscado": "Oridorsalis",
+    "especie": "Oridorsalis westi",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=12793907&h=1615",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/51d7bf72-9907-4f89-95d7-edd556949628",
+    "titulo": "Oridorsalis westi USNM MO 639581 paratypes",
+    "autor": "Jennifer Jett",
+    "descripcion": "Oridorsalis westi USNM MO 639581 paratypes",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 1615,
+    "alto": 2430,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "51d7bf72-9907-4f89-95d7-edd556949628",
+     "type": "mediarecords",
+     "etag": "adca84cf421afc607992a19a7dc9c223059017d7",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "2430",
+      "dc:creator": "Jennifer Jett",
+      "dc:type": "image",
+      "dcterms:title": "Oridorsalis westi USNM MO 639581 paratypes",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/305f3835e-76bb-4b1a-8003-4a0d9202a36d",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m302dab230-56e9-413c-aba0-ac777528dc39",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Oridorsalis westi USNM MO 639581 paratypes",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12793907&h=1615",
+      "exif:PixelYDimension": "1615",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Oridorsalis westi",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 1615,
+      "uuid": "51d7bf72-9907-4f89-95d7-edd556949628",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 2430,
+      "records": [
+       "14a89326-2d55-4bf0-93fa-78648288556d"
+      ],
+      "etag": "adca84cf421afc607992a19a7dc9c223059017d7",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "1615",
+       "coreid": "http://n2t.net/ark:/65665/305f3835e-76bb-4b1a-8003-4a0d9202a36d",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m302dab230-56e9-413c-aba0-ac777528dc39",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m302dab230-56e9-413c-aba0-ac777528dc39"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Oridorsalis westi USNM MO 639581 paratypes",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Jennifer Jett",
+       "dcterms:title": "Oridorsalis westi USNM MO 639581 paratypes",
+       "exif:PixelXDimension": "2430",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "14a89326-2d55-4bf0-93fa-78648288556d"
+        ]
+       },
+       "idigbio:etag": "adca84cf421afc607992a19a7dc9c223059017d7",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12793907&h=1615",
+       "dwc:scientificName": "Oridorsalis westi",
+       "idigbio:uuid": "51d7bf72-9907-4f89-95d7-edd556949628",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m302dab230-56e9-413c-aba0-ac777528dc39"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=12793907&h=1615"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:15-05:00",
+    "alt_vista_unica_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Oridorsalis-umbonatus_hg.jpg",
+    "alt_vista_unica_nivel": 1,
+    "alt_vista_unica_lic": "CC BY 3.0",
+    "obs_extra": [],
+    "taxon_fuente": {
+     "genero_api": "Oridorsalis",
+     "nombre_vigente": "Oridorsalis westi",
+     "etiqueta": "Oridorsalis westi",
+     "estado": "",
+     "campo": "iDigBio indexTerms.genus del registro de espécimen"
+    },
+    "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/51d7bf72-9907-4f89-95d7-edd556949628",
+    "especie_vigente": "Oridorsalis westi Andersen, 1961",
+    "especie_etiqueta": "Oridorsalis westi Andersen, 1961",
+    "especie_autor": "Andersen, 1961",
+    "especie_estado": "aceptado",
+    "especie_nota": "",
+    "etiqueta": "a",
+    "rol": "principal"
+   },
+   {
+    "genero": "Oridorsalis",
+    "nombre_buscado": "Oridorsalis",
+    "especie": "Oridorsalis umbonatus",
+    "fuente": "Wikimedia Commons",
+    "institucion": "Own work",
+    "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Oridorsalis-umbonatus_hg.jpg",
+    "url_pagina": "https://commons.wikimedia.org/wiki/File:Oridorsalis-umbonatus_hg.jpg",
+    "titulo": "Oridorsalis-umbonatus hg",
+    "autor": "Hannes Grobe",
+    "descripcion": "Benthic foraminifera Oridorsalis umbonatus",
+    "lic_texto": "CC BY 3.0",
+    "ancho": 2538,
+    "alto": 2177,
+    "anio_obra": "",
+    "_crudo": {
+     "title": "File:Oridorsalis-umbonatus hg.jpg",
+     "imageinfo": {
+      "user": "Hgrobe",
+      "size": 1083499,
+      "width": 2538,
+      "height": 2177,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Oridorsalis-umbonatus_hg.jpg",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Oridorsalis-umbonatus_hg.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=29364659",
+      "extmetadata": {
+       "DateTime": {
+        "value": "2013-11-02 21:37:42",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+       },
+       "ObjectName": {
+        "value": "Oridorsalis-umbonatus hg",
+        "source": "mediawiki-metadata"
+       },
+       "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+       },
+       "Categories": {
+        "value": "Oridorsalis|Scanning electron microscopic images of Foraminifera",
+        "source": "commons-categories",
+        "hidden": ""
+       },
+       "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+       },
+       "ImageDescription": {
+        "value": "Benthic foraminifera <i>Oridorsalis umbonatus</i>",
+        "source": "commons-desc-page"
+       },
+       "DateTimeOriginal": {
+        "value": "2013-10-09 08:53:57",
+        "source": "commons-desc-page"
+       },
+       "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+       },
+       "Artist": {
+        "value": "Hannes Grobe",
+        "source": "commons-desc-page"
+       },
+       "LicenseShortName": {
+        "value": "CC BY 3.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "UsageTerms": {
+        "value": "Creative Commons Attribution 3.0",
+        "source": "commons-desc-page"
+       },
+       "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by/3.0",
+        "source": "commons-desc-page"
+       },
+       "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "License": {
+        "value": "cc-by-3.0",
+        "source": "commons-templates",
+        "hidden": ""
+       }
+      },
+      "mime": "image/jpeg"
+     }
+    },
+    "lic_id": "CC BY 3.0",
+    "lic_url": "https://creativecommons.org/licenses/by/3.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 2,
+    "requiere_atribucion": "Si",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 1,
+    "tipo_imagen": "MEB / SEM",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:16-05:00",
+    "etiqueta": "b",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Oridorsalis",
+    "nombre_buscado": "Oridorsalis",
+    "especie": "Oridorsalis umbonatus",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=17139561&h=500",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/fb7b9999-a4de-426b-a5c6-1669bb062e53",
+    "titulo": "USNM MO 642242 Orid. umbonatus Plesiotype Image 01",
+    "autor": "Department of Paleobiology",
+    "descripcion": "Fossil Foram Specimen; Oridorsalis umbonatus; Plesiotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 500,
+    "alto": 1000,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "fb7b9999-a4de-426b-a5c6-1669bb062e53",
+     "type": "mediarecords",
+     "etag": "6e3efe7e41d6efaf3d3311403475b9d935607550",
+     "data": {
+      "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "1000",
+      "dc:creator": "Department of Paleobiology",
+      "dc:type": "image",
+      "dcterms:title": "USNM MO 642242 Orid. umbonatus Plesiotype Image 01",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/364fc2a19-1f65-41c1-aeb0-05eac09b6eff",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m30ce6f26f-a0ba-4b92-8af1-82cbed09f10f",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Fossil Foram Specimen; Oridorsalis umbonatus; Plesiotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17139561&h=500",
+      "exif:PixelYDimension": "500",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Oridorsalis umbonatus",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 500,
+      "uuid": "fb7b9999-a4de-426b-a5c6-1669bb062e53",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 1000,
+      "records": [
+       "7b903f74-59ce-456d-8a59-e371b26ae289"
+      ],
+      "etag": "6e3efe7e41d6efaf3d3311403475b9d935607550",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "500",
+       "coreid": "http://n2t.net/ark:/65665/364fc2a19-1f65-41c1-aeb0-05eac09b6eff",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m30ce6f26f-a0ba-4b92-8af1-82cbed09f10f",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m30ce6f26f-a0ba-4b92-8af1-82cbed09f10f"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Fossil Foram Specimen; Oridorsalis umbonatus; Plesiotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+       "dc:creator": "Department of Paleobiology",
+       "dcterms:title": "USNM MO 642242 Orid. umbonatus Plesiotype Image 01",
+       "exif:PixelXDimension": "1000",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "7b903f74-59ce-456d-8a59-e371b26ae289"
+        ]
+       },
+       "idigbio:etag": "6e3efe7e41d6efaf3d3311403475b9d935607550",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17139561&h=500",
+       "dwc:scientificName": "Oridorsalis umbonatus",
+       "idigbio:uuid": "fb7b9999-a4de-426b-a5c6-1669bb062e53",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m30ce6f26f-a0ba-4b92-8af1-82cbed09f10f"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=17139561&h=500"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:15-05:00",
+    "etiqueta": "c",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Oridorsalis",
+    "nombre_buscado": "Oridorsalis",
+    "especie": "Oridorsalis umbonatus",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=17139558&h=500",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/4fad37c1-f561-4a9f-8bf7-b03fc5cffabc",
+    "titulo": "USNM MO 640691 Orid. umbonatus Hypotype Image 01",
+    "autor": "Department of Paleobiology",
+    "descripcion": "Fossil Foram Specimen; Oridorsalis umbonatus; Hypotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 500,
+    "alto": 1000,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "4fad37c1-f561-4a9f-8bf7-b03fc5cffabc",
+     "type": "mediarecords",
+     "etag": "457fb274748d92ec8bb78b9e5dfcd13a16264c34",
+     "data": {
+      "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "1000",
+      "dc:creator": "Department of Paleobiology",
+      "dc:type": "image",
+      "dcterms:title": "USNM MO 640691 Orid. umbonatus Hypotype Image 01",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/34a97feb5-6c87-49cf-813a-162d92cd24f5",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3dbd11375-86b2-40b0-bc21-4d935e4f729e",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Fossil Foram Specimen; Oridorsalis umbonatus; Hypotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17139558&h=500",
+      "exif:PixelYDimension": "500",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Oridorsalis umbonatus",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 500,
+      "uuid": "4fad37c1-f561-4a9f-8bf7-b03fc5cffabc",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 1000,
+      "records": [
+       "2ec4ff4f-15c0-4fbd-8cf1-c8794c750016"
+      ],
+      "etag": "457fb274748d92ec8bb78b9e5dfcd13a16264c34",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "500",
+       "coreid": "http://n2t.net/ark:/65665/34a97feb5-6c87-49cf-813a-162d92cd24f5",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3dbd11375-86b2-40b0-bc21-4d935e4f729e",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3dbd11375-86b2-40b0-bc21-4d935e4f729e"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Fossil Foram Specimen; Oridorsalis umbonatus; Hypotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+       "dc:creator": "Department of Paleobiology",
+       "dcterms:title": "USNM MO 640691 Orid. umbonatus Hypotype Image 01",
+       "exif:PixelXDimension": "1000",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "2ec4ff4f-15c0-4fbd-8cf1-c8794c750016"
+        ]
+       },
+       "idigbio:etag": "457fb274748d92ec8bb78b9e5dfcd13a16264c34",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17139558&h=500",
+       "dwc:scientificName": "Oridorsalis umbonatus",
+       "idigbio:uuid": "4fad37c1-f561-4a9f-8bf7-b03fc5cffabc",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3dbd11375-86b2-40b0-bc21-4d935e4f729e"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=17139558&h=500"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:15-05:00",
+    "etiqueta": "d",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Oridorsalis",
+    "nombre_buscado": "Oridorsalis",
+    "especie": "Oridorsalis umbonatus",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=17139582&h=500",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/cd329653-0e29-44f4-9f30-5f40d2c60f6b",
+    "titulo": "USNM PAL 799987 Orid. umbonatus Image 01",
+    "autor": "Department of Paleobiology",
+    "descripcion": "Fossil Foram Specimen; Oridorsalis umbonatus",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 500,
+    "alto": 1000,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "cd329653-0e29-44f4-9f30-5f40d2c60f6b",
+     "type": "mediarecords",
+     "etag": "d6d017d866dcec8fe4f8f4331e2c03013650277d",
+     "data": {
+      "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "1000",
+      "dc:creator": "Department of Paleobiology",
+      "dc:type": "image",
+      "dcterms:title": "USNM PAL 799987 Orid. umbonatus Image 01",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/333a7bfc5-d5a2-452c-b327-939bc8233967",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3be5032a0-0cde-4f4f-8cf2-5c305e6baf1b",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Fossil Foram Specimen; Oridorsalis umbonatus",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17139582&h=500",
+      "exif:PixelYDimension": "500",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Oridorsalis umbonatus",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 500,
+      "uuid": "cd329653-0e29-44f4-9f30-5f40d2c60f6b",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 1000,
+      "records": [
+       "f085a358-7fc6-46a8-8412-47d26d08f059"
+      ],
+      "etag": "d6d017d866dcec8fe4f8f4331e2c03013650277d",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "500",
+       "coreid": "http://n2t.net/ark:/65665/333a7bfc5-d5a2-452c-b327-939bc8233967",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3be5032a0-0cde-4f4f-8cf2-5c305e6baf1b",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3be5032a0-0cde-4f4f-8cf2-5c305e6baf1b"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Fossil Foram Specimen; Oridorsalis umbonatus",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+       "dc:creator": "Department of Paleobiology",
+       "dcterms:title": "USNM PAL 799987 Orid. umbonatus Image 01",
+       "exif:PixelXDimension": "1000",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "f085a358-7fc6-46a8-8412-47d26d08f059"
+        ]
+       },
+       "idigbio:etag": "d6d017d866dcec8fe4f8f4331e2c03013650277d",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17139582&h=500",
+       "dwc:scientificName": "Oridorsalis umbonatus",
+       "idigbio:uuid": "cd329653-0e29-44f4-9f30-5f40d2c60f6b",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3be5032a0-0cde-4f4f-8cf2-5c305e6baf1b"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=17139582&h=500"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:15-05:00",
+    "etiqueta": "e",
+    "rol": "alternativa"
+   }
+  ],
+  "nota_alternativas": "4 imagen(es) alternativa(s) del mismo género, verificadas con los mismos criterios, para elegir la mejor al ilustrar: b) Oridorsalis umbonatus [Wikimedia Commons, CC BY 3.0]; c) Oridorsalis umbonatus [iDigBio, CC0 1.0]; d) Oridorsalis umbonatus [iDigBio, CC0 1.0]; e) Oridorsalis umbonatus [iDigBio, CC0 1.0]. Se publica UNA; la elegida es la que hay que acreditar"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Wikimedia Commons",
+   "nombre_buscado": "Oridorsalis",
+   "especie": "Oridorsalis umbonatus",
+   "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Oridorsalis-umbonatus_hg.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Oridorsalis-umbonatus_hg.jpg",
+   "lic_id": "CC BY 3.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Oridorsalis",
+   "especie": "Oridorsalis umbonatus",
+   "url_imagen": "https://zenodo.org/api/records/13344307/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13344307",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Oridorsalis",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10940442&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/86cae028-7f98-428f-91d5-d80bab5263a0",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Oridorsalis",
+   "especie": "Oridorsalis westi",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=12793907&h=1615",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/51d7bf72-9907-4f89-95d7-edd556949628",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Oridorsalis",
+   "especie": "Oridorsalis westi",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-OridorsaliswestiMO639581para.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/305f3835e-76bb-4b1a-8003-4a0d9202a36d",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Oridorsalis",
+   "especie": "Oridorsalis umbonatus",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17139561&h=500",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/fb7b9999-a4de-426b-a5c6-1669bb062e53",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Oridorsalis",
+   "especie": "Oridorsalis umbonatus",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17139558&h=500",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/4fad37c1-f561-4a9f-8bf7-b03fc5cffabc",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Oridorsalis",
+   "especie": "Oridorsalis umbonatus",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17139582&h=500",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/cd329653-0e29-44f4-9f30-5f40d2c60f6b",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Oridorsalis",
+   "especie": "Oridorsalis umbonatus",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17139583&h=500",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/dcbe4dec-6fc9-4aab-86ac-36f782190a73",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Oridorsalis",
+   "especie": "Oridorsalis umbonatus",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17139559&h=500",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/d4fee901-ea43-4af1-af54-db59017e348d",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Oridorsalis",
+   "especie": "Oridorsalis umbonatus",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-USNM_MO_641103_Orid-umbonatus_plesiotype_01.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3310c6bdc-90e1-4870-b8d4-3c173b7b3ca8",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Oridorsalis",
+   "especie": "Oridorsalis umbonatus",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-USNM_MO_642242_Orid-umbonatus_plesiotype_01.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/364fc2a19-1f65-41c1-aeb0-05eac09b6eff",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "paneles": [
+  {
+   "genero": "Oridorsalis",
+   "nombre_buscado": "Oridorsalis",
+   "especie": "Oridorsalis westi",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=12793907&h=1615",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/51d7bf72-9907-4f89-95d7-edd556949628",
+   "titulo": "Oridorsalis westi USNM MO 639581 paratypes",
+   "autor": "Jennifer Jett",
+   "descripcion": "Oridorsalis westi USNM MO 639581 paratypes",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 1615,
+   "alto": 2430,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "51d7bf72-9907-4f89-95d7-edd556949628",
+    "type": "mediarecords",
+    "etag": "adca84cf421afc607992a19a7dc9c223059017d7",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "2430",
+     "dc:creator": "Jennifer Jett",
+     "dc:type": "image",
+     "dcterms:title": "Oridorsalis westi USNM MO 639581 paratypes",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/305f3835e-76bb-4b1a-8003-4a0d9202a36d",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m302dab230-56e9-413c-aba0-ac777528dc39",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Oridorsalis westi USNM MO 639581 paratypes",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12793907&h=1615",
+     "exif:PixelYDimension": "1615",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Oridorsalis westi",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 1615,
+     "uuid": "51d7bf72-9907-4f89-95d7-edd556949628",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 2430,
+     "records": [
+      "14a89326-2d55-4bf0-93fa-78648288556d"
+     ],
+     "etag": "adca84cf421afc607992a19a7dc9c223059017d7",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "1615",
+      "coreid": "http://n2t.net/ark:/65665/305f3835e-76bb-4b1a-8003-4a0d9202a36d",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m302dab230-56e9-413c-aba0-ac777528dc39",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m302dab230-56e9-413c-aba0-ac777528dc39"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Oridorsalis westi USNM MO 639581 paratypes",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Jennifer Jett",
+      "dcterms:title": "Oridorsalis westi USNM MO 639581 paratypes",
+      "exif:PixelXDimension": "2430",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "14a89326-2d55-4bf0-93fa-78648288556d"
+       ]
+      },
+      "idigbio:etag": "adca84cf421afc607992a19a7dc9c223059017d7",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12793907&h=1615",
+      "dwc:scientificName": "Oridorsalis westi",
+      "idigbio:uuid": "51d7bf72-9907-4f89-95d7-edd556949628",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m302dab230-56e9-413c-aba0-ac777528dc39"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=12793907&h=1615"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:15-05:00",
+   "alt_vista_unica_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Oridorsalis-umbonatus_hg.jpg",
+   "alt_vista_unica_nivel": 1,
+   "alt_vista_unica_lic": "CC BY 3.0",
+   "obs_extra": [],
+   "taxon_fuente": {
+    "genero_api": "Oridorsalis",
+    "nombre_vigente": "Oridorsalis westi",
+    "etiqueta": "Oridorsalis westi",
+    "estado": "",
+    "campo": "iDigBio indexTerms.genus del registro de espécimen"
+   },
+   "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/51d7bf72-9907-4f89-95d7-edd556949628",
+   "especie_vigente": "Oridorsalis westi Andersen, 1961",
+   "especie_etiqueta": "Oridorsalis westi Andersen, 1961",
+   "especie_autor": "Andersen, 1961",
+   "especie_estado": "aceptado",
+   "especie_nota": "",
+   "etiqueta": "a",
+   "rol": "principal"
+  },
+  {
+   "genero": "Oridorsalis",
+   "nombre_buscado": "Oridorsalis",
+   "especie": "Oridorsalis umbonatus",
+   "fuente": "Wikimedia Commons",
+   "institucion": "Own work",
+   "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Oridorsalis-umbonatus_hg.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Oridorsalis-umbonatus_hg.jpg",
+   "titulo": "Oridorsalis-umbonatus hg",
+   "autor": "Hannes Grobe",
+   "descripcion": "Benthic foraminifera Oridorsalis umbonatus",
+   "lic_texto": "CC BY 3.0",
+   "ancho": 2538,
+   "alto": 2177,
+   "anio_obra": "",
+   "_crudo": {
+    "title": "File:Oridorsalis-umbonatus hg.jpg",
+    "imageinfo": {
+     "user": "Hgrobe",
+     "size": 1083499,
+     "width": 2538,
+     "height": 2177,
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Oridorsalis-umbonatus_hg.jpg",
+     "descriptionurl": "https://commons.wikimedia.org/wiki/File:Oridorsalis-umbonatus_hg.jpg",
+     "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=29364659",
+     "extmetadata": {
+      "DateTime": {
+       "value": "2013-11-02 21:37:42",
+       "source": "mediawiki-metadata",
+       "hidden": ""
+      },
+      "ObjectName": {
+       "value": "Oridorsalis-umbonatus hg",
+       "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+       "value": 1.2,
+       "source": "extension",
+       "hidden": ""
+      },
+      "Categories": {
+       "value": "Oridorsalis|Scanning electron microscopic images of Foraminifera",
+       "source": "commons-categories",
+       "hidden": ""
+      },
+      "Assessments": {
+       "value": "",
+       "source": "commons-categories",
+       "hidden": ""
+      },
+      "ImageDescription": {
+       "value": "Benthic foraminifera <i>Oridorsalis umbonatus</i>",
+       "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+       "value": "2013-10-09 08:53:57",
+       "source": "commons-desc-page"
+      },
+      "Credit": {
+       "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+       "source": "commons-desc-page"
+      },
+      "Artist": {
+       "value": "Hannes Grobe",
+       "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+       "value": "CC BY 3.0",
+       "source": "commons-desc-page",
+       "hidden": ""
+      },
+      "UsageTerms": {
+       "value": "Creative Commons Attribution 3.0",
+       "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+       "value": "true",
+       "source": "commons-desc-page",
+       "hidden": ""
+      },
+      "LicenseUrl": {
+       "value": "https://creativecommons.org/licenses/by/3.0",
+       "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+       "value": "True",
+       "source": "commons-desc-page",
+       "hidden": ""
+      },
+      "Restrictions": {
+       "value": "",
+       "source": "commons-desc-page",
+       "hidden": ""
+      },
+      "License": {
+       "value": "cc-by-3.0",
+       "source": "commons-templates",
+       "hidden": ""
+      }
+     },
+     "mime": "image/jpeg"
+    }
+   },
+   "lic_id": "CC BY 3.0",
+   "lic_url": "https://creativecommons.org/licenses/by/3.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 2,
+   "requiere_atribucion": "Si",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 1,
+   "tipo_imagen": "MEB / SEM",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:16-05:00",
+   "etiqueta": "b",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Oridorsalis",
+   "nombre_buscado": "Oridorsalis",
+   "especie": "Oridorsalis umbonatus",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17139561&h=500",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/fb7b9999-a4de-426b-a5c6-1669bb062e53",
+   "titulo": "USNM MO 642242 Orid. umbonatus Plesiotype Image 01",
+   "autor": "Department of Paleobiology",
+   "descripcion": "Fossil Foram Specimen; Oridorsalis umbonatus; Plesiotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 500,
+   "alto": 1000,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "fb7b9999-a4de-426b-a5c6-1669bb062e53",
+    "type": "mediarecords",
+    "etag": "6e3efe7e41d6efaf3d3311403475b9d935607550",
+    "data": {
+     "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "1000",
+     "dc:creator": "Department of Paleobiology",
+     "dc:type": "image",
+     "dcterms:title": "USNM MO 642242 Orid. umbonatus Plesiotype Image 01",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/364fc2a19-1f65-41c1-aeb0-05eac09b6eff",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m30ce6f26f-a0ba-4b92-8af1-82cbed09f10f",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Fossil Foram Specimen; Oridorsalis umbonatus; Plesiotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17139561&h=500",
+     "exif:PixelYDimension": "500",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Oridorsalis umbonatus",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 500,
+     "uuid": "fb7b9999-a4de-426b-a5c6-1669bb062e53",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 1000,
+     "records": [
+      "7b903f74-59ce-456d-8a59-e371b26ae289"
+     ],
+     "etag": "6e3efe7e41d6efaf3d3311403475b9d935607550",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "500",
+      "coreid": "http://n2t.net/ark:/65665/364fc2a19-1f65-41c1-aeb0-05eac09b6eff",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m30ce6f26f-a0ba-4b92-8af1-82cbed09f10f",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m30ce6f26f-a0ba-4b92-8af1-82cbed09f10f"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Fossil Foram Specimen; Oridorsalis umbonatus; Plesiotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+      "dc:creator": "Department of Paleobiology",
+      "dcterms:title": "USNM MO 642242 Orid. umbonatus Plesiotype Image 01",
+      "exif:PixelXDimension": "1000",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "7b903f74-59ce-456d-8a59-e371b26ae289"
+       ]
+      },
+      "idigbio:etag": "6e3efe7e41d6efaf3d3311403475b9d935607550",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17139561&h=500",
+      "dwc:scientificName": "Oridorsalis umbonatus",
+      "idigbio:uuid": "fb7b9999-a4de-426b-a5c6-1669bb062e53",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m30ce6f26f-a0ba-4b92-8af1-82cbed09f10f"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=17139561&h=500"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:15-05:00",
+   "etiqueta": "c",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Oridorsalis",
+   "nombre_buscado": "Oridorsalis",
+   "especie": "Oridorsalis umbonatus",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17139558&h=500",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/4fad37c1-f561-4a9f-8bf7-b03fc5cffabc",
+   "titulo": "USNM MO 640691 Orid. umbonatus Hypotype Image 01",
+   "autor": "Department of Paleobiology",
+   "descripcion": "Fossil Foram Specimen; Oridorsalis umbonatus; Hypotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 500,
+   "alto": 1000,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "4fad37c1-f561-4a9f-8bf7-b03fc5cffabc",
+    "type": "mediarecords",
+    "etag": "457fb274748d92ec8bb78b9e5dfcd13a16264c34",
+    "data": {
+     "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "1000",
+     "dc:creator": "Department of Paleobiology",
+     "dc:type": "image",
+     "dcterms:title": "USNM MO 640691 Orid. umbonatus Hypotype Image 01",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/34a97feb5-6c87-49cf-813a-162d92cd24f5",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3dbd11375-86b2-40b0-bc21-4d935e4f729e",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Fossil Foram Specimen; Oridorsalis umbonatus; Hypotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17139558&h=500",
+     "exif:PixelYDimension": "500",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Oridorsalis umbonatus",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 500,
+     "uuid": "4fad37c1-f561-4a9f-8bf7-b03fc5cffabc",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 1000,
+     "records": [
+      "2ec4ff4f-15c0-4fbd-8cf1-c8794c750016"
+     ],
+     "etag": "457fb274748d92ec8bb78b9e5dfcd13a16264c34",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "500",
+      "coreid": "http://n2t.net/ark:/65665/34a97feb5-6c87-49cf-813a-162d92cd24f5",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3dbd11375-86b2-40b0-bc21-4d935e4f729e",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3dbd11375-86b2-40b0-bc21-4d935e4f729e"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Fossil Foram Specimen; Oridorsalis umbonatus; Hypotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+      "dc:creator": "Department of Paleobiology",
+      "dcterms:title": "USNM MO 640691 Orid. umbonatus Hypotype Image 01",
+      "exif:PixelXDimension": "1000",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "2ec4ff4f-15c0-4fbd-8cf1-c8794c750016"
+       ]
+      },
+      "idigbio:etag": "457fb274748d92ec8bb78b9e5dfcd13a16264c34",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17139558&h=500",
+      "dwc:scientificName": "Oridorsalis umbonatus",
+      "idigbio:uuid": "4fad37c1-f561-4a9f-8bf7-b03fc5cffabc",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3dbd11375-86b2-40b0-bc21-4d935e4f729e"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=17139558&h=500"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:15-05:00",
+   "etiqueta": "d",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Oridorsalis",
+   "nombre_buscado": "Oridorsalis",
+   "especie": "Oridorsalis umbonatus",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17139582&h=500",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/cd329653-0e29-44f4-9f30-5f40d2c60f6b",
+   "titulo": "USNM PAL 799987 Orid. umbonatus Image 01",
+   "autor": "Department of Paleobiology",
+   "descripcion": "Fossil Foram Specimen; Oridorsalis umbonatus",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 500,
+   "alto": 1000,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "cd329653-0e29-44f4-9f30-5f40d2c60f6b",
+    "type": "mediarecords",
+    "etag": "d6d017d866dcec8fe4f8f4331e2c03013650277d",
+    "data": {
+     "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "1000",
+     "dc:creator": "Department of Paleobiology",
+     "dc:type": "image",
+     "dcterms:title": "USNM PAL 799987 Orid. umbonatus Image 01",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/333a7bfc5-d5a2-452c-b327-939bc8233967",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3be5032a0-0cde-4f4f-8cf2-5c305e6baf1b",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Fossil Foram Specimen; Oridorsalis umbonatus",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17139582&h=500",
+     "exif:PixelYDimension": "500",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Oridorsalis umbonatus",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 500,
+     "uuid": "cd329653-0e29-44f4-9f30-5f40d2c60f6b",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 1000,
+     "records": [
+      "f085a358-7fc6-46a8-8412-47d26d08f059"
+     ],
+     "etag": "d6d017d866dcec8fe4f8f4331e2c03013650277d",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "500",
+      "coreid": "http://n2t.net/ark:/65665/333a7bfc5-d5a2-452c-b327-939bc8233967",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3be5032a0-0cde-4f4f-8cf2-5c305e6baf1b",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3be5032a0-0cde-4f4f-8cf2-5c305e6baf1b"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Fossil Foram Specimen; Oridorsalis umbonatus",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+      "dc:creator": "Department of Paleobiology",
+      "dcterms:title": "USNM PAL 799987 Orid. umbonatus Image 01",
+      "exif:PixelXDimension": "1000",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "f085a358-7fc6-46a8-8412-47d26d08f059"
+       ]
+      },
+      "idigbio:etag": "d6d017d866dcec8fe4f8f4331e2c03013650277d",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17139582&h=500",
+      "dwc:scientificName": "Oridorsalis umbonatus",
+      "idigbio:uuid": "cd329653-0e29-44f4-9f30-5f40d2c60f6b",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3be5032a0-0cde-4f4f-8cf2-5c305e6baf1b"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=17139582&h=500"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:15-05:00",
+   "etiqueta": "e",
+   "rol": "alternativa"
+  }
+ ],
+ "nota_paneles": "cada panel es una imagen distinta con su propia licencia y su propia respuesta cruda en _crudo; los de rol «alternativa» son opciones para elegir, no partes de una misma figura"
+}

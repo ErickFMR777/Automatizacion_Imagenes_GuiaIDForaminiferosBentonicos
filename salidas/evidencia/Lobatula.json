@@ -1,0 +1,991 @@
+{
+ "genero": "Lobatula",
+ "fecha_verificacion": "2026-08-12T14:57:17-05:00",
+ "elegido": {
+  "genero": "Lobatula",
+  "nombre_buscado": "Lobatula",
+  "especie": "Truncatulina lobatula",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=10710677&h=1875",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/96a47332-74d7-4d03-b7be-ff9181025e0b",
+  "titulo": "Truncatulina lobatula ornata MO 325325 holo 1",
+  "autor": "Loren Petruny",
+  "descripcion": "Truncatulina lobatula ornata USNM MO 325325 holotype",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 1875,
+  "alto": 1660,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "96a47332-74d7-4d03-b7be-ff9181025e0b",
+   "type": "mediarecords",
+   "etag": "cc3cf4a85cc33ae43ea947a60c7874568e21b322",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "2118",
+    "dc:creator": "Loren Petruny",
+    "dc:type": "image",
+    "dcterms:title": "Truncatulina lobatula ornata MO 325325 holo 1",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/33b98c15d-60a6-4706-87f4-a3c51a4b26e5",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m3ad88a09a-687c-4d4a-b657-2d96dc2d6033",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Truncatulina lobatula ornata USNM MO 325325 holotype",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10710677&h=1875",
+    "exif:PixelYDimension": "1875",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Truncatulina lobatula var. ornata",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 1875,
+    "uuid": "96a47332-74d7-4d03-b7be-ff9181025e0b",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 2118,
+    "records": [
+     "9f4415ef-fbfb-4324-9ad0-78f530a41eb9"
+    ],
+    "etag": "cc3cf4a85cc33ae43ea947a60c7874568e21b322",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "1875",
+     "coreid": "http://n2t.net/ark:/65665/33b98c15d-60a6-4706-87f4-a3c51a4b26e5",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3ad88a09a-687c-4d4a-b657-2d96dc2d6033",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3ad88a09a-687c-4d4a-b657-2d96dc2d6033"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Truncatulina lobatula ornata USNM MO 325325 holotype",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Loren Petruny",
+     "dcterms:title": "Truncatulina lobatula ornata MO 325325 holo 1",
+     "exif:PixelXDimension": "2118",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "9f4415ef-fbfb-4324-9ad0-78f530a41eb9"
+      ]
+     },
+     "idigbio:etag": "cc3cf4a85cc33ae43ea947a60c7874568e21b322",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10710677&h=1875",
+     "dwc:scientificName": "Truncatulina lobatula var. ornata",
+     "idigbio:uuid": "96a47332-74d7-4d03-b7be-ff9181025e0b",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3ad88a09a-687c-4d4a-b657-2d96dc2d6033"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=10710677&h=1875"
+   },
+   "attribution": {
+    "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "name": "NMNH Paleobiology Specimen Records (USNM)",
+    "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+    "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+    "url": "http://collections.nmnh.si.edu/search/paleo/",
+    "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+    "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+    "contacts": [
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics Office",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Holly",
+      "last_name": "Little",
+      "role": "Collections Management",
+      "email": "littleh@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     }
+    ],
+    "data_rights": "CC0",
+    "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+    "totalCount": 743561
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (2118x1875) en https://ids.si.edu/ids/download?id=NMNH-TruncatulinalobatulaornataMO325325holo1.tif",
+  "fecha_verificacion": "2026-08-11T01:52:58-05:00",
+  "etiqueta": "a",
+  "paneles_detectados": 1,
+  "vistas_requeridas": 3,
+  "vistas_clase": "trocoespiral",
+  "vistas_reunidas": 3,
+  "vistas_estado": "sin_remedio",
+  "nota_vistas": "vista única; una forma trocoespiral se documenta idealmente con 3 vistas. no hay material libre para reunir 3 vistas: 2 alternativas revisadas",
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/96a47332-74d7-4d03-b7be-ff9181025e0b",
+  "snapshot_nota": "pendiente de archivar",
+  "_crudo_smithsonian": {
+   "id": "ld1-1643414855765-1643414875399-0",
+   "title": "Truncatulina lobatula var. ornata Cushman, 1918",
+   "media": {
+    "id": "media:NMNH-TruncatulinalobatulaornataMO325325holo1",
+    "guid": "http://n2t.net/ark:/65665/m3ad88a09a-687c-4d4a-b657-2d96dc2d6033",
+    "type": "Images",
+    "idsId": "ark:/65665/m3ad88a09a687c4d4ab6572d96dc2d6033",
+    "usage": {
+     "access": "CC0"
+    },
+    "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3ad88a09a687c4d4ab6572d96dc2d6033",
+    "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3ad88a09a687c4d4ab6572d96dc2d6033/90",
+    "altTextAccessibility": "",
+    "extDescrAccessibility": "",
+    "resources": [
+     {
+      "label": "High-resolution TIFF",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-TruncatulinalobatulaornataMO325325holo1.tif",
+      "width": 2118,
+      "height": 1875,
+      "dimensions": "2118x1875"
+     },
+     {
+      "label": "High-resolution JPEG",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-TruncatulinalobatulaornataMO325325holo1.jpg",
+      "width": 2118,
+      "height": 1875,
+      "dimensions": "2118x1875"
+     },
+     {
+      "label": "Screen Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-TruncatulinalobatulaornataMO325325holo1_screen"
+     },
+     {
+      "label": "Thumbnail Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-TruncatulinalobatulaornataMO325325holo1_thumb"
+     }
+    ]
+   },
+   "metadata_usage": {
+    "access": "CC0"
+   }
+  },
+  "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-TruncatulinalobatulaornataMO325325holo1.tif",
+  "snapshot": "",
+  "especie_vigente": "Lobatula lobatula (Walker & Jacob, 1798)",
+  "especie_etiqueta": "Truncatulina lobatula (Walker & Jacob, 1798)",
+  "especie_autor": "(Walker & Jacob, 1798)",
+  "especie_estado": "unaccepted",
+  "especie_nota": "el nombre de la etiqueta está unaccepted en WoRMS; la combinación vigente es «Lobatula lobatula (Walker & Jacob, 1798)»",
+  "obs_extra": [
+   "el ejemplar está etiquetado como «Truncatulina lobatula» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Cibicides. Citar la imagen indicando ambas denominaciones",
+   "REVISAR: el género declarado por la fuente (Cibicides) no coincide con Lobatula ni con sus sinónimos en WoRMS; confirmar la determinación antes de publicar"
+  ],
+  "taxon_fuente": {
+   "genero_api": "Cibicides",
+   "nombre_vigente": "Truncatulina lobatula var. ornata",
+   "etiqueta": "Truncatulina lobatula var. ornata",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  },
+  "paneles": [
+   {
+    "genero": "Lobatula",
+    "nombre_buscado": "Lobatula",
+    "especie": "Truncatulina lobatula",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10710677&h=1875",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/96a47332-74d7-4d03-b7be-ff9181025e0b",
+    "titulo": "Truncatulina lobatula ornata MO 325325 holo 1",
+    "autor": "Loren Petruny",
+    "descripcion": "Truncatulina lobatula ornata USNM MO 325325 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 1875,
+    "alto": 1660,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "96a47332-74d7-4d03-b7be-ff9181025e0b",
+     "type": "mediarecords",
+     "etag": "cc3cf4a85cc33ae43ea947a60c7874568e21b322",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "2118",
+      "dc:creator": "Loren Petruny",
+      "dc:type": "image",
+      "dcterms:title": "Truncatulina lobatula ornata MO 325325 holo 1",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/33b98c15d-60a6-4706-87f4-a3c51a4b26e5",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3ad88a09a-687c-4d4a-b657-2d96dc2d6033",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Truncatulina lobatula ornata USNM MO 325325 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10710677&h=1875",
+      "exif:PixelYDimension": "1875",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Truncatulina lobatula var. ornata",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 1875,
+      "uuid": "96a47332-74d7-4d03-b7be-ff9181025e0b",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 2118,
+      "records": [
+       "9f4415ef-fbfb-4324-9ad0-78f530a41eb9"
+      ],
+      "etag": "cc3cf4a85cc33ae43ea947a60c7874568e21b322",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "1875",
+       "coreid": "http://n2t.net/ark:/65665/33b98c15d-60a6-4706-87f4-a3c51a4b26e5",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3ad88a09a-687c-4d4a-b657-2d96dc2d6033",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3ad88a09a-687c-4d4a-b657-2d96dc2d6033"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Truncatulina lobatula ornata USNM MO 325325 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Loren Petruny",
+       "dcterms:title": "Truncatulina lobatula ornata MO 325325 holo 1",
+       "exif:PixelXDimension": "2118",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "9f4415ef-fbfb-4324-9ad0-78f530a41eb9"
+        ]
+       },
+       "idigbio:etag": "cc3cf4a85cc33ae43ea947a60c7874568e21b322",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10710677&h=1875",
+       "dwc:scientificName": "Truncatulina lobatula var. ornata",
+       "idigbio:uuid": "96a47332-74d7-4d03-b7be-ff9181025e0b",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3ad88a09a-687c-4d4a-b657-2d96dc2d6033"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10710677&h=1875"
+     },
+     "attribution": {
+      "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "name": "NMNH Paleobiology Specimen Records (USNM)",
+      "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+      "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+      "url": "http://collections.nmnh.si.edu/search/paleo/",
+      "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+      "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+      "contacts": [
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics and Data Science Center - Digital Stewardship",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       },
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics Office",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       },
+       {
+        "first_name": "Holly",
+        "last_name": "Little",
+        "role": "Collections Management",
+        "email": "littleh@si.edu"
+       },
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics and Data Science Center - Digital Stewardship",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       }
+      ],
+      "data_rights": "CC0",
+      "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+      "totalCount": 743561
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (2118x1875) en https://ids.si.edu/ids/download?id=NMNH-TruncatulinalobatulaornataMO325325holo1.tif",
+    "fecha_verificacion": "2026-08-11T01:52:58-05:00",
+    "etiqueta": "a",
+    "paneles_detectados": 1,
+    "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/96a47332-74d7-4d03-b7be-ff9181025e0b",
+    "snapshot_nota": "pendiente de archivar",
+    "_crudo_smithsonian": {
+     "id": "ld1-1643414855765-1643414875399-0",
+     "title": "Truncatulina lobatula var. ornata Cushman, 1918",
+     "media": {
+      "id": "media:NMNH-TruncatulinalobatulaornataMO325325holo1",
+      "guid": "http://n2t.net/ark:/65665/m3ad88a09a-687c-4d4a-b657-2d96dc2d6033",
+      "type": "Images",
+      "idsId": "ark:/65665/m3ad88a09a687c4d4ab6572d96dc2d6033",
+      "usage": {
+       "access": "CC0"
+      },
+      "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3ad88a09a687c4d4ab6572d96dc2d6033",
+      "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3ad88a09a687c4d4ab6572d96dc2d6033/90",
+      "altTextAccessibility": "",
+      "extDescrAccessibility": "",
+      "resources": [
+       {
+        "label": "High-resolution TIFF",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-TruncatulinalobatulaornataMO325325holo1.tif",
+        "width": 2118,
+        "height": 1875,
+        "dimensions": "2118x1875"
+       },
+       {
+        "label": "High-resolution JPEG",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-TruncatulinalobatulaornataMO325325holo1.jpg",
+        "width": 2118,
+        "height": 1875,
+        "dimensions": "2118x1875"
+       },
+       {
+        "label": "Screen Image",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-TruncatulinalobatulaornataMO325325holo1_screen"
+       },
+       {
+        "label": "Thumbnail Image",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-TruncatulinalobatulaornataMO325325holo1_thumb"
+       }
+      ]
+     },
+     "metadata_usage": {
+      "access": "CC0"
+     }
+    },
+    "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-TruncatulinalobatulaornataMO325325holo1.tif",
+    "snapshot": "",
+    "especie_vigente": "Lobatula lobatula (Walker & Jacob, 1798)",
+    "especie_etiqueta": "Truncatulina lobatula (Walker & Jacob, 1798)",
+    "especie_autor": "(Walker & Jacob, 1798)",
+    "especie_estado": "unaccepted",
+    "especie_nota": "el nombre de la etiqueta está unaccepted en WoRMS; la combinación vigente es «Lobatula lobatula (Walker & Jacob, 1798)»",
+    "obs_extra": [
+     "el ejemplar está etiquetado como «Truncatulina lobatula» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Cibicides. Citar la imagen indicando ambas denominaciones",
+     "REVISAR: el género declarado por la fuente (Cibicides) no coincide con Lobatula ni con sus sinónimos en WoRMS; confirmar la determinación antes de publicar"
+    ],
+    "taxon_fuente": {
+     "genero_api": "Cibicides",
+     "nombre_vigente": "Truncatulina lobatula var. ornata",
+     "etiqueta": "Truncatulina lobatula var. ornata",
+     "estado": "",
+     "campo": "iDigBio indexTerms.genus del registro de espécimen"
+    },
+    "rol": "principal"
+   },
+   {
+    "genero": "Lobatula",
+    "nombre_buscado": "Lobatula",
+    "especie": "Lobatula lobatula",
+    "fuente": "Zenodo",
+    "institucion": "Zenodo",
+    "url_imagen": "https://zenodo.org/api/records/10111326/files/figure.png/content",
+    "url_pagina": "https://zenodo.org/records/10111326",
+    "titulo": "FIG. 17. — A-C in Les foraminifères benthiques des Faluns du Miocène moyen du Blésois (Loir-et-Cher) et de Mirebeau (Vienne) dans le Centre-Ouest de la France",
+    "autor": "Margerel, Jean-Pierre",
+    "descripcion": "FIG. 17. — A-C, Rosalina semiporata (Egger, 1857), le Piziou TP 83 4; D, Rotaliella sp., le Mincé T'M 86 3; E-G, Aubignyna mariei praemariei Margerel, 1989, le Mincé TM 83 3; H, I, Cibicidoides sp., le Mincé T'M 86 3; J-L, Discorbitura sculpturata Margerel, 1968, le Piziou TP 83 4; M-O, Discorbitura sp., le Piziou TP 83-4; P, Bisaccium imbricatum Andersen, 1951, le Mincé T'M 86 3; Q, R, Lobatula lobatula (Walker & Jacob, 1798), le Piziou TP 83 1; S, T, « Epistomaria » fissurata Margerel,1989, le Piziou TP 83-4. Échelles: A-C, E-G, J-P, S, T, 100 μm; D, 50 μm; H, I, Q, R, 200 μm.",
+    "lic_texto": "cc-zero",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "2009",
+    "_crudo": {
+     "id": 10111326,
+     "license": {
+      "id": "cc-zero"
+     },
+     "title": "FIG. 17. — A-C in Les foraminifères benthiques des Faluns du Miocène moyen du Blésois (Loir-et-Cher) et de Mirebeau (Vienne) dans le Centre-Ouest de la France",
+     "creators": [
+      {
+       "name": "Margerel, Jean-Pierre",
+       "affiliation": "Université de Provence, EA 4229 Laboratoire de Géologie des Systèmes et des Réservoirs carbonatés, Centre Saint-Charles, case 67, 4 place Victor-Hugo, F-13331 Marseille cedex 03 (France) jeanpierre.margerel@sfr.fr , ."
+      }
+     ],
+     "file": "figure.png"
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:35-05:00",
+    "etiqueta": "b",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Lobatula",
+    "nombre_buscado": "Lobatula",
+    "especie": "Lobatula lobatula",
+    "fuente": "Zenodo",
+    "institucion": "Zenodo",
+    "url_imagen": "https://zenodo.org/api/records/13311162/files/figure.png/content",
+    "url_pagina": "https://zenodo.org/records/13311162",
+    "titulo": "FIGURE 31 in Illustrated guide to Pliocene foraminifera from Miyakojima, Ryukyu Island Arc, with comments on biostratigraph",
+    "autor": "Hanagata, S, Nobuhara, T",
+    "descripcion": "FIGURE 31. Family Planulinidae, Cibicididae, Epistomariidae, Amphisteginidae, and Nonionidae. All scale bars = 0.1mm. 1, 2. Planulina retia Belford, 1: MPC-26416 from sample 2 (Minebari Formation, PL5); 2: MPC-26417 from sample 5-2 (Minebari F., PL5). 3, 4. Cibicides refulgens de Montfort, 3: MPC-26197 from sample 2-2 (Minebari F., PL5); 4: MPC-26198 from sample 14-2 (Yonahama F., PL4). 5. Cibicides tenuimargo (Brady), MPC-26199 from sample 4-2 (Minebari F., PL5); stripe pattern on the dorsal side implies attached material. 6, 7. Fontbotia wuellerstorfi (Schwager), 6: MPC-26272 from sample MK0",
+    "lic_texto": "cc-by-4.0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "2015",
+    "_crudo": {
+     "id": 13311162,
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "title": "FIGURE 31 in Illustrated guide to Pliocene foraminifera from Miyakojima, Ryukyu Island Arc, with comments on biostratigraph",
+     "creators": [
+      {
+       "name": "Hanagata, S",
+       "affiliation": null
+      },
+      {
+       "name": "Nobuhara, T",
+       "affiliation": null
+      }
+     ],
+     "file": "figure.png"
+    },
+    "lic_id": "CC BY 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 2,
+    "requiere_atribucion": "Si",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:35-05:00",
+    "etiqueta": "c",
+    "rol": "alternativa"
+   }
+  ],
+  "nota_alternativas": "2 imagen(es) alternativa(s) del mismo género, verificadas con los mismos criterios, para elegir la mejor al ilustrar: b) Lobatula lobatula [Zenodo, CC0 1.0]; c) Lobatula lobatula [Zenodo, CC BY 4.0]. Se publica UNA; la elegida es la que hay que acreditar"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Lobatula",
+   "especie": "Lobatula",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-TruncatulinalobatulaornataMO325325holo1.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/33b98c15d-60a6-4706-87f4-a3c51a4b26e5",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Lobatula",
+   "especie": "Lobatula",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-TruncatulinalobatulaornataMO325325holo3.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/33b98c15d-60a6-4706-87f4-a3c51a4b26e5",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Lobatula",
+   "especie": "Lobatula",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-TruncatulinalobatulaornataMO325325holo2.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/33b98c15d-60a6-4706-87f4-a3c51a4b26e5",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Lobatula",
+   "especie": "Lobatula lobatula",
+   "url_imagen": "https://zenodo.org/api/records/10111326/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10111326",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Lobatula",
+   "especie": "Lobatula lobatula",
+   "url_imagen": "https://zenodo.org/api/records/10961680/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10961680",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Lobatula",
+   "especie": "Lobatula lobatula",
+   "url_imagen": "https://zenodo.org/api/records/13311162/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13311162",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "paneles": [
+  {
+   "genero": "Lobatula",
+   "nombre_buscado": "Lobatula",
+   "especie": "Truncatulina lobatula",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10710677&h=1875",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/96a47332-74d7-4d03-b7be-ff9181025e0b",
+   "titulo": "Truncatulina lobatula ornata MO 325325 holo 1",
+   "autor": "Loren Petruny",
+   "descripcion": "Truncatulina lobatula ornata USNM MO 325325 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 1875,
+   "alto": 1660,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "96a47332-74d7-4d03-b7be-ff9181025e0b",
+    "type": "mediarecords",
+    "etag": "cc3cf4a85cc33ae43ea947a60c7874568e21b322",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "2118",
+     "dc:creator": "Loren Petruny",
+     "dc:type": "image",
+     "dcterms:title": "Truncatulina lobatula ornata MO 325325 holo 1",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/33b98c15d-60a6-4706-87f4-a3c51a4b26e5",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3ad88a09a-687c-4d4a-b657-2d96dc2d6033",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Truncatulina lobatula ornata USNM MO 325325 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10710677&h=1875",
+     "exif:PixelYDimension": "1875",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Truncatulina lobatula var. ornata",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 1875,
+     "uuid": "96a47332-74d7-4d03-b7be-ff9181025e0b",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 2118,
+     "records": [
+      "9f4415ef-fbfb-4324-9ad0-78f530a41eb9"
+     ],
+     "etag": "cc3cf4a85cc33ae43ea947a60c7874568e21b322",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "1875",
+      "coreid": "http://n2t.net/ark:/65665/33b98c15d-60a6-4706-87f4-a3c51a4b26e5",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3ad88a09a-687c-4d4a-b657-2d96dc2d6033",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3ad88a09a-687c-4d4a-b657-2d96dc2d6033"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Truncatulina lobatula ornata USNM MO 325325 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Loren Petruny",
+      "dcterms:title": "Truncatulina lobatula ornata MO 325325 holo 1",
+      "exif:PixelXDimension": "2118",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "9f4415ef-fbfb-4324-9ad0-78f530a41eb9"
+       ]
+      },
+      "idigbio:etag": "cc3cf4a85cc33ae43ea947a60c7874568e21b322",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10710677&h=1875",
+      "dwc:scientificName": "Truncatulina lobatula var. ornata",
+      "idigbio:uuid": "96a47332-74d7-4d03-b7be-ff9181025e0b",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3ad88a09a-687c-4d4a-b657-2d96dc2d6033"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10710677&h=1875"
+    },
+    "attribution": {
+     "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "name": "NMNH Paleobiology Specimen Records (USNM)",
+     "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+     "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+     "url": "http://collections.nmnh.si.edu/search/paleo/",
+     "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+     "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+     "contacts": [
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics and Data Science Center - Digital Stewardship",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      },
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics Office",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      },
+      {
+       "first_name": "Holly",
+       "last_name": "Little",
+       "role": "Collections Management",
+       "email": "littleh@si.edu"
+      },
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics and Data Science Center - Digital Stewardship",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      }
+     ],
+     "data_rights": "CC0",
+     "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+     "totalCount": 743561
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (2118x1875) en https://ids.si.edu/ids/download?id=NMNH-TruncatulinalobatulaornataMO325325holo1.tif",
+   "fecha_verificacion": "2026-08-11T01:52:58-05:00",
+   "etiqueta": "a",
+   "paneles_detectados": 1,
+   "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/96a47332-74d7-4d03-b7be-ff9181025e0b",
+   "snapshot_nota": "pendiente de archivar",
+   "_crudo_smithsonian": {
+    "id": "ld1-1643414855765-1643414875399-0",
+    "title": "Truncatulina lobatula var. ornata Cushman, 1918",
+    "media": {
+     "id": "media:NMNH-TruncatulinalobatulaornataMO325325holo1",
+     "guid": "http://n2t.net/ark:/65665/m3ad88a09a-687c-4d4a-b657-2d96dc2d6033",
+     "type": "Images",
+     "idsId": "ark:/65665/m3ad88a09a687c4d4ab6572d96dc2d6033",
+     "usage": {
+      "access": "CC0"
+     },
+     "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3ad88a09a687c4d4ab6572d96dc2d6033",
+     "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3ad88a09a687c4d4ab6572d96dc2d6033/90",
+     "altTextAccessibility": "",
+     "extDescrAccessibility": "",
+     "resources": [
+      {
+       "label": "High-resolution TIFF",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-TruncatulinalobatulaornataMO325325holo1.tif",
+       "width": 2118,
+       "height": 1875,
+       "dimensions": "2118x1875"
+      },
+      {
+       "label": "High-resolution JPEG",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-TruncatulinalobatulaornataMO325325holo1.jpg",
+       "width": 2118,
+       "height": 1875,
+       "dimensions": "2118x1875"
+      },
+      {
+       "label": "Screen Image",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-TruncatulinalobatulaornataMO325325holo1_screen"
+      },
+      {
+       "label": "Thumbnail Image",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-TruncatulinalobatulaornataMO325325holo1_thumb"
+      }
+     ]
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   },
+   "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-TruncatulinalobatulaornataMO325325holo1.tif",
+   "snapshot": "",
+   "especie_vigente": "Lobatula lobatula (Walker & Jacob, 1798)",
+   "especie_etiqueta": "Truncatulina lobatula (Walker & Jacob, 1798)",
+   "especie_autor": "(Walker & Jacob, 1798)",
+   "especie_estado": "unaccepted",
+   "especie_nota": "el nombre de la etiqueta está unaccepted en WoRMS; la combinación vigente es «Lobatula lobatula (Walker & Jacob, 1798)»",
+   "obs_extra": [
+    "el ejemplar está etiquetado como «Truncatulina lobatula» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Cibicides. Citar la imagen indicando ambas denominaciones",
+    "REVISAR: el género declarado por la fuente (Cibicides) no coincide con Lobatula ni con sus sinónimos en WoRMS; confirmar la determinación antes de publicar"
+   ],
+   "taxon_fuente": {
+    "genero_api": "Cibicides",
+    "nombre_vigente": "Truncatulina lobatula var. ornata",
+    "etiqueta": "Truncatulina lobatula var. ornata",
+    "estado": "",
+    "campo": "iDigBio indexTerms.genus del registro de espécimen"
+   },
+   "rol": "principal"
+  },
+  {
+   "genero": "Lobatula",
+   "nombre_buscado": "Lobatula",
+   "especie": "Lobatula lobatula",
+   "fuente": "Zenodo",
+   "institucion": "Zenodo",
+   "url_imagen": "https://zenodo.org/api/records/10111326/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10111326",
+   "titulo": "FIG. 17. — A-C in Les foraminifères benthiques des Faluns du Miocène moyen du Blésois (Loir-et-Cher) et de Mirebeau (Vienne) dans le Centre-Ouest de la France",
+   "autor": "Margerel, Jean-Pierre",
+   "descripcion": "FIG. 17. — A-C, Rosalina semiporata (Egger, 1857), le Piziou TP 83 4; D, Rotaliella sp., le Mincé T'M 86 3; E-G, Aubignyna mariei praemariei Margerel, 1989, le Mincé TM 83 3; H, I, Cibicidoides sp., le Mincé T'M 86 3; J-L, Discorbitura sculpturata Margerel, 1968, le Piziou TP 83 4; M-O, Discorbitura sp., le Piziou TP 83-4; P, Bisaccium imbricatum Andersen, 1951, le Mincé T'M 86 3; Q, R, Lobatula lobatula (Walker & Jacob, 1798), le Piziou TP 83 1; S, T, « Epistomaria » fissurata Margerel,1989, le Piziou TP 83-4. Échelles: A-C, E-G, J-P, S, T, 100 μm; D, 50 μm; H, I, Q, R, 200 μm.",
+   "lic_texto": "cc-zero",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "2009",
+   "_crudo": {
+    "id": 10111326,
+    "license": {
+     "id": "cc-zero"
+    },
+    "title": "FIG. 17. — A-C in Les foraminifères benthiques des Faluns du Miocène moyen du Blésois (Loir-et-Cher) et de Mirebeau (Vienne) dans le Centre-Ouest de la France",
+    "creators": [
+     {
+      "name": "Margerel, Jean-Pierre",
+      "affiliation": "Université de Provence, EA 4229 Laboratoire de Géologie des Systèmes et des Réservoirs carbonatés, Centre Saint-Charles, case 67, 4 place Victor-Hugo, F-13331 Marseille cedex 03 (France) jeanpierre.margerel@sfr.fr , ."
+     }
+    ],
+    "file": "figure.png"
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:35-05:00",
+   "etiqueta": "b",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Lobatula",
+   "nombre_buscado": "Lobatula",
+   "especie": "Lobatula lobatula",
+   "fuente": "Zenodo",
+   "institucion": "Zenodo",
+   "url_imagen": "https://zenodo.org/api/records/13311162/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13311162",
+   "titulo": "FIGURE 31 in Illustrated guide to Pliocene foraminifera from Miyakojima, Ryukyu Island Arc, with comments on biostratigraph",
+   "autor": "Hanagata, S, Nobuhara, T",
+   "descripcion": "FIGURE 31. Family Planulinidae, Cibicididae, Epistomariidae, Amphisteginidae, and Nonionidae. All scale bars = 0.1mm. 1, 2. Planulina retia Belford, 1: MPC-26416 from sample 2 (Minebari Formation, PL5); 2: MPC-26417 from sample 5-2 (Minebari F., PL5). 3, 4. Cibicides refulgens de Montfort, 3: MPC-26197 from sample 2-2 (Minebari F., PL5); 4: MPC-26198 from sample 14-2 (Yonahama F., PL4). 5. Cibicides tenuimargo (Brady), MPC-26199 from sample 4-2 (Minebari F., PL5); stripe pattern on the dorsal side implies attached material. 6, 7. Fontbotia wuellerstorfi (Schwager), 6: MPC-26272 from sample MK0",
+   "lic_texto": "cc-by-4.0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "2015",
+   "_crudo": {
+    "id": 13311162,
+    "license": {
+     "id": "cc-by-4.0"
+    },
+    "title": "FIGURE 31 in Illustrated guide to Pliocene foraminifera from Miyakojima, Ryukyu Island Arc, with comments on biostratigraph",
+    "creators": [
+     {
+      "name": "Hanagata, S",
+      "affiliation": null
+     },
+     {
+      "name": "Nobuhara, T",
+      "affiliation": null
+     }
+    ],
+    "file": "figure.png"
+   },
+   "lic_id": "CC BY 4.0",
+   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 2,
+   "requiere_atribucion": "Si",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:35-05:00",
+   "etiqueta": "c",
+   "rol": "alternativa"
+  }
+ ],
+ "nota_paneles": "cada panel es una imagen distinta con su propia licencia y su propia respuesta cruda en _crudo; los de rol «alternativa» son opciones para elegir, no partes de una misma figura"
+}

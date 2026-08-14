@@ -1,0 +1,40 @@
+{
+ "genero": "Tritaxis",
+ "fecha_verificacion": "2026-07-29T23:33:49-05:00",
+ "elegido": null,
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Tritaxis",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/ed7cb492-b7e8-4302-a998-7883f539fdc3",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/8921a110-0a28-4ae3-9d12-8f195c4b5e78",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Tritaxis",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/c50f391c-c36f-4e38-8d2e-799949d845eb",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/520d18da-1427-4d83-a8fb-76daa9a0ff4e",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Tritaxis",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/1a9e0022-f183-49a1-8338-383ec18709d2",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/90b4d4d2-0055-43ae-923e-4a95873f6da9",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  }
+ ]
+}

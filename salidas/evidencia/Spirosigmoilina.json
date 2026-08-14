@@ -1,0 +1,364 @@
+{
+ "genero": "Spirosigmoilina",
+ "fecha_verificacion": "2026-08-12T14:57:18-05:00",
+ "elegido": {
+  "genero": "Spirosigmoilina",
+  "nombre_buscado": "Spirosigmoilina",
+  "especie": "Spirosigmoilina tenuis",
+  "fuente": "Zenodo",
+  "institucion": "Zenodo",
+  "url_imagen": "https://zenodo.org/api/records/13311118/files/figure.png/content",
+  "url_pagina": "https://zenodo.org/records/13311118",
+  "titulo": "FIGURE 9 in Illustrated guide to Pliocene foraminifera from Miyakojima, Ryukyu Island Arc, with comments on biostratigraph",
+  "autor": "Hanagata, S, Nobuhara, T",
+  "descripcion": "FIGURE 9. Family Hauerinidae and Nodosariidae. All scale bars = 0.1mm, unless otherwise indicated. 1. Pyrgo subsphaerica (d'Orbigny), MPC-26087 from sample 6-2 (Yonahama Formation, PL2). 2. Pyrgo simplex (d'Orbigny), MPC-26086 from sample MK02B (Minebari F., PL5). 3. Triloculina tricarinata Parker, Jones, and Brady (young form), MPC-26104 from sample 1 (Minebari F., PL5). 4. Sigmoilina cf. sigmoidea (Brady), MPC-26097 from sample 6 (Yonahama F., PL2), aperture broken. 5, 6. Spirosigmoilina tenuis (Cžjžek), 5: MPC-26100 from sample 11 (Onogoshi F.,?PL1); 6: MPC-26101 from sample 18 (Oura F., PL",
+  "lic_texto": "cc-by-4.0",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "2015",
+  "_crudo": {
+   "id": 13311118,
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "title": "FIGURE 9 in Illustrated guide to Pliocene foraminifera from Miyakojima, Ryukyu Island Arc, with comments on biostratigraph",
+   "creators": [
+    {
+     "name": "Hanagata, S",
+     "affiliation": null
+    },
+    {
+     "name": "Nobuhara, T",
+     "affiliation": null
+    }
+   ],
+   "file": "figure.png"
+  },
+  "lic_id": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 2,
+  "requiere_atribucion": "Si",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:07-05:00",
+  "alt_vista_unica_url": "https://collections.nmnh.si.edu/media/?i=10845585&h=2000",
+  "alt_vista_unica_nivel": 2,
+  "alt_vista_unica_lic": "CC0 1.0",
+  "vistas_requeridas": 3,
+  "vistas_clase": "miliolino",
+  "vistas_paneles": null,
+  "vistas_prueba": "imagen",
+  "vistas_estado": "suficiente",
+  "nota_vistas": "imagen elegida por mostrar las 3 vistas que requiere una forma miliolino; sustituye a una de vista única",
+  "url_licencia_api": "https://zenodo.org/api/records/13311118",
+  "especie_vigente": "Spirosigmoilina tenuis (Cžjžek, 1848)",
+  "especie_etiqueta": "Spirosigmoilina tenuis (Cžjžek, 1848)",
+  "especie_autor": "(Cžjžek, 1848)",
+  "especie_estado": "aceptado",
+  "especie_nota": "",
+  "pagina_licencia_alterna": "https://web.archive.org/web/20260811203630/https://zenodo.org/records/13311118",
+  "pagina_licencia_via": "copia archivada (creada ahora)",
+  "licencia_2a_pagina": "https://web.archive.org/web/20260811203630/https://zenodo.org/records/13311118",
+  "licencia_2a_nota": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)",
+  "paneles": [
+   {
+    "genero": "Spirosigmoilina",
+    "nombre_buscado": "Spirosigmoilina",
+    "especie": "Spirosigmoilina tenuis",
+    "fuente": "Zenodo",
+    "institucion": "Zenodo",
+    "url_imagen": "https://zenodo.org/api/records/13311118/files/figure.png/content",
+    "url_pagina": "https://zenodo.org/records/13311118",
+    "titulo": "FIGURE 9 in Illustrated guide to Pliocene foraminifera from Miyakojima, Ryukyu Island Arc, with comments on biostratigraph",
+    "autor": "Hanagata, S, Nobuhara, T",
+    "descripcion": "FIGURE 9. Family Hauerinidae and Nodosariidae. All scale bars = 0.1mm, unless otherwise indicated. 1. Pyrgo subsphaerica (d'Orbigny), MPC-26087 from sample 6-2 (Yonahama Formation, PL2). 2. Pyrgo simplex (d'Orbigny), MPC-26086 from sample MK02B (Minebari F., PL5). 3. Triloculina tricarinata Parker, Jones, and Brady (young form), MPC-26104 from sample 1 (Minebari F., PL5). 4. Sigmoilina cf. sigmoidea (Brady), MPC-26097 from sample 6 (Yonahama F., PL2), aperture broken. 5, 6. Spirosigmoilina tenuis (Cžjžek), 5: MPC-26100 from sample 11 (Onogoshi F.,?PL1); 6: MPC-26101 from sample 18 (Oura F., PL",
+    "lic_texto": "cc-by-4.0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "2015",
+    "_crudo": {
+     "id": 13311118,
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "title": "FIGURE 9 in Illustrated guide to Pliocene foraminifera from Miyakojima, Ryukyu Island Arc, with comments on biostratigraph",
+     "creators": [
+      {
+       "name": "Hanagata, S",
+       "affiliation": null
+      },
+      {
+       "name": "Nobuhara, T",
+       "affiliation": null
+      }
+     ],
+     "file": "figure.png"
+    },
+    "lic_id": "CC BY 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 2,
+    "requiere_atribucion": "Si",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:07-05:00",
+    "alt_vista_unica_url": "https://collections.nmnh.si.edu/media/?i=10845585&h=2000",
+    "alt_vista_unica_nivel": 2,
+    "alt_vista_unica_lic": "CC0 1.0",
+    "url_licencia_api": "https://zenodo.org/api/records/13311118",
+    "especie_vigente": "Spirosigmoilina tenuis (Cžjžek, 1848)",
+    "especie_etiqueta": "Spirosigmoilina tenuis (Cžjžek, 1848)",
+    "especie_autor": "(Cžjžek, 1848)",
+    "especie_estado": "aceptado",
+    "especie_nota": "",
+    "pagina_licencia_alterna": "https://web.archive.org/web/20260811203630/https://zenodo.org/records/13311118",
+    "pagina_licencia_via": "copia archivada (creada ahora)",
+    "licencia_2a_pagina": "https://web.archive.org/web/20260811203630/https://zenodo.org/records/13311118",
+    "licencia_2a_nota": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)",
+    "etiqueta": "a",
+    "rol": "principal"
+   },
+   {
+    "genero": "Spirosigmoilina",
+    "nombre_buscado": "Spirosigmoilina",
+    "especie": "Spirosigmoilina tenuis",
+    "fuente": "Zenodo",
+    "institucion": "Zenodo",
+    "url_imagen": "https://zenodo.org/api/records/10961698/files/figure.png/content",
+    "url_pagina": "https://zenodo.org/records/10961698",
+    "titulo": "FIGURE 21. 1 in Taxonomic notes on Recent Foraminifera from the Continental Shelf-Slope Region of Southwestern Bay of Bengal, East Coast of India",
+    "autor": "Symphonia, Tabita K., Senthil, Nathan D.",
+    "descripcion": "FIGURE 21. 1, Triloculina trigonula (Lamarck, 1804) in dorsal view (scale equals 300 μm). 2, Sigmoilopsis schlumbergeri (Silvestri, 1904) in dorsal view (scale equals 400 μm). 3-4, Spirosigmoilina tenuis (Cžjžek, 1848) in dorsal view (scale equals 200 μm) (3) and in apertural view (scale equals 100 μm) (4). 5, Inaequalina affixa (Terquem, 1878) in dorsal view (scale equals 400 μm). 6, Spiroloculina antillarum d'Orbigny, 1839a in dorsal view (scale equals 500 μm). 7, Spiroloculina communis Cushman and Todd, 1944 in dorsal view (scale equals 500 μm). 8, Spiroloculina costifera Cushman, 1917 in d",
+    "lic_texto": "cc-by-4.0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "2019",
+    "_crudo": {
+     "id": 10961698,
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "title": "FIGURE 21. 1 in Taxonomic notes on Recent Foraminifera from the Continental Shelf-Slope Region of Southwestern Bay of Bengal, East Coast of India",
+     "creators": [
+      {
+       "name": "Symphonia, Tabita K.",
+       "affiliation": null
+      },
+      {
+       "name": "Senthil, Nathan D.",
+       "affiliation": null
+      }
+     ],
+     "file": "figure.png"
+    },
+    "lic_id": "CC BY 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 2,
+    "requiere_atribucion": "Si",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:07-05:00",
+    "etiqueta": "b",
+    "rol": "alternativa"
+   }
+  ],
+  "nota_alternativas": "1 imagen(es) alternativa(s) del mismo género, verificadas con los mismos criterios, para elegir la mejor al ilustrar: b) Spirosigmoilina tenuis [Zenodo, CC BY 4.0]. Se publica UNA; la elegida es la que hay que acreditar"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Spirosigmoilina",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10845585&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/70fb1070-a87d-4c9a-8e40-941b3bd773cc",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Europe PMC (PMC OA)",
+   "nombre_buscado": "Spirosigmoilina",
+   "especie": "Spirosigmoilina bradyi",
+   "url_imagen": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7e3a/10776231/d7fbb6e7b9b9/rsos230997f08.jpg",
+   "url_pagina": "https://europepmc.org/article/PMC/PMC10776231",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Spirosigmoilina",
+   "especie": "Spirosigmoilina tenuis",
+   "url_imagen": "https://zenodo.org/api/records/13311118/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13311118",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Spirosigmoilina",
+   "especie": "Spirosigmoilina tenuis",
+   "url_imagen": "https://zenodo.org/api/records/10961698/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10961698",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "paneles": [
+  {
+   "genero": "Spirosigmoilina",
+   "nombre_buscado": "Spirosigmoilina",
+   "especie": "Spirosigmoilina tenuis",
+   "fuente": "Zenodo",
+   "institucion": "Zenodo",
+   "url_imagen": "https://zenodo.org/api/records/13311118/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13311118",
+   "titulo": "FIGURE 9 in Illustrated guide to Pliocene foraminifera from Miyakojima, Ryukyu Island Arc, with comments on biostratigraph",
+   "autor": "Hanagata, S, Nobuhara, T",
+   "descripcion": "FIGURE 9. Family Hauerinidae and Nodosariidae. All scale bars = 0.1mm, unless otherwise indicated. 1. Pyrgo subsphaerica (d'Orbigny), MPC-26087 from sample 6-2 (Yonahama Formation, PL2). 2. Pyrgo simplex (d'Orbigny), MPC-26086 from sample MK02B (Minebari F., PL5). 3. Triloculina tricarinata Parker, Jones, and Brady (young form), MPC-26104 from sample 1 (Minebari F., PL5). 4. Sigmoilina cf. sigmoidea (Brady), MPC-26097 from sample 6 (Yonahama F., PL2), aperture broken. 5, 6. Spirosigmoilina tenuis (Cžjžek), 5: MPC-26100 from sample 11 (Onogoshi F.,?PL1); 6: MPC-26101 from sample 18 (Oura F., PL",
+   "lic_texto": "cc-by-4.0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "2015",
+   "_crudo": {
+    "id": 13311118,
+    "license": {
+     "id": "cc-by-4.0"
+    },
+    "title": "FIGURE 9 in Illustrated guide to Pliocene foraminifera from Miyakojima, Ryukyu Island Arc, with comments on biostratigraph",
+    "creators": [
+     {
+      "name": "Hanagata, S",
+      "affiliation": null
+     },
+     {
+      "name": "Nobuhara, T",
+      "affiliation": null
+     }
+    ],
+    "file": "figure.png"
+   },
+   "lic_id": "CC BY 4.0",
+   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 2,
+   "requiere_atribucion": "Si",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:07-05:00",
+   "alt_vista_unica_url": "https://collections.nmnh.si.edu/media/?i=10845585&h=2000",
+   "alt_vista_unica_nivel": 2,
+   "alt_vista_unica_lic": "CC0 1.0",
+   "url_licencia_api": "https://zenodo.org/api/records/13311118",
+   "especie_vigente": "Spirosigmoilina tenuis (Cžjžek, 1848)",
+   "especie_etiqueta": "Spirosigmoilina tenuis (Cžjžek, 1848)",
+   "especie_autor": "(Cžjžek, 1848)",
+   "especie_estado": "aceptado",
+   "especie_nota": "",
+   "pagina_licencia_alterna": "https://web.archive.org/web/20260811203630/https://zenodo.org/records/13311118",
+   "pagina_licencia_via": "copia archivada (creada ahora)",
+   "licencia_2a_pagina": "https://web.archive.org/web/20260811203630/https://zenodo.org/records/13311118",
+   "licencia_2a_nota": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)",
+   "etiqueta": "a",
+   "rol": "principal"
+  },
+  {
+   "genero": "Spirosigmoilina",
+   "nombre_buscado": "Spirosigmoilina",
+   "especie": "Spirosigmoilina tenuis",
+   "fuente": "Zenodo",
+   "institucion": "Zenodo",
+   "url_imagen": "https://zenodo.org/api/records/10961698/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10961698",
+   "titulo": "FIGURE 21. 1 in Taxonomic notes on Recent Foraminifera from the Continental Shelf-Slope Region of Southwestern Bay of Bengal, East Coast of India",
+   "autor": "Symphonia, Tabita K., Senthil, Nathan D.",
+   "descripcion": "FIGURE 21. 1, Triloculina trigonula (Lamarck, 1804) in dorsal view (scale equals 300 μm). 2, Sigmoilopsis schlumbergeri (Silvestri, 1904) in dorsal view (scale equals 400 μm). 3-4, Spirosigmoilina tenuis (Cžjžek, 1848) in dorsal view (scale equals 200 μm) (3) and in apertural view (scale equals 100 μm) (4). 5, Inaequalina affixa (Terquem, 1878) in dorsal view (scale equals 400 μm). 6, Spiroloculina antillarum d'Orbigny, 1839a in dorsal view (scale equals 500 μm). 7, Spiroloculina communis Cushman and Todd, 1944 in dorsal view (scale equals 500 μm). 8, Spiroloculina costifera Cushman, 1917 in d",
+   "lic_texto": "cc-by-4.0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "2019",
+   "_crudo": {
+    "id": 10961698,
+    "license": {
+     "id": "cc-by-4.0"
+    },
+    "title": "FIGURE 21. 1 in Taxonomic notes on Recent Foraminifera from the Continental Shelf-Slope Region of Southwestern Bay of Bengal, East Coast of India",
+    "creators": [
+     {
+      "name": "Symphonia, Tabita K.",
+      "affiliation": null
+     },
+     {
+      "name": "Senthil, Nathan D.",
+      "affiliation": null
+     }
+    ],
+    "file": "figure.png"
+   },
+   "lic_id": "CC BY 4.0",
+   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 2,
+   "requiere_atribucion": "Si",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:07-05:00",
+   "etiqueta": "b",
+   "rol": "alternativa"
+  }
+ ],
+ "nota_paneles": "cada panel es una imagen distinta con su propia licencia y su propia respuesta cruda en _crudo; los de rol «alternativa» son opciones para elegir, no partes de una misma figura"
+}

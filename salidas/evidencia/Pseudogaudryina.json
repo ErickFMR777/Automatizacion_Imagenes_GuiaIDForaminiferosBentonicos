@@ -1,0 +1,186 @@
+{
+ "genero": "Pseudogaudryina",
+ "fecha_verificacion": "2026-07-29T23:43:33-05:00",
+ "elegido": {
+  "genero": "Pseudogaudryina",
+  "nombre_buscado": "Pseudogaudryina",
+  "especie": "Pseudogaudryina anachrons",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=12675413&h=1218",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/7cc31753-d667-4ecf-8498-169564e64795",
+  "titulo": "Pseudogaudryina anachrons USNM MO 689110 paratypes",
+  "autor": "Jennifer Jett",
+  "descripcion": "Pseudogaudryina anachrons USNM MO 689110 paratypes",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 1218,
+  "alto": 1527,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "7cc31753-d667-4ecf-8498-169564e64795",
+   "type": "mediarecords",
+   "etag": "29faca4278fd4f55a90487d6d0ee919a1a559e26",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "1527",
+    "dc:creator": "Jennifer Jett",
+    "dc:type": "image",
+    "dcterms:title": "Pseudogaudryina anachrons USNM MO 689110 paratypes",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/3f8735bd8-f57f-4f91-9ab7-eca2137842be",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m3d2119476-8118-4831-a99a-cdbe486a6e5f",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Pseudogaudryina anachrons USNM MO 689110 paratypes",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12675413&h=1218",
+    "exif:PixelYDimension": "1218",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Pseudogaudryina anachrons",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 1218,
+    "uuid": "7cc31753-d667-4ecf-8498-169564e64795",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 1527,
+    "records": [
+     "953d6e44-0bbb-4390-a09d-17a47935a011"
+    ],
+    "etag": "29faca4278fd4f55a90487d6d0ee919a1a559e26",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "1218",
+     "coreid": "http://n2t.net/ark:/65665/3f8735bd8-f57f-4f91-9ab7-eca2137842be",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3d2119476-8118-4831-a99a-cdbe486a6e5f",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3d2119476-8118-4831-a99a-cdbe486a6e5f"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Pseudogaudryina anachrons USNM MO 689110 paratypes",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Jennifer Jett",
+     "dcterms:title": "Pseudogaudryina anachrons USNM MO 689110 paratypes",
+     "exif:PixelXDimension": "1527",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "953d6e44-0bbb-4390-a09d-17a47935a011"
+      ]
+     },
+     "idigbio:etag": "29faca4278fd4f55a90487d6d0ee919a1a559e26",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12675413&h=1218",
+     "dwc:scientificName": "Pseudogaudryina anachrons",
+     "idigbio:uuid": "7cc31753-d667-4ecf-8498-169564e64795",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3d2119476-8118-4831-a99a-cdbe486a6e5f"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=12675413&h=1218"
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:30-05:00",
+  "snapshot_nota": "pendiente de archivar (ejecutar paso5b_archivar.py)",
+  "taxon_fuente": {
+   "genero_api": "Pseudogaudryina",
+   "nombre_vigente": "Pseudogaudryina anachrons",
+   "etiqueta": "Pseudogaudryina anachrons",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  },
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/7cc31753-d667-4ecf-8498-169564e64795"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pseudogaudryina",
+   "especie": "Pseudogaudryina anachrons",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=12675413&h=1218",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/7cc31753-d667-4ecf-8498-169564e64795",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Pseudogaudryina",
+   "especie": "Pseudogaudryina anachrons",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-PseudogaudryinaanachronsMO689110para.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3f8735bd8-f57f-4f91-9ab7-eca2137842be",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Pseudogaudryina",
+   "especie": "Pseudogaudryina",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-USNM_MO_560539_Gaudryina-Pseudogaudryina-phenocrysta_holotype_detail.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3bf353d41-75aa-4ee1-8a79-9aebc8e3e459",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Pseudogaudryina",
+   "especie": "Pseudogaudryina",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-USNM_MO_560539_Gaudryina-Pseudogaudryina-phenocrysta_holotype.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3bf353d41-75aa-4ee1-8a79-9aebc8e3e459",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "correcciones": [
+  {
+   "fecha": "2026-07-30T12:09:08-05:00",
+   "motivo": "se corrigió la página fuente para que declare la licencia de la imagen (paso 18b)",
+   "campos": {
+    "url_licencia_api": {
+     "antes": null,
+     "ahora": "https://search.idigbio.org/v2/view/mediarecords/7cc31753-d667-4ecf-8498-169564e64795"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,324 @@
+{
+ "genero": "Subreophax",
+ "fecha_verificacion": "2026-08-12T14:57:18-05:00",
+ "elegido": {
+  "genero": "Subreophax",
+  "nombre_buscado": "Subreophax",
+  "especie": "Subreophax scalaris",
+  "fuente": "Zenodo",
+  "institucion": "Zenodo",
+  "url_imagen": "https://zenodo.org/api/records/13343429/files/figure.png/content",
+  "url_pagina": "https://zenodo.org/records/13343429",
+  "titulo": "FIGURE 14 in Eocene/Oligocene deep-water agglutinated foraminifers (DWAF) assemblages from the Madonie Mountains (Sicily, Southern Italy)",
+  "autor": "Benedetti, A",
+  "descripcion": "FIGURE 14. Scanning electron micrographs of Hormosinelloidea from the Caltavuturo Formation cropping out at Portella Colla. 1, Ammolagena clavata (Jones and Parker, 1860) on a specimen of Psammosiphonella cylindrica (Glaessner, 1937), PCs0. 2, Ammolagena clavata (Jones and Parker, 1860), PC060607. 3-7, Caudammina gutta Benedetti and Pignatti, 2009, PC18. 8, Subreophax cf. guttifer (Brady, 1881), PC15. 9, Subreophax cf. pseudoscalaris (Samuel, 1977), PCs0. 10, Subreophax scalaris (Grzybowski, 1896), PC11. 11-12, Subreophax splendidus (Grzybowski, 1898), PC060624 (11) and PC11 (12). 13, Arthrode",
+  "lic_texto": "cc-by-4.0",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "2017",
+  "_crudo": {
+   "id": 13343429,
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "title": "FIGURE 14 in Eocene/Oligocene deep-water agglutinated foraminifers (DWAF) assemblages from the Madonie Mountains (Sicily, Southern Italy)",
+   "creators": [
+    {
+     "name": "Benedetti, A",
+     "affiliation": null
+    }
+   ],
+   "file": "figure.png"
+  },
+  "lic_id": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 2,
+  "requiere_atribucion": "Si",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 1,
+  "tipo_imagen": "MEB / SEM",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:42-05:00",
+  "snapshot": "http://web.archive.org/web/20250725211139/https://zenodo.org/records/13343429",
+  "snapshot_nota": "instantánea previa de 20250725211139",
+  "url_licencia_api": "https://zenodo.org/api/records/13343429",
+  "vistas_requeridas": 1,
+  "vistas_clase": "irregular",
+  "vistas_paneles": "1",
+  "vistas_estado": "suficiente",
+  "especie_vigente": "Subreophax scalaris",
+  "especie_etiqueta": "Subreophax scalaris",
+  "especie_autor": "",
+  "especie_estado": "no_resoluble",
+  "especie_nota": "WoRMS no reconoce «Subreophax scalaris»; se conserva el nombre de la ficha",
+  "paneles": [
+   {
+    "genero": "Subreophax",
+    "nombre_buscado": "Subreophax",
+    "especie": "Subreophax scalaris",
+    "fuente": "Zenodo",
+    "institucion": "Zenodo",
+    "url_imagen": "https://zenodo.org/api/records/13343429/files/figure.png/content",
+    "url_pagina": "https://zenodo.org/records/13343429",
+    "titulo": "FIGURE 14 in Eocene/Oligocene deep-water agglutinated foraminifers (DWAF) assemblages from the Madonie Mountains (Sicily, Southern Italy)",
+    "autor": "Benedetti, A",
+    "descripcion": "FIGURE 14. Scanning electron micrographs of Hormosinelloidea from the Caltavuturo Formation cropping out at Portella Colla. 1, Ammolagena clavata (Jones and Parker, 1860) on a specimen of Psammosiphonella cylindrica (Glaessner, 1937), PCs0. 2, Ammolagena clavata (Jones and Parker, 1860), PC060607. 3-7, Caudammina gutta Benedetti and Pignatti, 2009, PC18. 8, Subreophax cf. guttifer (Brady, 1881), PC15. 9, Subreophax cf. pseudoscalaris (Samuel, 1977), PCs0. 10, Subreophax scalaris (Grzybowski, 1896), PC11. 11-12, Subreophax splendidus (Grzybowski, 1898), PC060624 (11) and PC11 (12). 13, Arthrode",
+    "lic_texto": "cc-by-4.0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "2017",
+    "_crudo": {
+     "id": 13343429,
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "title": "FIGURE 14 in Eocene/Oligocene deep-water agglutinated foraminifers (DWAF) assemblages from the Madonie Mountains (Sicily, Southern Italy)",
+     "creators": [
+      {
+       "name": "Benedetti, A",
+       "affiliation": null
+      }
+     ],
+     "file": "figure.png"
+    },
+    "lic_id": "CC BY 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 2,
+    "requiere_atribucion": "Si",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 1,
+    "tipo_imagen": "MEB / SEM",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:42-05:00",
+    "snapshot": "http://web.archive.org/web/20250725211139/https://zenodo.org/records/13343429",
+    "snapshot_nota": "instantánea previa de 20250725211139",
+    "url_licencia_api": "https://zenodo.org/api/records/13343429",
+    "especie_vigente": "Subreophax scalaris",
+    "especie_etiqueta": "Subreophax scalaris",
+    "especie_autor": "",
+    "especie_estado": "no_resoluble",
+    "especie_nota": "WoRMS no reconoce «Subreophax scalaris»; se conserva el nombre de la ficha",
+    "etiqueta": "a",
+    "rol": "principal"
+   },
+   {
+    "genero": "Subreophax",
+    "nombre_buscado": "Subreophax",
+    "especie": "Subreophax scalaris",
+    "fuente": "Zenodo",
+    "institucion": "Zenodo",
+    "url_imagen": "https://zenodo.org/api/records/13190127/files/figure.png/content",
+    "url_pagina": "https://zenodo.org/records/13190127",
+    "titulo": "Fig. 4 All scales represent 100 in Taxonomic Record Of The Oligocene Benthic Foraminifera From The Vima Formation (Transylvanian Basin, Romania)",
+    "autor": "Székely, Szabolcs-Flavius, Introduction, Sorin Filipescu",
+    "descripcion": "Fig. 4 All scales represent 100 μm. 1. Reophax scorpiurus Montfort. Sample F38, Chattian. 2. Reophax pilulifer Brady. Sample FB23, Chattian. 3. Subreophax scalaris (Grzybowski). Sample F25, Rupelian. 4. Ammobaculites agglutinans (d'Orbigny). Sample FB62, Chattian. 5-9. Haplophragmoides carinatus Cushman & Renz. 5. sample F14, Rupelian; 6a-b. same specimen, a. lateral view, b. peripherial view, same scale, sample FB61, Chattian; 7. sample F19, Rupelian; 8. sample F35, Rupelian/Chattian; 9. sample F2, Rupelian. 10-11. Haplophragmoides suborbicularis (Grzybowski). 10a-b. same specimen, a. lateral",
+    "lic_texto": "cc-by-4.0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "2015",
+    "_crudo": {
+     "id": 13190127,
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "title": "Fig. 4 All scales represent 100 in Taxonomic Record Of The Oligocene Benthic Foraminifera From The Vima Formation (Transylvanian Basin, Romania)",
+     "creators": [
+      {
+       "name": "Székely, Szabolcs-Flavius",
+       "affiliation": "BabeȘ-Bolyai University, Department of Geology, Str. Kogălniceanu 1, 400084, Cluj Napoca, Romania, szekelyflavius@gmail.com, sorin.filipescu@ubbcluj.ro"
+      },
+      {
+       "name": "Introduction, Sorin Filipescu",
+       "affiliation": null
+      }
+     ],
+     "file": "figure.png"
+    },
+    "lic_id": "CC BY 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 2,
+    "requiere_atribucion": "Si",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:42-05:00",
+    "etiqueta": "b",
+    "rol": "alternativa"
+   }
+  ],
+  "nota_alternativas": "1 imagen(es) alternativa(s) del mismo género, verificadas con los mismos criterios, para elegir la mejor al ilustrar: b) Subreophax scalaris [Zenodo, CC BY 4.0]. Se publica UNA; la elegida es la que hay que acreditar"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Subreophax",
+   "especie": "Subreophax scalaris",
+   "url_imagen": "https://zenodo.org/api/records/13343429/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13343429",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Subreophax",
+   "especie": "Subreophax scalaris",
+   "url_imagen": "https://zenodo.org/api/records/13190127/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13190127",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Subreophax",
+   "especie": "Subreophax scalaris",
+   "url_imagen": "https://zenodo.org/api/records/12764628/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/12764628",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "paneles": [
+  {
+   "genero": "Subreophax",
+   "nombre_buscado": "Subreophax",
+   "especie": "Subreophax scalaris",
+   "fuente": "Zenodo",
+   "institucion": "Zenodo",
+   "url_imagen": "https://zenodo.org/api/records/13343429/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13343429",
+   "titulo": "FIGURE 14 in Eocene/Oligocene deep-water agglutinated foraminifers (DWAF) assemblages from the Madonie Mountains (Sicily, Southern Italy)",
+   "autor": "Benedetti, A",
+   "descripcion": "FIGURE 14. Scanning electron micrographs of Hormosinelloidea from the Caltavuturo Formation cropping out at Portella Colla. 1, Ammolagena clavata (Jones and Parker, 1860) on a specimen of Psammosiphonella cylindrica (Glaessner, 1937), PCs0. 2, Ammolagena clavata (Jones and Parker, 1860), PC060607. 3-7, Caudammina gutta Benedetti and Pignatti, 2009, PC18. 8, Subreophax cf. guttifer (Brady, 1881), PC15. 9, Subreophax cf. pseudoscalaris (Samuel, 1977), PCs0. 10, Subreophax scalaris (Grzybowski, 1896), PC11. 11-12, Subreophax splendidus (Grzybowski, 1898), PC060624 (11) and PC11 (12). 13, Arthrode",
+   "lic_texto": "cc-by-4.0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "2017",
+   "_crudo": {
+    "id": 13343429,
+    "license": {
+     "id": "cc-by-4.0"
+    },
+    "title": "FIGURE 14 in Eocene/Oligocene deep-water agglutinated foraminifers (DWAF) assemblages from the Madonie Mountains (Sicily, Southern Italy)",
+    "creators": [
+     {
+      "name": "Benedetti, A",
+      "affiliation": null
+     }
+    ],
+    "file": "figure.png"
+   },
+   "lic_id": "CC BY 4.0",
+   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 2,
+   "requiere_atribucion": "Si",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 1,
+   "tipo_imagen": "MEB / SEM",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:42-05:00",
+   "snapshot": "http://web.archive.org/web/20250725211139/https://zenodo.org/records/13343429",
+   "snapshot_nota": "instantánea previa de 20250725211139",
+   "url_licencia_api": "https://zenodo.org/api/records/13343429",
+   "especie_vigente": "Subreophax scalaris",
+   "especie_etiqueta": "Subreophax scalaris",
+   "especie_autor": "",
+   "especie_estado": "no_resoluble",
+   "especie_nota": "WoRMS no reconoce «Subreophax scalaris»; se conserva el nombre de la ficha",
+   "etiqueta": "a",
+   "rol": "principal"
+  },
+  {
+   "genero": "Subreophax",
+   "nombre_buscado": "Subreophax",
+   "especie": "Subreophax scalaris",
+   "fuente": "Zenodo",
+   "institucion": "Zenodo",
+   "url_imagen": "https://zenodo.org/api/records/13190127/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13190127",
+   "titulo": "Fig. 4 All scales represent 100 in Taxonomic Record Of The Oligocene Benthic Foraminifera From The Vima Formation (Transylvanian Basin, Romania)",
+   "autor": "Székely, Szabolcs-Flavius, Introduction, Sorin Filipescu",
+   "descripcion": "Fig. 4 All scales represent 100 μm. 1. Reophax scorpiurus Montfort. Sample F38, Chattian. 2. Reophax pilulifer Brady. Sample FB23, Chattian. 3. Subreophax scalaris (Grzybowski). Sample F25, Rupelian. 4. Ammobaculites agglutinans (d'Orbigny). Sample FB62, Chattian. 5-9. Haplophragmoides carinatus Cushman & Renz. 5. sample F14, Rupelian; 6a-b. same specimen, a. lateral view, b. peripherial view, same scale, sample FB61, Chattian; 7. sample F19, Rupelian; 8. sample F35, Rupelian/Chattian; 9. sample F2, Rupelian. 10-11. Haplophragmoides suborbicularis (Grzybowski). 10a-b. same specimen, a. lateral",
+   "lic_texto": "cc-by-4.0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "2015",
+   "_crudo": {
+    "id": 13190127,
+    "license": {
+     "id": "cc-by-4.0"
+    },
+    "title": "Fig. 4 All scales represent 100 in Taxonomic Record Of The Oligocene Benthic Foraminifera From The Vima Formation (Transylvanian Basin, Romania)",
+    "creators": [
+     {
+      "name": "Székely, Szabolcs-Flavius",
+      "affiliation": "BabeȘ-Bolyai University, Department of Geology, Str. Kogălniceanu 1, 400084, Cluj Napoca, Romania, szekelyflavius@gmail.com, sorin.filipescu@ubbcluj.ro"
+     },
+     {
+      "name": "Introduction, Sorin Filipescu",
+      "affiliation": null
+     }
+    ],
+    "file": "figure.png"
+   },
+   "lic_id": "CC BY 4.0",
+   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 2,
+   "requiere_atribucion": "Si",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:42-05:00",
+   "etiqueta": "b",
+   "rol": "alternativa"
+  }
+ ],
+ "nota_paneles": "cada panel es una imagen distinta con su propia licencia y su propia respuesta cruda en _crudo; los de rol «alternativa» son opciones para elegir, no partes de una misma figura"
+}

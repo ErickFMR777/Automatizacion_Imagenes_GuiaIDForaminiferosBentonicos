@@ -1,0 +1,154 @@
+{
+ "genero": "Pseudobiarritzina",
+ "fecha_verificacion": "2026-07-29T00:02:55-05:00",
+ "elegido": {
+  "genero": "Pseudobiarritzina",
+  "nombre_buscado": "Pseudobiarritzina",
+  "especie": "",
+  "fuente": "iDigBio",
+  "institucion": "",
+  "url_imagen": "https://medialib.naturalis.nl/file/id/RGM.902474/format/large",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/e46aa03e-6445-4ef6-9e52-032f49c8babe",
+  "titulo": "",
+  "autor": "",
+  "descripcion": "",
+  "lic_texto": "",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "e46aa03e-6445-4ef6-9e52-032f49c8babe",
+   "type": "mediarecords",
+   "etag": "a688f708b2c4613fac981dae111fddf2852082dd",
+   "data": {
+    "xmpRights:Owner": "Naturalis Biodiversity Center",
+    "dc:type": "StillImage",
+    "dcterms:format": "image/jpeg",
+    "coreid": "RGM.902474@CRS",
+    "dcterms:identifier": "https://medialib.naturalis.nl/file/id/RGM.902474/format/large",
+    "ac:caption": "RGM.902474_0",
+    "dcterms:rights": "CC0 1.0",
+    "ac:accessURI": "https://medialib.naturalis.nl/file/id/RGM.902474/format/large",
+    "ac:variant": "ac:GoodQuality"
+   },
+   "indexTerms": {
+    "hasSpecimen": true,
+    "uuid": "e46aa03e-6445-4ef6-9e52-032f49c8babe",
+    "format": "image/jpeg",
+    "recordset": "8e58cd34-3cbb-46f7-9c25-527251881a6f",
+    "dqs": 0.2727272727272727,
+    "mediatype": "images",
+    "records": [
+     "5a698f04-de60-4151-86f5-74ad8fd0dd40"
+    ],
+    "etag": "a688f708b2c4613fac981dae111fddf2852082dd",
+    "flags": [
+     "dwc_basisofrecord_invalid"
+    ],
+    "indexData": {
+     "idigbio:parent": "8e58cd34-3cbb-46f7-9c25-527251881a6f",
+     "dc:type": "StillImage",
+     "idigbio:uuid": "e46aa03e-6445-4ef6-9e52-032f49c8babe",
+     "idigbio:etag": "a688f708b2c4613fac981dae111fddf2852082dd",
+     "ac:caption": "RGM.902474_0",
+     "dcterms:format": "image/jpeg",
+     "coreid": "RGM.902474@CRS",
+     "dcterms:identifier": "https://medialib.naturalis.nl/file/id/RGM.902474/format/large",
+     "xmpRights:Owner": "Naturalis Biodiversity Center",
+     "idigbio:recordIds": [
+      "8e58cd34-3cbb-46f7-9c25-527251881a6f\\media\\https://medialib.naturalis.nl/file/id/rgm.902474/format/large"
+     ],
+     "dcterms:rights": "CC0 1.0",
+     "idigbio:dateModified": "2020-09-09T13:11:46.029045",
+     "ac:accessURI": "https://medialib.naturalis.nl/file/id/RGM.902474/format/large",
+     "idigbio:siblings": {
+      "record": [
+       "5a698f04-de60-4151-86f5-74ad8fd0dd40"
+      ]
+     },
+     "ac:variant": "ac:GoodQuality"
+    },
+    "recordids": [
+     "8e58cd34-3cbb-46f7-9c25-527251881a6f\\media\\https://medialib.naturalis.nl/file/id/rgm.902474/format/large"
+    ],
+    "type": "stillimage",
+    "datemodified": "2020-09-09T13:11:46.029045+00:00",
+    "accessuri": "https://medialib.naturalis.nl/file/id/RGM.902474/format/large"
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-28T23:45:08-05:00"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pseudobiarritzina",
+   "especie": "",
+   "url_imagen": "https://medialib.naturalis.nl/file/id/RGM.902474/format/large",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/e46aa03e-6445-4ef6-9e52-032f49c8babe",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pseudobiarritzina",
+   "especie": "",
+   "url_imagen": "https://medialib.naturalis.nl/file/id/RGM.469538/format/large",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/51c02bdf-f4eb-40d3-ab58-9b5ae9144432",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pseudobiarritzina",
+   "especie": "",
+   "url_imagen": "https://medialib.naturalis.nl/file/id/RGM.469537/format/large",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/9ca4be51-b76f-42c9-a83c-212a1dfff6f3",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pseudobiarritzina",
+   "especie": "",
+   "url_imagen": "https://medialib.naturalis.nl/file/id/RGM.469541/format/large",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/19dccb45-598b-4f00-a2c0-9aaf89be812e",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pseudobiarritzina",
+   "especie": "",
+   "url_imagen": "https://medialib.naturalis.nl/file/id/RGM.469543/format/large",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/dcf89e8f-6562-4b97-a46d-8afb4b01a82e",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ]
+}

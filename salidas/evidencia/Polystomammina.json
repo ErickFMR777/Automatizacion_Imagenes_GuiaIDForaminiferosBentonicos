@@ -1,0 +1,29 @@
+{
+ "genero": "Polystomammina",
+ "fecha_verificacion": "2026-07-29T23:33:49-05:00",
+ "elegido": null,
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Polystomammina",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/4c839f90-9ab9-496d-a9ae-f833461eb5fe",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/d2acc635-edbd-46af-b6c0-7f0a1c50561f",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Polystomammina",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/33c505b8-a661-4a54-a6aa-d1f4896eb39b",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/9b03d6f6-9cd5-4d14-be85-6c14600363a6",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  }
+ ]
+}

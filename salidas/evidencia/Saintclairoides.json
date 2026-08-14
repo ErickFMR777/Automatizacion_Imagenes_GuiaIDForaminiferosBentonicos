@@ -1,0 +1,261 @@
+{
+ "genero": "Saintclairoides",
+ "fecha_verificacion": "2026-08-11T17:24:34-05:00",
+ "elegido": {
+  "genero": "Saintclairoides",
+  "nombre_buscado": "Saintclairoides",
+  "especie": "Saintclairoides toreutus",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=10858897&h=2000",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/955cc716-4bc9-4443-9588-71ddb2d199dc",
+  "titulo": "Saintclairoides toreutus USNM PAL 470648 holotype",
+  "autor": "Loren Petruny",
+  "descripcion": "Saintclairoides toreutus USNM PAL 470648 holotype gold coated for SEM",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 1174,
+  "alto": 2000,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "955cc716-4bc9-4443-9588-71ddb2d199dc",
+   "type": "mediarecords",
+   "etag": "a8ffdc87e0cab2fc5da9b3cc057e00b5ad3feebc",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "1203",
+    "dc:creator": "Loren Petruny",
+    "dc:type": "image",
+    "dcterms:title": "Saintclairoides toreutus USNM PAL 470648 holotype",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/372c9818f-a3f1-4eec-a9b8-7036e4d32e63",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m31b76bb0b-272a-48cb-bb26-0ea0bfad2f4a",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Saintclairoides toreutus USNM PAL 470648 holotype gold coated for SEM",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10858897&h=2000",
+    "exif:PixelYDimension": "2049",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Saintclairoides toreutus",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 2049,
+    "uuid": "955cc716-4bc9-4443-9588-71ddb2d199dc",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 1203,
+    "records": [
+     "46b6299f-d4c0-40d2-99c3-832bd012c27f"
+    ],
+    "etag": "a8ffdc87e0cab2fc5da9b3cc057e00b5ad3feebc",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "2049",
+     "coreid": "http://n2t.net/ark:/65665/372c9818f-a3f1-4eec-a9b8-7036e4d32e63",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m31b76bb0b-272a-48cb-bb26-0ea0bfad2f4a",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m31b76bb0b-272a-48cb-bb26-0ea0bfad2f4a"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Saintclairoides toreutus USNM PAL 470648 holotype gold coated for SEM",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Loren Petruny",
+     "dcterms:title": "Saintclairoides toreutus USNM PAL 470648 holotype",
+     "exif:PixelXDimension": "1203",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "46b6299f-d4c0-40d2-99c3-832bd012c27f"
+      ]
+     },
+     "idigbio:etag": "a8ffdc87e0cab2fc5da9b3cc057e00b5ad3feebc",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10858897&h=2000",
+     "dwc:scientificName": "Saintclairoides toreutus",
+     "idigbio:uuid": "955cc716-4bc9-4443-9588-71ddb2d199dc",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m31b76bb0b-272a-48cb-bb26-0ea0bfad2f4a"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=10858897&h=2000"
+   },
+   "attribution": {
+    "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "name": "NMNH Paleobiology Specimen Records (USNM)",
+    "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+    "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+    "url": "http://collections.nmnh.si.edu/search/paleo/",
+    "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+    "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+    "contacts": [
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics Office",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Holly",
+      "last_name": "Little",
+      "role": "Collections Management",
+      "email": "littleh@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     }
+    ],
+    "data_rights": "CC0",
+    "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+    "totalCount": 743561
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (1203x2049) en https://ids.si.edu/ids/download?id=NMNH-SaintclairoidestoreutusPAL470648holo.tif",
+  "fecha_verificacion": "2026-07-30T20:41:54-05:00",
+  "snapshot_nota": "pendiente de archivar",
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/955cc716-4bc9-4443-9588-71ddb2d199dc",
+  "_crudo_smithsonian": {
+   "id": "ld1-1643414855765-1643414879132-1",
+   "title": "Saintclairoides toreutus Loeblich & Tappan, 1994",
+   "media": {
+    "id": "media:NMNH-SaintclairoidestoreutusPAL470648holo",
+    "guid": "http://n2t.net/ark:/65665/m31b76bb0b-272a-48cb-bb26-0ea0bfad2f4a",
+    "type": "Images",
+    "idsId": "ark:/65665/m31b76bb0b272a48cbbb260ea0bfad2f4a",
+    "usage": {
+     "access": "CC0"
+    },
+    "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m31b76bb0b272a48cbbb260ea0bfad2f4a",
+    "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m31b76bb0b272a48cbbb260ea0bfad2f4a/90",
+    "altTextAccessibility": "",
+    "extDescrAccessibility": "",
+    "resources": [
+     {
+      "label": "High-resolution TIFF",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-SaintclairoidestoreutusPAL470648holo.tif",
+      "width": 1203,
+      "height": 2049,
+      "dimensions": "1203x2049"
+     },
+     {
+      "label": "High-resolution JPEG",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-SaintclairoidestoreutusPAL470648holo.jpg",
+      "width": 1203,
+      "height": 2049,
+      "dimensions": "1203x2049"
+     },
+     {
+      "label": "Screen Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-SaintclairoidestoreutusPAL470648holo_screen"
+     },
+     {
+      "label": "Thumbnail Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-SaintclairoidestoreutusPAL470648holo_thumb"
+     }
+    ]
+   },
+   "metadata_usage": {
+    "access": "CC0"
+   }
+  },
+  "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-SaintclairoidestoreutusPAL470648holo.tif",
+  "snapshot": "",
+  "vistas_requeridas": 3,
+  "vistas_clase": "trocoespiral",
+  "vistas_estado": "sin_remedio",
+  "nota_vistas": "vista única; una forma trocoespiral se documenta idealmente con 3 vistas. no hay material libre para reunir 3 vistas: 0 alternativas revisadas",
+  "obs_extra": [],
+  "taxon_fuente": {
+   "genero_api": "Saintclairoides",
+   "nombre_vigente": "Saintclairoides toreutus",
+   "etiqueta": "Saintclairoides toreutus",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  },
+  "especie_vigente": "Saintclairoides toreutus Loeblich & Tappan, 1994",
+  "especie_etiqueta": "Saintclairoides toreutus Loeblich & Tappan, 1994",
+  "especie_autor": "Loeblich & Tappan, 1994",
+  "especie_estado": "aceptado",
+  "especie_nota": ""
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Saintclairoides",
+   "especie": "Saintclairoides toreutus",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-SaintclairoidestoreutusPAL470648holo.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/372c9818f-a3f1-4eec-a9b8-7036e4d32e63",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Saintclairoides",
+   "especie": "Saintclairoides sp.",
+   "url_imagen": "https://zenodo.org/api/records/10111322/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10111322",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ]
+}

@@ -1,0 +1,558 @@
+{
+ "genero": "Biloculinella",
+ "fecha_verificacion": "2026-08-12T14:57:16-05:00",
+ "elegido": {
+  "genero": "Biloculinella",
+  "nombre_buscado": "Biloculinella",
+  "especie": "Biloculinella labiata",
+  "fuente": "Zenodo",
+  "institucion": "Zenodo",
+  "url_imagen": "https://zenodo.org/api/records/12583360/files/figure.png/content",
+  "url_pagina": "https://zenodo.org/records/12583360",
+  "titulo": "Fig. 5 in Ponto-Caspian And Mediterranean Faunal And Floral Records Of Upper Pleistocene-Holocene Sediments From The İzmit Gulf (Marmara Sea, Turkey)",
+  "autor": "KIRCI-ELMAS, ELMAS, NAZIK, ATIKE, KAPAN, SEVINÇ, MERIÇ, ENGIN, ŞEKER ZOR, EMINE, KALKAN, BESTE, DOGAN, TAMER, GÜNEY, AYŞEGÜL",
+  "descripcion": "Fig. 5 Scanning electron micrographs of selected benthic foraminiferal species identified from the İzmit Gulf drilling cores. a. Asterigerinata mamilla, 206/37.5 m: a1, spiral view; a2, peripheral view; a3, umbilical view. b. Aubignyna perlucida, 208/37.5 m: b1, spiral view; b2, umbilical view. c. Aubignyna perlucida, 207/31 m: c1, spiral view; c2, peripheral view; c3, umbilical view. d. Biloculinella labiata, 204/13 m. e. Bolivina alata, 207/22 m. f. Bolivina dilatata, 206/37.5 m. g. Bolivina dilatata, 208/18 m. h. Bolivina ordinaria, 207/22.75 m. i. Bolivina ordinaria, 206/8 m: i1, side view",
+  "lic_texto": "cc-by-4.0",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "2021",
+  "_crudo": {
+   "id": 12583360,
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "title": "Fig. 5 in Ponto-Caspian And Mediterranean Faunal And Floral Records Of Upper Pleistocene-Holocene Sediments From The İzmit Gulf (Marmara Sea, Turkey)",
+   "creators": [
+    {
+     "name": "KIRCI-ELMAS, ELMAS",
+     "affiliation": null
+    },
+    {
+     "name": "NAZIK, ATIKE",
+     "affiliation": null
+    },
+    {
+     "name": "KAPAN, SEVINÇ",
+     "affiliation": null
+    },
+    {
+     "name": "MERIÇ, ENGIN",
+     "affiliation": null
+    },
+    {
+     "name": "ŞEKER ZOR, EMINE",
+     "affiliation": null
+    },
+    {
+     "name": "KALKAN, BESTE",
+     "affiliation": null
+    },
+    {
+     "name": "DOGAN, TAMER",
+     "affiliation": null
+    },
+    {
+     "name": "GÜNEY, AYŞEGÜL",
+     "affiliation": null
+    }
+   ],
+   "file": "figure.png"
+  },
+  "lic_id": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 2,
+  "requiere_atribucion": "Si",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 1,
+  "tipo_imagen": "MEB / SEM",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:03-05:00",
+  "snapshot": "https://web.archive.org/web/20260729042811/https://zenodo.org/records/12583360",
+  "snapshot_nota": "instantánea solicitada en esta verificación",
+  "url_licencia_api": "https://zenodo.org/api/records/12583360",
+  "vistas_requeridas": 3,
+  "vistas_clase": "miliolino",
+  "vistas_paneles": "1",
+  "vistas_estado": "suficiente",
+  "especie_vigente": "Biloculinella labiata (Schlumberger, 1891)",
+  "especie_etiqueta": "Biloculinella labiata (Schlumberger, 1891)",
+  "especie_autor": "(Schlumberger, 1891)",
+  "especie_estado": "aceptado",
+  "especie_nota": "",
+  "paneles": [
+   {
+    "genero": "Biloculinella",
+    "nombre_buscado": "Biloculinella",
+    "especie": "Biloculinella labiata",
+    "fuente": "Zenodo",
+    "institucion": "Zenodo",
+    "url_imagen": "https://zenodo.org/api/records/12583360/files/figure.png/content",
+    "url_pagina": "https://zenodo.org/records/12583360",
+    "titulo": "Fig. 5 in Ponto-Caspian And Mediterranean Faunal And Floral Records Of Upper Pleistocene-Holocene Sediments From The İzmit Gulf (Marmara Sea, Turkey)",
+    "autor": "KIRCI-ELMAS, ELMAS, NAZIK, ATIKE, KAPAN, SEVINÇ, MERIÇ, ENGIN, ŞEKER ZOR, EMINE, KALKAN, BESTE, DOGAN, TAMER, GÜNEY, AYŞEGÜL",
+    "descripcion": "Fig. 5 Scanning electron micrographs of selected benthic foraminiferal species identified from the İzmit Gulf drilling cores. a. Asterigerinata mamilla, 206/37.5 m: a1, spiral view; a2, peripheral view; a3, umbilical view. b. Aubignyna perlucida, 208/37.5 m: b1, spiral view; b2, umbilical view. c. Aubignyna perlucida, 207/31 m: c1, spiral view; c2, peripheral view; c3, umbilical view. d. Biloculinella labiata, 204/13 m. e. Bolivina alata, 207/22 m. f. Bolivina dilatata, 206/37.5 m. g. Bolivina dilatata, 208/18 m. h. Bolivina ordinaria, 207/22.75 m. i. Bolivina ordinaria, 206/8 m: i1, side view",
+    "lic_texto": "cc-by-4.0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "2021",
+    "_crudo": {
+     "id": 12583360,
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "title": "Fig. 5 in Ponto-Caspian And Mediterranean Faunal And Floral Records Of Upper Pleistocene-Holocene Sediments From The İzmit Gulf (Marmara Sea, Turkey)",
+     "creators": [
+      {
+       "name": "KIRCI-ELMAS, ELMAS",
+       "affiliation": null
+      },
+      {
+       "name": "NAZIK, ATIKE",
+       "affiliation": null
+      },
+      {
+       "name": "KAPAN, SEVINÇ",
+       "affiliation": null
+      },
+      {
+       "name": "MERIÇ, ENGIN",
+       "affiliation": null
+      },
+      {
+       "name": "ŞEKER ZOR, EMINE",
+       "affiliation": null
+      },
+      {
+       "name": "KALKAN, BESTE",
+       "affiliation": null
+      },
+      {
+       "name": "DOGAN, TAMER",
+       "affiliation": null
+      },
+      {
+       "name": "GÜNEY, AYŞEGÜL",
+       "affiliation": null
+      }
+     ],
+     "file": "figure.png"
+    },
+    "lic_id": "CC BY 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 2,
+    "requiere_atribucion": "Si",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 1,
+    "tipo_imagen": "MEB / SEM",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:03-05:00",
+    "snapshot": "https://web.archive.org/web/20260729042811/https://zenodo.org/records/12583360",
+    "snapshot_nota": "instantánea solicitada en esta verificación",
+    "url_licencia_api": "https://zenodo.org/api/records/12583360",
+    "especie_vigente": "Biloculinella labiata (Schlumberger, 1891)",
+    "especie_etiqueta": "Biloculinella labiata (Schlumberger, 1891)",
+    "especie_autor": "(Schlumberger, 1891)",
+    "especie_estado": "aceptado",
+    "especie_nota": "",
+    "etiqueta": "a",
+    "rol": "principal"
+   },
+   {
+    "genero": "Biloculinella",
+    "nombre_buscado": "Biloculinella",
+    "especie": "Biloculinella cylindrica",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10702652&h=1920",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/0d2b1ca7-700a-4f3c-b032-d10f56e14816",
+    "titulo": "Biloculinella cylindrica MO625467 holo",
+    "autor": "Kris Hooks",
+    "descripcion": "Biloculinella cylindrica USNM MO 625467 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 1920,
+    "alto": 1566,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "0d2b1ca7-700a-4f3c-b032-d10f56e14816",
+     "type": "mediarecords",
+     "etag": "11540270a363c6a317380834e06d77b667fbe4e6",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "1566",
+      "dc:creator": "Kris Hooks",
+      "dc:type": "image",
+      "dcterms:title": "Biloculinella cylindrica MO625467 holo",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/3bb97cd13-1b89-46a4-8f73-5e3ff35a13a8",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3fe221f4b-e828-4c38-8d38-193a32628913",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Biloculinella cylindrica USNM MO 625467 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10702652&h=1920",
+      "exif:PixelYDimension": "1920",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Biloculinella cylindrica",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 1920,
+      "uuid": "0d2b1ca7-700a-4f3c-b032-d10f56e14816",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 1566,
+      "records": [
+       "4d10db00-7ab6-47ac-abdd-227d225e1f3f"
+      ],
+      "etag": "11540270a363c6a317380834e06d77b667fbe4e6",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "1920",
+       "coreid": "http://n2t.net/ark:/65665/3bb97cd13-1b89-46a4-8f73-5e3ff35a13a8",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3fe221f4b-e828-4c38-8d38-193a32628913",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3fe221f4b-e828-4c38-8d38-193a32628913"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Biloculinella cylindrica USNM MO 625467 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Kris Hooks",
+       "dcterms:title": "Biloculinella cylindrica MO625467 holo",
+       "exif:PixelXDimension": "1566",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "4d10db00-7ab6-47ac-abdd-227d225e1f3f"
+        ]
+       },
+       "idigbio:etag": "11540270a363c6a317380834e06d77b667fbe4e6",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10702652&h=1920",
+       "dwc:scientificName": "Biloculinella cylindrica",
+       "idigbio:uuid": "0d2b1ca7-700a-4f3c-b032-d10f56e14816",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3fe221f4b-e828-4c38-8d38-193a32628913"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10702652&h=1920"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:11:57-05:00",
+    "etiqueta": "b",
+    "rol": "alternativa"
+   }
+  ],
+  "nota_alternativas": "1 imagen(es) alternativa(s) del mismo género, verificadas con los mismos criterios, para elegir la mejor al ilustrar: b) Biloculinella cylindrica [iDigBio, CC0 1.0]. Se publica UNA; la elegida es la que hay que acreditar"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Biloculinella",
+   "especie": "Biloculinella labiata",
+   "url_imagen": "https://zenodo.org/api/records/12583360/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/12583360",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Biloculinella",
+   "especie": "Biloculinella eburnea",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-BiloculinellaeburneaMO688531hypo1.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3de1d4da7-48bb-4b33-b901-276a768d3e7d",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Biloculinella",
+   "especie": "Biloculinella cylindrica",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10702652&h=1920",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/0d2b1ca7-700a-4f3c-b032-d10f56e14816",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Biloculinella",
+   "especie": "Biloculinella cylindrica",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-BiloculinellacylindricaMO625467holo.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3bb97cd13-1b89-46a4-8f73-5e3ff35a13a8",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Biloculinella",
+   "especie": "Biloculinella eburnea",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-BiloculinellaeburneaMO688531hypoap.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3de1d4da7-48bb-4b33-b901-276a768d3e7d",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "paneles": [
+  {
+   "genero": "Biloculinella",
+   "nombre_buscado": "Biloculinella",
+   "especie": "Biloculinella labiata",
+   "fuente": "Zenodo",
+   "institucion": "Zenodo",
+   "url_imagen": "https://zenodo.org/api/records/12583360/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/12583360",
+   "titulo": "Fig. 5 in Ponto-Caspian And Mediterranean Faunal And Floral Records Of Upper Pleistocene-Holocene Sediments From The İzmit Gulf (Marmara Sea, Turkey)",
+   "autor": "KIRCI-ELMAS, ELMAS, NAZIK, ATIKE, KAPAN, SEVINÇ, MERIÇ, ENGIN, ŞEKER ZOR, EMINE, KALKAN, BESTE, DOGAN, TAMER, GÜNEY, AYŞEGÜL",
+   "descripcion": "Fig. 5 Scanning electron micrographs of selected benthic foraminiferal species identified from the İzmit Gulf drilling cores. a. Asterigerinata mamilla, 206/37.5 m: a1, spiral view; a2, peripheral view; a3, umbilical view. b. Aubignyna perlucida, 208/37.5 m: b1, spiral view; b2, umbilical view. c. Aubignyna perlucida, 207/31 m: c1, spiral view; c2, peripheral view; c3, umbilical view. d. Biloculinella labiata, 204/13 m. e. Bolivina alata, 207/22 m. f. Bolivina dilatata, 206/37.5 m. g. Bolivina dilatata, 208/18 m. h. Bolivina ordinaria, 207/22.75 m. i. Bolivina ordinaria, 206/8 m: i1, side view",
+   "lic_texto": "cc-by-4.0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "2021",
+   "_crudo": {
+    "id": 12583360,
+    "license": {
+     "id": "cc-by-4.0"
+    },
+    "title": "Fig. 5 in Ponto-Caspian And Mediterranean Faunal And Floral Records Of Upper Pleistocene-Holocene Sediments From The İzmit Gulf (Marmara Sea, Turkey)",
+    "creators": [
+     {
+      "name": "KIRCI-ELMAS, ELMAS",
+      "affiliation": null
+     },
+     {
+      "name": "NAZIK, ATIKE",
+      "affiliation": null
+     },
+     {
+      "name": "KAPAN, SEVINÇ",
+      "affiliation": null
+     },
+     {
+      "name": "MERIÇ, ENGIN",
+      "affiliation": null
+     },
+     {
+      "name": "ŞEKER ZOR, EMINE",
+      "affiliation": null
+     },
+     {
+      "name": "KALKAN, BESTE",
+      "affiliation": null
+     },
+     {
+      "name": "DOGAN, TAMER",
+      "affiliation": null
+     },
+     {
+      "name": "GÜNEY, AYŞEGÜL",
+      "affiliation": null
+     }
+    ],
+    "file": "figure.png"
+   },
+   "lic_id": "CC BY 4.0",
+   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 2,
+   "requiere_atribucion": "Si",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 1,
+   "tipo_imagen": "MEB / SEM",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:03-05:00",
+   "snapshot": "https://web.archive.org/web/20260729042811/https://zenodo.org/records/12583360",
+   "snapshot_nota": "instantánea solicitada en esta verificación",
+   "url_licencia_api": "https://zenodo.org/api/records/12583360",
+   "especie_vigente": "Biloculinella labiata (Schlumberger, 1891)",
+   "especie_etiqueta": "Biloculinella labiata (Schlumberger, 1891)",
+   "especie_autor": "(Schlumberger, 1891)",
+   "especie_estado": "aceptado",
+   "especie_nota": "",
+   "etiqueta": "a",
+   "rol": "principal"
+  },
+  {
+   "genero": "Biloculinella",
+   "nombre_buscado": "Biloculinella",
+   "especie": "Biloculinella cylindrica",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10702652&h=1920",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/0d2b1ca7-700a-4f3c-b032-d10f56e14816",
+   "titulo": "Biloculinella cylindrica MO625467 holo",
+   "autor": "Kris Hooks",
+   "descripcion": "Biloculinella cylindrica USNM MO 625467 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 1920,
+   "alto": 1566,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "0d2b1ca7-700a-4f3c-b032-d10f56e14816",
+    "type": "mediarecords",
+    "etag": "11540270a363c6a317380834e06d77b667fbe4e6",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "1566",
+     "dc:creator": "Kris Hooks",
+     "dc:type": "image",
+     "dcterms:title": "Biloculinella cylindrica MO625467 holo",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/3bb97cd13-1b89-46a4-8f73-5e3ff35a13a8",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3fe221f4b-e828-4c38-8d38-193a32628913",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Biloculinella cylindrica USNM MO 625467 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10702652&h=1920",
+     "exif:PixelYDimension": "1920",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Biloculinella cylindrica",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 1920,
+     "uuid": "0d2b1ca7-700a-4f3c-b032-d10f56e14816",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 1566,
+     "records": [
+      "4d10db00-7ab6-47ac-abdd-227d225e1f3f"
+     ],
+     "etag": "11540270a363c6a317380834e06d77b667fbe4e6",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "1920",
+      "coreid": "http://n2t.net/ark:/65665/3bb97cd13-1b89-46a4-8f73-5e3ff35a13a8",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3fe221f4b-e828-4c38-8d38-193a32628913",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3fe221f4b-e828-4c38-8d38-193a32628913"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Biloculinella cylindrica USNM MO 625467 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Kris Hooks",
+      "dcterms:title": "Biloculinella cylindrica MO625467 holo",
+      "exif:PixelXDimension": "1566",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "4d10db00-7ab6-47ac-abdd-227d225e1f3f"
+       ]
+      },
+      "idigbio:etag": "11540270a363c6a317380834e06d77b667fbe4e6",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10702652&h=1920",
+      "dwc:scientificName": "Biloculinella cylindrica",
+      "idigbio:uuid": "0d2b1ca7-700a-4f3c-b032-d10f56e14816",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3fe221f4b-e828-4c38-8d38-193a32628913"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10702652&h=1920"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:11:57-05:00",
+   "etiqueta": "b",
+   "rol": "alternativa"
+  }
+ ],
+ "nota_paneles": "cada panel es una imagen distinta con su propia licencia y su propia respuesta cruda en _crudo; los de rol «alternativa» son opciones para elegir, no partes de una misma figura"
+}

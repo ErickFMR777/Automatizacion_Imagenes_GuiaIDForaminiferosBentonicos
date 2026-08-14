@@ -1,0 +1,153 @@
+{
+ "genero": "Procerolagena",
+ "fecha_verificacion": "2026-08-11T15:19:54-05:00",
+ "elegido": {
+  "genero": "Procerolagena",
+  "nombre_buscado": "Procerolagena",
+  "especie": "Procerolagena gracilis",
+  "fuente": "Zenodo",
+  "institucion": "Zenodo",
+  "url_imagen": "https://zenodo.org/api/records/13311126/files/figure.png/content",
+  "url_pagina": "https://zenodo.org/records/13311126",
+  "titulo": "FIGURE 13 in Illustrated guide to Pliocene foraminifera from Miyakojima, Ryukyu Island Arc, with comments on biostratigraph",
+  "autor": "Hanagata, S, Nobuhara, T",
+  "descripcion": "FIGURE 13. Family Vaginulinidae, Lagenidae, Polymorphinidae, and Ellipsolagenidae. All scale bars = 0.1mm, unless otherwise indicated. 1, 2. Vaginulinopsis tenuis (Bornemann), 1: MPC-26529, 2: MPC-26530, both from sample 2-2 (Minebari Formation, PL5). 3, 4. Planularia californica (Galloway and Wissler), 3: MPC-26414, 4: MPC- 26415, both from sample 2-2 (Minebari F., PL5). 5, 6. Vaginulina bradyi Cushman, 5: MPC-26526 from sample 4 (Minebari F., PL5); 6: MPC-26527 from sample MK01 (Yonahama F., PL2). 7. Conolagena favosopunctata (Brady), MPC-26209 from sample MK02A-2 (Minebari F., PL5). 8. 9. H",
+  "lic_texto": "cc-by-4.0",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "2015",
+  "_crudo": {
+   "id": 13311126,
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "title": "FIGURE 13 in Illustrated guide to Pliocene foraminifera from Miyakojima, Ryukyu Island Arc, with comments on biostratigraph",
+   "creators": [
+    {
+     "name": "Hanagata, S",
+     "affiliation": null
+    },
+    {
+     "name": "Nobuhara, T",
+     "affiliation": null
+    }
+   ],
+   "file": "figure.png"
+  },
+  "lic_id": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 2,
+  "requiere_atribucion": "Si",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:11-05:00",
+  "nota_genero": "sustituida: la anterior se descartó al mirarla (ver exclusiones_visuales.json)",
+  "url_licencia_api": "https://zenodo.org/api/records/13311126",
+  "licencia_2a_pagina": "https://web.archive.org/web/20250807230018/https://zenodo.org/records/13311126",
+  "licencia_2a_nota": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Procerolagena",
+   "especie": "Procerolagena gracilis",
+   "url_imagen": "https://zenodo.org/api/records/10999687/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10999687",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Procerolagena",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=12964778&h=1764",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/c5815460-0027-41b9-82fe-afbf18cedb15",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Procerolagena",
+   "especie": "Procerolagena flexa",
+   "url_imagen": "https://zenodo.org/api/records/10111304/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10111304",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Procerolagena",
+   "especie": "Procerolagena gracilis",
+   "url_imagen": "https://zenodo.org/api/records/13311126/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13311126",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Procerolagena",
+   "especie": "Procerolagena gracilis",
+   "url_imagen": "https://zenodo.org/api/records/10961660/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10961660",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Procerolagena",
+   "especie": "Procerolagena gracillima",
+   "url_imagen": "https://zenodo.org/api/records/13305637/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13305637",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "correcciones": [
+  {
+   "fecha": "2026-08-11T15:20:18-05:00",
+   "motivo": "la selección cambió después de escribir esta evidencia; se sincronizan los campos afectados",
+   "campos": {
+    "url_licencia_api": {
+     "antes": null,
+     "ahora": "https://zenodo.org/api/records/13311126"
+    }
+   }
+  },
+  {
+   "fecha": "2026-08-11T16:22:56-05:00",
+   "motivo": "la selección cambió después de escribir esta evidencia; se sincronizan los campos afectados",
+   "campos": {
+    "licencia_2a_pagina": {
+     "antes": null,
+     "ahora": "https://web.archive.org/web/20250807230018/https://zenodo.org/records/13311126"
+    },
+    "licencia_2a_nota": {
+     "antes": null,
+     "ahora": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)"
+    }
+   }
+  }
+ ]
+}

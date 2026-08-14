@@ -1,0 +1,7 @@
+{
+ "license_search": "cc by",
+ "permissions_xml": "<permissions><copyright-statement>© 2024 Zanola et al</copyright-statement><copyright-year>2024</copyright-year><copyright-holder>Zanola et al</copyright-holder><license><ali:license_ref xmlns:ali=\"http://www.niso.org/schemas/ali/1.0/\" specific-use=\"textmining\" content-type=\"ccbylicense\">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article distributed under the terms of the <ext-link xmlns:xlink=\"http://www.w3.org/1999/xlink\" ext-link-type=\"uri\" xlink:href=\"https://creativecommons.org/licenses/by/4.0/\">Creative Commons Attribution License</ext-link>, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.</license-p></license></permissions>",
+ "cc_urls": [
+  "https://creativecommons.org/licenses/by/4.0/"
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "genero": "Heterolepa",
+ "fecha_verificacion": "2026-08-11T02:01:17-05:00",
+ "elegido": {
+  "genero": "Heterolepa",
+  "nombre_buscado": "Heterolepa",
+  "especie": "Heterolepa dutemplei",
+  "fuente": "Zenodo",
+  "institucion": "Zenodo",
+  "url_imagen": "https://zenodo.org/api/records/13311166/files/figure.png/content",
+  "url_pagina": "https://zenodo.org/records/13311166",
+  "titulo": "FIGURE 33 in Illustrated guide to Pliocene foraminifera from Miyakojima, Ryukyu Island Arc, with comments on biostratigraph",
+  "autor": "Hanagata, S, Nobuhara, T",
+  "descripcion": "FIGURE 33. Family Heterolepidae and Gavelinellidae. All scale bars = 0.1mm, unless otherwise indicated. 1, 2. Anomalinoides glabratus (Cushman), 1: MPC-26127 from sample 3 (Onogoshi Formation, PL1); 2: MPC-26128 from sample 3-2-up-sand (Onogoshi F., PL1). 3, 4. Anomalinoides globulosus (Chapman and Parr), 3: MPC-26129, 4: MPC-26130, both from sample 10 (Onogoshi F., PL2). 5—7. Heterolepa dutemplei (d'Orbigny), 5: MPC-26317 and 6: MPC-26318, from sample MK01 (Yonahama F., PL2); 7: MPC-26319 from sample 18 (Oura F.,?PL1); 5: plano-convex, acute-periphery morphotype; 6: biconvex, round-periphery ",
+  "lic_texto": "cc-by-4.0",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "2015",
+  "_crudo": {
+   "id": 13311166,
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "title": "FIGURE 33 in Illustrated guide to Pliocene foraminifera from Miyakojima, Ryukyu Island Arc, with comments on biostratigraph",
+   "creators": [
+    {
+     "name": "Hanagata, S",
+     "affiliation": null
+    },
+    {
+     "name": "Nobuhara, T",
+     "affiliation": null
+    }
+   ],
+   "file": "figure.png"
+  },
+  "lic_id": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 2,
+  "requiere_atribucion": "Si",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:34-05:00",
+  "vistas_requeridas": 3,
+  "vistas_clase": "trocoespiral",
+  "vistas_estado": "suficiente",
+  "nota_genero": "sustituida: el ejemplar anterior («Cibicides libycus») no es una especie aceptada de Heterolepa",
+  "url_licencia_api": "https://zenodo.org/api/records/13311166",
+  "licencia_2a_pagina": "https://web.archive.org/web/20260811204220/https://zenodo.org/records/13311166",
+  "licencia_2a_nota": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Heterolepa",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10884699&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/f13ddbed-cc92-4e75-8dd3-0c5858b265df",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Heterolepa",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=11110849&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/0665a9d6-d355-4afb-bb36-9d8c398b3efa",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Heterolepa",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10702068&h=1913",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/d88ecdbe-7415-47bd-8c04-99ba36e8423f",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Heterolepa",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10702067&h=1915",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/7d320c8c-8d07-4da9-a946-69a88e8054fa",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Heterolepa",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=11110850&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/d4af0619-294e-45d4-98ba-87cdf557700f",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Heterolepa",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10702069&h=1919",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/c122e883-5011-4ae7-b6fe-51c3bbc59930",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Heterolepa",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=11110851&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/33c35625-708e-46c5-afcd-1ee3544cca1e",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Heterolepa",
+   "especie": "",
+   "url_imagen": "http://calphotos.berkeley.edu/imgs/512x768/0000_0000/0405/1488.jpeg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/95af5790-abb9-4a1c-9b25-60022b50d578",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Heterolepa",
+   "especie": "",
+   "url_imagen": "http://calphotos.berkeley.edu/imgs/512x768/0000_0000/0405/1487.jpeg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/fab3f9f6-16af-4bea-a92c-c341bfe1725d",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Heterolepa",
+   "especie": "Heterolepa dutemplei",
+   "url_imagen": "https://zenodo.org/api/records/13311166/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13311166",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Heterolepa",
+   "especie": "Heterolepa praecincta",
+   "url_imagen": "https://zenodo.org/api/records/13190157/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13190157",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Heterolepa",
+   "especie": "Heterolepa floridana",
+   "url_imagen": "https://zenodo.org/api/records/13307287/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13307287",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "correcciones": [
+  {
+   "fecha": "2026-08-11T02:09:41-05:00",
+   "motivo": "la selección cambió después de escribir esta evidencia; se sincronizan los campos afectados",
+   "campos": {
+    "url_licencia_api": {
+     "antes": null,
+     "ahora": "https://zenodo.org/api/records/13311166"
+    }
+   }
+  },
+  {
+   "fecha": "2026-08-11T16:22:56-05:00",
+   "motivo": "la selección cambió después de escribir esta evidencia; se sincronizan los campos afectados",
+   "campos": {
+    "licencia_2a_pagina": {
+     "antes": null,
+     "ahora": "https://web.archive.org/web/20260811204220/https://zenodo.org/records/13311166"
+    },
+    "licencia_2a_nota": {
+     "antes": null,
+     "ahora": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)"
+    }
+   }
+  }
+ ]
+}

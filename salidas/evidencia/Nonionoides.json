@@ -1,0 +1,161 @@
+{
+ "genero": "Nonionoides",
+ "fecha_verificacion": "2026-08-11T01:53:58-05:00",
+ "elegido": {
+  "genero": "Nonionoides",
+  "nombre_buscado": "Nonionoides",
+  "especie": "Nonionoides elongatum",
+  "fuente": "Zenodo",
+  "institucion": "Zenodo",
+  "url_imagen": "https://zenodo.org/api/records/10961670/files/figure.png/content",
+  "url_pagina": "https://zenodo.org/records/10961670",
+  "titulo": "FIGURE 7. 1-2 in Taxonomic notes on Recent Foraminifera from the Continental Shelf-Slope Region of Southwestern Bay of Bengal, East Coast of India",
+  "autor": "Symphonia, Tabita K., Senthil, Nathan D.",
+  "descripcion": "FIGURE 7. 1-2, Amphistegina bicirculata Larsen, 1976 in dorsal view (scale equals 1 mm) (1) and in ventral view (scale equals 1 mm) (2). 3-4, Amphistegina gibbosa d'Orbigny, 1839 in dorsal view (scale equals 500 μm) (3) and in lateral view (scale equals 500 μm) (4). 5, Amphistegina lessonii d'Orbigny in Guerin-Meneville, 1843 in dorsal view (scale equals 400 μm). 6-7, Amphistegina papillosa Said, 1949 in dorsal view (scale equals 500 μm) (6) and in lateral view (scale equals 300 μm) (7). 8-10, Amphistegina radiata (Fichtel and Moll, 1798) in dorsal view (scale equals 500 μm) (8); in ventral vi",
+  "lic_texto": "cc-by-4.0",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "2019",
+  "_crudo": {
+   "id": 10961670,
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "title": "FIGURE 7. 1-2 in Taxonomic notes on Recent Foraminifera from the Continental Shelf-Slope Region of Southwestern Bay of Bengal, East Coast of India",
+   "creators": [
+    {
+     "name": "Symphonia, Tabita K.",
+     "affiliation": null
+    },
+    {
+     "name": "Senthil, Nathan D.",
+     "affiliation": null
+    }
+   ],
+   "file": "figure.png"
+  },
+  "lic_id": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 2,
+  "requiere_atribucion": "Si",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:33-05:00",
+  "alt_vista_unica_url": "https://collections.nmnh.si.edu/media/?i=10695786&h=1916",
+  "alt_vista_unica_nivel": 2,
+  "alt_vista_unica_lic": "CC0 1.0",
+  "vistas_requeridas": 2,
+  "vistas_clase": "planiespiral",
+  "vistas_paneles": 1,
+  "vistas_prueba": "pie de figura",
+  "vistas_estado": "lamina_por_recortar",
+  "nota_vistas": "lámina de varios taxones: su pie declara 2 o más vistas. Localizar en el pie las figuras de Nonionoides y recortar EL GRUPO COMPLETO de sus vistas, no una sola; comprobar a ojo antes de publicar",
+  "url_licencia_api": "https://zenodo.org/api/records/10961670",
+  "licencia_2a_pagina": "http://web.archive.org/web/20260811204153/https://zenodo.org/records/10961670",
+  "licencia_2a_nota": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Nonionoides",
+   "especie": "Nonionoides turgidus",
+   "url_imagen": "https://zenodo.org/api/records/12583366/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/12583366",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Nonionoides",
+   "especie": "Nonionoides",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-Valvulinerianonionoides237415holo1.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/355cfb938-5b53-4aa3-bb3e-02b7a5d43cd5",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Nonionoides",
+   "especie": "Nonionoides",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-Valvulinerianonionoides237415holo2.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/355cfb938-5b53-4aa3-bb3e-02b7a5d43cd5",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Nonionoides",
+   "especie": "Nonionoides",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-Valvulinerianonionoides237415holo3.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/355cfb938-5b53-4aa3-bb3e-02b7a5d43cd5",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Nonionoides",
+   "especie": "Nonionoides sp.",
+   "url_imagen": "https://zenodo.org/api/records/10111330/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10111330",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Nonionoides",
+   "especie": "Nonionoides elongatum",
+   "url_imagen": "https://zenodo.org/api/records/10961670/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10961670",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "correcciones": [
+  {
+   "fecha": "2026-08-11T01:54:10-05:00",
+   "motivo": "la selección cambió después de escribir esta evidencia; se sincronizan los campos afectados",
+   "campos": {
+    "url_licencia_api": {
+     "antes": null,
+     "ahora": "https://zenodo.org/api/records/10961670"
+    }
+   }
+  },
+  {
+   "fecha": "2026-08-11T16:46:30-05:00",
+   "motivo": "la selección cambió después de escribir esta evidencia; se sincronizan los campos afectados",
+   "campos": {
+    "licencia_2a_pagina": {
+     "antes": null,
+     "ahora": "http://web.archive.org/web/20260811204153/https://zenodo.org/records/10961670"
+    },
+    "licencia_2a_nota": {
+     "antes": null,
+     "ahora": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)"
+    }
+   }
+  }
+ ]
+}

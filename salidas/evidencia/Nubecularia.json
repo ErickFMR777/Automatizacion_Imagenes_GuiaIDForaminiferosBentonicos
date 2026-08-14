@@ -1,0 +1,171 @@
+{
+ "genero": "Nubecularia",
+ "fecha_verificacion": "2026-08-11T02:01:17-05:00",
+ "elegido": {
+  "genero": "Nubecularia",
+  "nombre_buscado": "Nubecularia",
+  "especie": "Nubecularia tubulosa",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=12836786&h=1752",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/35e32e0b-5920-4bcc-837a-612ec47163b1",
+  "titulo": "Nubecularia tubifera var. subdecorata USNM CC 3613 holotype",
+  "autor": "Jennifer Jett",
+  "descripcion": "Nubecularia tubifera var. subdecorata USNM CC 3613 holotype",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 1752,
+  "alto": 2343,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "35e32e0b-5920-4bcc-837a-612ec47163b1",
+   "type": "mediarecords",
+   "etag": "7be65bed72773ea2a9afbe1a046b99e653429a55",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "2343",
+    "dc:creator": "Jennifer Jett",
+    "dc:type": "image",
+    "dcterms:title": "Nubecularia tubifera var. subdecorata USNM CC 3613 holotype",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/3c4ccd065-d279-4be6-bcd8-e96b18a1a2c0",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m3387846a0-65d0-4ca6-b7fa-0d35700ba693",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Nubecularia tubifera var. subdecorata USNM CC 3613 holotype",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12836786&h=1752",
+    "exif:PixelYDimension": "1752",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Nubecularia tubulosa var. subdecorata",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 1752,
+    "uuid": "35e32e0b-5920-4bcc-837a-612ec47163b1",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 2343,
+    "records": [
+     "144b8e03-bc2c-4ddd-b4ed-cdae6719f259"
+    ],
+    "etag": "7be65bed72773ea2a9afbe1a046b99e653429a55",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "1752",
+     "coreid": "http://n2t.net/ark:/65665/3c4ccd065-d279-4be6-bcd8-e96b18a1a2c0",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3387846a0-65d0-4ca6-b7fa-0d35700ba693",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3387846a0-65d0-4ca6-b7fa-0d35700ba693"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Nubecularia tubifera var. subdecorata USNM CC 3613 holotype",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Jennifer Jett",
+     "dcterms:title": "Nubecularia tubifera var. subdecorata USNM CC 3613 holotype",
+     "exif:PixelXDimension": "2343",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "144b8e03-bc2c-4ddd-b4ed-cdae6719f259"
+      ]
+     },
+     "idigbio:etag": "7be65bed72773ea2a9afbe1a046b99e653429a55",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12836786&h=1752",
+     "dwc:scientificName": "Nubecularia tubulosa var. subdecorata",
+     "idigbio:uuid": "35e32e0b-5920-4bcc-837a-612ec47163b1",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3387846a0-65d0-4ca6-b7fa-0d35700ba693"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=12836786&h=1752"
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:02-05:00",
+  "vistas_requeridas": 1,
+  "vistas_clase": "irregular",
+  "vistas_estado": "suficiente",
+  "nota_genero": "sustituida: el ejemplar anterior («Nubecularia antillarum») no es una especie aceptada de Nubecularia",
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/35e32e0b-5920-4bcc-837a-612ec47163b1"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Nubecularia",
+   "especie": "Nubecularia antillarum",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-NubeculariaantillarumCC3611.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/34281a42d-f3b3-4a1e-8f62-b2f1972e442d",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Nubecularia",
+   "especie": "Nubecularia tubulosa",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=12836786&h=1752",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/35e32e0b-5920-4bcc-837a-612ec47163b1",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Nubecularia",
+   "especie": "Nubecularia tubulosa",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-NubeculariatubuliferasubdecorataCC3613holo.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3c4ccd065-d279-4be6-bcd8-e96b18a1a2c0",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "correcciones": [
+  {
+   "fecha": "2026-08-11T02:09:41-05:00",
+   "motivo": "la selección cambió después de escribir esta evidencia; se sincronizan los campos afectados",
+   "campos": {
+    "url_licencia_api": {
+     "antes": null,
+     "ahora": "https://search.idigbio.org/v2/view/mediarecords/35e32e0b-5920-4bcc-837a-612ec47163b1"
+    }
+   }
+  }
+ ]
+}

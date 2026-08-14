@@ -1,0 +1,433 @@
+{
+ "genero": "Favulina",
+ "fecha_verificacion": "2026-08-12T14:57:16-05:00",
+ "elegido": {
+  "genero": "Favulina",
+  "nombre_buscado": "Favulina",
+  "especie": "Favulina squamosa",
+  "fuente": "Zenodo",
+  "institucion": "Zenodo",
+  "url_imagen": "https://zenodo.org/api/records/10111304/files/figure.png/content",
+  "url_pagina": "https://zenodo.org/records/10111304",
+  "titulo": "FIG. 6. — A in Les foraminifères benthiques des Faluns du Miocène moyen du Blésois (Loir-et-Cher) et de Mirebeau (Vienne) dans le Centre-Ouest de la France",
+  "autor": "Margerel, Jean-Pierre",
+  "descripcion": "FIG. 6. — A, Procerolagena flexa (Cushman & Gray, 1946), le Piziou TP 83 5; B, Lagena semistriata (Williamson, 1848), le Mincé TM 83 2; C, Lagena sp. G, le Mincé T'M 86 2; D, E, Anturina sp., le Piziou TP 83 5; F, G, Favulina squamosa (Montagu, 1803), le Mincé T'M 833; H, I, Galwayella sp., le Mincé T'M 833; J, Lagnea sp., le Mincé T'M 831; K, Oolina lineata (Williamson, 1848), le Piziou TP 83 5; L, Oolina micans (Buchner, 1940), le Piziou TP 86 2; M, N, Oolina citriformis (Buchner, 1940), le Piziou TP 86 2; O, Oolina sp. A, le Piziou TP 86-2; P, Oolina sp. C, le Piziou TP 862. Échelles: A-C, ",
+  "lic_texto": "cc-zero",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "2009",
+  "_crudo": {
+   "id": 10111304,
+   "license": {
+    "id": "cc-zero"
+   },
+   "title": "FIG. 6. — A in Les foraminifères benthiques des Faluns du Miocène moyen du Blésois (Loir-et-Cher) et de Mirebeau (Vienne) dans le Centre-Ouest de la France",
+   "creators": [
+    {
+     "name": "Margerel, Jean-Pierre",
+     "affiliation": "Université de Provence, EA 4229 Laboratoire de Géologie des Systèmes et des Réservoirs carbonatés, Centre Saint-Charles, case 67, 4 place Victor-Hugo, F-13331 Marseille cedex 03 (France) jeanpierre.margerel@sfr.fr , ."
+    }
+   ],
+   "file": "figure.png"
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:14-05:00",
+  "nota_genero": "sustituida: la anterior se descartó al mirarla (ver exclusiones_visuales.json)",
+  "url_licencia_api": "https://zenodo.org/api/records/10111304",
+  "pagina_licencia_alterna": "https://web.archive.org/web/20260811204659/https://zenodo.org/records/10111304",
+  "pagina_licencia_via": "copia archivada (creada ahora)",
+  "especie_vigente": "Favulina squamosa (Montagu, 1803)",
+  "especie_etiqueta": "Favulina squamosa (Montagu, 1803)",
+  "especie_autor": "(Montagu, 1803)",
+  "especie_estado": "aceptado",
+  "especie_nota": "",
+  "vistas_requeridas": 2,
+  "vistas_clase": "rectilineo",
+  "vistas_paneles": "1",
+  "vistas_estado": "revisar",
+  "nota_vistas": "vistas por confirmar a ojo: lámina en mosaico: los paneles se tocan y no se pueden contar; vale solo si el recorte conserva el grupo de vistas del taxón",
+  "licencia_2a_pagina": "https://web.archive.org/web/20260811204659/https://zenodo.org/records/10111304",
+  "licencia_2a_nota": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)",
+  "paneles": [
+   {
+    "genero": "Favulina",
+    "nombre_buscado": "Favulina",
+    "especie": "Favulina squamosa",
+    "fuente": "Zenodo",
+    "institucion": "Zenodo",
+    "url_imagen": "https://zenodo.org/api/records/10111304/files/figure.png/content",
+    "url_pagina": "https://zenodo.org/records/10111304",
+    "titulo": "FIG. 6. — A in Les foraminifères benthiques des Faluns du Miocène moyen du Blésois (Loir-et-Cher) et de Mirebeau (Vienne) dans le Centre-Ouest de la France",
+    "autor": "Margerel, Jean-Pierre",
+    "descripcion": "FIG. 6. — A, Procerolagena flexa (Cushman & Gray, 1946), le Piziou TP 83 5; B, Lagena semistriata (Williamson, 1848), le Mincé TM 83 2; C, Lagena sp. G, le Mincé T'M 86 2; D, E, Anturina sp., le Piziou TP 83 5; F, G, Favulina squamosa (Montagu, 1803), le Mincé T'M 833; H, I, Galwayella sp., le Mincé T'M 833; J, Lagnea sp., le Mincé T'M 831; K, Oolina lineata (Williamson, 1848), le Piziou TP 83 5; L, Oolina micans (Buchner, 1940), le Piziou TP 86 2; M, N, Oolina citriformis (Buchner, 1940), le Piziou TP 86 2; O, Oolina sp. A, le Piziou TP 86-2; P, Oolina sp. C, le Piziou TP 862. Échelles: A-C, ",
+    "lic_texto": "cc-zero",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "2009",
+    "_crudo": {
+     "id": 10111304,
+     "license": {
+      "id": "cc-zero"
+     },
+     "title": "FIG. 6. — A in Les foraminifères benthiques des Faluns du Miocène moyen du Blésois (Loir-et-Cher) et de Mirebeau (Vienne) dans le Centre-Ouest de la France",
+     "creators": [
+      {
+       "name": "Margerel, Jean-Pierre",
+       "affiliation": "Université de Provence, EA 4229 Laboratoire de Géologie des Systèmes et des Réservoirs carbonatés, Centre Saint-Charles, case 67, 4 place Victor-Hugo, F-13331 Marseille cedex 03 (France) jeanpierre.margerel@sfr.fr , ."
+      }
+     ],
+     "file": "figure.png"
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:14-05:00",
+    "nota_genero": "sustituida: la anterior se descartó al mirarla (ver exclusiones_visuales.json)",
+    "url_licencia_api": "https://zenodo.org/api/records/10111304",
+    "pagina_licencia_alterna": "https://web.archive.org/web/20260811204659/https://zenodo.org/records/10111304",
+    "pagina_licencia_via": "copia archivada (creada ahora)",
+    "especie_vigente": "Favulina squamosa (Montagu, 1803)",
+    "especie_etiqueta": "Favulina squamosa (Montagu, 1803)",
+    "especie_autor": "(Montagu, 1803)",
+    "especie_estado": "aceptado",
+    "especie_nota": "",
+    "licencia_2a_pagina": "https://web.archive.org/web/20260811204659/https://zenodo.org/records/10111304",
+    "licencia_2a_nota": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)",
+    "etiqueta": "a",
+    "rol": "principal"
+   },
+   {
+    "genero": "Favulina",
+    "nombre_buscado": "Favulina",
+    "especie": "Favulina hexagona",
+    "fuente": "Zenodo",
+    "institucion": "Zenodo",
+    "url_imagen": "https://zenodo.org/api/records/13190143/files/figure.png/content",
+    "url_pagina": "https://zenodo.org/records/13190143",
+    "titulo": "Fig. 10 All scales represent 100 in Taxonomic Record Of The Oligocene Benthic Foraminifera From The Vima Formation (Transylvanian Basin, Romania)",
+    "autor": "Székely, Szabolcs-Flavius, Introduction, Sorin Filipescu",
+    "descripcion": "Fig. 10 All scales represent 100 μm. 1. Vaginulinopsis cumulicostatus (Gümbel). Same specimen, a. apertural view, b. lateral view, same scale, sample F10, Rupelian. 2. Vaginulinopsis mexicana (Nuttall). Same specimen, a. apertural view, b. lateral view, same scale, sample F10, Rupelian. 3. Lagena tenuis (Bornemann). Sample FB17, Chattian. 4. Pseudofissurina kapellensis (Spiegler). Same specimen, a. apertural view, b. lateral view, same scale, sample FB17, Chattian. 5. Favulina hexagona (Williamson). Sample F26, Rupelian. 6. Glandulina ovula d'Orbigny. Sample FB20, Chattian. 7. Bolivina beyrich",
+    "lic_texto": "cc-by-4.0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "2015",
+    "_crudo": {
+     "id": 13190143,
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "title": "Fig. 10 All scales represent 100 in Taxonomic Record Of The Oligocene Benthic Foraminifera From The Vima Formation (Transylvanian Basin, Romania)",
+     "creators": [
+      {
+       "name": "Székely, Szabolcs-Flavius",
+       "affiliation": "BabeȘ-Bolyai University, Department of Geology, Str. Kogălniceanu 1, 400084, Cluj Napoca, Romania, szekelyflavius@gmail.com, sorin.filipescu@ubbcluj.ro"
+      },
+      {
+       "name": "Introduction, Sorin Filipescu",
+       "affiliation": null
+      }
+     ],
+     "file": "figure.png"
+    },
+    "lic_id": "CC BY 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 2,
+    "requiere_atribucion": "Si",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:14-05:00",
+    "etiqueta": "b",
+    "rol": "alternativa"
+   }
+  ],
+  "nota_alternativas": "1 imagen(es) alternativa(s) del mismo género, verificadas con los mismos criterios, para elegir la mejor al ilustrar: b) Favulina hexagona [Zenodo, CC BY 4.0]. Se publica UNA; la elegida es la que hay que acreditar"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Favulina",
+   "especie": "Favulina hexagona",
+   "url_imagen": "https://zenodo.org/api/records/12583366/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/12583366",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Favulina",
+   "especie": "Favulina hexagona",
+   "url_imagen": "https://zenodo.org/api/records/10081052/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10081052",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Favulina",
+   "especie": "Favulina squamosa",
+   "url_imagen": "https://zenodo.org/api/records/10081054/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10081054",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Favulina",
+   "especie": "Favulina squamosa",
+   "url_imagen": "https://zenodo.org/api/records/10111304/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10111304",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Favulina",
+   "especie": "Favulina",
+   "url_imagen": "https://zenodo.org/api/records/10081056/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10081056",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Favulina",
+   "especie": "Favulina",
+   "url_imagen": "https://zenodo.org/api/records/10081064/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10081064",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Favulina",
+   "especie": "Favulina",
+   "url_imagen": "https://zenodo.org/api/records/10081050/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10081050",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Favulina",
+   "especie": "Favulina",
+   "url_imagen": "https://zenodo.org/api/records/10081066/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10081066",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Favulina",
+   "especie": "Favulina",
+   "url_imagen": "https://zenodo.org/api/records/10081058/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10081058",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Favulina",
+   "especie": "Favulina",
+   "url_imagen": "https://zenodo.org/api/records/10081062/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10081062",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Favulina",
+   "especie": "Favulina",
+   "url_imagen": "https://zenodo.org/api/records/10081060/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10081060",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Favulina",
+   "especie": "Favulina hexagona",
+   "url_imagen": "https://zenodo.org/api/records/13190143/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13190143",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "paneles": [
+  {
+   "genero": "Favulina",
+   "nombre_buscado": "Favulina",
+   "especie": "Favulina squamosa",
+   "fuente": "Zenodo",
+   "institucion": "Zenodo",
+   "url_imagen": "https://zenodo.org/api/records/10111304/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10111304",
+   "titulo": "FIG. 6. — A in Les foraminifères benthiques des Faluns du Miocène moyen du Blésois (Loir-et-Cher) et de Mirebeau (Vienne) dans le Centre-Ouest de la France",
+   "autor": "Margerel, Jean-Pierre",
+   "descripcion": "FIG. 6. — A, Procerolagena flexa (Cushman & Gray, 1946), le Piziou TP 83 5; B, Lagena semistriata (Williamson, 1848), le Mincé TM 83 2; C, Lagena sp. G, le Mincé T'M 86 2; D, E, Anturina sp., le Piziou TP 83 5; F, G, Favulina squamosa (Montagu, 1803), le Mincé T'M 833; H, I, Galwayella sp., le Mincé T'M 833; J, Lagnea sp., le Mincé T'M 831; K, Oolina lineata (Williamson, 1848), le Piziou TP 83 5; L, Oolina micans (Buchner, 1940), le Piziou TP 86 2; M, N, Oolina citriformis (Buchner, 1940), le Piziou TP 86 2; O, Oolina sp. A, le Piziou TP 86-2; P, Oolina sp. C, le Piziou TP 862. Échelles: A-C, ",
+   "lic_texto": "cc-zero",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "2009",
+   "_crudo": {
+    "id": 10111304,
+    "license": {
+     "id": "cc-zero"
+    },
+    "title": "FIG. 6. — A in Les foraminifères benthiques des Faluns du Miocène moyen du Blésois (Loir-et-Cher) et de Mirebeau (Vienne) dans le Centre-Ouest de la France",
+    "creators": [
+     {
+      "name": "Margerel, Jean-Pierre",
+      "affiliation": "Université de Provence, EA 4229 Laboratoire de Géologie des Systèmes et des Réservoirs carbonatés, Centre Saint-Charles, case 67, 4 place Victor-Hugo, F-13331 Marseille cedex 03 (France) jeanpierre.margerel@sfr.fr , ."
+     }
+    ],
+    "file": "figure.png"
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:14-05:00",
+   "nota_genero": "sustituida: la anterior se descartó al mirarla (ver exclusiones_visuales.json)",
+   "url_licencia_api": "https://zenodo.org/api/records/10111304",
+   "pagina_licencia_alterna": "https://web.archive.org/web/20260811204659/https://zenodo.org/records/10111304",
+   "pagina_licencia_via": "copia archivada (creada ahora)",
+   "especie_vigente": "Favulina squamosa (Montagu, 1803)",
+   "especie_etiqueta": "Favulina squamosa (Montagu, 1803)",
+   "especie_autor": "(Montagu, 1803)",
+   "especie_estado": "aceptado",
+   "especie_nota": "",
+   "licencia_2a_pagina": "https://web.archive.org/web/20260811204659/https://zenodo.org/records/10111304",
+   "licencia_2a_nota": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)",
+   "etiqueta": "a",
+   "rol": "principal"
+  },
+  {
+   "genero": "Favulina",
+   "nombre_buscado": "Favulina",
+   "especie": "Favulina hexagona",
+   "fuente": "Zenodo",
+   "institucion": "Zenodo",
+   "url_imagen": "https://zenodo.org/api/records/13190143/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13190143",
+   "titulo": "Fig. 10 All scales represent 100 in Taxonomic Record Of The Oligocene Benthic Foraminifera From The Vima Formation (Transylvanian Basin, Romania)",
+   "autor": "Székely, Szabolcs-Flavius, Introduction, Sorin Filipescu",
+   "descripcion": "Fig. 10 All scales represent 100 μm. 1. Vaginulinopsis cumulicostatus (Gümbel). Same specimen, a. apertural view, b. lateral view, same scale, sample F10, Rupelian. 2. Vaginulinopsis mexicana (Nuttall). Same specimen, a. apertural view, b. lateral view, same scale, sample F10, Rupelian. 3. Lagena tenuis (Bornemann). Sample FB17, Chattian. 4. Pseudofissurina kapellensis (Spiegler). Same specimen, a. apertural view, b. lateral view, same scale, sample FB17, Chattian. 5. Favulina hexagona (Williamson). Sample F26, Rupelian. 6. Glandulina ovula d'Orbigny. Sample FB20, Chattian. 7. Bolivina beyrich",
+   "lic_texto": "cc-by-4.0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "2015",
+   "_crudo": {
+    "id": 13190143,
+    "license": {
+     "id": "cc-by-4.0"
+    },
+    "title": "Fig. 10 All scales represent 100 in Taxonomic Record Of The Oligocene Benthic Foraminifera From The Vima Formation (Transylvanian Basin, Romania)",
+    "creators": [
+     {
+      "name": "Székely, Szabolcs-Flavius",
+      "affiliation": "BabeȘ-Bolyai University, Department of Geology, Str. Kogălniceanu 1, 400084, Cluj Napoca, Romania, szekelyflavius@gmail.com, sorin.filipescu@ubbcluj.ro"
+     },
+     {
+      "name": "Introduction, Sorin Filipescu",
+      "affiliation": null
+     }
+    ],
+    "file": "figure.png"
+   },
+   "lic_id": "CC BY 4.0",
+   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 2,
+   "requiere_atribucion": "Si",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:14-05:00",
+   "etiqueta": "b",
+   "rol": "alternativa"
+  }
+ ],
+ "nota_paneles": "cada panel es una imagen distinta con su propia licencia y su propia respuesta cruda en _crudo; los de rol «alternativa» son opciones para elegir, no partes de una misma figura"
+}

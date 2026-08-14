@@ -1,0 +1,1019 @@
+{
+ "genero": "Psammosiphonella",
+ "fecha_verificacion": "2026-08-12T14:57:17-05:00",
+ "elegido": {
+  "genero": "Psammosiphonella",
+  "nombre_buscado": "Psammosiphonella",
+  "especie": "Psammosiphonella glabra",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=12635673&h=1464",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/fe564bc6-d3a0-4cb2-b0d2-2853311b0904",
+  "titulo": "Psammosiphonella glabra USNM PAL 208949 paratypes",
+  "autor": "Jennifer Jett",
+  "descripcion": "Psammosiphonella glabra USNM PAL 208949 paratypes right specimen was at bottom of slide - might not belong",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 1464,
+  "alto": 1241,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "fe564bc6-d3a0-4cb2-b0d2-2853311b0904",
+   "type": "mediarecords",
+   "etag": "39b3a77ea7f53e288a44533206089c6a1b87441f",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "1728",
+    "dc:creator": "Jennifer Jett",
+    "dc:type": "image",
+    "dcterms:title": "Psammosiphonella glabra USNM PAL 208949 paratypes",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/347210b94-fb9c-401f-9ba9-915bfbcc075d",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m3256fd593-e96f-4c31-82bf-93d36b352e44",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Psammosiphonella glabra USNM PAL 208949 paratypes right specimen was at bottom of slide - might not belong",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12635673&h=1464",
+    "exif:PixelYDimension": "1464",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Psammosiphonella glabra",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 1464,
+    "uuid": "fe564bc6-d3a0-4cb2-b0d2-2853311b0904",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 1728,
+    "records": [
+     "d2142790-05f4-4c84-9340-2483165da19a"
+    ],
+    "etag": "39b3a77ea7f53e288a44533206089c6a1b87441f",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "1464",
+     "coreid": "http://n2t.net/ark:/65665/347210b94-fb9c-401f-9ba9-915bfbcc075d",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3256fd593-e96f-4c31-82bf-93d36b352e44",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3256fd593-e96f-4c31-82bf-93d36b352e44"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Psammosiphonella glabra USNM PAL 208949 paratypes right specimen was at bottom of slide - might not belong",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Jennifer Jett",
+     "dcterms:title": "Psammosiphonella glabra USNM PAL 208949 paratypes",
+     "exif:PixelXDimension": "1728",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "d2142790-05f4-4c84-9340-2483165da19a"
+      ]
+     },
+     "idigbio:etag": "39b3a77ea7f53e288a44533206089c6a1b87441f",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12635673&h=1464",
+     "dwc:scientificName": "Psammosiphonella glabra",
+     "idigbio:uuid": "fe564bc6-d3a0-4cb2-b0d2-2853311b0904",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3256fd593-e96f-4c31-82bf-93d36b352e44"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=12635673&h=1464"
+   },
+   "attribution": {
+    "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "name": "NMNH Paleobiology Specimen Records (USNM)",
+    "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+    "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+    "url": "http://collections.nmnh.si.edu/search/paleo/",
+    "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+    "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+    "contacts": [
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics Office",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Holly",
+      "last_name": "Little",
+      "role": "Collections Management",
+      "email": "littleh@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     }
+    ],
+    "data_rights": "CC0",
+    "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+    "totalCount": 743561
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (1728x1464) en https://ids.si.edu/ids/download?id=NMNH-PsammosiphonellaglabraPAL208949para.tif",
+  "fecha_verificacion": "2026-07-30T20:41:42-05:00",
+  "alt_meb_url": "https://zenodo.org/api/records/13343424/files/figure.png/content",
+  "alt_meb_pagina": "https://zenodo.org/records/13343424",
+  "alt_meb_lic": "CC BY 4.0",
+  "alt_meb_titulo": "FIGURE 12 in Eocene/Oligocene deep-water agglutinated foraminifers (DWAF) assemblages from the Madonie Mountains (Sicily, Southern Italy)",
+  "snapshot": "",
+  "snapshot_nota": "pendiente de archivar",
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/fe564bc6-d3a0-4cb2-b0d2-2853311b0904",
+  "_crudo_smithsonian": {
+   "id": "ld1-1643414855765-1643414877777-0",
+   "title": "Psammosiphonella glabra Bermúdez, 1963",
+   "media": {
+    "id": "media:NMNH-PsammosiphonellaglabraPAL208949para",
+    "guid": "http://n2t.net/ark:/65665/m3256fd593-e96f-4c31-82bf-93d36b352e44",
+    "type": "Images",
+    "idsId": "ark:/65665/m3256fd593e96f4c3182bf93d36b352e44",
+    "usage": {
+     "access": "CC0"
+    },
+    "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3256fd593e96f4c3182bf93d36b352e44",
+    "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3256fd593e96f4c3182bf93d36b352e44/90",
+    "altTextAccessibility": "",
+    "extDescrAccessibility": "",
+    "resources": [
+     {
+      "label": "High-resolution TIFF",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-PsammosiphonellaglabraPAL208949para.tif",
+      "width": 1728,
+      "height": 1464,
+      "dimensions": "1728x1464"
+     },
+     {
+      "label": "High-resolution JPEG",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-PsammosiphonellaglabraPAL208949para.jpg",
+      "width": 1728,
+      "height": 1464,
+      "dimensions": "1728x1464"
+     },
+     {
+      "label": "Screen Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-PsammosiphonellaglabraPAL208949para_screen"
+     },
+     {
+      "label": "Thumbnail Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-PsammosiphonellaglabraPAL208949para_thumb"
+     }
+    ]
+   },
+   "metadata_usage": {
+    "access": "CC0"
+   }
+  },
+  "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-PsammosiphonellaglabraPAL208949para.tif",
+  "vistas_requeridas": 1,
+  "vistas_clase": "irregular",
+  "vistas_paneles": "3",
+  "vistas_estado": "suficiente",
+  "obs_extra": [],
+  "taxon_fuente": {
+   "genero_api": "Psammosiphonella",
+   "nombre_vigente": "Psammosiphonella glabra",
+   "etiqueta": "Psammosiphonella glabra",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  },
+  "especie_vigente": "Psammosiphonella glabra",
+  "especie_etiqueta": "Psammosiphonella glabra",
+  "especie_autor": "",
+  "especie_estado": "no_resoluble",
+  "especie_nota": "WoRMS no reconoce «Psammosiphonella glabra»; se conserva el nombre de la ficha",
+  "paneles": [
+   {
+    "genero": "Psammosiphonella",
+    "nombre_buscado": "Psammosiphonella",
+    "especie": "Psammosiphonella glabra",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=12635673&h=1464",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/fe564bc6-d3a0-4cb2-b0d2-2853311b0904",
+    "titulo": "Psammosiphonella glabra USNM PAL 208949 paratypes",
+    "autor": "Jennifer Jett",
+    "descripcion": "Psammosiphonella glabra USNM PAL 208949 paratypes right specimen was at bottom of slide - might not belong",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 1464,
+    "alto": 1241,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "fe564bc6-d3a0-4cb2-b0d2-2853311b0904",
+     "type": "mediarecords",
+     "etag": "39b3a77ea7f53e288a44533206089c6a1b87441f",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "1728",
+      "dc:creator": "Jennifer Jett",
+      "dc:type": "image",
+      "dcterms:title": "Psammosiphonella glabra USNM PAL 208949 paratypes",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/347210b94-fb9c-401f-9ba9-915bfbcc075d",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3256fd593-e96f-4c31-82bf-93d36b352e44",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Psammosiphonella glabra USNM PAL 208949 paratypes right specimen was at bottom of slide - might not belong",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12635673&h=1464",
+      "exif:PixelYDimension": "1464",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Psammosiphonella glabra",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 1464,
+      "uuid": "fe564bc6-d3a0-4cb2-b0d2-2853311b0904",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 1728,
+      "records": [
+       "d2142790-05f4-4c84-9340-2483165da19a"
+      ],
+      "etag": "39b3a77ea7f53e288a44533206089c6a1b87441f",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "1464",
+       "coreid": "http://n2t.net/ark:/65665/347210b94-fb9c-401f-9ba9-915bfbcc075d",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3256fd593-e96f-4c31-82bf-93d36b352e44",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3256fd593-e96f-4c31-82bf-93d36b352e44"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Psammosiphonella glabra USNM PAL 208949 paratypes right specimen was at bottom of slide - might not belong",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Jennifer Jett",
+       "dcterms:title": "Psammosiphonella glabra USNM PAL 208949 paratypes",
+       "exif:PixelXDimension": "1728",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "d2142790-05f4-4c84-9340-2483165da19a"
+        ]
+       },
+       "idigbio:etag": "39b3a77ea7f53e288a44533206089c6a1b87441f",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12635673&h=1464",
+       "dwc:scientificName": "Psammosiphonella glabra",
+       "idigbio:uuid": "fe564bc6-d3a0-4cb2-b0d2-2853311b0904",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3256fd593-e96f-4c31-82bf-93d36b352e44"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=12635673&h=1464"
+     },
+     "attribution": {
+      "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "name": "NMNH Paleobiology Specimen Records (USNM)",
+      "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+      "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+      "url": "http://collections.nmnh.si.edu/search/paleo/",
+      "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+      "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+      "contacts": [
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics and Data Science Center - Digital Stewardship",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       },
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics Office",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       },
+       {
+        "first_name": "Holly",
+        "last_name": "Little",
+        "role": "Collections Management",
+        "email": "littleh@si.edu"
+       },
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics and Data Science Center - Digital Stewardship",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       }
+      ],
+      "data_rights": "CC0",
+      "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+      "totalCount": 743561
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (1728x1464) en https://ids.si.edu/ids/download?id=NMNH-PsammosiphonellaglabraPAL208949para.tif",
+    "fecha_verificacion": "2026-07-30T20:41:42-05:00",
+    "alt_meb_url": "https://zenodo.org/api/records/13343424/files/figure.png/content",
+    "alt_meb_pagina": "https://zenodo.org/records/13343424",
+    "alt_meb_lic": "CC BY 4.0",
+    "alt_meb_titulo": "FIGURE 12 in Eocene/Oligocene deep-water agglutinated foraminifers (DWAF) assemblages from the Madonie Mountains (Sicily, Southern Italy)",
+    "snapshot": "",
+    "snapshot_nota": "pendiente de archivar",
+    "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/fe564bc6-d3a0-4cb2-b0d2-2853311b0904",
+    "_crudo_smithsonian": {
+     "id": "ld1-1643414855765-1643414877777-0",
+     "title": "Psammosiphonella glabra Bermúdez, 1963",
+     "media": {
+      "id": "media:NMNH-PsammosiphonellaglabraPAL208949para",
+      "guid": "http://n2t.net/ark:/65665/m3256fd593-e96f-4c31-82bf-93d36b352e44",
+      "type": "Images",
+      "idsId": "ark:/65665/m3256fd593e96f4c3182bf93d36b352e44",
+      "usage": {
+       "access": "CC0"
+      },
+      "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3256fd593e96f4c3182bf93d36b352e44",
+      "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3256fd593e96f4c3182bf93d36b352e44/90",
+      "altTextAccessibility": "",
+      "extDescrAccessibility": "",
+      "resources": [
+       {
+        "label": "High-resolution TIFF",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-PsammosiphonellaglabraPAL208949para.tif",
+        "width": 1728,
+        "height": 1464,
+        "dimensions": "1728x1464"
+       },
+       {
+        "label": "High-resolution JPEG",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-PsammosiphonellaglabraPAL208949para.jpg",
+        "width": 1728,
+        "height": 1464,
+        "dimensions": "1728x1464"
+       },
+       {
+        "label": "Screen Image",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-PsammosiphonellaglabraPAL208949para_screen"
+       },
+       {
+        "label": "Thumbnail Image",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-PsammosiphonellaglabraPAL208949para_thumb"
+       }
+      ]
+     },
+     "metadata_usage": {
+      "access": "CC0"
+     }
+    },
+    "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-PsammosiphonellaglabraPAL208949para.tif",
+    "obs_extra": [],
+    "taxon_fuente": {
+     "genero_api": "Psammosiphonella",
+     "nombre_vigente": "Psammosiphonella glabra",
+     "etiqueta": "Psammosiphonella glabra",
+     "estado": "",
+     "campo": "iDigBio indexTerms.genus del registro de espécimen"
+    },
+    "especie_vigente": "Psammosiphonella glabra",
+    "especie_etiqueta": "Psammosiphonella glabra",
+    "especie_autor": "",
+    "especie_estado": "no_resoluble",
+    "especie_nota": "WoRMS no reconoce «Psammosiphonella glabra»; se conserva el nombre de la ficha",
+    "etiqueta": "a",
+    "rol": "principal"
+   },
+   {
+    "genero": "Psammosiphonella",
+    "nombre_buscado": "Psammosiphonella",
+    "especie": "",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10701163&h=1086",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/36d5c197-268a-49ee-ac77-2b37e46fde76",
+    "titulo": "Bathysiphon arenacea PP20286 holo",
+    "autor": "Kris Hooks",
+    "descripcion": "Bathysiphon arenacea USNM PP 20286 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 1086,
+    "alto": 2136,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "36d5c197-268a-49ee-ac77-2b37e46fde76",
+     "type": "mediarecords",
+     "etag": "5f80f29b2ec0814685ceafc8fc187495b7652a60",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "2136",
+      "dc:creator": "Kris Hooks",
+      "dc:type": "image",
+      "dcterms:title": "Bathysiphon arenacea PP20286 holo",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/3eac79217-3929-485a-82fd-cfcfea83c1ce",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m38b9f7388-3718-43a2-88fd-f65b229b5e71",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Bathysiphon arenacea USNM PP 20286 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10701163&h=1086",
+      "exif:PixelYDimension": "1086",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Bathysiphon arenacea",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 1086,
+      "uuid": "36d5c197-268a-49ee-ac77-2b37e46fde76",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 2136,
+      "records": [
+       "2a90ec82-d0f0-4291-9963-a125c7b080c9"
+      ],
+      "etag": "5f80f29b2ec0814685ceafc8fc187495b7652a60",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "1086",
+       "coreid": "http://n2t.net/ark:/65665/3eac79217-3929-485a-82fd-cfcfea83c1ce",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m38b9f7388-3718-43a2-88fd-f65b229b5e71",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m38b9f7388-3718-43a2-88fd-f65b229b5e71"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Bathysiphon arenacea USNM PP 20286 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Kris Hooks",
+       "dcterms:title": "Bathysiphon arenacea PP20286 holo",
+       "exif:PixelXDimension": "2136",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "2a90ec82-d0f0-4291-9963-a125c7b080c9"
+        ]
+       },
+       "idigbio:etag": "5f80f29b2ec0814685ceafc8fc187495b7652a60",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10701163&h=1086",
+       "dwc:scientificName": "Bathysiphon arenacea",
+       "idigbio:uuid": "36d5c197-268a-49ee-ac77-2b37e46fde76",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m38b9f7388-3718-43a2-88fd-f65b229b5e71"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10701163&h=1086"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:11:54-05:00",
+    "etiqueta": "b",
+    "rol": "alternativa"
+   }
+  ],
+  "nota_alternativas": "1 imagen(es) alternativa(s) del mismo género, verificadas con los mismos criterios, para elegir la mejor al ilustrar: b) Bathysiphon arenacea PP20286 holo [iDigBio, CC0 1.0]. Se publica UNA; la elegida es la que hay que acreditar"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Psammosiphonella",
+   "especie": "Psammosiphonella cylindrica",
+   "url_imagen": "https://zenodo.org/api/records/13343424/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13343424",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Psammosiphonella",
+   "especie": "Psammosiphonella cylindrica",
+   "url_imagen": "https://zenodo.org/api/records/13343429/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13343429",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Psammosiphonella",
+   "especie": "Psammosiphonella glabra",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-PsammosiphonellaglabraPAL208949para.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/347210b94-fb9c-401f-9ba9-915bfbcc075d",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Psammosiphonella",
+   "especie": "Psammosiphonella glabra",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=12635671&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/abba5574-1a97-4d8d-81fe-8cd03d8a2367",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Psammosiphonella",
+   "especie": "Psammosiphonella glabra",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-PsammosiphonellaglabraPAL208948holo.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/30b60149a-a97d-476b-9183-700f44cc7cbb",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Psammosiphonella",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10701163&h=1086",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/36d5c197-268a-49ee-ac77-2b37e46fde76",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "paneles": [
+  {
+   "genero": "Psammosiphonella",
+   "nombre_buscado": "Psammosiphonella",
+   "especie": "Psammosiphonella glabra",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=12635673&h=1464",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/fe564bc6-d3a0-4cb2-b0d2-2853311b0904",
+   "titulo": "Psammosiphonella glabra USNM PAL 208949 paratypes",
+   "autor": "Jennifer Jett",
+   "descripcion": "Psammosiphonella glabra USNM PAL 208949 paratypes right specimen was at bottom of slide - might not belong",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 1464,
+   "alto": 1241,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "fe564bc6-d3a0-4cb2-b0d2-2853311b0904",
+    "type": "mediarecords",
+    "etag": "39b3a77ea7f53e288a44533206089c6a1b87441f",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "1728",
+     "dc:creator": "Jennifer Jett",
+     "dc:type": "image",
+     "dcterms:title": "Psammosiphonella glabra USNM PAL 208949 paratypes",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/347210b94-fb9c-401f-9ba9-915bfbcc075d",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3256fd593-e96f-4c31-82bf-93d36b352e44",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Psammosiphonella glabra USNM PAL 208949 paratypes right specimen was at bottom of slide - might not belong",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12635673&h=1464",
+     "exif:PixelYDimension": "1464",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Psammosiphonella glabra",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 1464,
+     "uuid": "fe564bc6-d3a0-4cb2-b0d2-2853311b0904",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 1728,
+     "records": [
+      "d2142790-05f4-4c84-9340-2483165da19a"
+     ],
+     "etag": "39b3a77ea7f53e288a44533206089c6a1b87441f",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "1464",
+      "coreid": "http://n2t.net/ark:/65665/347210b94-fb9c-401f-9ba9-915bfbcc075d",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3256fd593-e96f-4c31-82bf-93d36b352e44",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3256fd593-e96f-4c31-82bf-93d36b352e44"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Psammosiphonella glabra USNM PAL 208949 paratypes right specimen was at bottom of slide - might not belong",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Jennifer Jett",
+      "dcterms:title": "Psammosiphonella glabra USNM PAL 208949 paratypes",
+      "exif:PixelXDimension": "1728",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "d2142790-05f4-4c84-9340-2483165da19a"
+       ]
+      },
+      "idigbio:etag": "39b3a77ea7f53e288a44533206089c6a1b87441f",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12635673&h=1464",
+      "dwc:scientificName": "Psammosiphonella glabra",
+      "idigbio:uuid": "fe564bc6-d3a0-4cb2-b0d2-2853311b0904",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3256fd593-e96f-4c31-82bf-93d36b352e44"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=12635673&h=1464"
+    },
+    "attribution": {
+     "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "name": "NMNH Paleobiology Specimen Records (USNM)",
+     "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+     "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+     "url": "http://collections.nmnh.si.edu/search/paleo/",
+     "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+     "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+     "contacts": [
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics and Data Science Center - Digital Stewardship",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      },
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics Office",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      },
+      {
+       "first_name": "Holly",
+       "last_name": "Little",
+       "role": "Collections Management",
+       "email": "littleh@si.edu"
+      },
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics and Data Science Center - Digital Stewardship",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      }
+     ],
+     "data_rights": "CC0",
+     "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+     "totalCount": 743561
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (1728x1464) en https://ids.si.edu/ids/download?id=NMNH-PsammosiphonellaglabraPAL208949para.tif",
+   "fecha_verificacion": "2026-07-30T20:41:42-05:00",
+   "alt_meb_url": "https://zenodo.org/api/records/13343424/files/figure.png/content",
+   "alt_meb_pagina": "https://zenodo.org/records/13343424",
+   "alt_meb_lic": "CC BY 4.0",
+   "alt_meb_titulo": "FIGURE 12 in Eocene/Oligocene deep-water agglutinated foraminifers (DWAF) assemblages from the Madonie Mountains (Sicily, Southern Italy)",
+   "snapshot": "",
+   "snapshot_nota": "pendiente de archivar",
+   "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/fe564bc6-d3a0-4cb2-b0d2-2853311b0904",
+   "_crudo_smithsonian": {
+    "id": "ld1-1643414855765-1643414877777-0",
+    "title": "Psammosiphonella glabra Bermúdez, 1963",
+    "media": {
+     "id": "media:NMNH-PsammosiphonellaglabraPAL208949para",
+     "guid": "http://n2t.net/ark:/65665/m3256fd593-e96f-4c31-82bf-93d36b352e44",
+     "type": "Images",
+     "idsId": "ark:/65665/m3256fd593e96f4c3182bf93d36b352e44",
+     "usage": {
+      "access": "CC0"
+     },
+     "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3256fd593e96f4c3182bf93d36b352e44",
+     "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3256fd593e96f4c3182bf93d36b352e44/90",
+     "altTextAccessibility": "",
+     "extDescrAccessibility": "",
+     "resources": [
+      {
+       "label": "High-resolution TIFF",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-PsammosiphonellaglabraPAL208949para.tif",
+       "width": 1728,
+       "height": 1464,
+       "dimensions": "1728x1464"
+      },
+      {
+       "label": "High-resolution JPEG",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-PsammosiphonellaglabraPAL208949para.jpg",
+       "width": 1728,
+       "height": 1464,
+       "dimensions": "1728x1464"
+      },
+      {
+       "label": "Screen Image",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-PsammosiphonellaglabraPAL208949para_screen"
+      },
+      {
+       "label": "Thumbnail Image",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-PsammosiphonellaglabraPAL208949para_thumb"
+      }
+     ]
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   },
+   "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-PsammosiphonellaglabraPAL208949para.tif",
+   "obs_extra": [],
+   "taxon_fuente": {
+    "genero_api": "Psammosiphonella",
+    "nombre_vigente": "Psammosiphonella glabra",
+    "etiqueta": "Psammosiphonella glabra",
+    "estado": "",
+    "campo": "iDigBio indexTerms.genus del registro de espécimen"
+   },
+   "especie_vigente": "Psammosiphonella glabra",
+   "especie_etiqueta": "Psammosiphonella glabra",
+   "especie_autor": "",
+   "especie_estado": "no_resoluble",
+   "especie_nota": "WoRMS no reconoce «Psammosiphonella glabra»; se conserva el nombre de la ficha",
+   "etiqueta": "a",
+   "rol": "principal"
+  },
+  {
+   "genero": "Psammosiphonella",
+   "nombre_buscado": "Psammosiphonella",
+   "especie": "",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10701163&h=1086",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/36d5c197-268a-49ee-ac77-2b37e46fde76",
+   "titulo": "Bathysiphon arenacea PP20286 holo",
+   "autor": "Kris Hooks",
+   "descripcion": "Bathysiphon arenacea USNM PP 20286 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 1086,
+   "alto": 2136,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "36d5c197-268a-49ee-ac77-2b37e46fde76",
+    "type": "mediarecords",
+    "etag": "5f80f29b2ec0814685ceafc8fc187495b7652a60",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "2136",
+     "dc:creator": "Kris Hooks",
+     "dc:type": "image",
+     "dcterms:title": "Bathysiphon arenacea PP20286 holo",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/3eac79217-3929-485a-82fd-cfcfea83c1ce",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m38b9f7388-3718-43a2-88fd-f65b229b5e71",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Bathysiphon arenacea USNM PP 20286 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10701163&h=1086",
+     "exif:PixelYDimension": "1086",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Bathysiphon arenacea",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 1086,
+     "uuid": "36d5c197-268a-49ee-ac77-2b37e46fde76",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 2136,
+     "records": [
+      "2a90ec82-d0f0-4291-9963-a125c7b080c9"
+     ],
+     "etag": "5f80f29b2ec0814685ceafc8fc187495b7652a60",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "1086",
+      "coreid": "http://n2t.net/ark:/65665/3eac79217-3929-485a-82fd-cfcfea83c1ce",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m38b9f7388-3718-43a2-88fd-f65b229b5e71",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m38b9f7388-3718-43a2-88fd-f65b229b5e71"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Bathysiphon arenacea USNM PP 20286 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Kris Hooks",
+      "dcterms:title": "Bathysiphon arenacea PP20286 holo",
+      "exif:PixelXDimension": "2136",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "2a90ec82-d0f0-4291-9963-a125c7b080c9"
+       ]
+      },
+      "idigbio:etag": "5f80f29b2ec0814685ceafc8fc187495b7652a60",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10701163&h=1086",
+      "dwc:scientificName": "Bathysiphon arenacea",
+      "idigbio:uuid": "36d5c197-268a-49ee-ac77-2b37e46fde76",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m38b9f7388-3718-43a2-88fd-f65b229b5e71"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10701163&h=1086"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:11:54-05:00",
+   "etiqueta": "b",
+   "rol": "alternativa"
+  }
+ ],
+ "nota_paneles": "cada panel es una imagen distinta con su propia licencia y su propia respuesta cruda en _crudo; los de rol «alternativa» son opciones para elegir, no partes de una misma figura"
+}

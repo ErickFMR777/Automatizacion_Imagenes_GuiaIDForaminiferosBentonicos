@@ -1,0 +1,93 @@
+{
+ "genero": "Cystammina",
+ "fecha_verificacion": "2026-07-29T23:33:48-05:00",
+ "elegido": {
+  "genero": "Cystammina",
+  "nombre_buscado": "Cystammina",
+  "especie": "Cystammina pauciloculata",
+  "fuente": "Europe PMC (PMC OA)",
+  "institucion": "",
+  "url_imagen": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b485/6812062/d5e5458a0838/gr13.jpg",
+  "url_pagina": "https://europepmc.org/article/PMC/PMC6812062",
+  "titulo": "Phototable 12 - Image dataset of common benthic foraminiferal taxa in the North Atlantic seafloor surface sediments (59.5°N transect) between the Labrador sea and Faeroe-Shetland sill.",
+  "autor": "Tikhonova A, Merenkova S, Korsun S, Matul A.",
+  "descripcion": "Phototable 12 Station 3562 1 Gyroidina orbicularis , a spiral view, b umbilical view, c apertural view. 2 Epistominella exigua , a spiral view, b umbilical view. 3 Alabaminella weddellensis , a spiral view, b umbilical view. 4 Hoeglundina elegans . 5 Cassidulina teretis , a apertural view, b lateral view. 6 , 7 Cibicidoides wuellerstorfi , a umbilical view, b spiral view, c apertural view. 8 Pullenia bulloides , a side view, b apertural view. 9 Melonis pompilioides , a side view, b apertural view. 10 Fissurina sp. 11 Pyrgo sp. 12 Pyrgo murrhina . 13 Recurvoidatus ? sp., a umbilical view, b apertural view. 14 Cystammina pauciloculata . Scale 100 μm. Phototable 12",
+  "lic_texto": "http://creativecommons.org/licenses/by/4.0/",
+  "ancho": "2205",
+  "alto": "3114",
+  "anio_obra": "2019",
+  "_crudo": {
+   "pmcid": "PMC6812062",
+   "doi": "10.1016/j.dib.2019.104554",
+   "license_buscador": "cc by",
+   "permissions": "© 2019 The Authors This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+   "journal": null,
+   "fichero_figura": "gr13.jpg",
+   "dimensiones_declaradas": "2205x3114",
+   "pie_figura": "Phototable 12 Station 3562 1 Gyroidina orbicularis , a spiral view, b umbilical view, c apertural view. 2 Epistominella exigua , a spiral view, b umbilical view. 3 Alabaminella weddellensis , a spiral view, b umbilical view. 4 Hoeglundina elegans . 5 Cassidulina teretis , a apertural view, b lateral view. 6 , 7 Cibicidoides wuellerstorfi , a umbilical view, b spiral view, c apertural view. 8 Pullenia bulloides , a side view, b apertural view. 9 Melonis pompilioides , a side view, b apertural view. 10 Fissurina sp. 11 Pyrgo sp. 12 Pyrgo murrhina . 13 Recurvoidatus ? sp., a umbilical view, b apertural view. 14 Cystammina pauciloculata . Scale 100 μm. Phototable 12"
+  },
+  "lic_id": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 2,
+  "requiere_atribucion": "Si",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:04-05:00"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Europe PMC (PMC OA)",
+   "nombre_buscado": "Cystammina",
+   "especie": "Cystammina pauciloculata",
+   "url_imagen": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b485/6812062/d5e5458a0838/gr13.jpg",
+   "url_pagina": "https://europepmc.org/article/PMC/PMC6812062",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Europe PMC (PMC OA)",
+   "nombre_buscado": "Cystammina",
+   "especie": "Cystammina pauciloculata",
+   "url_imagen": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b485/6812062/f7462f4a4b74/gr14.jpg",
+   "url_pagina": "https://europepmc.org/article/PMC/PMC6812062",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Europe PMC (PMC OA)",
+   "nombre_buscado": "Cystammina",
+   "especie": "Cystammina pauciloculata",
+   "url_imagen": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b485/6812062/de315cd933a7/gr16.jpg",
+   "url_pagina": "https://europepmc.org/article/PMC/PMC6812062",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Cystammina",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/81bf935b-ef1b-4b08-a5b1-1e89d152af8c",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/fe42dc8a-667f-4916-af34-d2afdc3c1384",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  }
+ ]
+}

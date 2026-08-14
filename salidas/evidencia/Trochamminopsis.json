@@ -1,0 +1,160 @@
+{
+ "genero": "Trochamminopsis",
+ "fecha_verificacion": "2026-08-10T22:48:33-05:00",
+ "elegido": {
+  "genero": "Trochamminopsis",
+  "nombre_buscado": "Trochamminopsis",
+  "especie": "Trochammina globigeriniformis",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=10717715&h=1920",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/2e816de2-6eee-4e8c-9f6b-13434a44b787",
+  "titulo": "Trochammina globigeriniformis altiformis CC46567 holo 2",
+  "autor": "Loren Petruny",
+  "descripcion": "Trochammina globigeriniformis altiformis USNM CC 46567 holotype",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 1920,
+  "alto": 2313,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "2e816de2-6eee-4e8c-9f6b-13434a44b787",
+   "type": "mediarecords",
+   "etag": "2196f0e042cf786c87ef2dc74727a94cdb7adf47",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "2313",
+    "dc:creator": "Loren Petruny",
+    "dc:type": "image",
+    "dcterms:title": "Trochammina globigeriniformis altiformis CC46567 holo 2",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/39b5712a2-e3ed-4e0c-83e4-051291ef837a",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m36a6ee9c9-e466-46c0-b870-26a77e5b1da8",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Trochammina globigeriniformis altiformis USNM CC 46567 holotype",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10717715&h=1920",
+    "exif:PixelYDimension": "1920",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Trochammina globigeriniformis var. altiformis",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 1920,
+    "uuid": "2e816de2-6eee-4e8c-9f6b-13434a44b787",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 2313,
+    "records": [
+     "dd4837d2-a278-464e-8bbb-df2e45d2f5cc"
+    ],
+    "etag": "2196f0e042cf786c87ef2dc74727a94cdb7adf47",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "1920",
+     "coreid": "http://n2t.net/ark:/65665/39b5712a2-e3ed-4e0c-83e4-051291ef837a",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m36a6ee9c9-e466-46c0-b870-26a77e5b1da8",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m36a6ee9c9-e466-46c0-b870-26a77e5b1da8"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Trochammina globigeriniformis altiformis USNM CC 46567 holotype",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Loren Petruny",
+     "dcterms:title": "Trochammina globigeriniformis altiformis CC46567 holo 2",
+     "exif:PixelXDimension": "2313",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "dd4837d2-a278-464e-8bbb-df2e45d2f5cc"
+      ]
+     },
+     "idigbio:etag": "2196f0e042cf786c87ef2dc74727a94cdb7adf47",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10717715&h=1920",
+     "dwc:scientificName": "Trochammina globigeriniformis var. altiformis",
+     "idigbio:uuid": "2e816de2-6eee-4e8c-9f6b-13434a44b787",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m36a6ee9c9-e466-46c0-b870-26a77e5b1da8"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=10717715&h=1920"
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:11:56-05:00",
+  "snapshot": "https://web.archive.org/web/20260729041546/https://portal.idigbio.org/portal/mediarecords/2e816de2-6eee-4e8c-9f6b-13434a44b787",
+  "snapshot_nota": "instantánea solicitada en esta verificación",
+  "obs_extra": [
+   "el ejemplar está etiquetado como «Trochammina globigeriniformis» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Trochamminopsis. Citar la imagen indicando ambas denominaciones"
+  ],
+  "taxon_fuente": {
+   "genero_api": "Trochamminopsis",
+   "nombre_vigente": "Trochammina globigeriniformis var. altiformis",
+   "etiqueta": "Trochammina globigeriniformis var. altiformis",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  },
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/2e816de2-6eee-4e8c-9f6b-13434a44b787",
+  "vistas_requeridas": 3,
+  "vistas_clase": "trocoespiral",
+  "vistas_estado": "sin_remedio",
+  "nota_vistas": "vista única; una forma trocoespiral se documenta idealmente con 3 vistas. no hay material libre para reunir 3 vistas: 1 alternativas revisadas"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Trochamminopsis",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10717715&h=1920",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/2e816de2-6eee-4e8c-9f6b-13434a44b787",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Trochamminopsis",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10717716&h=1919",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/04b4176d-41e7-423c-be8a-db4455fab7b8",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ]
+}

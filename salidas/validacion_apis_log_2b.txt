@@ -1,0 +1,83 @@
+﻿
+==============================================================================
+A. SMITHSONIAN - buscar registros QUE SI TENGAN media
+==============================================================================
+clave usada: DEMO_KEY (limitada)
+  [q con filtro de media] rowCount=186 filas=20 con online_media=20
+  [q con unidad NMNHPALEO] rowCount=186 filas=20 con online_media=20
+  [q simple] rowCount=892 filas=20 con online_media=0
+
+  consulta que funciono: 'Uvigerina AND online_media_type:"Images"'
+  titulo: Uvigerina altacostata Cushman & Ellisor, 1939
+  mediaCount = 1
+
+--- JSON CRUDO: online_media.media[0] ---
+{
+ "id": "media:NMNH-Uvigerinaaltacostatacc25216holo",
+ "guid": "http://n2t.net/ark:/65665/m3fa960c42-91a2-45df-9d40-aaea47064170",
+ "type": "Images",
+ "idsId": "ark:/65665/m3fa960c4291a245df9d40aaea47064170",
+ "usage": {
+  "access": "CC0"
+ },
+ "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3fa960c4291a245df9d40aaea47064170",
+ "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3fa960c4291a245df9d40aaea47064170/90",
+ "altTextAccessibility": "",
+ "extDescrAccessibility": "",
+ "resources": [
+  {
+   "label": "High-resolution JPEG",
+   "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinaaltacostatacc25216holo.jpg",
+   "width": 1912,
+   "height": 2552,
+   "dimensions": "1912x2552"
+  },
+  {
+   "label": "Screen Image",
+   "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinaaltacostatacc25216holo_screen"
+  },
+  {
+   "label": "Thumbnail Image",
+   "url": "https://ids.si.edu/ids/download?id=NMNH-Uvigerinaaltacostatacc25216holo_thumb"
+  }
+ ]
+}
+
+  media[].usage.access observados: ['CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0']
+  metadata_usage.access observados: ['CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0', 'CC0']
+
+  >> DISTINCION CRITICA: metadata_usage.access es la licencia del REGISTRO; media[].usage.access es la de la IMAGEN. Solo vale la segunda.
+
+==============================================================================
+B. EUROPE PMC - bloque <license> crudo y como sacar la version
+==============================================================================
+
+  --- PMC12672564 | license del search = 'cc by' ---
+  --- <permissions> CRUDO ---
+  <permissions><copyright-statement>© The Author(s) 2025</copyright-statement><license><license-p><bold>Open Access</bold> This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://creativecommons.org/licenses/by/4.0/" ext-link-type="uri">http://creativecommons.org/licenses/by/4.0/</ext-link>.</license-p></license></permissions>
+  atributos del tag <license>: ''
+  URLs creativecommons.org en el XML: ['http://creativecommons.org/licenses/by/4.0/', 'https://creativecommons.org/licenses/by/4.0/']
+
+  --- PMC12528459 | license del search = 'cc by' ---
+  --- <permissions> CRUDO ---
+  <permissions><copyright-statement>© The Author(s) 2025</copyright-statement><copyright-year>2025</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p><bold>Open Access</bold> This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link>.</license-p></license></permissions>
+  atributos del tag <license>: ''
+  URLs creativecommons.org en el XML: ['http://creativecommons.org/licenses/by/4.0/', 'https://creativecommons.org/licenses/by/4.0/']
+
+  --- PMC11671011 | license del search = 'cc by' ---
+  --- <permissions> CRUDO ---
+  <permissions><copyright-statement>© 2024 Zanola et al</copyright-statement><copyright-year>2024</copyright-year><copyright-holder>Zanola et al</copyright-holder><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article distributed under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution License</ext-link>, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.</license-p></license></permissions>
+  atributos del tag <license>: ''
+  URLs creativecommons.org en el XML: ['https://creativecommons.org/licenses/by/4.0/']
+
+==============================================================================
+C. PANGAEA - OAI-PMH sobre un DOI REAL de la busqueda de Uvigerina
+==============================================================================
+  DOIs devueltos por la busqueda: ['doi:10.1594/PANGAEA.983373', 'doi:10.1594/PANGAEA.683832', 'doi:10.1594/PANGAEA.54708', 'doi:10.1594/PANGAEA.995651', 'doi:10.1594/PANGAEA.811790']
+
+  --- 10.1594/PANGAEA.983373 ---
+  --- <rightsList> CRUDO ---
+  <rightsList><rights rightsURI="https://creativecommons.org/licenses/by/4.0/" schemeURI="https://spdx.org/licenses/" rightsIdentifierScheme="SPDX" rightsIdentifier="CC-BY-4.0">Creative Commons Attribution 4.0 International</rights></rightsList>
+  rightsURI: ['https://creativecommons.org/licenses/by/4.0/']
+
+  >> La licencia PANGAEA es del DATASET. Requiere 2 pasos: buscar -> OAI GetRecord por DOI.

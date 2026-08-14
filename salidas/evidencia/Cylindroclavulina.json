@@ -1,0 +1,90 @@
+{
+ "genero": "Cylindroclavulina",
+ "fecha_verificacion": "2026-07-29T23:43:33-05:00",
+ "elegido": {
+  "genero": "Cylindroclavulina",
+  "nombre_buscado": "Cylindroclavulina",
+  "especie": "Cylindroclavulina bradyi",
+  "fuente": "Zenodo",
+  "institucion": "Zenodo",
+  "url_imagen": "https://zenodo.org/api/records/13161466/files/figure.png/content",
+  "url_pagina": "https://zenodo.org/records/13161466",
+  "titulo": "Plate 1. 1 in Three new records of recent benthic Foraminifera from Korea",
+  "autor": "Lee, Somin Lee and Wonchoel",
+  "descripcion": "Plate 1. 1. (a-d) Ammobaculites formosensis Nakamura, 1937; 1a. SEM image, side view; 1b. Digital camera image, side view; 1c. Frontal view; 1d. Apertural side view. 2. (a-d) Cylindroclavulina bradyi (Cushman, 1911); 2a-b. Side view; 2c-d. Apertural side view. 3. (a-d) Saracenaria hannoverana (Franke, 1936); 3a. Side view; 3b. Ventral view; 3c. Dorsal view; 3d. Apertural side view.",
+  "lic_texto": "cc-by-4.0",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "2019",
+  "_crudo": {
+   "id": 13161466,
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "title": "Plate 1. 1 in Three new records of recent benthic Foraminifera from Korea",
+   "creators": [
+    {
+     "name": "Lee, Somin Lee and Wonchoel",
+     "affiliation": null
+    }
+   ],
+   "file": "figure.png"
+  },
+  "lic_id": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 2,
+  "requiere_atribucion": "Si",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 1,
+  "tipo_imagen": "MEB / SEM",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:40-05:00",
+  "snapshot": "http://web.archive.org/web/20250809170103/https://zenodo.org/records/13161466",
+  "snapshot_nota": "instantánea previa de 20250809170103",
+  "url_licencia_api": "https://zenodo.org/api/records/13161466"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Cylindroclavulina",
+   "especie": "Cylindroclavulina bradyi",
+   "url_imagen": "https://zenodo.org/api/records/13161466/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13161466",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Cylindroclavulina",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10808945&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/af37495a-c640-47c3-8c28-3ff0eaef4c88",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "correcciones": [
+  {
+   "fecha": "2026-07-30T12:09:08-05:00",
+   "motivo": "se corrigió la página fuente para que declare la licencia de la imagen (paso 18b)",
+   "campos": {
+    "url_licencia_api": {
+     "antes": null,
+     "ahora": "https://zenodo.org/api/records/13161466"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,357 @@
+{
+ "genero": "Hormosinoides",
+ "fecha_verificacion": "2026-07-29T23:43:33-05:00",
+ "elegido": {
+  "genero": "Hormosinoides",
+  "nombre_buscado": "Hormosinoides",
+  "especie": "Hormosinoides",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=10955253&h=2000",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/ead25ddc-7ebb-48f0-82ee-2d99ec6845cd",
+  "titulo": "Reophax nodulosus var. hormosinoides USNM PP 13240 holotype",
+  "autor": "Loren Petruny",
+  "descripcion": "Reophax nodulosus var. hormosinoides USNM PP 13240 holotype",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 1500,
+  "alto": 2000,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "ead25ddc-7ebb-48f0-82ee-2d99ec6845cd",
+   "type": "mediarecords",
+   "etag": "ce7cb6ccd42efafea17be17ff62ff8d6f6f2b51f",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "1920",
+    "dc:creator": "Loren Petruny",
+    "dc:type": "image",
+    "dcterms:title": "Reophax nodulosus var. hormosinoides USNM PP 13240 holotype",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/3c2cdd50f-196c-4eb2-a3fe-37884030c13e",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m3792dcba3-8c29-4c53-887f-dfa019065b6c",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Reophax nodulosus var. hormosinoides USNM PP 13240 holotype",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10955253&h=2000",
+    "exif:PixelYDimension": "2560",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Reophax nodulosus hormosinoides",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 2560,
+    "uuid": "ead25ddc-7ebb-48f0-82ee-2d99ec6845cd",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 1920,
+    "records": [
+     "88796614-37ee-4b6d-ae49-e70ff2077b13"
+    ],
+    "etag": "ce7cb6ccd42efafea17be17ff62ff8d6f6f2b51f",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "2560",
+     "coreid": "http://n2t.net/ark:/65665/3c2cdd50f-196c-4eb2-a3fe-37884030c13e",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3792dcba3-8c29-4c53-887f-dfa019065b6c",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3792dcba3-8c29-4c53-887f-dfa019065b6c"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Reophax nodulosus var. hormosinoides USNM PP 13240 holotype",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Loren Petruny",
+     "dcterms:title": "Reophax nodulosus var. hormosinoides USNM PP 13240 holotype",
+     "exif:PixelXDimension": "1920",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "88796614-37ee-4b6d-ae49-e70ff2077b13"
+      ]
+     },
+     "idigbio:etag": "ce7cb6ccd42efafea17be17ff62ff8d6f6f2b51f",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10955253&h=2000",
+     "dwc:scientificName": "Reophax nodulosus hormosinoides",
+     "idigbio:uuid": "ead25ddc-7ebb-48f0-82ee-2d99ec6845cd",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3792dcba3-8c29-4c53-887f-dfa019065b6c"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=10955253&h=2000"
+   },
+   "attribution": {
+    "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "name": "NMNH Paleobiology Specimen Records (USNM)",
+    "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+    "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+    "url": "http://collections.nmnh.si.edu/search/paleo/",
+    "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+    "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+    "contacts": [
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics Office",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Holly",
+      "last_name": "Little",
+      "role": "Collections Management",
+      "email": "littleh@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     }
+    ],
+    "data_rights": "CC0",
+    "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+    "totalCount": 743561
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (1920x2560) en https://ids.si.edu/ids/download?id=NMNH-ReophaxnodulosushormosinoidesPP13240holo.tif",
+  "fecha_verificacion": "2026-07-30T20:42:09-05:00",
+  "snapshot_nota": "pendiente de archivar",
+  "ark_coleccion": "http://n2t.net/ark:/65665/3c2cdd50f-196c-4eb2-a3fe-37884030c13e",
+  "url_pagina_anterior": "http://n2t.net/ark:/65665/3c2cdd50f-196c-4eb2-a3fe-37884030c13e",
+  "licencia_visible_en": "https://www.si.edu/object/nmnhpaleobiology_3153656",
+  "licencia_prueba": "sólo API",
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/ead25ddc-7ebb-48f0-82ee-2d99ec6845cd",
+  "snapshot": "",
+  "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-ReophaxnodulosushormosinoidesPP13240holo.tif",
+  "_crudo_smithsonian": {
+   "id": "ld1-1643414855765-1643414879605-2",
+   "title": "Reophax nodulosus hormosinoides Cushman, 1921",
+   "media": {
+    "id": "media:NMNH-ReophaxnodulosushormosinoidesPP13240holo",
+    "guid": "http://n2t.net/ark:/65665/m3792dcba3-8c29-4c53-887f-dfa019065b6c",
+    "type": "Images",
+    "idsId": "ark:/65665/m3792dcba38c294c53887fdfa019065b6c",
+    "usage": {
+     "access": "CC0"
+    },
+    "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3792dcba38c294c53887fdfa019065b6c",
+    "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3792dcba38c294c53887fdfa019065b6c/90",
+    "altTextAccessibility": "",
+    "extDescrAccessibility": "",
+    "resources": [
+     {
+      "label": "High-resolution TIFF",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-ReophaxnodulosushormosinoidesPP13240holo.tif",
+      "width": 1920,
+      "height": 2560,
+      "dimensions": "1920x2560"
+     },
+     {
+      "label": "High-resolution JPEG",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-ReophaxnodulosushormosinoidesPP13240holo.jpg",
+      "width": 1920,
+      "height": 2560,
+      "dimensions": "1920x2560"
+     },
+     {
+      "label": "Screen Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-ReophaxnodulosushormosinoidesPP13240holo_screen"
+     },
+     {
+      "label": "Thumbnail Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-ReophaxnodulosushormosinoidesPP13240holo_thumb"
+     }
+    ]
+   },
+   "metadata_usage": {
+    "access": "CC0"
+   }
+  }
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Hormosinoides",
+   "especie": "Hormosinoides",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-ReophaxnodulosushormosinoidesPP13240holo.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3c2cdd50f-196c-4eb2-a3fe-37884030c13e",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "correcciones": [
+  {
+   "fecha": "2026-07-30T12:09:08-05:00",
+   "motivo": "se corrigió la página fuente para que declare la licencia de la imagen (paso 18b)",
+   "campos": {
+    "url_pagina": {
+     "antes": "http://n2t.net/ark:/65665/3c2cdd50f-196c-4eb2-a3fe-37884030c13e",
+     "ahora": "https://www.si.edu/object/nmnhpaleobiology_3153656"
+    },
+    "snapshot_nota": {
+     "antes": "pendiente de archivar (ejecutar paso5b_archivar.py)",
+     "ahora": "no se pudo archivar la ficha (HTTP 520); la licencia consta en la respuesta cruda de la API: media[].usage.access = CC0"
+    },
+    "ark_coleccion": {
+     "antes": null,
+     "ahora": "http://n2t.net/ark:/65665/3c2cdd50f-196c-4eb2-a3fe-37884030c13e"
+    },
+    "url_pagina_anterior": {
+     "antes": null,
+     "ahora": "http://n2t.net/ark:/65665/3c2cdd50f-196c-4eb2-a3fe-37884030c13e"
+    },
+    "licencia_visible_en": {
+     "antes": null,
+     "ahora": "https://www.si.edu/object/nmnhpaleobiology_3153656"
+    },
+    "licencia_prueba": {
+     "antes": null,
+     "ahora": "sólo API"
+    },
+    "url_licencia_api": {
+     "antes": null,
+     "ahora": "https://api.si.edu/openaccess/api/v1.0/content/ld1-1643414855765-1643414879605-2"
+    }
+   }
+  },
+  {
+   "fecha": "2026-07-30T20:42:35-05:00",
+   "motivo": "se corrigió la página fuente para que declare la licencia de la imagen (paso 18b)",
+   "campos": {
+    "url_pagina": {
+     "antes": "https://www.si.edu/object/nmnhpaleobiology_3153656",
+     "ahora": "https://portal.idigbio.org/portal/mediarecords/ead25ddc-7ebb-48f0-82ee-2d99ec6845cd"
+    },
+    "snapshot": {
+     "antes": null,
+     "ahora": ""
+    },
+    "snapshot_nota": {
+     "antes": "no se pudo archivar la ficha (HTTP 520); la licencia consta en la respuesta cruda de la API: media[].usage.access = CC0",
+     "ahora": "pendiente de archivar"
+    },
+    "url_licencia_api": {
+     "antes": "https://api.si.edu/openaccess/api/v1.0/content/ld1-1643414855765-1643414879605-2",
+     "ahora": "https://search.idigbio.org/v2/view/mediarecords/ead25ddc-7ebb-48f0-82ee-2d99ec6845cd"
+    },
+    "fecha_verificacion": {
+     "antes": "2026-07-29T00:12:41-05:00",
+     "ahora": "2026-07-30T20:42:09-05:00"
+    }
+   }
+  },
+  {
+   "fecha": "2026-07-30T20:43:23-05:00",
+   "motivo": "la selección cambió después de escribir esta evidencia; se sincronizan los campos afectados",
+   "campos": {
+    "url_imagen": {
+     "antes": "https://ids.si.edu/ids/download?id=NMNH-ReophaxnodulosushormosinoidesPP13240holo.tif",
+     "ahora": "https://collections.nmnh.si.edu/media/?i=10955253&h=2000"
+    },
+    "fuente": {
+     "antes": "Smithsonian Open Access",
+     "ahora": "iDigBio"
+    },
+    "institucion": {
+     "antes": "NMNH - Paleobiology Dept.",
+     "ahora": "Smithsonian Institution, NMNH, Paleobiology"
+    },
+    "autor": {
+     "antes": "NMNH - Paleobiology Dept.",
+     "ahora": "Loren Petruny"
+    },
+    "titulo": {
+     "antes": "Reophax nodulosus hormosinoides Cushman, 1921",
+     "ahora": "Reophax nodulosus var. hormosinoides USNM PP 13240 holotype"
+    },
+    "descripcion": {
+     "antes": "",
+     "ahora": "Reophax nodulosus var. hormosinoides USNM PP 13240 holotype"
+    },
+    "ancho": {
+     "antes": 1920,
+     "ahora": 1500
+    },
+    "alto": {
+     "antes": 2560,
+     "ahora": 2000
+    },
+    "lic_texto": {
+     "antes": "CC0",
+     "ahora": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "notas": {
+     "antes": "",
+     "ahora": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (1920x2560) en https://ids.si.edu/ids/download?id=NMNH-ReophaxnodulosushormosinoidesPP13240holo.tif"
+    },
+    "url_imagen_smithsonian": {
+     "antes": null,
+     "ahora": "https://ids.si.edu/ids/download?id=NMNH-ReophaxnodulosushormosinoidesPP13240holo.tif"
+    },
+    "_crudo": {
+     "antes": "(respuesta cruda anterior)",
+     "ahora": "(respuesta cruda nueva)"
+    },
+    "_crudo_smithsonian": {
+     "antes": "(respuesta cruda anterior)",
+     "ahora": "(respuesta cruda nueva)"
+    }
+   }
+  }
+ ]
+}

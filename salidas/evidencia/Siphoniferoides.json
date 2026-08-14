@@ -1,0 +1,60 @@
+{
+ "genero": "Siphoniferoides",
+ "fecha_verificacion": "2026-07-29T22:57:34-05:00",
+ "elegido": {
+  "genero": "Siphoniferoides",
+  "nombre_buscado": "Siphoniferoides",
+  "especie": "Siphoniferoides siphonifer",
+  "fuente": "Europe PMC (PMC OA)",
+  "institucion": "",
+  "url_imagen": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7e3a/10776231/b0b1ac36db4e/rsos230997f06.jpg",
+  "url_pagina": "https://europepmc.org/article/PMC/PMC10776231",
+  "titulo": "Plate 3. - Shallow water foraminifera from Niue and Beveridge Reef (South Pacific): insights into ecological significance and ecosystem integrity.",
+  "autor": "Oron S, Friedlander AM, Sala E, Goodman-Tchernov BN.",
+  "descripcion": "Plate 3. 1,2 Anomalinulla sp.; 3 Glabratellina kermadecensis Hayward, Grenfell, Reid & Hayward, 1999; 4,5 Globigerinoides ruber (d'Orbigny, 1839); 6 Nonionoides sp.; 7–9 Homotrema rubrum (Lamarck, 1816); 21,22 Kuremsia papillate (Heron-Allen & Earland, 1928); 10,11 Chrysalidinella fijiensis Cushman, 1945; 12,13 Fijiella simplex (Cushman, 1929); 20 Reussella spinulosa (Reuss, 1850); 14–19 Neoconorbina tuberocapitata (Chapman, 1900); 23–26 Rosalina orientalis (Cushman, 1925); 27 Siphogenerina raphanus (Parker & Jones, 1865); 28,29 Siphoniferoides siphonifer (Brady, 1881); 30,31 Sahulia kerimbaensis (Said, 1949); 32 Sahulia lutzei Langer, 1992; 33 Sahulia conica ? (d'Orbigny, 1839); 34,35 Textularia semialata ? Cushman, 1913; 36 Sigmomorphina ? sp.; 37 Cornuspira ? sp.; 38,39 Cornuspira sp. 1.",
+  "lic_texto": "https://creativecommons.org/licenses/by/4.0/",
+  "ancho": "1654",
+  "alto": "2232",
+  "anio_obra": "2024",
+  "_crudo": {
+   "pmcid": "PMC10776231",
+   "doi": "10.1098/rsos.230997",
+   "license_buscador": "cc by",
+   "permissions": "© 2024 The Authors. Published by the Royal Society under the terms of the Creative Commons Attribution License http://creativecommons.org/licenses/by/4.0/ , which permits unrestricted use, provided the original author and source are credited.",
+   "journal": null,
+   "fichero_figura": "rsos230997f06.jpg",
+   "dimensiones_declaradas": "1654x2232",
+   "pie_figura": "Plate 3. 1,2 Anomalinulla sp.; 3 Glabratellina kermadecensis Hayward, Grenfell, Reid & Hayward, 1999; 4,5 Globigerinoides ruber (d'Orbigny, 1839); 6 Nonionoides sp.; 7–9 Homotrema rubrum (Lamarck, 1816); 21,22 Kuremsia papillate (Heron-Allen & Earland, 1928); 10,11 Chrysalidinella fijiensis Cushman, 1945; 12,13 Fijiella simplex (Cushman, 1929); 20 Reussella spinulosa (Reuss, 1850); 14–19 Neoconorbina tuberocapitata (Chapman, 1900); 23–26 Rosalina orientalis (Cushman, 1925); 27 Siphogenerina raphanus (Parker & Jones, 1865); 28,29 Siphoniferoides siphonifer (Brady, 1881); 30,31 Sahulia kerimbaensis (Said, 1949); 32 Sahulia lutzei Langer, 1992; 33 Sahulia conica ? (d'Orbigny, 1839); 34,35 Textularia semialata ? Cushman, 1913; 36 Sigmomorphina ? sp.; 37 Cornuspira ? sp.; 38,39 Cornuspira sp. 1."
+  },
+  "lic_id": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 2,
+  "requiere_atribucion": "Si",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:50-05:00"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Europe PMC (PMC OA)",
+   "nombre_buscado": "Siphoniferoides",
+   "especie": "Siphoniferoides siphonifer",
+   "url_imagen": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7e3a/10776231/b0b1ac36db4e/rsos230997f06.jpg",
+   "url_pagina": "https://europepmc.org/article/PMC/PMC10776231",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ]
+}

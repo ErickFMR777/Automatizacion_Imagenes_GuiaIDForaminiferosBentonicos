@@ -1,0 +1,526 @@
+{
+ "status": 200,
+ "responseCode": 1,
+ "response": {
+  "rows": [
+   {
+    "id": "ld1-1643414855765-1643414873738-1",
+    "title": "Uvigerina jacksoneneis Cushman, 1925",
+    "unitCode": "NMNHPALEO",
+    "type": "edanmdm",
+    "url": "edanmdm:nmnhpaleobiology_3143314",
+    "content": {
+     "freetext": {
+      "notes": [
+       {
+        "label": "Record Last Modified",
+        "content": "29 Jul 2022"
+       }
+      ],
+      "setName": [
+       {
+        "label": "See more items in",
+        "content": "Paleogeneral"
+       },
+       {
+        "label": "See more items in",
+        "content": "Types: Foraminifera"
+       },
+       {
+        "label": "See more items in",
+        "content": "Foraminiferida Primary Type Microslides"
+       },
+       {
+        "label": "See more items in",
+        "content": "Paleobiology"
+       }
+      ],
+      "publisher": [
+       {
+        "label": "Published Name",
+        "content": "Uvigerina jacksoneneis Cushman, 1925"
+       }
+      ],
+      "dataSource": [
+       {
+        "label": "Data Source",
+        "content": "NMNH - Paleobiology Dept."
+       }
+      ],
+      "identifier": [
+       {
+        "label": "USNM Number",
+        "content": "CC36884"
+       }
+      ],
+      "taxonomicName": [
+       {
+        "label": "Taxonomy",
+        "content": "Chromista Foraminifera Globothalamea Rotaliida Uvigerinidae"
+       }
+      ]
+     },
+     "indexedStructured": {
+      "topic": [
+       "Paleogeneral",
+       "Globothalamea"
+      ],
+      "tax_class": [
+       "Globothalamea"
+      ],
+      "tax_order": [
+       "Rotaliida"
+      ],
+      "tax_family": [
+       "Uvigerinidae"
+      ],
+      "tax_phylum": [
+       "Foraminifera"
+      ],
+      "tax_kingdom": [
+       "Chromista"
+      ],
+      "scientific_name": [
+       "Uvigerina jacksoneneis Cushman, 1925"
+      ]
+     },
+     "descriptiveNonRepeating": {
+      "guid": "http://n2t.net/ark:/65665/3b4a819f9-ea46-4745-b8fd-701cd2a44b5c",
+      "title": {
+       "label": "title",
+       "content": "Uvigerina jacksoneneis Cushman, 1925"
+      },
+      "record_ID": "nmnhpaleobiology_3143314",
+      "unit_code": "NMNHPALEO",
+      "title_sort": "UVIGERINA JACKSONENEIS CUSHMAN 1925",
+      "data_source": "NMNH - Paleobiology Dept.",
+      "record_link": "http://n2t.net/ark:/65665/3b4a819f9-ea46-4745-b8fd-701cd2a44b5c",
+      "metadata_usage": {
+       "access": "CC0"
+      }
+     }
+    },
+    "hash": "111cae9af6fa10b3195c6ea39fddaded20f54238",
+    "docSignature": "78486a4ccf8e924672042239727ae761",
+    "timestamp": "1663786884",
+    "lastTimeUpdated": "1705438735",
+    "version": "1705405780"
+   },
+   {
+    "id": "ld1-1643414855765-1643414873545-0",
+    "title": "Uvigerina compressa Cushman, 1941",
+    "unitCode": "NMNHPALEO",
+    "type": "edanmdm",
+    "url": "edanmdm:nmnhpaleobiology_3141763",
+    "content": {
+     "freetext": {
+      "notes": [
+       {
+        "label": "Record Last Modified",
+        "content": "29 Jul 2022"
+       }
+      ],
+      "setName": [
+       {
+        "label": "See more items in",
+        "content": "Paleogeneral"
+       },
+       {
+        "label": "See more items in",
+        "content": "Types: Foraminifera"
+       },
+       {
+        "label": "See more items in",
+        "content": "Foraminiferida Primary Type Microslides"
+       },
+       {
+        "label": "See more items in",
+        "content": "Paleobiology"
+       }
+      ],
+      "publisher": [
+       {
+        "label": "Published Name",
+        "content": "Uvigerina compressa Cushman, 1941"
+       }
+      ],
+      "dataSource": [
+       {
+        "label": "Data Source",
+        "content": "NMNH - Paleobiology Dept."
+       }
+      ],
+      "identifier": [
+       {
+        "label": "USNM Number",
+        "content": "CC2320"
+       }
+      ],
+      "taxonomicName": [
+       {
+        "label": "Taxonomy",
+        "content": "Chromista Foraminifera Globothalamea Rotaliida Uvigerinidae"
+       }
+      ]
+     },
+     "indexedStructured": {
+      "topic": [
+       "Paleogeneral",
+       "Globothalamea"
+      ],
+      "tax_class": [
+       "Globothalamea"
+      ],
+      "tax_order": [
+       "Rotaliida"
+      ],
+      "tax_family": [
+       "Uvigerinidae"
+      ],
+      "tax_phylum": [
+       "Foraminifera"
+      ],
+      "tax_kingdom": [
+       "Chromista"
+      ],
+      "scientific_name": [
+       "Uvigerina compressa Cushman, 1941"
+      ]
+     },
+     "descriptiveNonRepeating": {
+      "guid": "http://n2t.net/ark:/65665/3440a352f-9b7b-4ea7-9796-89c6be035183",
+      "title": {
+       "label": "title",
+       "content": "Uvigerina compressa Cushman, 1941"
+      },
+      "record_ID": "nmnhpaleobiology_3141763",
+      "unit_code": "NMNHPALEO",
+      "title_sort": "UVIGERINA COMPRESSA CUSHMAN 1941",
+      "data_source": "NMNH - Paleobiology Dept.",
+      "record_link": "http://n2t.net/ark:/65665/3440a352f-9b7b-4ea7-9796-89c6be035183",
+      "metadata_usage": {
+       "access": "CC0"
+      }
+     }
+    },
+    "hash": "a76366d9e5f408a9cfc40a28f65d85f74c9af072",
+    "docSignature": "379b24ea7bc05efb8e9dde6511b29715",
+    "timestamp": "1663786884",
+    "lastTimeUpdated": "1705438735",
+    "version": "1705405780"
+   },
+   {
+    "id": "ld1-1643414675818-1643414705681-2",
+    "title": "Uvigerina sp Todd",
+    "unitCode": "NMNHPALEO",
+    "type": "edanmdm",
+    "url": "edanmdm:nmnhpaleobiology_3267316",
+    "content": {
+     "freetext": {
+      "notes": [
+       {
+        "label": "Record Last Modified",
+        "content": "1 Dec 2014"
+       }
+      ],
+      "setName": [
+       {
+        "label": "See more items in",
+        "content": "Paleogeneral"
+       },
+       {
+        "label": "See more items in",
+        "content": "Types: Foraminifera"
+       },
+       {
+        "label": "See more items in",
+        "content": "Foraminiferida Secondary Type And Biologic Microslides"
+       },
+       {
+        "label": "See more items in",
+        "content": "Paleobiology"
+       }
+      ],
+      "publisher": [
+       {
+        "label": "Published Name",
+        "content": "Uvigerina sp Todd"
+       }
+      ],
+      "dataSource": [
+       {
+        "label": "Data Source",
+        "content": "NMNH - Paleobiology Dept."
+       }
+      ],
+      "identifier": [
+       {
+        "label": "USNM Number",
+        "content": "CC47607"
+       }
+      ],
+      "taxonomicName": [
+       {
+        "label": "Taxonomy",
+        "content": "Chromista Foraminifera Globothalamea Rotaliida Uvigerinidae"
+       }
+      ]
+     },
+     "indexedStructured": {
+      "topic": [
+       "Paleogeneral",
+       "Globothalamea"
+      ],
+      "tax_class": [
+       "Globothalamea"
+      ],
+      "tax_order": [
+       "Rotaliida"
+      ],
+      "tax_family": [
+       "Uvigerinidae"
+      ],
+      "tax_phylum": [
+       "Foraminifera"
+      ],
+      "tax_kingdom": [
+       "Chromista"
+      ],
+      "scientific_name": [
+       "Uvigerina sp Todd"
+      ]
+     },
+     "descriptiveNonRepeating": {
+      "guid": "http://n2t.net/ark:/65665/3794b119e-f51b-4e57-90fe-a335e635333d",
+      "title": {
+       "label": "title",
+       "content": "Uvigerina sp Todd"
+      },
+      "record_ID": "nmnhpaleobiology_3267316",
+      "unit_code": "NMNHPALEO",
+      "title_sort": "UVIGERINA SP TODD",
+      "data_source": "NMNH - Paleobiology Dept.",
+      "record_link": "http://n2t.net/ark:/65665/3794b119e-f51b-4e57-90fe-a335e635333d",
+      "metadata_usage": {
+       "access": "CC0"
+      }
+     }
+    },
+    "hash": "ab35b86a8f971f9d1df1b0b232effaed224792ba",
+    "docSignature": "dfac3d5aff35c9e89b58f396f38eff4d",
+    "timestamp": "1663783965",
+    "lastTimeUpdated": "1705439826",
+    "version": "1705406062"
+   },
+   {
+    "id": "ld1-1643414855765-1643414874409-2",
+    "title": "Uvigerina jacksoneneis Cushman, 1925",
+    "unitCode": "NMNHPALEO",
+    "type": "edanmdm",
+    "url": "edanmdm:nmnhpaleobiology_3143315",
+    "content": {
+     "freetext": {
+      "notes": [
+       {
+        "label": "Record Last Modified",
+        "content": "29 Jul 2022"
+       }
+      ],
+      "setName": [
+       {
+        "label": "See more items in",
+        "content": "Paleogeneral"
+       },
+       {
+        "label": "See more items in",
+        "content": "Types: Foraminifera"
+       },
+       {
+        "label": "See more items in",
+        "content": "Foraminiferida Primary Type Microslides"
+       },
+       {
+        "label": "See more items in",
+        "content": "Paleobiology"
+       }
+      ],
+      "publisher": [
+       {
+        "label": "Published Name",
+        "content": "Uvigerina jacksoneneis Cushman, 1925"
+       }
+      ],
+      "dataSource": [
+       {
+        "label": "Data Source",
+        "content": "NMNH - Paleobiology Dept."
+       }
+      ],
+      "identifier": [
+       {
+        "label": "USNM Number",
+        "content": "CC36886"
+       }
+      ],
+      "taxonomicName": [
+       {
+        "label": "Taxonomy",
+        "content": "Chromista Foraminifera Globothalamea Rotaliida Uvigerinidae"
+       }
+      ]
+     },
+     "indexedStructured": {
+      "topic": [
+       "Paleogeneral",
+       "Globothalamea"
+      ],
+      "tax_class": [
+       "Globothalamea"
+      ],
+      "tax_order": [
+       "Rotaliida"
+      ],
+      "tax_family": [
+       "Uvigerinidae"
+      ],
+      "tax_phylum": [
+       "Foraminifera"
+      ],
+      "tax_kingdom": [
+       "Chromista"
+      ],
+      "scientific_name": [
+       "Uvigerina jacksoneneis Cushman, 1925"
+      ]
+     },
+     "descriptiveNonRepeating": {
+      "guid": "http://n2t.net/ark:/65665/377b35e5e-ec87-4e57-a1c1-dc54b854cc05",
+      "title": {
+       "label": "title",
+       "content": "Uvigerina jacksoneneis Cushman, 1925"
+      },
+      "record_ID": "nmnhpaleobiology_3143315",
+      "unit_code": "NMNHPALEO",
+      "title_sort": "UVIGERINA JACKSONENEIS CUSHMAN 1925",
+      "data_source": "NMNH - Paleobiology Dept.",
+      "record_link": "http://n2t.net/ark:/65665/377b35e5e-ec87-4e57-a1c1-dc54b854cc05",
+      "metadata_usage": {
+       "access": "CC0"
+      }
+     }
+    },
+    "hash": "af621cb74630fb27ce23ec6f08ca9e41a8b132b8",
+    "docSignature": "3fabb08cb44bd732fc47045cc90d3ac7",
+    "timestamp": "1663786884",
+    "lastTimeUpdated": "1705438735",
+    "version": "1705405780"
+   },
+   {
+    "id": "ld1-1643414855765-1643414876047-0",
+    "title": "Uvigerina senticosa Cushman, 1927",
+    "unitCode": "NMNHPALEO",
+    "type": "edanmdm",
+    "url": "edanmdm:nmnhpaleobiology_3146820",
+    "content": {
+     "freetext": {
+      "notes": [
+       {
+        "label": "Record Last Modified",
+        "content": "29 Jul 2022"
+       }
+      ],
+      "setName": [
+       {
+        "label": "See more items in",
+        "content": "Paleogeneral"
+       },
+       {
+        "label": "See more items in",
+        "content": "Types: Foraminifera"
+       },
+       {
+        "label": "See more items in",
+        "content": "Foraminiferida Primary Type Microslides"
+       },
+       {
+        "label": "See more items in",
+        "content": "Paleobiology"
+       }
+      ],
+      "publisher": [
+       {
+        "label": "Published Name",
+        "content": "Uvigerina senticosa Cushman, 1927"
+       }
+      ],
+      "dataSource": [
+       {
+        "label": "Data Source",
+        "content": "NMNH - Paleobiology Dept."
+       }
+      ],
+      "identifier": [
+       {
+        "label": "USNM Number",
+        "content": "CC7161"
+       }
+      ],
+      "taxonomicName": [
+       {
+        "label": "Taxonomy",
+        "content": "Chromista Foraminifera Globothalamea Rotaliida Uvigerinidae"
+       }
+      ]
+     },
+     "indexedStructured": {
+      "topic": [
+       "Paleogeneral",
+       "Globothalamea"
+      ],
+      "tax_class": [
+       "Globothalamea"
+      ],
+      "tax_order": [
+       "Rotaliida"
+      ],
+      "tax_family": [
+       "Uvigerinidae"
+      ],
+      "tax_phylum": [
+       "Foraminifera"
+      ],
+      "tax_kingdom": [
+       "Chromista"
+      ],
+      "scientific_name": [
+       "Uvigerina senticosa Cushman, 1927"
+      ]
+     },
+     "descriptiveNonRepeating": {
+      "guid": "http://n2t.net/ark:/65665/3ae25cbd1-5208-4da5-8910-8109a73e6a51",
+      "title": {
+       "label": "title",
+       "content": "Uvigerina senticosa Cushman, 1927"
+      },
+      "record_ID": "nmnhpaleobiology_3146820",
+      "unit_code": "NMNHPALEO",
+      "title_sort": "UVIGERINA SENTICOSA CUSHMAN 1927",
+      "data_source": "NMNH - Paleobiology Dept.",
+      "record_link": "http://n2t.net/ark:/65665/3ae25cbd1-5208-4da5-8910-8109a73e6a51",
+      "metadata_usage": {
+       "access": "CC0"
+      }
+     }
+    },
+    "hash": "55fb86d5024b1215170b509d000fc357a5300467",
+    "docSignature": "271a12804dd1805363c9500ecc215182",
+    "timestamp": "1663786884",
+    "lastTimeUpdated": "1705438735",
+    "version": "1705405780"
+   }
+  ],
+  "facets": {},
+  "rowCount": 892,
+  "message": "content found"
+ }
+}

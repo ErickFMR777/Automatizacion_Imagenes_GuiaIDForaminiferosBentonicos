@@ -1,0 +1,90 @@
+{
+ "genero": "Affinetrina",
+ "fecha_verificacion": "2026-07-29T23:43:31-05:00",
+ "elegido": {
+  "genero": "Affinetrina",
+  "nombre_buscado": "Affinetrina",
+  "especie": "Affinetrina sp.",
+  "fuente": "Zenodo",
+  "institucion": "Zenodo",
+  "url_imagen": "https://zenodo.org/api/records/10111320/files/figure.png/content",
+  "url_pagina": "https://zenodo.org/records/10111320",
+  "titulo": "FIG. 14. — A-C in Les foraminifères benthiques des Faluns du Miocène moyen du Blésois (Loir-et-Cher) et de Mirebeau (Vienne) dans le Centre-Ouest de la France",
+  "autor": "Margerel, Jean-Pierre",
+  "descripcion": "FIG. 14. — A-C, Affinetrina sp., le Piziou TP 83 4; D-F, Sigmoilinita tschokrakensis (Gherke, 1938), le Piziou TP 861'; G-I, Tschokrakella sp., le Piziou TP 86 1'; J-L. Sinoloculina mayeriana d'Orbigny, 1846, le Piziou TP 83 1; M, N, Sigmoilopsis foeda (Reuss, 1850), le Piziou TP 835; O, Grigelis sp. A, le Piziou TP 831; P, Grigelis sp. B, le Piziou TP 831; Q, Laevidentalina sp. A, le Piziou TP 831; R, Laevidentalina sp. B, le Piziou T'P 832; S, Laevidentalina sp. C, le Piziou T'P 832; T, Nodosaria sp., le Piziou T'P 832; U, Pyramidulina sp., le Piziou TP 83 1; V, Plectofrondicularia digitalis",
+  "lic_texto": "cc-zero",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "2009",
+  "_crudo": {
+   "id": 10111320,
+   "license": {
+    "id": "cc-zero"
+   },
+   "title": "FIG. 14. — A-C in Les foraminifères benthiques des Faluns du Miocène moyen du Blésois (Loir-et-Cher) et de Mirebeau (Vienne) dans le Centre-Ouest de la France",
+   "creators": [
+    {
+     "name": "Margerel, Jean-Pierre",
+     "affiliation": "Université de Provence, EA 4229 Laboratoire de Géologie des Systèmes et des Réservoirs carbonatés, Centre Saint-Charles, case 67, 4 place Victor-Hugo, F-13331 Marseille cedex 03 (France) jeanpierre.margerel@sfr.fr , ."
+    }
+   ],
+   "file": "figure.png"
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:03-05:00",
+  "snapshot": "http://web.archive.org/web/20250325005615/https://zenodo.org/records/10111320",
+  "snapshot_nota": "instantánea previa de 20250325005615",
+  "url_licencia_api": "https://zenodo.org/api/records/10111320"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Affinetrina",
+   "especie": "Affinetrina sp.",
+   "url_imagen": "https://zenodo.org/api/records/10111320/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10111320",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Europe PMC (PMC OA)",
+   "nombre_buscado": "Affinetrina",
+   "especie": "Affinetrina gualtieriana",
+   "url_imagen": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1aa3/7144591/95f8497fc8f7/peerj-08-8839-g007.jpg",
+   "url_pagina": "https://europepmc.org/article/PMC/PMC7144591",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "correcciones": [
+  {
+   "fecha": "2026-07-30T12:09:07-05:00",
+   "motivo": "se corrigió la página fuente para que declare la licencia de la imagen (paso 18b)",
+   "campos": {
+    "url_licencia_api": {
+     "antes": null,
+     "ahora": "https://zenodo.org/api/records/10111320"
+    }
+   }
+  }
+ ]
+}

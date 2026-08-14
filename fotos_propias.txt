@@ -1,0 +1,77 @@
+# Generos con fotografia propia del autor.
+# Una por linea. Las lineas que empiezan por # se ignoran.
+Acervulina
+Adelosina
+Ammobaculites
+Amphistegina
+Archaias
+Articulina
+Bigenerina
+Bolivina
+Buccella
+Cancris
+Cassidulina
+Cibicides
+Cibicidoides
+Cyclorbiculina
+Cylindroclavulina
+Discorbinella
+Dorothia
+Eggerella
+Elphidium
+Eponides
+Favulina
+Fissurina
+Frondicularia
+Gaudryina
+Glandulina
+# 'Hazawaia' en la base original: errata por Hanzawaia, que si figura en la
+# lista de 321 generos (y ya tenia imagen de uso libre).
+Hanzawaia
+Heterostegina
+Hormosina
+Karreriella
+Laevipeneroplis
+Lagena
+Lagenammina
+Lenticulina
+Liebusella
+Lobatula
+Martinottiella
+Melonis
+Mesorotalia
+Miliolinella
+Nonionoides
+Peneroplis
+Planorbulina
+Planularia
+Planulina
+Poritextularia
+Pseudobiarritzina
+Pseudoclavulina
+Pseudogaudryina
+Pullenia
+Pyrgo
+Quinqueloculina
+Reophax
+Reussella
+Rosalina
+Sahulia
+Saracenaria
+Sigmoilopsis
+Siphonaperta
+Siphoniferoides
+Siphonina
+Siphotextularia
+Sorites
+Sphaerogypsina
+# 'Spirillina' no figura entre los 321 generos de la lista ni como sinonimo de
+# ninguno de ellos: queda fuera del alcance de este trabajo.
+Spirillina
+Spiroloculina
+Spirophthalmidium
+Spirosigmoilina
+Spirotextularia
+Textularia
+Textulariella
+Triloculina

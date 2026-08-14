@@ -1,0 +1,200 @@
+{
+ "genero": "Rhizammina",
+ "fecha_verificacion": "2026-07-29T23:43:31-05:00",
+ "elegido": {
+  "genero": "Rhizammina",
+  "nombre_buscado": "Rhizammina",
+  "especie": "Rhizammina indivisa",
+  "fuente": "Zenodo",
+  "institucion": "Zenodo",
+  "url_imagen": "https://zenodo.org/api/records/13343424/files/figure.png/content",
+  "url_pagina": "https://zenodo.org/records/13343424",
+  "titulo": "FIGURE 12 in Eocene/Oligocene deep-water agglutinated foraminifers (DWAF) assemblages from the Madonie Mountains (Sicily, Southern Italy)",
+  "autor": "Benedetti, A",
+  "descripcion": "FIGURE 12. Scanning electron micrographs of Astrorhizida (1-13) and Saccamminidae (14-15) foraminifers from the Caltavuturo Formation cropping out at Portella Colla. 1-2, Rhabdammina discreta Brady, 1884, PCs0 (1) and PC060618 (2). 3, Rhabdammina eocenica Cushman and Hanna, 1927, PC060601. 4-5, Psammosiphonella cylindrica (Glaessner, 1937), PC11 (4) and PCs0 (5). 6-7, Psammosiphonella linearis (Brady, 1879), PC060618 (6) and PC11 (7). 8, Bathysiphon sp., MM12. 9, Nothia excelsa (Grzybowski, 1898), PC060603. 10, Nothia robusta (Grzybowski, 1898) with Ammolagena clavata (Jones and Parker, 1860),",
+  "lic_texto": "cc-by-4.0",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "2017",
+  "_crudo": {
+   "id": 13343424,
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "title": "FIGURE 12 in Eocene/Oligocene deep-water agglutinated foraminifers (DWAF) assemblages from the Madonie Mountains (Sicily, Southern Italy)",
+   "creators": [
+    {
+     "name": "Benedetti, A",
+     "affiliation": null
+    }
+   ],
+   "file": "figure.png"
+  },
+  "lic_id": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 2,
+  "requiere_atribucion": "Si",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 1,
+  "tipo_imagen": "MEB / SEM",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:11:55-05:00",
+  "snapshot": "http://web.archive.org/web/20250725211127/https://zenodo.org/records/13343424",
+  "snapshot_nota": "instantánea previa de 20250725211127",
+  "url_licencia_api": "https://zenodo.org/api/records/13343424"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Rhizammina",
+   "especie": "Rhizammina indivisa",
+   "url_imagen": "https://zenodo.org/api/records/13343424/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13343424",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Rhizammina",
+   "especie": "Rhizammina sp.",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17167679&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/0649c754-5a0e-4acd-bcc1-74addb38cf3c",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Rhizammina",
+   "especie": "Rhizammina sp.",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17167684&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/eb1b2884-9810-4d6c-8104-70cd50a8ed3c",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Rhizammina",
+   "especie": "Rhizammina sp.",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17167685&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/48d9a1c0-6543-4289-a6e9-45acf63d0c7a",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Rhizammina",
+   "especie": "Rhizammina sp.",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17167686&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/3e7926db-87bd-469e-af37-86debfcf7153",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Rhizammina",
+   "especie": "Rhizammina sp.",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17167687&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/9b8da85f-9e0c-4342-a9bf-be539de95b9e",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Rhizammina",
+   "especie": "Rhizammina sp.",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17167688&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/efd60627-ef2c-4701-8feb-92cce31a050e",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Rhizammina",
+   "especie": "Rhizammina sp.",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17167689&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/f12cb4db-fc48-464d-b437-ad38de527c48",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Rhizammina",
+   "especie": "Rhizammina sp.",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17167690&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/857b2b77-a68d-4769-9afb-bb67cb021458",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Rhizammina",
+   "especie": "Rhizammina sp.",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17167691&h=1840",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/28797997-9ae7-4697-b25f-b3d0cee7a83b",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Rhizammina",
+   "especie": "Rhizammina sp.",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17167692&h=1840",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/0f9deb60-419d-4a9d-8d61-963410155a64",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Rhizammina",
+   "especie": "Rhizammina sp.",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17167693&h=1840",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/ca5c62e1-c130-46ad-92e5-db2aea949e08",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "correcciones": [
+  {
+   "fecha": "2026-07-30T12:09:07-05:00",
+   "motivo": "se corrigió la página fuente para que declare la licencia de la imagen (paso 18b)",
+   "campos": {
+    "url_licencia_api": {
+     "antes": null,
+     "ahora": "https://zenodo.org/api/records/13343424"
+    }
+   }
+  }
+ ]
+}

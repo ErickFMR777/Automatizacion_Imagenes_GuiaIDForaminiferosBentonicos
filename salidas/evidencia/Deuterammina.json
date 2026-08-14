@@ -1,0 +1,113 @@
+{
+ "genero": "Deuterammina",
+ "fecha_verificacion": "2026-07-29T23:33:49-05:00",
+ "elegido": {
+  "genero": "Deuterammina",
+  "nombre_buscado": "Deuterammina",
+  "especie": "Deuterammina eddystonensis",
+  "fuente": "Zenodo",
+  "institucion": "Zenodo",
+  "url_imagen": "https://zenodo.org/api/records/13305645/files/figure.png/content",
+  "url_pagina": "https://zenodo.org/records/13305645",
+  "titulo": "FIGURE 2 in Taxonomy, ecology and biogeographical trends of dominant benthic foraminifera species from an Atlantic-Mediterranean estuary (the Guadiana, southeast Portugal)",
+  "autor": "Camacho, S, Moura, D, Connor, S, Scott, DB, Boski, T",
+  "descripcion": "FIGURE 2. Scanning electron micrographs of the foraminifera specimens. Scale bar equals 100 µm. 1-3- Three different specimens of Polysaccammina ipohalina Scott, 1976b, illustrating the differences in size and form. In all specimens it is possible to see attached organic matter; 4-5- Polysaccammina hyperhalina Medioli, Scott, and Petrucci, 1983. 4- complete specimen of P. hyperhalina; 5- aperture view; 6- specimen with several side branches; 7-10- different sized specimens of Ammovertellina sp.; 11-14- various specimens of Reophax nana Rhumbler, 1913; 15-17- Leptohalysis scottii (Chaster, 1892",
+  "lic_texto": "cc-by-4.0",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "2015",
+  "_crudo": {
+   "id": 13305645,
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "title": "FIGURE 2 in Taxonomy, ecology and biogeographical trends of dominant benthic foraminifera species from an Atlantic-Mediterranean estuary (the Guadiana, southeast Portugal)",
+   "creators": [
+    {
+     "name": "Camacho, S",
+     "affiliation": null
+    },
+    {
+     "name": "Moura, D",
+     "affiliation": null
+    },
+    {
+     "name": "Connor, S",
+     "affiliation": null
+    },
+    {
+     "name": "Scott, DB",
+     "affiliation": null
+    },
+    {
+     "name": "Boski, T",
+     "affiliation": null
+    }
+   ],
+   "file": "figure.png"
+  },
+  "lic_id": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 2,
+  "requiere_atribucion": "Si",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 1,
+  "tipo_imagen": "MEB / SEM",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:00-05:00"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Deuterammina",
+   "especie": "Deuterammina eddystonensis",
+   "url_imagen": "https://zenodo.org/api/records/13305645/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13305645",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Deuterammina",
+   "especie": "",
+   "url_imagen": "https://medialib.naturalis.nl/file/id/RMNH.FOR.1184/format/large",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/734267a8-67c3-430b-a91b-919a850abbb1",
+   "lic_id": "CC0 1.0",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Deuterammina",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/b5e86a1c-07e2-43e2-a638-350637daacae",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/0c430fb9-d6a4-4997-977f-79d406028837",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Deuterammina",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/add03239-f37b-4e5d-a888-7ae8d1d37c17",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/c1c24dab-8c4a-48c1-8783-407c8e502a6e",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  }
+ ]
+}

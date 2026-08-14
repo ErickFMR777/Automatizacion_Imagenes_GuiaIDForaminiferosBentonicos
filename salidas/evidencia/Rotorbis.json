@@ -1,0 +1,174 @@
+{
+ "genero": "Rotorbis",
+ "fecha_verificacion": "2026-08-11T17:24:34-05:00",
+ "elegido": {
+  "genero": "Rotorbis",
+  "nombre_buscado": "Rotorbis",
+  "especie": "Discorbis mira",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=10918074&h=2000",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/ff73ee1d-52cd-4c41-948a-8b76b1094acf",
+  "titulo": "Discorbis mira USNM CC 15781 holotype",
+  "autor": "Kris Hooks",
+  "descripcion": "Discorbis mira USNM CC 15781 holotype",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 2246,
+  "alto": 3460,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "ff73ee1d-52cd-4c41-948a-8b76b1094acf",
+   "type": "mediarecords",
+   "etag": "531cca73411a6c8f6cd0b07b9c15886589dbf4ac",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "3460",
+    "dc:creator": "Kris Hooks",
+    "dc:type": "image",
+    "dcterms:title": "Discorbis mira USNM CC 15781 holotype",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/323bc0592-32b4-4c17-822c-833e0cfb9259",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m32649818c-c4ec-477f-b61b-a3b04a87140e",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Discorbis mira USNM CC 15781 holotype",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10918074&h=2000",
+    "exif:PixelYDimension": "2246",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Discorbis mira",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 2246,
+    "uuid": "ff73ee1d-52cd-4c41-948a-8b76b1094acf",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 3460,
+    "records": [
+     "2f3cb697-acee-4f35-a8db-c79f85a94284"
+    ],
+    "etag": "531cca73411a6c8f6cd0b07b9c15886589dbf4ac",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "2246",
+     "coreid": "http://n2t.net/ark:/65665/323bc0592-32b4-4c17-822c-833e0cfb9259",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m32649818c-c4ec-477f-b61b-a3b04a87140e",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m32649818c-c4ec-477f-b61b-a3b04a87140e"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Discorbis mira USNM CC 15781 holotype",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Kris Hooks",
+     "dcterms:title": "Discorbis mira USNM CC 15781 holotype",
+     "exif:PixelXDimension": "3460",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "2f3cb697-acee-4f35-a8db-c79f85a94284"
+      ]
+     },
+     "idigbio:etag": "531cca73411a6c8f6cd0b07b9c15886589dbf4ac",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10918074&h=2000",
+     "dwc:scientificName": "Discorbis mira",
+     "idigbio:uuid": "ff73ee1d-52cd-4c41-948a-8b76b1094acf",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m32649818c-c4ec-477f-b61b-a3b04a87140e"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=10918074&h=2000"
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:18-05:00",
+  "obs_extra": [
+   "el ejemplar está etiquetado como «Discorbis mira» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Rotorbis. Citar la imagen indicando ambas denominaciones"
+  ],
+  "taxon_fuente": {
+   "genero_api": "Rotorbis",
+   "nombre_vigente": "Discorbis mira",
+   "etiqueta": "Discorbis mira",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  },
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/ff73ee1d-52cd-4c41-948a-8b76b1094acf",
+  "vistas_requeridas": 3,
+  "vistas_clase": "trocoespiral",
+  "vistas_estado": "sin_remedio",
+  "nota_vistas": "vista única; una forma trocoespiral se documenta idealmente con 3 vistas. no hay material libre para reunir 3 vistas: 1 alternativas revisadas",
+  "especie_vigente": "Rotorbis auberii (d'Orbigny, 1839)",
+  "especie_etiqueta": "Discorbis mira Cushman, 1922",
+  "especie_autor": "(d'Orbigny, 1839)",
+  "especie_estado": "unaccepted",
+  "especie_nota": "el nombre de la etiqueta está unaccepted en WoRMS; la combinación vigente es «Rotorbis auberii (d'Orbigny, 1839)»"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Europe PMC (PMC OA)",
+   "nombre_buscado": "Rotorbis",
+   "especie": "Rotorbis",
+   "url_imagen": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4b9a/7721140/afe05d8845c9/pone.0243481.g013.jpg",
+   "url_pagina": "https://europepmc.org/article/PMC/PMC7721140",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Rotorbis",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10918074&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/ff73ee1d-52cd-4c41-948a-8b76b1094acf",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Rotorbis",
+   "especie": "Rotorbis auberi",
+   "url_imagen": "https://zenodo.org/api/records/13311158/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13311158",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ]
+}

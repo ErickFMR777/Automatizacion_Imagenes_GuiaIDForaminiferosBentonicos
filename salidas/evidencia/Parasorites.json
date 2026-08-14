@@ -1,0 +1,173 @@
+{
+ "genero": "Parasorites",
+ "fecha_verificacion": "2026-08-11T17:24:34-05:00",
+ "elegido": {
+  "genero": "Parasorites",
+  "nombre_buscado": "Parasorites",
+  "especie": "Parasorites orbitolitoides",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=12773929&h=1824",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/2c1e9168-ad0e-4270-8dff-077f729cbfe4",
+  "titulo": "Parasorites orbitolitoides monensis USNM PAL 241163 holotype",
+  "autor": "Jennifer Jett",
+  "descripcion": "Parasorites orbitolitoides monensis USNM PAL 241163 holotype",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 1824,
+  "alto": 1686,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "2c1e9168-ad0e-4270-8dff-077f729cbfe4",
+   "type": "mediarecords",
+   "etag": "f62ed34676858e6f1a16f939f41331d326bd9472",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "1686",
+    "dc:creator": "Jennifer Jett",
+    "dc:type": "image",
+    "dcterms:title": "Parasorites orbitolitoides monensis USNM PAL 241163 holotype",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/3ef54f6d0-e430-4c70-8146-5fdb1fb385b9",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m3646b7f03-cd18-451b-bbbe-253ff3a462db",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Parasorites orbitolitoides monensis USNM PAL 241163 holotype",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12773929&h=1824",
+    "exif:PixelYDimension": "1824",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Parasorites orbitolitoides monensis",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 1824,
+    "uuid": "2c1e9168-ad0e-4270-8dff-077f729cbfe4",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 1686,
+    "records": [
+     "37f1e0a8-10c6-43d6-aee3-2173236a2767"
+    ],
+    "etag": "f62ed34676858e6f1a16f939f41331d326bd9472",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "1824",
+     "coreid": "http://n2t.net/ark:/65665/3ef54f6d0-e430-4c70-8146-5fdb1fb385b9",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3646b7f03-cd18-451b-bbbe-253ff3a462db",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3646b7f03-cd18-451b-bbbe-253ff3a462db"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Parasorites orbitolitoides monensis USNM PAL 241163 holotype",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Jennifer Jett",
+     "dcterms:title": "Parasorites orbitolitoides monensis USNM PAL 241163 holotype",
+     "exif:PixelXDimension": "1686",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "37f1e0a8-10c6-43d6-aee3-2173236a2767"
+      ]
+     },
+     "idigbio:etag": "f62ed34676858e6f1a16f939f41331d326bd9472",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12773929&h=1824",
+     "dwc:scientificName": "Parasorites orbitolitoides monensis",
+     "idigbio:uuid": "2c1e9168-ad0e-4270-8dff-077f729cbfe4",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3646b7f03-cd18-451b-bbbe-253ff3a462db"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=12773929&h=1824"
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:03-05:00",
+  "snapshot_nota": "pendiente de archivar (ejecutar paso5b_archivar.py)",
+  "taxon_fuente": {
+   "genero_api": "Parasorites",
+   "nombre_vigente": "Parasorites orbitolitoides monensis",
+   "etiqueta": "Parasorites orbitolitoides monensis",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  },
+  "obs_extra": [],
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/2c1e9168-ad0e-4270-8dff-077f729cbfe4",
+  "vistas_requeridas": 2,
+  "vistas_clase": "planiespiral",
+  "vistas_estado": "sin_remedio",
+  "nota_vistas": "vista única; una forma planiespiral se documenta idealmente con 2 vistas. no hay material libre para reunir 2 vistas: 0 alternativas revisadas",
+  "especie_vigente": "Parasorites orbitolitoides (Hofker, 1930)",
+  "especie_etiqueta": "Parasorites orbitolitoides (Hofker, 1930)",
+  "especie_autor": "(Hofker, 1930)",
+  "especie_estado": "aceptado",
+  "especie_nota": ""
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Parasorites",
+   "especie": "Parasorites orbitolitoides",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=12773929&h=1824",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/2c1e9168-ad0e-4270-8dff-077f729cbfe4",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Parasorites",
+   "especie": "Parasorites orbitolitoides",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-ParasoritesorbitolitoidesmonensisPAL241163holo.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3ef54f6d0-e430-4c70-8146-5fdb1fb385b9",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Europe PMC (PMC OA)",
+   "nombre_buscado": "Parasorites",
+   "especie": "Parasorites orbitolitoides",
+   "url_imagen": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7e3a/10776231/0bfba83db34d/rsos230997f04.jpg",
+   "url_pagina": "https://europepmc.org/article/PMC/PMC10776231",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ]
+}

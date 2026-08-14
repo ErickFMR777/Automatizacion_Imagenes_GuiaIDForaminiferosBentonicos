@@ -1,0 +1,1784 @@
+{
+ "genero": "Thurammina",
+ "fecha_verificacion": "2026-08-12T14:57:18-05:00",
+ "elegido": {
+  "genero": "Thurammina",
+  "nombre_buscado": "Thurammina",
+  "especie": "Thurammina adamsi",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=16534240&h=2000",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/bbedb7b8-8976-417f-a0c5-790061aaef84",
+  "titulo": "USNM MO 641208 Thurammina adamsi paratype",
+  "autor": "Nicholas Drew",
+  "descripcion": "Fossil Foraminifera Specimen",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 2000,
+  "alto": 1422,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "bbedb7b8-8976-417f-a0c5-790061aaef84",
+   "type": "mediarecords",
+   "etag": "14d8f9f4f88e20b3819be7177b37652670cfd40f",
+   "data": {
+    "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "2880",
+    "dc:creator": "Nicholas Drew",
+    "dc:type": "image",
+    "dcterms:title": "USNM MO 641208 Thurammina adamsi paratype",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/3bede0187-780f-4520-8dee-a93e9045cd34",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m378a96747-e2a6-4d1b-820a-9efd556263af",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Fossil Foraminifera Specimen",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=16534240&h=2000",
+    "exif:PixelYDimension": "2048",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Thurammina adamsi",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 2048,
+    "uuid": "bbedb7b8-8976-417f-a0c5-790061aaef84",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 2880,
+    "records": [
+     "f5957f51-40d1-47b6-81cc-bd80c8182e95"
+    ],
+    "etag": "14d8f9f4f88e20b3819be7177b37652670cfd40f",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "2048",
+     "coreid": "http://n2t.net/ark:/65665/3bede0187-780f-4520-8dee-a93e9045cd34",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m378a96747-e2a6-4d1b-820a-9efd556263af",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m378a96747-e2a6-4d1b-820a-9efd556263af"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Fossil Foraminifera Specimen",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+     "dc:creator": "Nicholas Drew",
+     "dcterms:title": "USNM MO 641208 Thurammina adamsi paratype",
+     "exif:PixelXDimension": "2880",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "f5957f51-40d1-47b6-81cc-bd80c8182e95"
+      ]
+     },
+     "idigbio:etag": "14d8f9f4f88e20b3819be7177b37652670cfd40f",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=16534240&h=2000",
+     "dwc:scientificName": "Thurammina adamsi",
+     "idigbio:uuid": "bbedb7b8-8976-417f-a0c5-790061aaef84",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m378a96747-e2a6-4d1b-820a-9efd556263af"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=16534240&h=2000"
+   },
+   "attribution": {
+    "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "name": "NMNH Paleobiology Specimen Records (USNM)",
+    "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+    "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+    "url": "http://collections.nmnh.si.edu/search/paleo/",
+    "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+    "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+    "contacts": [
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics Office",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Holly",
+      "last_name": "Little",
+      "role": "Collections Management",
+      "email": "littleh@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     }
+    ],
+    "data_rights": "CC0",
+    "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+    "totalCount": 743561
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (2880x2048) en https://ids.si.edu/ids/download?id=NMNH-USNM_MO_641208_Thurammina-adamsi_paratype.tif",
+  "fecha_verificacion": "2026-07-30T20:41:44-05:00",
+  "snapshot": "",
+  "snapshot_nota": "pendiente de archivar",
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/bbedb7b8-8976-417f-a0c5-790061aaef84",
+  "_crudo_smithsonian": {
+   "id": "ld1-1643414855765-1643414877242-0",
+   "title": "Thurammina adamsi Conkin & Conkin, 1964",
+   "media": {
+    "id": "media:NMNH-USNM_MO_641208_Thurammina-adamsi_paratype",
+    "guid": "http://n2t.net/ark:/65665/m378a96747-e2a6-4d1b-820a-9efd556263af",
+    "type": "Images",
+    "idsId": "ark:/65665/m378a96747e2a64d1b820a9efd556263af",
+    "usage": {
+     "access": "CC0"
+    },
+    "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m378a96747e2a64d1b820a9efd556263af",
+    "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m378a96747e2a64d1b820a9efd556263af/90",
+    "altTextAccessibility": "",
+    "extDescrAccessibility": "",
+    "resources": [
+     {
+      "label": "High-resolution TIFF",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-USNM_MO_641208_Thurammina-adamsi_paratype.tif",
+      "width": 2880,
+      "height": 2048,
+      "dimensions": "2880x2048"
+     },
+     {
+      "label": "High-resolution JPEG",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-USNM_MO_641208_Thurammina-adamsi_paratype.jpg",
+      "width": 2880,
+      "height": 2048,
+      "dimensions": "2880x2048"
+     },
+     {
+      "label": "Screen Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-USNM_MO_641208_Thurammina-adamsi_paratype_screen"
+     },
+     {
+      "label": "Thumbnail Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-USNM_MO_641208_Thurammina-adamsi_paratype_thumb"
+     }
+    ]
+   },
+   "metadata_usage": {
+    "access": "CC0"
+   }
+  },
+  "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-USNM_MO_641208_Thurammina-adamsi_paratype.tif",
+  "vistas_requeridas": 1,
+  "vistas_clase": "irregular",
+  "vistas_paneles": "1",
+  "vistas_estado": "suficiente",
+  "obs_extra": [
+   "el ejemplar está etiquetado como «Thurammina adamsi» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Parathurammina. Citar la imagen indicando ambas denominaciones",
+   "REVISAR: el género declarado por la fuente (Parathurammina) no coincide con Thurammina ni con sus sinónimos en WoRMS; confirmar la determinación antes de publicar"
+  ],
+  "taxon_fuente": {
+   "genero_api": "Parathurammina",
+   "nombre_vigente": "Thurammina adamsi",
+   "etiqueta": "Thurammina adamsi",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  },
+  "especie_vigente": "Thurammina adamsi",
+  "especie_etiqueta": "Thurammina adamsi",
+  "especie_autor": "",
+  "especie_estado": "no_resoluble",
+  "especie_nota": "WoRMS no reconoce «Thurammina adamsi»; se conserva el nombre de la ficha",
+  "paneles": [
+   {
+    "genero": "Thurammina",
+    "nombre_buscado": "Thurammina",
+    "especie": "Thurammina adamsi",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=16534240&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/bbedb7b8-8976-417f-a0c5-790061aaef84",
+    "titulo": "USNM MO 641208 Thurammina adamsi paratype",
+    "autor": "Nicholas Drew",
+    "descripcion": "Fossil Foraminifera Specimen",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2000,
+    "alto": 1422,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "bbedb7b8-8976-417f-a0c5-790061aaef84",
+     "type": "mediarecords",
+     "etag": "14d8f9f4f88e20b3819be7177b37652670cfd40f",
+     "data": {
+      "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "2880",
+      "dc:creator": "Nicholas Drew",
+      "dc:type": "image",
+      "dcterms:title": "USNM MO 641208 Thurammina adamsi paratype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/3bede0187-780f-4520-8dee-a93e9045cd34",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m378a96747-e2a6-4d1b-820a-9efd556263af",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Fossil Foraminifera Specimen",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=16534240&h=2000",
+      "exif:PixelYDimension": "2048",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Thurammina adamsi",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2048,
+      "uuid": "bbedb7b8-8976-417f-a0c5-790061aaef84",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 2880,
+      "records": [
+       "f5957f51-40d1-47b6-81cc-bd80c8182e95"
+      ],
+      "etag": "14d8f9f4f88e20b3819be7177b37652670cfd40f",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2048",
+       "coreid": "http://n2t.net/ark:/65665/3bede0187-780f-4520-8dee-a93e9045cd34",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m378a96747-e2a6-4d1b-820a-9efd556263af",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m378a96747-e2a6-4d1b-820a-9efd556263af"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Fossil Foraminifera Specimen",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+       "dc:creator": "Nicholas Drew",
+       "dcterms:title": "USNM MO 641208 Thurammina adamsi paratype",
+       "exif:PixelXDimension": "2880",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "f5957f51-40d1-47b6-81cc-bd80c8182e95"
+        ]
+       },
+       "idigbio:etag": "14d8f9f4f88e20b3819be7177b37652670cfd40f",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=16534240&h=2000",
+       "dwc:scientificName": "Thurammina adamsi",
+       "idigbio:uuid": "bbedb7b8-8976-417f-a0c5-790061aaef84",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m378a96747-e2a6-4d1b-820a-9efd556263af"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=16534240&h=2000"
+     },
+     "attribution": {
+      "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "name": "NMNH Paleobiology Specimen Records (USNM)",
+      "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+      "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+      "url": "http://collections.nmnh.si.edu/search/paleo/",
+      "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+      "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+      "contacts": [
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics and Data Science Center - Digital Stewardship",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       },
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics Office",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       },
+       {
+        "first_name": "Holly",
+        "last_name": "Little",
+        "role": "Collections Management",
+        "email": "littleh@si.edu"
+       },
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics and Data Science Center - Digital Stewardship",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       }
+      ],
+      "data_rights": "CC0",
+      "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+      "totalCount": 743561
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (2880x2048) en https://ids.si.edu/ids/download?id=NMNH-USNM_MO_641208_Thurammina-adamsi_paratype.tif",
+    "fecha_verificacion": "2026-07-30T20:41:44-05:00",
+    "snapshot": "",
+    "snapshot_nota": "pendiente de archivar",
+    "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/bbedb7b8-8976-417f-a0c5-790061aaef84",
+    "_crudo_smithsonian": {
+     "id": "ld1-1643414855765-1643414877242-0",
+     "title": "Thurammina adamsi Conkin & Conkin, 1964",
+     "media": {
+      "id": "media:NMNH-USNM_MO_641208_Thurammina-adamsi_paratype",
+      "guid": "http://n2t.net/ark:/65665/m378a96747-e2a6-4d1b-820a-9efd556263af",
+      "type": "Images",
+      "idsId": "ark:/65665/m378a96747e2a64d1b820a9efd556263af",
+      "usage": {
+       "access": "CC0"
+      },
+      "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m378a96747e2a64d1b820a9efd556263af",
+      "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m378a96747e2a64d1b820a9efd556263af/90",
+      "altTextAccessibility": "",
+      "extDescrAccessibility": "",
+      "resources": [
+       {
+        "label": "High-resolution TIFF",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-USNM_MO_641208_Thurammina-adamsi_paratype.tif",
+        "width": 2880,
+        "height": 2048,
+        "dimensions": "2880x2048"
+       },
+       {
+        "label": "High-resolution JPEG",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-USNM_MO_641208_Thurammina-adamsi_paratype.jpg",
+        "width": 2880,
+        "height": 2048,
+        "dimensions": "2880x2048"
+       },
+       {
+        "label": "Screen Image",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-USNM_MO_641208_Thurammina-adamsi_paratype_screen"
+       },
+       {
+        "label": "Thumbnail Image",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-USNM_MO_641208_Thurammina-adamsi_paratype_thumb"
+       }
+      ]
+     },
+     "metadata_usage": {
+      "access": "CC0"
+     }
+    },
+    "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-USNM_MO_641208_Thurammina-adamsi_paratype.tif",
+    "obs_extra": [
+     "el ejemplar está etiquetado como «Thurammina adamsi» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Parathurammina. Citar la imagen indicando ambas denominaciones",
+     "REVISAR: el género declarado por la fuente (Parathurammina) no coincide con Thurammina ni con sus sinónimos en WoRMS; confirmar la determinación antes de publicar"
+    ],
+    "taxon_fuente": {
+     "genero_api": "Parathurammina",
+     "nombre_vigente": "Thurammina adamsi",
+     "etiqueta": "Thurammina adamsi",
+     "estado": "",
+     "campo": "iDigBio indexTerms.genus del registro de espécimen"
+    },
+    "especie_vigente": "Thurammina adamsi",
+    "especie_etiqueta": "Thurammina adamsi",
+    "especie_autor": "",
+    "especie_estado": "no_resoluble",
+    "especie_nota": "WoRMS no reconoce «Thurammina adamsi»; se conserva el nombre de la ficha",
+    "etiqueta": "a",
+    "rol": "principal"
+   },
+   {
+    "genero": "Thurammina",
+    "nombre_buscado": "Thurammina",
+    "especie": "Thurammina papillata",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=17054380&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/c67e5f17-9b07-4bcc-bdb6-307199aca818",
+    "titulo": "USNM MO 689935b Edge View",
+    "autor": "Jessica DePaolis",
+    "descripcion": "Fossil Foram; Thurammina papillata; Edge View",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2047,
+    "alto": 2880,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "c67e5f17-9b07-4bcc-bdb6-307199aca818",
+     "type": "mediarecords",
+     "etag": "4835fc7a3b95e8c1549c6f85943aca12996e1d1f",
+     "data": {
+      "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "2880",
+      "dc:creator": "Jessica DePaolis",
+      "dc:type": "image",
+      "dcterms:title": "USNM MO 689935b Edge View",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/3798ce657-74cb-4f0c-8dcb-b8e9b8c96636",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m389b615a6-469d-4924-86c1-530796f002eb",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Fossil Foram; Thurammina papillata; Edge View",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17054380&h=2000",
+      "exif:PixelYDimension": "2047",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Thurammina papillata",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2047,
+      "uuid": "c67e5f17-9b07-4bcc-bdb6-307199aca818",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 2880,
+      "records": [
+       "5aa6e212-23be-4f51-966a-09435c1aa1e7"
+      ],
+      "etag": "4835fc7a3b95e8c1549c6f85943aca12996e1d1f",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2047",
+       "coreid": "http://n2t.net/ark:/65665/3798ce657-74cb-4f0c-8dcb-b8e9b8c96636",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m389b615a6-469d-4924-86c1-530796f002eb",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m389b615a6-469d-4924-86c1-530796f002eb"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Fossil Foram; Thurammina papillata; Edge View",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+       "dc:creator": "Jessica DePaolis",
+       "dcterms:title": "USNM MO 689935b Edge View",
+       "exif:PixelXDimension": "2880",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "5aa6e212-23be-4f51-966a-09435c1aa1e7"
+        ]
+       },
+       "idigbio:etag": "4835fc7a3b95e8c1549c6f85943aca12996e1d1f",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17054380&h=2000",
+       "dwc:scientificName": "Thurammina papillata",
+       "idigbio:uuid": "c67e5f17-9b07-4bcc-bdb6-307199aca818",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m389b615a6-469d-4924-86c1-530796f002eb"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=17054380&h=2000"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:11:54-05:00",
+    "etiqueta": "b",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Thurammina",
+    "nombre_buscado": "Thurammina",
+    "especie": "Thurammina papillata",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=17054386&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/e8a68a2c-8d46-4ac9-9680-120235b4405e",
+    "titulo": "USNM MO 689935b Spiral View",
+    "autor": "Jessica DePaolis",
+    "descripcion": "Fossil Foram; Thurammina papillata; Spiral View",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2036,
+    "alto": 2864,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "e8a68a2c-8d46-4ac9-9680-120235b4405e",
+     "type": "mediarecords",
+     "etag": "b050987c941a10b1718bb0445a449f04a04539af",
+     "data": {
+      "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "2864",
+      "dc:creator": "Jessica DePaolis",
+      "dc:type": "image",
+      "dcterms:title": "USNM MO 689935b Spiral View",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/3798ce657-74cb-4f0c-8dcb-b8e9b8c96636",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3c19a14d4-ee9c-4eec-9ca9-cab1ced63f71",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Fossil Foram; Thurammina papillata; Spiral View",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17054386&h=2000",
+      "exif:PixelYDimension": "2036",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Thurammina papillata",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2036,
+      "uuid": "e8a68a2c-8d46-4ac9-9680-120235b4405e",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 2864,
+      "records": [
+       "5aa6e212-23be-4f51-966a-09435c1aa1e7"
+      ],
+      "etag": "b050987c941a10b1718bb0445a449f04a04539af",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2036",
+       "coreid": "http://n2t.net/ark:/65665/3798ce657-74cb-4f0c-8dcb-b8e9b8c96636",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3c19a14d4-ee9c-4eec-9ca9-cab1ced63f71",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3c19a14d4-ee9c-4eec-9ca9-cab1ced63f71"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Fossil Foram; Thurammina papillata; Spiral View",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+       "dc:creator": "Jessica DePaolis",
+       "dcterms:title": "USNM MO 689935b Spiral View",
+       "exif:PixelXDimension": "2864",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "5aa6e212-23be-4f51-966a-09435c1aa1e7"
+        ]
+       },
+       "idigbio:etag": "b050987c941a10b1718bb0445a449f04a04539af",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17054386&h=2000",
+       "dwc:scientificName": "Thurammina papillata",
+       "idigbio:uuid": "e8a68a2c-8d46-4ac9-9680-120235b4405e",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3c19a14d4-ee9c-4eec-9ca9-cab1ced63f71"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=17054386&h=2000"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:11:54-05:00",
+    "etiqueta": "c",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Thurammina",
+    "nombre_buscado": "Thurammina",
+    "especie": "Thurammina subsphaerica",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10784211&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/426aeefe-f705-4c47-957d-69dc278e5456",
+    "titulo": "Thurammina subsphaerica USNM MO 689940 holotype",
+    "autor": "Loren Petruny",
+    "descripcion": "Thurammina subsphaerica USNM MO 689940 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2560,
+    "alto": 1920,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "426aeefe-f705-4c47-957d-69dc278e5456",
+     "type": "mediarecords",
+     "etag": "a1ae7ed92b8bc4b154889b271c1b8d814486e94f",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "1920",
+      "dc:creator": "Loren Petruny",
+      "dc:type": "image",
+      "dcterms:title": "Thurammina subsphaerica USNM MO 689940 holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/3b094393b-2bd2-4994-bfeb-d69f1155eb61",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m32f81b913-a16f-4540-a925-b87cbed69caf",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Thurammina subsphaerica USNM MO 689940 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10784211&h=2000",
+      "exif:PixelYDimension": "2560",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Thurammina subsphaerica",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2560,
+      "uuid": "426aeefe-f705-4c47-957d-69dc278e5456",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 1920,
+      "records": [
+       "1908acab-d31c-427b-91c7-50a102808bf9"
+      ],
+      "etag": "a1ae7ed92b8bc4b154889b271c1b8d814486e94f",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2560",
+       "coreid": "http://n2t.net/ark:/65665/3b094393b-2bd2-4994-bfeb-d69f1155eb61",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m32f81b913-a16f-4540-a925-b87cbed69caf",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m32f81b913-a16f-4540-a925-b87cbed69caf"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Thurammina subsphaerica USNM MO 689940 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Loren Petruny",
+       "dcterms:title": "Thurammina subsphaerica USNM MO 689940 holotype",
+       "exif:PixelXDimension": "1920",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "1908acab-d31c-427b-91c7-50a102808bf9"
+        ]
+       },
+       "idigbio:etag": "a1ae7ed92b8bc4b154889b271c1b8d814486e94f",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10784211&h=2000",
+       "dwc:scientificName": "Thurammina subsphaerica",
+       "idigbio:uuid": "426aeefe-f705-4c47-957d-69dc278e5456",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m32f81b913-a16f-4540-a925-b87cbed69caf"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10784211&h=2000"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:11:54-05:00",
+    "etiqueta": "d",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Thurammina",
+    "nombre_buscado": "Thurammina",
+    "especie": "Thurammina triangularis",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10784216&h=1915",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/94057002-9d96-48f3-8348-a8eb64421b89",
+    "titulo": "Thurammina triangularis USNM MO 689934a syntype",
+    "autor": "Loren Petruny",
+    "descripcion": "Thurammina triangularis USNM MO 689934a syntype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 1915,
+    "alto": 2557,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "94057002-9d96-48f3-8348-a8eb64421b89",
+     "type": "mediarecords",
+     "etag": "0e8bf9307705aa34819206c71c7963d3dd62effe",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "2557",
+      "dc:creator": "Loren Petruny",
+      "dc:type": "image",
+      "dcterms:title": "Thurammina triangularis USNM MO 689934a syntype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/3d15bc9c1-874c-4584-b0e3-2816cf1e7e3b",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3e810dc4f-7673-4abc-8137-867d747a7955",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Thurammina triangularis USNM MO 689934a syntype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10784216&h=1915",
+      "exif:PixelYDimension": "1915",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Thurammina triangularis",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 1915,
+      "uuid": "94057002-9d96-48f3-8348-a8eb64421b89",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 2557,
+      "records": [
+       "2521994d-528e-4ece-9a50-a250d2bec673"
+      ],
+      "etag": "0e8bf9307705aa34819206c71c7963d3dd62effe",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "1915",
+       "coreid": "http://n2t.net/ark:/65665/3d15bc9c1-874c-4584-b0e3-2816cf1e7e3b",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3e810dc4f-7673-4abc-8137-867d747a7955",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3e810dc4f-7673-4abc-8137-867d747a7955"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Thurammina triangularis USNM MO 689934a syntype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Loren Petruny",
+       "dcterms:title": "Thurammina triangularis USNM MO 689934a syntype",
+       "exif:PixelXDimension": "2557",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "2521994d-528e-4ece-9a50-a250d2bec673"
+        ]
+       },
+       "idigbio:etag": "0e8bf9307705aa34819206c71c7963d3dd62effe",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10784216&h=1915",
+       "dwc:scientificName": "Thurammina triangularis",
+       "idigbio:uuid": "94057002-9d96-48f3-8348-a8eb64421b89",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3e810dc4f-7673-4abc-8137-867d747a7955"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10784216&h=1915"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:11:54-05:00",
+    "etiqueta": "e",
+    "rol": "alternativa"
+   }
+  ],
+  "nota_alternativas": "4 imagen(es) alternativa(s) del mismo género, verificadas con los mismos criterios, para elegir la mejor al ilustrar: b) Thurammina papillata [iDigBio, CC0 1.0]; c) Thurammina papillata [iDigBio, CC0 1.0]; d) Thurammina subsphaerica [iDigBio, CC0 1.0]; e) Thurammina triangularis [iDigBio, CC0 1.0]. Se publica UNA; la elegida es la que hay que acreditar"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Thurammina",
+   "especie": "Thurammina adamsi",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-USNM_MO_641208_Thurammina-adamsi_paratype.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3bede0187-780f-4520-8dee-a93e9045cd34",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Thurammina",
+   "especie": "Thurammina adamsi",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-USNM_MO_641206_Thurammina-adamsi_paratype.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/33f1aea4d-778a-46bf-be55-c841e70cd2a1",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Thurammina",
+   "especie": "Thurammina elliptica",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-USNM_CC_12762_Thurammina-elliptica.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3af050b3a-ff89-4f35-9a39-9d2f280276b5",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Thurammina",
+   "especie": "Thurammina papillata",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17054380&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/c67e5f17-9b07-4bcc-bdb6-307199aca818",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Thurammina",
+   "especie": "Thurammina adamsi",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-USNM_MO_641205_Thurammina-adamsi_paratype.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/36d320de7-c8f4-4cb9-90bc-97a42b61083a",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Thurammina",
+   "especie": "Thurammina elliptica",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-USNM_MO_689937_Thurammina-elliptica.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/34fb5f960-74e9-447c-92d0-7b3bfa5c0724",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Thurammina",
+   "especie": "Thurammina papillata",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17054386&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/e8a68a2c-8d46-4ac9-9680-120235b4405e",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Thurammina",
+   "especie": "Thurammina subsphaerica",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10784211&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/426aeefe-f705-4c47-957d-69dc278e5456",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Thurammina",
+   "especie": "Thurammina arcuata",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-ThuramminaarcuataMO689933bcdsyn.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/38c784c9b-2a94-4cf4-8b97-0fc479ddd086",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Thurammina",
+   "especie": "Thurammina arcuata",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-ThuramminaarcuataMO689933bcdsyn.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/33319a200-3ef1-4e23-8ada-308af8f8c864",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Thurammina",
+   "especie": "Thurammina arcuata",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-ThuramminaarcuataMO689933bcdsyn.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/361f1bc9c-ed68-4a34-b8bb-ffafebaea69b",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Thurammina",
+   "especie": "Thurammina tubulata",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-ThuramminatubulataMO689941holo.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3207ba458-99d8-4d4d-91f4-ffb91cee55af",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "paneles": [
+  {
+   "genero": "Thurammina",
+   "nombre_buscado": "Thurammina",
+   "especie": "Thurammina adamsi",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=16534240&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/bbedb7b8-8976-417f-a0c5-790061aaef84",
+   "titulo": "USNM MO 641208 Thurammina adamsi paratype",
+   "autor": "Nicholas Drew",
+   "descripcion": "Fossil Foraminifera Specimen",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2000,
+   "alto": 1422,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "bbedb7b8-8976-417f-a0c5-790061aaef84",
+    "type": "mediarecords",
+    "etag": "14d8f9f4f88e20b3819be7177b37652670cfd40f",
+    "data": {
+     "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "2880",
+     "dc:creator": "Nicholas Drew",
+     "dc:type": "image",
+     "dcterms:title": "USNM MO 641208 Thurammina adamsi paratype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/3bede0187-780f-4520-8dee-a93e9045cd34",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m378a96747-e2a6-4d1b-820a-9efd556263af",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Fossil Foraminifera Specimen",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=16534240&h=2000",
+     "exif:PixelYDimension": "2048",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Thurammina adamsi",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2048,
+     "uuid": "bbedb7b8-8976-417f-a0c5-790061aaef84",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 2880,
+     "records": [
+      "f5957f51-40d1-47b6-81cc-bd80c8182e95"
+     ],
+     "etag": "14d8f9f4f88e20b3819be7177b37652670cfd40f",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2048",
+      "coreid": "http://n2t.net/ark:/65665/3bede0187-780f-4520-8dee-a93e9045cd34",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m378a96747-e2a6-4d1b-820a-9efd556263af",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m378a96747-e2a6-4d1b-820a-9efd556263af"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Fossil Foraminifera Specimen",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+      "dc:creator": "Nicholas Drew",
+      "dcterms:title": "USNM MO 641208 Thurammina adamsi paratype",
+      "exif:PixelXDimension": "2880",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "f5957f51-40d1-47b6-81cc-bd80c8182e95"
+       ]
+      },
+      "idigbio:etag": "14d8f9f4f88e20b3819be7177b37652670cfd40f",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=16534240&h=2000",
+      "dwc:scientificName": "Thurammina adamsi",
+      "idigbio:uuid": "bbedb7b8-8976-417f-a0c5-790061aaef84",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m378a96747-e2a6-4d1b-820a-9efd556263af"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=16534240&h=2000"
+    },
+    "attribution": {
+     "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "name": "NMNH Paleobiology Specimen Records (USNM)",
+     "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+     "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+     "url": "http://collections.nmnh.si.edu/search/paleo/",
+     "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+     "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+     "contacts": [
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics and Data Science Center - Digital Stewardship",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      },
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics Office",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      },
+      {
+       "first_name": "Holly",
+       "last_name": "Little",
+       "role": "Collections Management",
+       "email": "littleh@si.edu"
+      },
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics and Data Science Center - Digital Stewardship",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      }
+     ],
+     "data_rights": "CC0",
+     "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+     "totalCount": 743561
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (2880x2048) en https://ids.si.edu/ids/download?id=NMNH-USNM_MO_641208_Thurammina-adamsi_paratype.tif",
+   "fecha_verificacion": "2026-07-30T20:41:44-05:00",
+   "snapshot": "",
+   "snapshot_nota": "pendiente de archivar",
+   "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/bbedb7b8-8976-417f-a0c5-790061aaef84",
+   "_crudo_smithsonian": {
+    "id": "ld1-1643414855765-1643414877242-0",
+    "title": "Thurammina adamsi Conkin & Conkin, 1964",
+    "media": {
+     "id": "media:NMNH-USNM_MO_641208_Thurammina-adamsi_paratype",
+     "guid": "http://n2t.net/ark:/65665/m378a96747-e2a6-4d1b-820a-9efd556263af",
+     "type": "Images",
+     "idsId": "ark:/65665/m378a96747e2a64d1b820a9efd556263af",
+     "usage": {
+      "access": "CC0"
+     },
+     "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m378a96747e2a64d1b820a9efd556263af",
+     "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m378a96747e2a64d1b820a9efd556263af/90",
+     "altTextAccessibility": "",
+     "extDescrAccessibility": "",
+     "resources": [
+      {
+       "label": "High-resolution TIFF",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-USNM_MO_641208_Thurammina-adamsi_paratype.tif",
+       "width": 2880,
+       "height": 2048,
+       "dimensions": "2880x2048"
+      },
+      {
+       "label": "High-resolution JPEG",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-USNM_MO_641208_Thurammina-adamsi_paratype.jpg",
+       "width": 2880,
+       "height": 2048,
+       "dimensions": "2880x2048"
+      },
+      {
+       "label": "Screen Image",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-USNM_MO_641208_Thurammina-adamsi_paratype_screen"
+      },
+      {
+       "label": "Thumbnail Image",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-USNM_MO_641208_Thurammina-adamsi_paratype_thumb"
+      }
+     ]
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   },
+   "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-USNM_MO_641208_Thurammina-adamsi_paratype.tif",
+   "obs_extra": [
+    "el ejemplar está etiquetado como «Thurammina adamsi» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Parathurammina. Citar la imagen indicando ambas denominaciones",
+    "REVISAR: el género declarado por la fuente (Parathurammina) no coincide con Thurammina ni con sus sinónimos en WoRMS; confirmar la determinación antes de publicar"
+   ],
+   "taxon_fuente": {
+    "genero_api": "Parathurammina",
+    "nombre_vigente": "Thurammina adamsi",
+    "etiqueta": "Thurammina adamsi",
+    "estado": "",
+    "campo": "iDigBio indexTerms.genus del registro de espécimen"
+   },
+   "especie_vigente": "Thurammina adamsi",
+   "especie_etiqueta": "Thurammina adamsi",
+   "especie_autor": "",
+   "especie_estado": "no_resoluble",
+   "especie_nota": "WoRMS no reconoce «Thurammina adamsi»; se conserva el nombre de la ficha",
+   "etiqueta": "a",
+   "rol": "principal"
+  },
+  {
+   "genero": "Thurammina",
+   "nombre_buscado": "Thurammina",
+   "especie": "Thurammina papillata",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17054380&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/c67e5f17-9b07-4bcc-bdb6-307199aca818",
+   "titulo": "USNM MO 689935b Edge View",
+   "autor": "Jessica DePaolis",
+   "descripcion": "Fossil Foram; Thurammina papillata; Edge View",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2047,
+   "alto": 2880,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "c67e5f17-9b07-4bcc-bdb6-307199aca818",
+    "type": "mediarecords",
+    "etag": "4835fc7a3b95e8c1549c6f85943aca12996e1d1f",
+    "data": {
+     "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "2880",
+     "dc:creator": "Jessica DePaolis",
+     "dc:type": "image",
+     "dcterms:title": "USNM MO 689935b Edge View",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/3798ce657-74cb-4f0c-8dcb-b8e9b8c96636",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m389b615a6-469d-4924-86c1-530796f002eb",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Fossil Foram; Thurammina papillata; Edge View",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17054380&h=2000",
+     "exif:PixelYDimension": "2047",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Thurammina papillata",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2047,
+     "uuid": "c67e5f17-9b07-4bcc-bdb6-307199aca818",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 2880,
+     "records": [
+      "5aa6e212-23be-4f51-966a-09435c1aa1e7"
+     ],
+     "etag": "4835fc7a3b95e8c1549c6f85943aca12996e1d1f",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2047",
+      "coreid": "http://n2t.net/ark:/65665/3798ce657-74cb-4f0c-8dcb-b8e9b8c96636",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m389b615a6-469d-4924-86c1-530796f002eb",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m389b615a6-469d-4924-86c1-530796f002eb"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Fossil Foram; Thurammina papillata; Edge View",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+      "dc:creator": "Jessica DePaolis",
+      "dcterms:title": "USNM MO 689935b Edge View",
+      "exif:PixelXDimension": "2880",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "5aa6e212-23be-4f51-966a-09435c1aa1e7"
+       ]
+      },
+      "idigbio:etag": "4835fc7a3b95e8c1549c6f85943aca12996e1d1f",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17054380&h=2000",
+      "dwc:scientificName": "Thurammina papillata",
+      "idigbio:uuid": "c67e5f17-9b07-4bcc-bdb6-307199aca818",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m389b615a6-469d-4924-86c1-530796f002eb"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=17054380&h=2000"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:11:54-05:00",
+   "etiqueta": "b",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Thurammina",
+   "nombre_buscado": "Thurammina",
+   "especie": "Thurammina papillata",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17054386&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/e8a68a2c-8d46-4ac9-9680-120235b4405e",
+   "titulo": "USNM MO 689935b Spiral View",
+   "autor": "Jessica DePaolis",
+   "descripcion": "Fossil Foram; Thurammina papillata; Spiral View",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2036,
+   "alto": 2864,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "e8a68a2c-8d46-4ac9-9680-120235b4405e",
+    "type": "mediarecords",
+    "etag": "b050987c941a10b1718bb0445a449f04a04539af",
+    "data": {
+     "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "2864",
+     "dc:creator": "Jessica DePaolis",
+     "dc:type": "image",
+     "dcterms:title": "USNM MO 689935b Spiral View",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/3798ce657-74cb-4f0c-8dcb-b8e9b8c96636",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3c19a14d4-ee9c-4eec-9ca9-cab1ced63f71",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Fossil Foram; Thurammina papillata; Spiral View",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17054386&h=2000",
+     "exif:PixelYDimension": "2036",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Thurammina papillata",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2036,
+     "uuid": "e8a68a2c-8d46-4ac9-9680-120235b4405e",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 2864,
+     "records": [
+      "5aa6e212-23be-4f51-966a-09435c1aa1e7"
+     ],
+     "etag": "b050987c941a10b1718bb0445a449f04a04539af",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2036",
+      "coreid": "http://n2t.net/ark:/65665/3798ce657-74cb-4f0c-8dcb-b8e9b8c96636",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3c19a14d4-ee9c-4eec-9ca9-cab1ced63f71",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3c19a14d4-ee9c-4eec-9ca9-cab1ced63f71"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Fossil Foram; Thurammina papillata; Spiral View",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+      "dc:creator": "Jessica DePaolis",
+      "dcterms:title": "USNM MO 689935b Spiral View",
+      "exif:PixelXDimension": "2864",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "5aa6e212-23be-4f51-966a-09435c1aa1e7"
+       ]
+      },
+      "idigbio:etag": "b050987c941a10b1718bb0445a449f04a04539af",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17054386&h=2000",
+      "dwc:scientificName": "Thurammina papillata",
+      "idigbio:uuid": "e8a68a2c-8d46-4ac9-9680-120235b4405e",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3c19a14d4-ee9c-4eec-9ca9-cab1ced63f71"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=17054386&h=2000"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:11:54-05:00",
+   "etiqueta": "c",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Thurammina",
+   "nombre_buscado": "Thurammina",
+   "especie": "Thurammina subsphaerica",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10784211&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/426aeefe-f705-4c47-957d-69dc278e5456",
+   "titulo": "Thurammina subsphaerica USNM MO 689940 holotype",
+   "autor": "Loren Petruny",
+   "descripcion": "Thurammina subsphaerica USNM MO 689940 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2560,
+   "alto": 1920,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "426aeefe-f705-4c47-957d-69dc278e5456",
+    "type": "mediarecords",
+    "etag": "a1ae7ed92b8bc4b154889b271c1b8d814486e94f",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "1920",
+     "dc:creator": "Loren Petruny",
+     "dc:type": "image",
+     "dcterms:title": "Thurammina subsphaerica USNM MO 689940 holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/3b094393b-2bd2-4994-bfeb-d69f1155eb61",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m32f81b913-a16f-4540-a925-b87cbed69caf",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Thurammina subsphaerica USNM MO 689940 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10784211&h=2000",
+     "exif:PixelYDimension": "2560",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Thurammina subsphaerica",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2560,
+     "uuid": "426aeefe-f705-4c47-957d-69dc278e5456",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 1920,
+     "records": [
+      "1908acab-d31c-427b-91c7-50a102808bf9"
+     ],
+     "etag": "a1ae7ed92b8bc4b154889b271c1b8d814486e94f",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2560",
+      "coreid": "http://n2t.net/ark:/65665/3b094393b-2bd2-4994-bfeb-d69f1155eb61",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m32f81b913-a16f-4540-a925-b87cbed69caf",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m32f81b913-a16f-4540-a925-b87cbed69caf"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Thurammina subsphaerica USNM MO 689940 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Loren Petruny",
+      "dcterms:title": "Thurammina subsphaerica USNM MO 689940 holotype",
+      "exif:PixelXDimension": "1920",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "1908acab-d31c-427b-91c7-50a102808bf9"
+       ]
+      },
+      "idigbio:etag": "a1ae7ed92b8bc4b154889b271c1b8d814486e94f",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10784211&h=2000",
+      "dwc:scientificName": "Thurammina subsphaerica",
+      "idigbio:uuid": "426aeefe-f705-4c47-957d-69dc278e5456",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m32f81b913-a16f-4540-a925-b87cbed69caf"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10784211&h=2000"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:11:54-05:00",
+   "etiqueta": "d",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Thurammina",
+   "nombre_buscado": "Thurammina",
+   "especie": "Thurammina triangularis",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10784216&h=1915",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/94057002-9d96-48f3-8348-a8eb64421b89",
+   "titulo": "Thurammina triangularis USNM MO 689934a syntype",
+   "autor": "Loren Petruny",
+   "descripcion": "Thurammina triangularis USNM MO 689934a syntype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 1915,
+   "alto": 2557,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "94057002-9d96-48f3-8348-a8eb64421b89",
+    "type": "mediarecords",
+    "etag": "0e8bf9307705aa34819206c71c7963d3dd62effe",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "2557",
+     "dc:creator": "Loren Petruny",
+     "dc:type": "image",
+     "dcterms:title": "Thurammina triangularis USNM MO 689934a syntype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/3d15bc9c1-874c-4584-b0e3-2816cf1e7e3b",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3e810dc4f-7673-4abc-8137-867d747a7955",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Thurammina triangularis USNM MO 689934a syntype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10784216&h=1915",
+     "exif:PixelYDimension": "1915",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Thurammina triangularis",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 1915,
+     "uuid": "94057002-9d96-48f3-8348-a8eb64421b89",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 2557,
+     "records": [
+      "2521994d-528e-4ece-9a50-a250d2bec673"
+     ],
+     "etag": "0e8bf9307705aa34819206c71c7963d3dd62effe",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "1915",
+      "coreid": "http://n2t.net/ark:/65665/3d15bc9c1-874c-4584-b0e3-2816cf1e7e3b",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3e810dc4f-7673-4abc-8137-867d747a7955",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3e810dc4f-7673-4abc-8137-867d747a7955"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Thurammina triangularis USNM MO 689934a syntype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Loren Petruny",
+      "dcterms:title": "Thurammina triangularis USNM MO 689934a syntype",
+      "exif:PixelXDimension": "2557",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "2521994d-528e-4ece-9a50-a250d2bec673"
+       ]
+      },
+      "idigbio:etag": "0e8bf9307705aa34819206c71c7963d3dd62effe",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10784216&h=1915",
+      "dwc:scientificName": "Thurammina triangularis",
+      "idigbio:uuid": "94057002-9d96-48f3-8348-a8eb64421b89",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3e810dc4f-7673-4abc-8137-867d747a7955"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10784216&h=1915"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:11:54-05:00",
+   "etiqueta": "e",
+   "rol": "alternativa"
+  }
+ ],
+ "nota_paneles": "cada panel es una imagen distinta con su propia licencia y su propia respuesta cruda en _crudo; los de rol «alternativa» son opciones para elegir, no partes de una misma figura"
+}

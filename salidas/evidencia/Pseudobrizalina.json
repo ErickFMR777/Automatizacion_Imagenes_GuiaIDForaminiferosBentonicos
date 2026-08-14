@@ -1,0 +1,97 @@
+{
+ "genero": "Pseudobrizalina",
+ "fecha_verificacion": "2026-07-29T23:43:32-05:00",
+ "elegido": {
+  "genero": "Pseudobrizalina",
+  "nombre_buscado": "Pseudobrizalina",
+  "especie": "Pseudobrizalina lobata",
+  "fuente": "Zenodo",
+  "institucion": "Zenodo",
+  "url_imagen": "https://zenodo.org/api/records/10961676/files/figure.png/content",
+  "url_pagina": "https://zenodo.org/records/10961676",
+  "titulo": "FIGURE 10. 1, Bulimina aculeata d in Taxonomic notes on Recent Foraminifera from the Continental Shelf-Slope Region of Southwestern Bay of Bengal, East Coast of India",
+  "autor": "Symphonia, Tabita K., Senthil, Nathan D.",
+  "descripcion": "FIGURE 10. 1, Bulimina aculeata d'Orbigny, 1826 in dorsal view (scale equals 200 μm). 2, Bulimina marginata d'Orbigny, 1826 in dorsal view (scale equals 200 μm). 3-4, Bulimina striata d'Orbigny in Guérin-Méneville, 1843 in ventral view (scale equals 300 μm) (3) and in apertural view (scale equals 100 μm) (4). 5, Globobulimina turgida (Bailey, 1851) in dorsal view (scale equals 400 μm). 6-8, Reussella haizumensis Asano, 1950 in dorsal view (scale equals 300 μm) (6); in closer view (scale equals 100 μm) (7); and in apertural view (scale equals 200 μm) (8). 9, Reussella spinulosa (Reuss, 1850) in",
+  "lic_texto": "cc-by-4.0",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "2019",
+  "_crudo": {
+   "id": 10961676,
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "title": "FIGURE 10. 1, Bulimina aculeata d in Taxonomic notes on Recent Foraminifera from the Continental Shelf-Slope Region of Southwestern Bay of Bengal, East Coast of India",
+   "creators": [
+    {
+     "name": "Symphonia, Tabita K.",
+     "affiliation": null
+    },
+    {
+     "name": "Senthil, Nathan D.",
+     "affiliation": null
+    }
+   ],
+   "file": "figure.png"
+  },
+  "lic_id": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 2,
+  "requiere_atribucion": "Si",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:22-05:00",
+  "url_licencia_api": "https://zenodo.org/api/records/10961676",
+  "licencia_2a_pagina": "https://web.archive.org/web/20260811204028/https://zenodo.org/records/10961676",
+  "licencia_2a_nota": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Pseudobrizalina",
+   "especie": "Pseudobrizalina lobata",
+   "url_imagen": "https://zenodo.org/api/records/10961676/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10961676",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "correcciones": [
+  {
+   "fecha": "2026-07-30T12:09:08-05:00",
+   "motivo": "se corrigió la página fuente para que declare la licencia de la imagen (paso 18b)",
+   "campos": {
+    "url_licencia_api": {
+     "antes": null,
+     "ahora": "https://zenodo.org/api/records/10961676"
+    }
+   }
+  },
+  {
+   "fecha": "2026-08-11T16:22:56-05:00",
+   "motivo": "la selección cambió después de escribir esta evidencia; se sincronizan los campos afectados",
+   "campos": {
+    "licencia_2a_pagina": {
+     "antes": null,
+     "ahora": "https://web.archive.org/web/20260811204028/https://zenodo.org/records/10961676"
+    },
+    "licencia_2a_nota": {
+     "antes": null,
+     "ahora": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)"
+    }
+   }
+  }
+ ]
+}

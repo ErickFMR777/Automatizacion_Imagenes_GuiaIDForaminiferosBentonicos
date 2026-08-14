@@ -1,0 +1,40 @@
+{
+ "genero": "Rhabdamminella",
+ "fecha_verificacion": "2026-07-29T23:33:45-05:00",
+ "elegido": null,
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Rhabdamminella",
+   "especie": "",
+   "url_imagen": "https://medialib.naturalis.nl/file/id/RGM.906496/format/large",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/fc682587-feb4-40ed-b2fa-e2cdec336e92",
+   "lic_id": "CC0 1.0",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Rhabdamminella",
+   "especie": "",
+   "url_imagen": "https://medialib.naturalis.nl/file/id/RGM.906495/format/large",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/09b54ecb-8fef-4861-aef3-69ed7b816d98",
+   "lic_id": "CC0 1.0",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Rhabdamminella",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/28d15c54-4884-46ea-a7b1-25996d6d6bcd",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/3587b64d-ac95-481e-9a24-ae8b50d5e8e0",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  }
+ ]
+}

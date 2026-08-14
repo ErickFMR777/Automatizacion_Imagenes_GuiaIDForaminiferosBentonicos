@@ -1,0 +1,164 @@
+{
+ "genero": "Marginopora",
+ "fecha_verificacion": "2026-07-29T23:43:31-05:00",
+ "elegido": {
+  "genero": "Marginopora",
+  "nombre_buscado": "Marginopora",
+  "especie": "Marginopora vertebralis",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=10498170&h=1920",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/90b1ea78-6620-438e-9b9e-95731e0f5114",
+  "titulo": "Marginopora vertebralis USNM MO 624120",
+  "autor": "Jennifer Jett",
+  "descripcion": "Marginopora vertebralis USNM MO 624120 2 hypotypes",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 1920,
+  "alto": 2560,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "90b1ea78-6620-438e-9b9e-95731e0f5114",
+   "type": "mediarecords",
+   "etag": "f3a45a05786f1ef29199f68d6d1c176392893f35",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "2560",
+    "dc:creator": "Jennifer Jett",
+    "dc:type": "image",
+    "dcterms:title": "Marginopora vertebralis USNM MO 624120",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/378c2c21e-60c4-4a2f-872a-1f3a2a54d466",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m35f163c19-3bab-481e-a23a-f879f94987b7",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Marginopora vertebralis USNM MO 624120 2 hypotypes",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10498170&h=1920",
+    "exif:PixelYDimension": "1920",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Marginopora vertebralis",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 1920,
+    "uuid": "90b1ea78-6620-438e-9b9e-95731e0f5114",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 2560,
+    "records": [
+     "067e97b8-3c69-4ddc-a978-f3a48744a7d9"
+    ],
+    "etag": "f3a45a05786f1ef29199f68d6d1c176392893f35",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "1920",
+     "coreid": "http://n2t.net/ark:/65665/378c2c21e-60c4-4a2f-872a-1f3a2a54d466",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m35f163c19-3bab-481e-a23a-f879f94987b7",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m35f163c19-3bab-481e-a23a-f879f94987b7"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Marginopora vertebralis USNM MO 624120 2 hypotypes",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Jennifer Jett",
+     "dcterms:title": "Marginopora vertebralis USNM MO 624120",
+     "exif:PixelXDimension": "2560",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "067e97b8-3c69-4ddc-a978-f3a48744a7d9"
+      ]
+     },
+     "idigbio:etag": "f3a45a05786f1ef29199f68d6d1c176392893f35",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10498170&h=1920",
+     "dwc:scientificName": "Marginopora vertebralis",
+     "idigbio:uuid": "90b1ea78-6620-438e-9b9e-95731e0f5114",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m35f163c19-3bab-481e-a23a-f879f94987b7"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=10498170&h=1920"
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:03-05:00",
+  "snapshot_nota": "pendiente de archivar (ejecutar paso5b_archivar.py)",
+  "taxon_fuente": {
+   "genero_api": "Marginopora",
+   "nombre_vigente": "Marginopora vertebralis",
+   "etiqueta": "Marginopora vertebralis",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  },
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/90b1ea78-6620-438e-9b9e-95731e0f5114"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Marginopora",
+   "especie": "Marginopora vertebralis",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10498170&h=1920",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/90b1ea78-6620-438e-9b9e-95731e0f5114",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Marginopora",
+   "especie": "Marginopora vertebralis",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-MarginoporavertebralisUSNMMO624120.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/378c2c21e-60c4-4a2f-872a-1f3a2a54d466",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "correcciones": [
+  {
+   "fecha": "2026-07-30T12:09:07-05:00",
+   "motivo": "se corrigió la página fuente para que declare la licencia de la imagen (paso 18b)",
+   "campos": {
+    "url_licencia_api": {
+     "antes": null,
+     "ahora": "https://search.idigbio.org/v2/view/mediarecords/90b1ea78-6620-438e-9b9e-95731e0f5114"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1755 @@
+{
+ "genero": "Hastigerina",
+ "fecha_verificacion": "2026-08-12T14:57:17-05:00",
+ "elegido": {
+  "genero": "Hastigerina",
+  "nombre_buscado": "Hastigerina",
+  "especie": "Hastigerina klampisensis",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=13064144&h=2000",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/641fc30c-8268-4343-975c-85d14a2ec13e",
+  "titulo": "Hastigerina klampisensis USNM MO 689645 paratypes",
+  "autor": "Jennifer Jett",
+  "descripcion": "Hastigerina klampisensis USNM MO 689645 paratypes",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 1611,
+  "alto": 2000,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "641fc30c-8268-4343-975c-85d14a2ec13e",
+   "type": "mediarecords",
+   "etag": "23b3eb98a14c61096037cb1f34276100418f2cbb",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "1919",
+    "dc:creator": "Jennifer Jett",
+    "dc:type": "image",
+    "dcterms:title": "Hastigerina klampisensis USNM MO 689645 paratypes",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/373c9c77f-c206-4b1d-be78-b8568c00b9ea",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m31321a2c8-2e1b-433b-8025-03dae3a67e7f",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Hastigerina klampisensis USNM MO 689645 paratypes",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=13064144&h=2000",
+    "exif:PixelYDimension": "2382",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Hastigerina klampisensis",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 2382,
+    "uuid": "641fc30c-8268-4343-975c-85d14a2ec13e",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 1919,
+    "records": [
+     "a4cc141f-64ab-4929-9816-a4aa7da5a204"
+    ],
+    "etag": "23b3eb98a14c61096037cb1f34276100418f2cbb",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "2382",
+     "coreid": "http://n2t.net/ark:/65665/373c9c77f-c206-4b1d-be78-b8568c00b9ea",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m31321a2c8-2e1b-433b-8025-03dae3a67e7f",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m31321a2c8-2e1b-433b-8025-03dae3a67e7f"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Hastigerina klampisensis USNM MO 689645 paratypes",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Jennifer Jett",
+     "dcterms:title": "Hastigerina klampisensis USNM MO 689645 paratypes",
+     "exif:PixelXDimension": "1919",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "a4cc141f-64ab-4929-9816-a4aa7da5a204"
+      ]
+     },
+     "idigbio:etag": "23b3eb98a14c61096037cb1f34276100418f2cbb",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=13064144&h=2000",
+     "dwc:scientificName": "Hastigerina klampisensis",
+     "idigbio:uuid": "641fc30c-8268-4343-975c-85d14a2ec13e",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m31321a2c8-2e1b-433b-8025-03dae3a67e7f"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=13064144&h=2000"
+   },
+   "attribution": {
+    "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "name": "NMNH Paleobiology Specimen Records (USNM)",
+    "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+    "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+    "url": "http://collections.nmnh.si.edu/search/paleo/",
+    "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+    "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+    "contacts": [
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics Office",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Holly",
+      "last_name": "Little",
+      "role": "Collections Management",
+      "email": "littleh@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     }
+    ],
+    "data_rights": "CC0",
+    "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+    "totalCount": 743561
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (1919x2382) en https://ids.si.edu/ids/download?id=NMNH-HastigerinaklampisensisMO689645para.jpg",
+  "fecha_verificacion": "2026-07-30T20:42:04-05:00",
+  "snapshot_nota": "pendiente de archivar",
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/641fc30c-8268-4343-975c-85d14a2ec13e",
+  "_crudo_smithsonian": {
+   "id": "ld1-1643414855765-1643414876704-0",
+   "title": "Hastigerina klampisensis Kadar, 1975",
+   "media": {
+    "id": "media:NMNH-HastigerinaklampisensisMO689645para",
+    "guid": "http://n2t.net/ark:/65665/m31321a2c8-2e1b-433b-8025-03dae3a67e7f",
+    "type": "Images",
+    "idsId": "ark:/65665/m31321a2c82e1b433b802503dae3a67e7f",
+    "usage": {
+     "access": "CC0"
+    },
+    "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m31321a2c82e1b433b802503dae3a67e7f",
+    "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m31321a2c82e1b433b802503dae3a67e7f/90",
+    "altTextAccessibility": "",
+    "extDescrAccessibility": "",
+    "resources": [
+     {
+      "label": "High-resolution JPEG",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-HastigerinaklampisensisMO689645para.jpg",
+      "width": 1919,
+      "height": 2382,
+      "dimensions": "1919x2382"
+     },
+     {
+      "label": "Screen Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-HastigerinaklampisensisMO689645para_screen"
+     },
+     {
+      "label": "Thumbnail Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-HastigerinaklampisensisMO689645para_thumb"
+     }
+    ]
+   },
+   "metadata_usage": {
+    "access": "CC0"
+   }
+  },
+  "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-HastigerinaklampisensisMO689645para.jpg",
+  "snapshot": "",
+  "vistas_requeridas": 3,
+  "vistas_clase": "trocoespiral",
+  "vistas_paneles": "3",
+  "vistas_estado": "suficiente",
+  "obs_extra": [
+   "el ejemplar está etiquetado como «Hastigerina klampisensis» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Canderotalia. Citar la imagen indicando ambas denominaciones",
+   "REVISAR: el género declarado por la fuente (Canderotalia) no coincide con Hastigerina ni con sus sinónimos en WoRMS; confirmar la determinación antes de publicar"
+  ],
+  "taxon_fuente": {
+   "genero_api": "Canderotalia",
+   "nombre_vigente": "Hastigerina klampisensis",
+   "etiqueta": "Hastigerina klampisensis",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  },
+  "especie_vigente": "Hastigerina klampisensis",
+  "especie_etiqueta": "Hastigerina klampisensis",
+  "especie_autor": "",
+  "especie_estado": "no_resoluble",
+  "especie_nota": "WoRMS no reconoce «Hastigerina klampisensis»; se conserva el nombre de la ficha",
+  "paneles": [
+   {
+    "genero": "Hastigerina",
+    "nombre_buscado": "Hastigerina",
+    "especie": "Hastigerina klampisensis",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=13064144&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/641fc30c-8268-4343-975c-85d14a2ec13e",
+    "titulo": "Hastigerina klampisensis USNM MO 689645 paratypes",
+    "autor": "Jennifer Jett",
+    "descripcion": "Hastigerina klampisensis USNM MO 689645 paratypes",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 1611,
+    "alto": 2000,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "641fc30c-8268-4343-975c-85d14a2ec13e",
+     "type": "mediarecords",
+     "etag": "23b3eb98a14c61096037cb1f34276100418f2cbb",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "1919",
+      "dc:creator": "Jennifer Jett",
+      "dc:type": "image",
+      "dcterms:title": "Hastigerina klampisensis USNM MO 689645 paratypes",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/373c9c77f-c206-4b1d-be78-b8568c00b9ea",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m31321a2c8-2e1b-433b-8025-03dae3a67e7f",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Hastigerina klampisensis USNM MO 689645 paratypes",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=13064144&h=2000",
+      "exif:PixelYDimension": "2382",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Hastigerina klampisensis",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2382,
+      "uuid": "641fc30c-8268-4343-975c-85d14a2ec13e",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 1919,
+      "records": [
+       "a4cc141f-64ab-4929-9816-a4aa7da5a204"
+      ],
+      "etag": "23b3eb98a14c61096037cb1f34276100418f2cbb",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2382",
+       "coreid": "http://n2t.net/ark:/65665/373c9c77f-c206-4b1d-be78-b8568c00b9ea",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m31321a2c8-2e1b-433b-8025-03dae3a67e7f",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m31321a2c8-2e1b-433b-8025-03dae3a67e7f"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Hastigerina klampisensis USNM MO 689645 paratypes",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Jennifer Jett",
+       "dcterms:title": "Hastigerina klampisensis USNM MO 689645 paratypes",
+       "exif:PixelXDimension": "1919",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "a4cc141f-64ab-4929-9816-a4aa7da5a204"
+        ]
+       },
+       "idigbio:etag": "23b3eb98a14c61096037cb1f34276100418f2cbb",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=13064144&h=2000",
+       "dwc:scientificName": "Hastigerina klampisensis",
+       "idigbio:uuid": "641fc30c-8268-4343-975c-85d14a2ec13e",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m31321a2c8-2e1b-433b-8025-03dae3a67e7f"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=13064144&h=2000"
+     },
+     "attribution": {
+      "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "name": "NMNH Paleobiology Specimen Records (USNM)",
+      "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+      "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+      "url": "http://collections.nmnh.si.edu/search/paleo/",
+      "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+      "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+      "contacts": [
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics and Data Science Center - Digital Stewardship",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       },
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics Office",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       },
+       {
+        "first_name": "Holly",
+        "last_name": "Little",
+        "role": "Collections Management",
+        "email": "littleh@si.edu"
+       },
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics and Data Science Center - Digital Stewardship",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       }
+      ],
+      "data_rights": "CC0",
+      "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+      "totalCount": 743561
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (1919x2382) en https://ids.si.edu/ids/download?id=NMNH-HastigerinaklampisensisMO689645para.jpg",
+    "fecha_verificacion": "2026-07-30T20:42:04-05:00",
+    "snapshot_nota": "pendiente de archivar",
+    "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/641fc30c-8268-4343-975c-85d14a2ec13e",
+    "_crudo_smithsonian": {
+     "id": "ld1-1643414855765-1643414876704-0",
+     "title": "Hastigerina klampisensis Kadar, 1975",
+     "media": {
+      "id": "media:NMNH-HastigerinaklampisensisMO689645para",
+      "guid": "http://n2t.net/ark:/65665/m31321a2c8-2e1b-433b-8025-03dae3a67e7f",
+      "type": "Images",
+      "idsId": "ark:/65665/m31321a2c82e1b433b802503dae3a67e7f",
+      "usage": {
+       "access": "CC0"
+      },
+      "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m31321a2c82e1b433b802503dae3a67e7f",
+      "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m31321a2c82e1b433b802503dae3a67e7f/90",
+      "altTextAccessibility": "",
+      "extDescrAccessibility": "",
+      "resources": [
+       {
+        "label": "High-resolution JPEG",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-HastigerinaklampisensisMO689645para.jpg",
+        "width": 1919,
+        "height": 2382,
+        "dimensions": "1919x2382"
+       },
+       {
+        "label": "Screen Image",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-HastigerinaklampisensisMO689645para_screen"
+       },
+       {
+        "label": "Thumbnail Image",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-HastigerinaklampisensisMO689645para_thumb"
+       }
+      ]
+     },
+     "metadata_usage": {
+      "access": "CC0"
+     }
+    },
+    "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-HastigerinaklampisensisMO689645para.jpg",
+    "snapshot": "",
+    "obs_extra": [
+     "el ejemplar está etiquetado como «Hastigerina klampisensis» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Canderotalia. Citar la imagen indicando ambas denominaciones",
+     "REVISAR: el género declarado por la fuente (Canderotalia) no coincide con Hastigerina ni con sus sinónimos en WoRMS; confirmar la determinación antes de publicar"
+    ],
+    "taxon_fuente": {
+     "genero_api": "Canderotalia",
+     "nombre_vigente": "Hastigerina klampisensis",
+     "etiqueta": "Hastigerina klampisensis",
+     "estado": "",
+     "campo": "iDigBio indexTerms.genus del registro de espécimen"
+    },
+    "especie_vigente": "Hastigerina klampisensis",
+    "especie_etiqueta": "Hastigerina klampisensis",
+    "especie_autor": "",
+    "especie_estado": "no_resoluble",
+    "especie_nota": "WoRMS no reconoce «Hastigerina klampisensis»; se conserva el nombre de la ficha",
+    "etiqueta": "a",
+    "rol": "principal"
+   },
+   {
+    "genero": "Hastigerina",
+    "nombre_buscado": "Hastigerina",
+    "especie": "Hastigerina pelagica",
+    "fuente": "iDigBio",
+    "institucion": "",
+    "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:94088919-12b3-4654-b49e-38ef6bcbb4c7/full/full/0/default.jpg",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/f3e5e9a3-5961-4879-ae84-3c17d887215f",
+    "titulo": "Hastigerina pelagica (YPM IP 738595). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+    "autor": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+    "descripcion": "",
+    "lic_texto": "CC0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "f3e5e9a3-5961-4879-ae84-3c17d887215f",
+     "type": "mediarecords",
+     "etag": "950e422e52ce99ef0b89f3ebc91e58dfe9f3a117",
+     "data": {
+      "dcterms:type": "StillImage",
+      "ac:providerManagedID": "urn:uuid:94088919-12b3-4654-b49e-38ef6bcbb4c7",
+      "dc:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+      "dc:type": "StillImage",
+      "dcterms:title": "Hastigerina pelagica (YPM IP 738595). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+      "ac:comments": "irn:241342",
+      "ac:digitizationDate": "2018",
+      "dcterms:format": "image/jpeg",
+      "dc:format": "image/jpeg",
+      "coreid": "urn:uuid:65c242fb-9623-4360-9159-781fd8e21aee",
+      "dcterms:identifier": "urn:uuid:94088919-12b3-4654-b49e-38ef6bcbb4c7",
+      "ac:metadataLanguage": "en",
+      "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:94088919-12b3-4654-b49e-38ef6bcbb4c7/full/full/0/default.jpg",
+      "xmp:MetadataDate": "2020-03-21T18:19:40Z",
+      "dcterms:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "uuid": "f3e5e9a3-5961-4879-ae84-3c17d887215f",
+      "format": "image/jpeg",
+      "recordset": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+      "dqs": 0.5454545454545454,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "records": [
+       "73c9f75c-6794-4e20-b39b-1e36865f3b84"
+      ],
+      "etag": "950e422e52ce99ef0b89f3ebc91e58dfe9f3a117",
+      "flags": [
+       "dwc_basisofrecord_invalid"
+      ],
+      "indexData": {
+       "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+       "dc:type": "StillImage",
+       "idigbio:etag": "950e422e52ce99ef0b89f3ebc91e58dfe9f3a117",
+       "idigbio:uuid": "f3e5e9a3-5961-4879-ae84-3c17d887215f",
+       "ac:comments": "irn:241342",
+       "coreid": "urn:uuid:65c242fb-9623-4360-9159-781fd8e21aee",
+       "dcterms:identifier": "urn:uuid:94088919-12b3-4654-b49e-38ef6bcbb4c7",
+       "idigbio:recordIds": [
+        "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:94088919-12b3-4654-b49e-38ef6bcbb4c7"
+       ],
+       "idigbio:dateModified": "2022-12-06T21:22:39.577182",
+       "ac:metadataLanguage": "en",
+       "dcterms:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+       "idigbio:parent": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+       "dcterms:type": "StillImage",
+       "ac:providerManagedID": "urn:uuid:94088919-12b3-4654-b49e-38ef6bcbb4c7",
+       "dc:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+       "dcterms:title": "Hastigerina pelagica (YPM IP 738595). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+       "ac:digitizationDate": "2018",
+       "dcterms:format": "image/jpeg",
+       "dc:format": "image/jpeg",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:94088919-12b3-4654-b49e-38ef6bcbb4c7/full/full/0/default.jpg",
+       "xmp:MetadataDate": "2020-03-21T18:19:40Z",
+       "idigbio:siblings": {
+        "record": [
+         "73c9f75c-6794-4e20-b39b-1e36865f3b84"
+        ]
+       },
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:94088919-12b3-4654-b49e-38ef6bcbb4c7"
+      ],
+      "type": "stillimage",
+      "datemodified": "2022-12-06T21:22:39.577182+00:00",
+      "accessuri": "https://images.collections.yale.edu/iiif/2/ypm:94088919-12b3-4654-b49e-38ef6bcbb4c7/full/full/0/default.jpg"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:26-05:00",
+    "etiqueta": "b",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Hastigerina",
+    "nombre_buscado": "Hastigerina",
+    "especie": "Hastigerina pelagica",
+    "fuente": "iDigBio",
+    "institucion": "",
+    "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:dc9df822-441d-40f2-9f08-3b1646490da9/full/full/0/default.jpg",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/3bd2029d-1aad-42c1-8602-9b628c428b1d",
+    "titulo": "Hastigerina pelagica (YPM IP 738216). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+    "autor": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+    "descripcion": "",
+    "lic_texto": "CC0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "3bd2029d-1aad-42c1-8602-9b628c428b1d",
+     "type": "mediarecords",
+     "etag": "1dfdae951ce00c7b17ded0ebf8fbca3f56d992f6",
+     "data": {
+      "dcterms:type": "StillImage",
+      "ac:providerManagedID": "urn:uuid:dc9df822-441d-40f2-9f08-3b1646490da9",
+      "dc:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+      "dc:type": "StillImage",
+      "dcterms:title": "Hastigerina pelagica (YPM IP 738216). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+      "ac:comments": "irn:240954",
+      "ac:digitizationDate": "2018",
+      "dcterms:format": "image/jpeg",
+      "dc:format": "image/jpeg",
+      "coreid": "urn:uuid:b25e1970-e3fe-49c9-a3bc-626f972d4ddd",
+      "dcterms:identifier": "urn:uuid:dc9df822-441d-40f2-9f08-3b1646490da9",
+      "ac:metadataLanguage": "en",
+      "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:dc9df822-441d-40f2-9f08-3b1646490da9/full/full/0/default.jpg",
+      "xmp:MetadataDate": "2020-03-21T18:19:44Z",
+      "dcterms:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "uuid": "3bd2029d-1aad-42c1-8602-9b628c428b1d",
+      "format": "image/jpeg",
+      "recordset": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+      "dqs": 0.5454545454545454,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "records": [
+       "2c5b8c2d-45d7-402d-a44d-6aea6d7baf8e"
+      ],
+      "etag": "1dfdae951ce00c7b17ded0ebf8fbca3f56d992f6",
+      "flags": [
+       "dwc_basisofrecord_invalid"
+      ],
+      "indexData": {
+       "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+       "dc:type": "StillImage",
+       "idigbio:etag": "1dfdae951ce00c7b17ded0ebf8fbca3f56d992f6",
+       "idigbio:uuid": "3bd2029d-1aad-42c1-8602-9b628c428b1d",
+       "ac:comments": "irn:240954",
+       "coreid": "urn:uuid:b25e1970-e3fe-49c9-a3bc-626f972d4ddd",
+       "dcterms:identifier": "urn:uuid:dc9df822-441d-40f2-9f08-3b1646490da9",
+       "idigbio:recordIds": [
+        "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:dc9df822-441d-40f2-9f08-3b1646490da9"
+       ],
+       "idigbio:dateModified": "2022-12-06T21:22:39.577182",
+       "ac:metadataLanguage": "en",
+       "dcterms:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+       "idigbio:parent": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+       "dcterms:type": "StillImage",
+       "ac:providerManagedID": "urn:uuid:dc9df822-441d-40f2-9f08-3b1646490da9",
+       "dc:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+       "dcterms:title": "Hastigerina pelagica (YPM IP 738216). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+       "ac:digitizationDate": "2018",
+       "dcterms:format": "image/jpeg",
+       "dc:format": "image/jpeg",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:dc9df822-441d-40f2-9f08-3b1646490da9/full/full/0/default.jpg",
+       "xmp:MetadataDate": "2020-03-21T18:19:44Z",
+       "idigbio:siblings": {
+        "record": [
+         "2c5b8c2d-45d7-402d-a44d-6aea6d7baf8e"
+        ]
+       },
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:dc9df822-441d-40f2-9f08-3b1646490da9"
+      ],
+      "type": "stillimage",
+      "datemodified": "2022-12-06T21:22:39.577182+00:00",
+      "accessuri": "https://images.collections.yale.edu/iiif/2/ypm:dc9df822-441d-40f2-9f08-3b1646490da9/full/full/0/default.jpg"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:26-05:00",
+    "etiqueta": "c",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Hastigerina",
+    "nombre_buscado": "Hastigerina",
+    "especie": "Hastigerina pelagica",
+    "fuente": "iDigBio",
+    "institucion": "",
+    "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:87365691-60bf-4e54-96f6-c0f753e76603/full/full/0/default.jpg",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/769316d3-1a65-4eaf-9f60-199701dc1456",
+    "titulo": "Hastigerina pelagica (YPM IP 738849). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+    "autor": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+    "descripcion": "",
+    "lic_texto": "CC0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "769316d3-1a65-4eaf-9f60-199701dc1456",
+     "type": "mediarecords",
+     "etag": "fdb8c23ee889ae8c9d2c1ddc3007022864c0f34e",
+     "data": {
+      "dcterms:type": "StillImage",
+      "ac:providerManagedID": "urn:uuid:87365691-60bf-4e54-96f6-c0f753e76603",
+      "dc:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+      "dc:type": "StillImage",
+      "dcterms:title": "Hastigerina pelagica (YPM IP 738849). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+      "ac:comments": "irn:241596",
+      "ac:digitizationDate": "2018",
+      "dcterms:format": "image/jpeg",
+      "dc:format": "image/jpeg",
+      "coreid": "urn:uuid:845b1dd8-d8df-4501-98b1-d394b80711e3",
+      "dcterms:identifier": "urn:uuid:87365691-60bf-4e54-96f6-c0f753e76603",
+      "ac:metadataLanguage": "en",
+      "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:87365691-60bf-4e54-96f6-c0f753e76603/full/full/0/default.jpg",
+      "xmp:MetadataDate": "2020-03-21T18:18:24Z",
+      "dcterms:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "uuid": "769316d3-1a65-4eaf-9f60-199701dc1456",
+      "format": "image/jpeg",
+      "recordset": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+      "dqs": 0.5454545454545454,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "records": [
+       "41579822-efb2-46de-af60-14a8d3790493"
+      ],
+      "etag": "fdb8c23ee889ae8c9d2c1ddc3007022864c0f34e",
+      "flags": [
+       "dwc_basisofrecord_invalid"
+      ],
+      "indexData": {
+       "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+       "dc:type": "StillImage",
+       "idigbio:etag": "fdb8c23ee889ae8c9d2c1ddc3007022864c0f34e",
+       "idigbio:uuid": "769316d3-1a65-4eaf-9f60-199701dc1456",
+       "ac:comments": "irn:241596",
+       "coreid": "urn:uuid:845b1dd8-d8df-4501-98b1-d394b80711e3",
+       "dcterms:identifier": "urn:uuid:87365691-60bf-4e54-96f6-c0f753e76603",
+       "idigbio:recordIds": [
+        "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:87365691-60bf-4e54-96f6-c0f753e76603"
+       ],
+       "idigbio:dateModified": "2022-12-06T21:22:39.577182",
+       "ac:metadataLanguage": "en",
+       "dcterms:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+       "idigbio:parent": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+       "dcterms:type": "StillImage",
+       "ac:providerManagedID": "urn:uuid:87365691-60bf-4e54-96f6-c0f753e76603",
+       "dc:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+       "dcterms:title": "Hastigerina pelagica (YPM IP 738849). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+       "ac:digitizationDate": "2018",
+       "dcterms:format": "image/jpeg",
+       "dc:format": "image/jpeg",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:87365691-60bf-4e54-96f6-c0f753e76603/full/full/0/default.jpg",
+       "xmp:MetadataDate": "2020-03-21T18:18:24Z",
+       "idigbio:siblings": {
+        "record": [
+         "41579822-efb2-46de-af60-14a8d3790493"
+        ]
+       },
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:87365691-60bf-4e54-96f6-c0f753e76603"
+      ],
+      "type": "stillimage",
+      "datemodified": "2022-12-06T21:22:39.577182+00:00",
+      "accessuri": "https://images.collections.yale.edu/iiif/2/ypm:87365691-60bf-4e54-96f6-c0f753e76603/full/full/0/default.jpg"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:26-05:00",
+    "etiqueta": "d",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Hastigerina",
+    "nombre_buscado": "Hastigerina",
+    "especie": "Hastigerina pelagica",
+    "fuente": "iDigBio",
+    "institucion": "",
+    "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:0eaba135-e2b2-4e12-a5ab-5987deeba943/full/full/0/default.jpg",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/68187cb3-3dc9-4c4e-8140-61affed70a7c",
+    "titulo": "Hastigerina pelagica (YPM IP 738876). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+    "autor": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+    "descripcion": "",
+    "lic_texto": "CC0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "68187cb3-3dc9-4c4e-8140-61affed70a7c",
+     "type": "mediarecords",
+     "etag": "115fb241c88850b55af77dfd93a4ddf3ddb6bbff",
+     "data": {
+      "dcterms:type": "StillImage",
+      "ac:providerManagedID": "urn:uuid:0eaba135-e2b2-4e12-a5ab-5987deeba943",
+      "dc:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+      "dc:type": "StillImage",
+      "dcterms:title": "Hastigerina pelagica (YPM IP 738876). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+      "ac:comments": "irn:241623",
+      "ac:digitizationDate": "2018",
+      "dcterms:format": "image/jpeg",
+      "dc:format": "image/jpeg",
+      "coreid": "urn:uuid:e7a7facc-4320-4e89-bee2-44215a64b5bd",
+      "dcterms:identifier": "urn:uuid:0eaba135-e2b2-4e12-a5ab-5987deeba943",
+      "ac:metadataLanguage": "en",
+      "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:0eaba135-e2b2-4e12-a5ab-5987deeba943/full/full/0/default.jpg",
+      "xmp:MetadataDate": "2020-03-21T18:19:08Z",
+      "dcterms:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "uuid": "68187cb3-3dc9-4c4e-8140-61affed70a7c",
+      "format": "image/jpeg",
+      "recordset": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+      "dqs": 0.5454545454545454,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "records": [
+       "81546473-bf83-4d8e-95a0-89128c5853b6"
+      ],
+      "etag": "115fb241c88850b55af77dfd93a4ddf3ddb6bbff",
+      "flags": [
+       "dwc_basisofrecord_invalid"
+      ],
+      "indexData": {
+       "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+       "dc:type": "StillImage",
+       "idigbio:etag": "115fb241c88850b55af77dfd93a4ddf3ddb6bbff",
+       "idigbio:uuid": "68187cb3-3dc9-4c4e-8140-61affed70a7c",
+       "ac:comments": "irn:241623",
+       "coreid": "urn:uuid:e7a7facc-4320-4e89-bee2-44215a64b5bd",
+       "dcterms:identifier": "urn:uuid:0eaba135-e2b2-4e12-a5ab-5987deeba943",
+       "idigbio:recordIds": [
+        "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:0eaba135-e2b2-4e12-a5ab-5987deeba943"
+       ],
+       "idigbio:dateModified": "2022-12-06T21:22:39.577182",
+       "ac:metadataLanguage": "en",
+       "dcterms:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+       "idigbio:parent": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+       "dcterms:type": "StillImage",
+       "ac:providerManagedID": "urn:uuid:0eaba135-e2b2-4e12-a5ab-5987deeba943",
+       "dc:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+       "dcterms:title": "Hastigerina pelagica (YPM IP 738876). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+       "ac:digitizationDate": "2018",
+       "dcterms:format": "image/jpeg",
+       "dc:format": "image/jpeg",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:0eaba135-e2b2-4e12-a5ab-5987deeba943/full/full/0/default.jpg",
+       "xmp:MetadataDate": "2020-03-21T18:19:08Z",
+       "idigbio:siblings": {
+        "record": [
+         "81546473-bf83-4d8e-95a0-89128c5853b6"
+        ]
+       },
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:0eaba135-e2b2-4e12-a5ab-5987deeba943"
+      ],
+      "type": "stillimage",
+      "datemodified": "2022-12-06T21:22:39.577182+00:00",
+      "accessuri": "https://images.collections.yale.edu/iiif/2/ypm:0eaba135-e2b2-4e12-a5ab-5987deeba943/full/full/0/default.jpg"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:26-05:00",
+    "etiqueta": "e",
+    "rol": "alternativa"
+   }
+  ],
+  "nota_alternativas": "4 imagen(es) alternativa(s) del mismo género, verificadas con los mismos criterios, para elegir la mejor al ilustrar: b) Hastigerina pelagica [iDigBio, CC0 1.0]; c) Hastigerina pelagica [iDigBio, CC0 1.0]; d) Hastigerina pelagica [iDigBio, CC0 1.0]; e) Hastigerina pelagica [iDigBio, CC0 1.0]. Se publica UNA; la elegida es la que hay que acreditar"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Hastigerina",
+   "especie": "Hastigerina klampisensis",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-HastigerinaklampisensisMO689645para.jpg",
+   "url_pagina": "http://n2t.net/ark:/65665/373c9c77f-c206-4b1d-be78-b8568c00b9ea",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Hastigerina",
+   "especie": "Hastigerina sp.",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=14243520&h=1320",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/a73fe7bb-6d80-4921-88f8-cdd8671c3688",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Hastigerina",
+   "especie": "Hastigerina sp.",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=14243521&h=1320",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/bb192998-5fe5-42ca-b52a-325e3f9fcb50",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Hastigerina",
+   "especie": "Hastigerina sp.",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=14243522&h=1320",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/018ab284-5749-4aeb-ac54-4a981e3951b7",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Hastigerina",
+   "especie": "Hastigerina sp.",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=14243523&h=1320",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/48bc6f98-05b2-4c45-b8e5-58581cb76399",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Hastigerina",
+   "especie": "Hastigerina sp.",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-1450038_Hastigerina_MB-1.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3263caff0-e904-43f5-bd86-8db8d910057b",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Hastigerina",
+   "especie": "Hastigerina sp.",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-1450038_Hastigerina_MB-2.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3263caff0-e904-43f5-bd86-8db8d910057b",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Hastigerina",
+   "especie": "Hastigerina sp.",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-1450038_Hastigerina_MB-3.jpg",
+   "url_pagina": "http://n2t.net/ark:/65665/3263caff0-e904-43f5-bd86-8db8d910057b",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Hastigerina",
+   "especie": "Hastigerina sp.",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-1450038_Hastigerina_MB-4.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3263caff0-e904-43f5-bd86-8db8d910057b",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Hastigerina",
+   "especie": "Hastigerina parapelagica",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-USNMPAL211374.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/392f3b58b-1566-43fc-9b6a-3c2bf810a09e",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Hastigerina",
+   "especie": "Hastigerina pelagica",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:94088919-12b3-4654-b49e-38ef6bcbb4c7/full/full/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/f3e5e9a3-5961-4879-ae84-3c17d887215f",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Hastigerina",
+   "especie": "Hastigerina pelagica",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:dc9df822-441d-40f2-9f08-3b1646490da9/full/full/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/3bd2029d-1aad-42c1-8602-9b628c428b1d",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "paneles": [
+  {
+   "genero": "Hastigerina",
+   "nombre_buscado": "Hastigerina",
+   "especie": "Hastigerina klampisensis",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=13064144&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/641fc30c-8268-4343-975c-85d14a2ec13e",
+   "titulo": "Hastigerina klampisensis USNM MO 689645 paratypes",
+   "autor": "Jennifer Jett",
+   "descripcion": "Hastigerina klampisensis USNM MO 689645 paratypes",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 1611,
+   "alto": 2000,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "641fc30c-8268-4343-975c-85d14a2ec13e",
+    "type": "mediarecords",
+    "etag": "23b3eb98a14c61096037cb1f34276100418f2cbb",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "1919",
+     "dc:creator": "Jennifer Jett",
+     "dc:type": "image",
+     "dcterms:title": "Hastigerina klampisensis USNM MO 689645 paratypes",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/373c9c77f-c206-4b1d-be78-b8568c00b9ea",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m31321a2c8-2e1b-433b-8025-03dae3a67e7f",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Hastigerina klampisensis USNM MO 689645 paratypes",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=13064144&h=2000",
+     "exif:PixelYDimension": "2382",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Hastigerina klampisensis",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2382,
+     "uuid": "641fc30c-8268-4343-975c-85d14a2ec13e",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 1919,
+     "records": [
+      "a4cc141f-64ab-4929-9816-a4aa7da5a204"
+     ],
+     "etag": "23b3eb98a14c61096037cb1f34276100418f2cbb",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2382",
+      "coreid": "http://n2t.net/ark:/65665/373c9c77f-c206-4b1d-be78-b8568c00b9ea",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m31321a2c8-2e1b-433b-8025-03dae3a67e7f",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m31321a2c8-2e1b-433b-8025-03dae3a67e7f"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Hastigerina klampisensis USNM MO 689645 paratypes",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Jennifer Jett",
+      "dcterms:title": "Hastigerina klampisensis USNM MO 689645 paratypes",
+      "exif:PixelXDimension": "1919",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "a4cc141f-64ab-4929-9816-a4aa7da5a204"
+       ]
+      },
+      "idigbio:etag": "23b3eb98a14c61096037cb1f34276100418f2cbb",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=13064144&h=2000",
+      "dwc:scientificName": "Hastigerina klampisensis",
+      "idigbio:uuid": "641fc30c-8268-4343-975c-85d14a2ec13e",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m31321a2c8-2e1b-433b-8025-03dae3a67e7f"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=13064144&h=2000"
+    },
+    "attribution": {
+     "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "name": "NMNH Paleobiology Specimen Records (USNM)",
+     "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+     "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+     "url": "http://collections.nmnh.si.edu/search/paleo/",
+     "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+     "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+     "contacts": [
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics and Data Science Center - Digital Stewardship",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      },
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics Office",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      },
+      {
+       "first_name": "Holly",
+       "last_name": "Little",
+       "role": "Collections Management",
+       "email": "littleh@si.edu"
+      },
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics and Data Science Center - Digital Stewardship",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      }
+     ],
+     "data_rights": "CC0",
+     "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+     "totalCount": 743561
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (1919x2382) en https://ids.si.edu/ids/download?id=NMNH-HastigerinaklampisensisMO689645para.jpg",
+   "fecha_verificacion": "2026-07-30T20:42:04-05:00",
+   "snapshot_nota": "pendiente de archivar",
+   "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/641fc30c-8268-4343-975c-85d14a2ec13e",
+   "_crudo_smithsonian": {
+    "id": "ld1-1643414855765-1643414876704-0",
+    "title": "Hastigerina klampisensis Kadar, 1975",
+    "media": {
+     "id": "media:NMNH-HastigerinaklampisensisMO689645para",
+     "guid": "http://n2t.net/ark:/65665/m31321a2c8-2e1b-433b-8025-03dae3a67e7f",
+     "type": "Images",
+     "idsId": "ark:/65665/m31321a2c82e1b433b802503dae3a67e7f",
+     "usage": {
+      "access": "CC0"
+     },
+     "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m31321a2c82e1b433b802503dae3a67e7f",
+     "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m31321a2c82e1b433b802503dae3a67e7f/90",
+     "altTextAccessibility": "",
+     "extDescrAccessibility": "",
+     "resources": [
+      {
+       "label": "High-resolution JPEG",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-HastigerinaklampisensisMO689645para.jpg",
+       "width": 1919,
+       "height": 2382,
+       "dimensions": "1919x2382"
+      },
+      {
+       "label": "Screen Image",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-HastigerinaklampisensisMO689645para_screen"
+      },
+      {
+       "label": "Thumbnail Image",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-HastigerinaklampisensisMO689645para_thumb"
+      }
+     ]
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   },
+   "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-HastigerinaklampisensisMO689645para.jpg",
+   "snapshot": "",
+   "obs_extra": [
+    "el ejemplar está etiquetado como «Hastigerina klampisensis» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Canderotalia. Citar la imagen indicando ambas denominaciones",
+    "REVISAR: el género declarado por la fuente (Canderotalia) no coincide con Hastigerina ni con sus sinónimos en WoRMS; confirmar la determinación antes de publicar"
+   ],
+   "taxon_fuente": {
+    "genero_api": "Canderotalia",
+    "nombre_vigente": "Hastigerina klampisensis",
+    "etiqueta": "Hastigerina klampisensis",
+    "estado": "",
+    "campo": "iDigBio indexTerms.genus del registro de espécimen"
+   },
+   "especie_vigente": "Hastigerina klampisensis",
+   "especie_etiqueta": "Hastigerina klampisensis",
+   "especie_autor": "",
+   "especie_estado": "no_resoluble",
+   "especie_nota": "WoRMS no reconoce «Hastigerina klampisensis»; se conserva el nombre de la ficha",
+   "etiqueta": "a",
+   "rol": "principal"
+  },
+  {
+   "genero": "Hastigerina",
+   "nombre_buscado": "Hastigerina",
+   "especie": "Hastigerina pelagica",
+   "fuente": "iDigBio",
+   "institucion": "",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:94088919-12b3-4654-b49e-38ef6bcbb4c7/full/full/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/f3e5e9a3-5961-4879-ae84-3c17d887215f",
+   "titulo": "Hastigerina pelagica (YPM IP 738595). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+   "autor": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+   "descripcion": "",
+   "lic_texto": "CC0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "f3e5e9a3-5961-4879-ae84-3c17d887215f",
+    "type": "mediarecords",
+    "etag": "950e422e52ce99ef0b89f3ebc91e58dfe9f3a117",
+    "data": {
+     "dcterms:type": "StillImage",
+     "ac:providerManagedID": "urn:uuid:94088919-12b3-4654-b49e-38ef6bcbb4c7",
+     "dc:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+     "dc:type": "StillImage",
+     "dcterms:title": "Hastigerina pelagica (YPM IP 738595). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+     "ac:comments": "irn:241342",
+     "ac:digitizationDate": "2018",
+     "dcterms:format": "image/jpeg",
+     "dc:format": "image/jpeg",
+     "coreid": "urn:uuid:65c242fb-9623-4360-9159-781fd8e21aee",
+     "dcterms:identifier": "urn:uuid:94088919-12b3-4654-b49e-38ef6bcbb4c7",
+     "ac:metadataLanguage": "en",
+     "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:94088919-12b3-4654-b49e-38ef6bcbb4c7/full/full/0/default.jpg",
+     "xmp:MetadataDate": "2020-03-21T18:19:40Z",
+     "dcterms:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "uuid": "f3e5e9a3-5961-4879-ae84-3c17d887215f",
+     "format": "image/jpeg",
+     "recordset": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+     "dqs": 0.5454545454545454,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "records": [
+      "73c9f75c-6794-4e20-b39b-1e36865f3b84"
+     ],
+     "etag": "950e422e52ce99ef0b89f3ebc91e58dfe9f3a117",
+     "flags": [
+      "dwc_basisofrecord_invalid"
+     ],
+     "indexData": {
+      "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+      "dc:type": "StillImage",
+      "idigbio:etag": "950e422e52ce99ef0b89f3ebc91e58dfe9f3a117",
+      "idigbio:uuid": "f3e5e9a3-5961-4879-ae84-3c17d887215f",
+      "ac:comments": "irn:241342",
+      "coreid": "urn:uuid:65c242fb-9623-4360-9159-781fd8e21aee",
+      "dcterms:identifier": "urn:uuid:94088919-12b3-4654-b49e-38ef6bcbb4c7",
+      "idigbio:recordIds": [
+       "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:94088919-12b3-4654-b49e-38ef6bcbb4c7"
+      ],
+      "idigbio:dateModified": "2022-12-06T21:22:39.577182",
+      "ac:metadataLanguage": "en",
+      "dcterms:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+      "idigbio:parent": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+      "dcterms:type": "StillImage",
+      "ac:providerManagedID": "urn:uuid:94088919-12b3-4654-b49e-38ef6bcbb4c7",
+      "dc:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+      "dcterms:title": "Hastigerina pelagica (YPM IP 738595). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+      "ac:digitizationDate": "2018",
+      "dcterms:format": "image/jpeg",
+      "dc:format": "image/jpeg",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:94088919-12b3-4654-b49e-38ef6bcbb4c7/full/full/0/default.jpg",
+      "xmp:MetadataDate": "2020-03-21T18:19:40Z",
+      "idigbio:siblings": {
+       "record": [
+        "73c9f75c-6794-4e20-b39b-1e36865f3b84"
+       ]
+      },
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:94088919-12b3-4654-b49e-38ef6bcbb4c7"
+     ],
+     "type": "stillimage",
+     "datemodified": "2022-12-06T21:22:39.577182+00:00",
+     "accessuri": "https://images.collections.yale.edu/iiif/2/ypm:94088919-12b3-4654-b49e-38ef6bcbb4c7/full/full/0/default.jpg"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:26-05:00",
+   "etiqueta": "b",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Hastigerina",
+   "nombre_buscado": "Hastigerina",
+   "especie": "Hastigerina pelagica",
+   "fuente": "iDigBio",
+   "institucion": "",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:dc9df822-441d-40f2-9f08-3b1646490da9/full/full/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/3bd2029d-1aad-42c1-8602-9b628c428b1d",
+   "titulo": "Hastigerina pelagica (YPM IP 738216). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+   "autor": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+   "descripcion": "",
+   "lic_texto": "CC0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "3bd2029d-1aad-42c1-8602-9b628c428b1d",
+    "type": "mediarecords",
+    "etag": "1dfdae951ce00c7b17ded0ebf8fbca3f56d992f6",
+    "data": {
+     "dcterms:type": "StillImage",
+     "ac:providerManagedID": "urn:uuid:dc9df822-441d-40f2-9f08-3b1646490da9",
+     "dc:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+     "dc:type": "StillImage",
+     "dcterms:title": "Hastigerina pelagica (YPM IP 738216). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+     "ac:comments": "irn:240954",
+     "ac:digitizationDate": "2018",
+     "dcterms:format": "image/jpeg",
+     "dc:format": "image/jpeg",
+     "coreid": "urn:uuid:b25e1970-e3fe-49c9-a3bc-626f972d4ddd",
+     "dcterms:identifier": "urn:uuid:dc9df822-441d-40f2-9f08-3b1646490da9",
+     "ac:metadataLanguage": "en",
+     "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:dc9df822-441d-40f2-9f08-3b1646490da9/full/full/0/default.jpg",
+     "xmp:MetadataDate": "2020-03-21T18:19:44Z",
+     "dcterms:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "uuid": "3bd2029d-1aad-42c1-8602-9b628c428b1d",
+     "format": "image/jpeg",
+     "recordset": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+     "dqs": 0.5454545454545454,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "records": [
+      "2c5b8c2d-45d7-402d-a44d-6aea6d7baf8e"
+     ],
+     "etag": "1dfdae951ce00c7b17ded0ebf8fbca3f56d992f6",
+     "flags": [
+      "dwc_basisofrecord_invalid"
+     ],
+     "indexData": {
+      "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+      "dc:type": "StillImage",
+      "idigbio:etag": "1dfdae951ce00c7b17ded0ebf8fbca3f56d992f6",
+      "idigbio:uuid": "3bd2029d-1aad-42c1-8602-9b628c428b1d",
+      "ac:comments": "irn:240954",
+      "coreid": "urn:uuid:b25e1970-e3fe-49c9-a3bc-626f972d4ddd",
+      "dcterms:identifier": "urn:uuid:dc9df822-441d-40f2-9f08-3b1646490da9",
+      "idigbio:recordIds": [
+       "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:dc9df822-441d-40f2-9f08-3b1646490da9"
+      ],
+      "idigbio:dateModified": "2022-12-06T21:22:39.577182",
+      "ac:metadataLanguage": "en",
+      "dcterms:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+      "idigbio:parent": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+      "dcterms:type": "StillImage",
+      "ac:providerManagedID": "urn:uuid:dc9df822-441d-40f2-9f08-3b1646490da9",
+      "dc:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+      "dcterms:title": "Hastigerina pelagica (YPM IP 738216). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+      "ac:digitizationDate": "2018",
+      "dcterms:format": "image/jpeg",
+      "dc:format": "image/jpeg",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:dc9df822-441d-40f2-9f08-3b1646490da9/full/full/0/default.jpg",
+      "xmp:MetadataDate": "2020-03-21T18:19:44Z",
+      "idigbio:siblings": {
+       "record": [
+        "2c5b8c2d-45d7-402d-a44d-6aea6d7baf8e"
+       ]
+      },
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:dc9df822-441d-40f2-9f08-3b1646490da9"
+     ],
+     "type": "stillimage",
+     "datemodified": "2022-12-06T21:22:39.577182+00:00",
+     "accessuri": "https://images.collections.yale.edu/iiif/2/ypm:dc9df822-441d-40f2-9f08-3b1646490da9/full/full/0/default.jpg"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:26-05:00",
+   "etiqueta": "c",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Hastigerina",
+   "nombre_buscado": "Hastigerina",
+   "especie": "Hastigerina pelagica",
+   "fuente": "iDigBio",
+   "institucion": "",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:87365691-60bf-4e54-96f6-c0f753e76603/full/full/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/769316d3-1a65-4eaf-9f60-199701dc1456",
+   "titulo": "Hastigerina pelagica (YPM IP 738849). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+   "autor": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+   "descripcion": "",
+   "lic_texto": "CC0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "769316d3-1a65-4eaf-9f60-199701dc1456",
+    "type": "mediarecords",
+    "etag": "fdb8c23ee889ae8c9d2c1ddc3007022864c0f34e",
+    "data": {
+     "dcterms:type": "StillImage",
+     "ac:providerManagedID": "urn:uuid:87365691-60bf-4e54-96f6-c0f753e76603",
+     "dc:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+     "dc:type": "StillImage",
+     "dcterms:title": "Hastigerina pelagica (YPM IP 738849). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+     "ac:comments": "irn:241596",
+     "ac:digitizationDate": "2018",
+     "dcterms:format": "image/jpeg",
+     "dc:format": "image/jpeg",
+     "coreid": "urn:uuid:845b1dd8-d8df-4501-98b1-d394b80711e3",
+     "dcterms:identifier": "urn:uuid:87365691-60bf-4e54-96f6-c0f753e76603",
+     "ac:metadataLanguage": "en",
+     "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:87365691-60bf-4e54-96f6-c0f753e76603/full/full/0/default.jpg",
+     "xmp:MetadataDate": "2020-03-21T18:18:24Z",
+     "dcterms:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "uuid": "769316d3-1a65-4eaf-9f60-199701dc1456",
+     "format": "image/jpeg",
+     "recordset": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+     "dqs": 0.5454545454545454,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "records": [
+      "41579822-efb2-46de-af60-14a8d3790493"
+     ],
+     "etag": "fdb8c23ee889ae8c9d2c1ddc3007022864c0f34e",
+     "flags": [
+      "dwc_basisofrecord_invalid"
+     ],
+     "indexData": {
+      "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+      "dc:type": "StillImage",
+      "idigbio:etag": "fdb8c23ee889ae8c9d2c1ddc3007022864c0f34e",
+      "idigbio:uuid": "769316d3-1a65-4eaf-9f60-199701dc1456",
+      "ac:comments": "irn:241596",
+      "coreid": "urn:uuid:845b1dd8-d8df-4501-98b1-d394b80711e3",
+      "dcterms:identifier": "urn:uuid:87365691-60bf-4e54-96f6-c0f753e76603",
+      "idigbio:recordIds": [
+       "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:87365691-60bf-4e54-96f6-c0f753e76603"
+      ],
+      "idigbio:dateModified": "2022-12-06T21:22:39.577182",
+      "ac:metadataLanguage": "en",
+      "dcterms:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+      "idigbio:parent": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+      "dcterms:type": "StillImage",
+      "ac:providerManagedID": "urn:uuid:87365691-60bf-4e54-96f6-c0f753e76603",
+      "dc:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+      "dcterms:title": "Hastigerina pelagica (YPM IP 738849). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+      "ac:digitizationDate": "2018",
+      "dcterms:format": "image/jpeg",
+      "dc:format": "image/jpeg",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:87365691-60bf-4e54-96f6-c0f753e76603/full/full/0/default.jpg",
+      "xmp:MetadataDate": "2020-03-21T18:18:24Z",
+      "idigbio:siblings": {
+       "record": [
+        "41579822-efb2-46de-af60-14a8d3790493"
+       ]
+      },
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:87365691-60bf-4e54-96f6-c0f753e76603"
+     ],
+     "type": "stillimage",
+     "datemodified": "2022-12-06T21:22:39.577182+00:00",
+     "accessuri": "https://images.collections.yale.edu/iiif/2/ypm:87365691-60bf-4e54-96f6-c0f753e76603/full/full/0/default.jpg"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:26-05:00",
+   "etiqueta": "d",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Hastigerina",
+   "nombre_buscado": "Hastigerina",
+   "especie": "Hastigerina pelagica",
+   "fuente": "iDigBio",
+   "institucion": "",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:0eaba135-e2b2-4e12-a5ab-5987deeba943/full/full/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/68187cb3-3dc9-4c4e-8140-61affed70a7c",
+   "titulo": "Hastigerina pelagica (YPM IP 738876). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+   "autor": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+   "descripcion": "",
+   "lic_texto": "CC0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "68187cb3-3dc9-4c4e-8140-61affed70a7c",
+    "type": "mediarecords",
+    "etag": "115fb241c88850b55af77dfd93a4ddf3ddb6bbff",
+    "data": {
+     "dcterms:type": "StillImage",
+     "ac:providerManagedID": "urn:uuid:0eaba135-e2b2-4e12-a5ab-5987deeba943",
+     "dc:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+     "dc:type": "StillImage",
+     "dcterms:title": "Hastigerina pelagica (YPM IP 738876). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+     "ac:comments": "irn:241623",
+     "ac:digitizationDate": "2018",
+     "dcterms:format": "image/jpeg",
+     "dc:format": "image/jpeg",
+     "coreid": "urn:uuid:e7a7facc-4320-4e89-bee2-44215a64b5bd",
+     "dcterms:identifier": "urn:uuid:0eaba135-e2b2-4e12-a5ab-5987deeba943",
+     "ac:metadataLanguage": "en",
+     "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:0eaba135-e2b2-4e12-a5ab-5987deeba943/full/full/0/default.jpg",
+     "xmp:MetadataDate": "2020-03-21T18:19:08Z",
+     "dcterms:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "uuid": "68187cb3-3dc9-4c4e-8140-61affed70a7c",
+     "format": "image/jpeg",
+     "recordset": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+     "dqs": 0.5454545454545454,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "records": [
+      "81546473-bf83-4d8e-95a0-89128c5853b6"
+     ],
+     "etag": "115fb241c88850b55af77dfd93a4ddf3ddb6bbff",
+     "flags": [
+      "dwc_basisofrecord_invalid"
+     ],
+     "indexData": {
+      "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+      "dc:type": "StillImage",
+      "idigbio:etag": "115fb241c88850b55af77dfd93a4ddf3ddb6bbff",
+      "idigbio:uuid": "68187cb3-3dc9-4c4e-8140-61affed70a7c",
+      "ac:comments": "irn:241623",
+      "coreid": "urn:uuid:e7a7facc-4320-4e89-bee2-44215a64b5bd",
+      "dcterms:identifier": "urn:uuid:0eaba135-e2b2-4e12-a5ab-5987deeba943",
+      "idigbio:recordIds": [
+       "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:0eaba135-e2b2-4e12-a5ab-5987deeba943"
+      ],
+      "idigbio:dateModified": "2022-12-06T21:22:39.577182",
+      "ac:metadataLanguage": "en",
+      "dcterms:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+      "idigbio:parent": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+      "dcterms:type": "StillImage",
+      "ac:providerManagedID": "urn:uuid:0eaba135-e2b2-4e12-a5ab-5987deeba943",
+      "dc:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+      "dcterms:title": "Hastigerina pelagica (YPM IP 738876). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+      "ac:digitizationDate": "2018",
+      "dcterms:format": "image/jpeg",
+      "dc:format": "image/jpeg",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:0eaba135-e2b2-4e12-a5ab-5987deeba943/full/full/0/default.jpg",
+      "xmp:MetadataDate": "2020-03-21T18:19:08Z",
+      "idigbio:siblings": {
+       "record": [
+        "81546473-bf83-4d8e-95a0-89128c5853b6"
+       ]
+      },
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:0eaba135-e2b2-4e12-a5ab-5987deeba943"
+     ],
+     "type": "stillimage",
+     "datemodified": "2022-12-06T21:22:39.577182+00:00",
+     "accessuri": "https://images.collections.yale.edu/iiif/2/ypm:0eaba135-e2b2-4e12-a5ab-5987deeba943/full/full/0/default.jpg"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:26-05:00",
+   "etiqueta": "e",
+   "rol": "alternativa"
+  }
+ ],
+ "nota_paneles": "cada panel es una imagen distinta con su propia licencia y su propia respuesta cruda en _crudo; los de rol «alternativa» son opciones para elegir, no partes de una misma figura"
+}

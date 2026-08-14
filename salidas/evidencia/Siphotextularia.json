@@ -1,0 +1,1795 @@
+{
+ "genero": "Siphotextularia",
+ "fecha_verificacion": "2026-08-12T14:57:18-05:00",
+ "elegido": {
+  "genero": "Siphotextularia",
+  "nombre_buscado": "Siphotextularia",
+  "especie": "Siphotextularia subcretacea",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=10811572&h=2000",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/8eae190d-0867-4466-9597-6c44317cd70c",
+  "titulo": "Siphotextularia subcretacea USNM PAL 371521 holotype",
+  "autor": "Loren Petruny",
+  "descripcion": "Siphotextularia subcretacea USNM PAL 371521 holotype",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 1538,
+  "alto": 2000,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "8eae190d-0867-4466-9597-6c44317cd70c",
+   "type": "mediarecords",
+   "etag": "7912dc6789d04b65af35e0f3e6e7c6a6c6da5c21",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "1968",
+    "dc:creator": "Loren Petruny",
+    "dc:type": "image",
+    "dcterms:title": "Siphotextularia subcretacea USNM PAL 371521 holotype",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/3376ffee6-2ad6-4796-b875-bab3d498a680",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m35c0006ec-303e-4d96-baf4-10bd82637b45",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Siphotextularia subcretacea USNM PAL 371521 holotype",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10811572&h=2000",
+    "exif:PixelYDimension": "2560",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Siphotextularia subcretacea",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 2560,
+    "uuid": "8eae190d-0867-4466-9597-6c44317cd70c",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 1968,
+    "records": [
+     "1c8d88de-206b-47ed-9d26-b803ac196d29"
+    ],
+    "etag": "7912dc6789d04b65af35e0f3e6e7c6a6c6da5c21",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "2560",
+     "coreid": "http://n2t.net/ark:/65665/3376ffee6-2ad6-4796-b875-bab3d498a680",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m35c0006ec-303e-4d96-baf4-10bd82637b45",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m35c0006ec-303e-4d96-baf4-10bd82637b45"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Siphotextularia subcretacea USNM PAL 371521 holotype",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Loren Petruny",
+     "dcterms:title": "Siphotextularia subcretacea USNM PAL 371521 holotype",
+     "exif:PixelXDimension": "1968",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "1c8d88de-206b-47ed-9d26-b803ac196d29"
+      ]
+     },
+     "idigbio:etag": "7912dc6789d04b65af35e0f3e6e7c6a6c6da5c21",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10811572&h=2000",
+     "dwc:scientificName": "Siphotextularia subcretacea",
+     "idigbio:uuid": "8eae190d-0867-4466-9597-6c44317cd70c",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m35c0006ec-303e-4d96-baf4-10bd82637b45"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=10811572&h=2000"
+   },
+   "attribution": {
+    "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "name": "NMNH Paleobiology Specimen Records (USNM)",
+    "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+    "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+    "url": "http://collections.nmnh.si.edu/search/paleo/",
+    "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+    "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+    "contacts": [
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics Office",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Holly",
+      "last_name": "Little",
+      "role": "Collections Management",
+      "email": "littleh@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     }
+    ],
+    "data_rights": "CC0",
+    "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+    "totalCount": 743561
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (1968x2560) en https://ids.si.edu/ids/download?id=NMNH-SiphotextulariasubcretaceaPAL371521holo1.tif",
+  "fecha_verificacion": "2026-08-11T01:53:03-05:00",
+  "alt_vista_unica_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Siphotextularia_hg.jpg",
+  "alt_vista_unica_nivel": 1,
+  "alt_vista_unica_lic": "CC BY 3.0",
+  "vistas_requeridas": 2,
+  "vistas_clase": "rectilineo",
+  "vistas_paneles": 2,
+  "vistas_prueba": "imagen",
+  "vistas_estado": "suficiente",
+  "nota_vistas": "imagen elegida por mostrar las 2 vistas que requiere una forma rectilineo; sustituye a una de vista única",
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/8eae190d-0867-4466-9597-6c44317cd70c",
+  "snapshot_nota": "pendiente de archivar",
+  "_crudo_smithsonian": {
+   "id": "ld1-1643414855765-1643414878956-1",
+   "title": "Siphotextularia subcretacea Tappan Loeblich, 1943",
+   "media": {
+    "id": "media:NMNH-SiphotextulariasubcretaceaPAL371521holo1",
+    "guid": "http://n2t.net/ark:/65665/m35c0006ec-303e-4d96-baf4-10bd82637b45",
+    "type": "Images",
+    "idsId": "ark:/65665/m35c0006ec303e4d96baf410bd82637b45",
+    "usage": {
+     "access": "CC0"
+    },
+    "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m35c0006ec303e4d96baf410bd82637b45",
+    "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m35c0006ec303e4d96baf410bd82637b45/90",
+    "altTextAccessibility": "",
+    "extDescrAccessibility": "",
+    "resources": [
+     {
+      "label": "High-resolution TIFF",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-SiphotextulariasubcretaceaPAL371521holo1.tif",
+      "width": 1968,
+      "height": 2560,
+      "dimensions": "1968x2560"
+     },
+     {
+      "label": "High-resolution JPEG",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-SiphotextulariasubcretaceaPAL371521holo1.jpg",
+      "width": 1968,
+      "height": 2560,
+      "dimensions": "1968x2560"
+     },
+     {
+      "label": "Screen Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-SiphotextulariasubcretaceaPAL371521holo1_screen"
+     },
+     {
+      "label": "Thumbnail Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-SiphotextulariasubcretaceaPAL371521holo1_thumb"
+     }
+    ]
+   },
+   "metadata_usage": {
+    "access": "CC0"
+   }
+  },
+  "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-SiphotextulariasubcretaceaPAL371521holo1.tif",
+  "snapshot": "",
+  "especie_vigente": "Siphotextularia subcretacea",
+  "especie_etiqueta": "Siphotextularia subcretacea",
+  "especie_autor": "",
+  "especie_estado": "no_resoluble",
+  "especie_nota": "WoRMS no reconoce «Siphotextularia subcretacea»; se conserva el nombre de la ficha",
+  "obs_extra": [
+   "el ejemplar está etiquetado como «Siphotextularia subcretacea» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Minyaichme. Citar la imagen indicando ambas denominaciones",
+   "REVISAR: el género declarado por la fuente (Minyaichme) no coincide con Siphotextularia ni con sus sinónimos en WoRMS; confirmar la determinación antes de publicar"
+  ],
+  "taxon_fuente": {
+   "genero_api": "Minyaichme",
+   "nombre_vigente": "Siphotextularia subcretacea",
+   "etiqueta": "Siphotextularia subcretacea",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  },
+  "paneles": [
+   {
+    "genero": "Siphotextularia",
+    "nombre_buscado": "Siphotextularia",
+    "especie": "Siphotextularia subcretacea",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10811572&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/8eae190d-0867-4466-9597-6c44317cd70c",
+    "titulo": "Siphotextularia subcretacea USNM PAL 371521 holotype",
+    "autor": "Loren Petruny",
+    "descripcion": "Siphotextularia subcretacea USNM PAL 371521 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 1538,
+    "alto": 2000,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "8eae190d-0867-4466-9597-6c44317cd70c",
+     "type": "mediarecords",
+     "etag": "7912dc6789d04b65af35e0f3e6e7c6a6c6da5c21",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "1968",
+      "dc:creator": "Loren Petruny",
+      "dc:type": "image",
+      "dcterms:title": "Siphotextularia subcretacea USNM PAL 371521 holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/3376ffee6-2ad6-4796-b875-bab3d498a680",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m35c0006ec-303e-4d96-baf4-10bd82637b45",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Siphotextularia subcretacea USNM PAL 371521 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10811572&h=2000",
+      "exif:PixelYDimension": "2560",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Siphotextularia subcretacea",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2560,
+      "uuid": "8eae190d-0867-4466-9597-6c44317cd70c",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 1968,
+      "records": [
+       "1c8d88de-206b-47ed-9d26-b803ac196d29"
+      ],
+      "etag": "7912dc6789d04b65af35e0f3e6e7c6a6c6da5c21",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2560",
+       "coreid": "http://n2t.net/ark:/65665/3376ffee6-2ad6-4796-b875-bab3d498a680",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m35c0006ec-303e-4d96-baf4-10bd82637b45",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m35c0006ec-303e-4d96-baf4-10bd82637b45"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Siphotextularia subcretacea USNM PAL 371521 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Loren Petruny",
+       "dcterms:title": "Siphotextularia subcretacea USNM PAL 371521 holotype",
+       "exif:PixelXDimension": "1968",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "1c8d88de-206b-47ed-9d26-b803ac196d29"
+        ]
+       },
+       "idigbio:etag": "7912dc6789d04b65af35e0f3e6e7c6a6c6da5c21",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10811572&h=2000",
+       "dwc:scientificName": "Siphotextularia subcretacea",
+       "idigbio:uuid": "8eae190d-0867-4466-9597-6c44317cd70c",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m35c0006ec-303e-4d96-baf4-10bd82637b45"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10811572&h=2000"
+     },
+     "attribution": {
+      "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "name": "NMNH Paleobiology Specimen Records (USNM)",
+      "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+      "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+      "url": "http://collections.nmnh.si.edu/search/paleo/",
+      "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+      "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+      "contacts": [
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics and Data Science Center - Digital Stewardship",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       },
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics Office",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       },
+       {
+        "first_name": "Holly",
+        "last_name": "Little",
+        "role": "Collections Management",
+        "email": "littleh@si.edu"
+       },
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics and Data Science Center - Digital Stewardship",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       }
+      ],
+      "data_rights": "CC0",
+      "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+      "totalCount": 743561
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (1968x2560) en https://ids.si.edu/ids/download?id=NMNH-SiphotextulariasubcretaceaPAL371521holo1.tif",
+    "fecha_verificacion": "2026-08-11T01:53:03-05:00",
+    "alt_vista_unica_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Siphotextularia_hg.jpg",
+    "alt_vista_unica_nivel": 1,
+    "alt_vista_unica_lic": "CC BY 3.0",
+    "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/8eae190d-0867-4466-9597-6c44317cd70c",
+    "snapshot_nota": "pendiente de archivar",
+    "_crudo_smithsonian": {
+     "id": "ld1-1643414855765-1643414878956-1",
+     "title": "Siphotextularia subcretacea Tappan Loeblich, 1943",
+     "media": {
+      "id": "media:NMNH-SiphotextulariasubcretaceaPAL371521holo1",
+      "guid": "http://n2t.net/ark:/65665/m35c0006ec-303e-4d96-baf4-10bd82637b45",
+      "type": "Images",
+      "idsId": "ark:/65665/m35c0006ec303e4d96baf410bd82637b45",
+      "usage": {
+       "access": "CC0"
+      },
+      "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m35c0006ec303e4d96baf410bd82637b45",
+      "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m35c0006ec303e4d96baf410bd82637b45/90",
+      "altTextAccessibility": "",
+      "extDescrAccessibility": "",
+      "resources": [
+       {
+        "label": "High-resolution TIFF",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-SiphotextulariasubcretaceaPAL371521holo1.tif",
+        "width": 1968,
+        "height": 2560,
+        "dimensions": "1968x2560"
+       },
+       {
+        "label": "High-resolution JPEG",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-SiphotextulariasubcretaceaPAL371521holo1.jpg",
+        "width": 1968,
+        "height": 2560,
+        "dimensions": "1968x2560"
+       },
+       {
+        "label": "Screen Image",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-SiphotextulariasubcretaceaPAL371521holo1_screen"
+       },
+       {
+        "label": "Thumbnail Image",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-SiphotextulariasubcretaceaPAL371521holo1_thumb"
+       }
+      ]
+     },
+     "metadata_usage": {
+      "access": "CC0"
+     }
+    },
+    "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-SiphotextulariasubcretaceaPAL371521holo1.tif",
+    "snapshot": "",
+    "especie_vigente": "Siphotextularia subcretacea",
+    "especie_etiqueta": "Siphotextularia subcretacea",
+    "especie_autor": "",
+    "especie_estado": "no_resoluble",
+    "especie_nota": "WoRMS no reconoce «Siphotextularia subcretacea»; se conserva el nombre de la ficha",
+    "obs_extra": [
+     "el ejemplar está etiquetado como «Siphotextularia subcretacea» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Minyaichme. Citar la imagen indicando ambas denominaciones",
+     "REVISAR: el género declarado por la fuente (Minyaichme) no coincide con Siphotextularia ni con sus sinónimos en WoRMS; confirmar la determinación antes de publicar"
+    ],
+    "taxon_fuente": {
+     "genero_api": "Minyaichme",
+     "nombre_vigente": "Siphotextularia subcretacea",
+     "etiqueta": "Siphotextularia subcretacea",
+     "estado": "",
+     "campo": "iDigBio indexTerms.genus del registro de espécimen"
+    },
+    "etiqueta": "a",
+    "rol": "principal"
+   },
+   {
+    "genero": "Siphotextularia",
+    "nombre_buscado": "Siphotextularia",
+    "especie": "",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10783231&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/7fcc321b-5b9e-4723-b41d-36d4ddb7f785",
+    "titulo": "Textularia subplana USNM PP 17045 holotype",
+    "autor": "Loren Petruny",
+    "descripcion": "Textularia subplana USNM PP 17045 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2560,
+    "alto": 1920,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "7fcc321b-5b9e-4723-b41d-36d4ddb7f785",
+     "type": "mediarecords",
+     "etag": "7671566d62b3778d1967b9059006709d9775d04c",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "1920",
+      "dc:creator": "Loren Petruny",
+      "dc:type": "image",
+      "dcterms:title": "Textularia subplana USNM PP 17045 holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/366986a66-a387-4b21-b682-27411c3bc726",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3d06f25cc-d174-404d-a339-cb892c4c4946",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Textularia subplana USNM PP 17045 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10783231&h=2000",
+      "exif:PixelYDimension": "2560",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Textularia subplana",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2560,
+      "uuid": "7fcc321b-5b9e-4723-b41d-36d4ddb7f785",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 1920,
+      "records": [
+       "a4ebdd2c-376a-4bd0-95d0-cac1a4711179"
+      ],
+      "etag": "7671566d62b3778d1967b9059006709d9775d04c",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2560",
+       "coreid": "http://n2t.net/ark:/65665/366986a66-a387-4b21-b682-27411c3bc726",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3d06f25cc-d174-404d-a339-cb892c4c4946",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3d06f25cc-d174-404d-a339-cb892c4c4946"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Textularia subplana USNM PP 17045 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Loren Petruny",
+       "dcterms:title": "Textularia subplana USNM PP 17045 holotype",
+       "exif:PixelXDimension": "1920",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "a4ebdd2c-376a-4bd0-95d0-cac1a4711179"
+        ]
+       },
+       "idigbio:etag": "7671566d62b3778d1967b9059006709d9775d04c",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10783231&h=2000",
+       "dwc:scientificName": "Textularia subplana",
+       "idigbio:uuid": "7fcc321b-5b9e-4723-b41d-36d4ddb7f785",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3d06f25cc-d174-404d-a339-cb892c4c4946"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10783231&h=2000"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:31-05:00",
+    "etiqueta": "b",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Siphotextularia",
+    "nombre_buscado": "Siphotextularia",
+    "especie": "Siphotextularia rayi",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10811574&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/ea493f45-bda1-4bdb-8ec6-00bd590a83ba",
+    "titulo": "Siphotextularia rayi USNM PR 4304 holotype",
+    "autor": "Loren Petruny",
+    "descripcion": "Siphotextularia rayi USNM PR 4304 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2474,
+    "alto": 1368,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "ea493f45-bda1-4bdb-8ec6-00bd590a83ba",
+     "type": "mediarecords",
+     "etag": "0ba5fdeda50ee4fded34a439620422401a24405c",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "1368",
+      "dc:creator": "Loren Petruny",
+      "dc:type": "image",
+      "dcterms:title": "Siphotextularia rayi USNM PR 4304 holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/3fdbce16c-fe92-4958-a5d5-7804141b5178",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m32c45bf50-8132-4773-b7c7-6dafd35e3cd0",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Siphotextularia rayi USNM PR 4304 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10811574&h=2000",
+      "exif:PixelYDimension": "2474",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Siphotextularia rayi",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2474,
+      "uuid": "ea493f45-bda1-4bdb-8ec6-00bd590a83ba",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 1368,
+      "records": [
+       "428c4b19-f7df-4aa8-beb7-46096eafb1b4"
+      ],
+      "etag": "0ba5fdeda50ee4fded34a439620422401a24405c",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2474",
+       "coreid": "http://n2t.net/ark:/65665/3fdbce16c-fe92-4958-a5d5-7804141b5178",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m32c45bf50-8132-4773-b7c7-6dafd35e3cd0",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m32c45bf50-8132-4773-b7c7-6dafd35e3cd0"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Siphotextularia rayi USNM PR 4304 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Loren Petruny",
+       "dcterms:title": "Siphotextularia rayi USNM PR 4304 holotype",
+       "exif:PixelXDimension": "1368",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "428c4b19-f7df-4aa8-beb7-46096eafb1b4"
+        ]
+       },
+       "idigbio:etag": "0ba5fdeda50ee4fded34a439620422401a24405c",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10811574&h=2000",
+       "dwc:scientificName": "Siphotextularia rayi",
+       "idigbio:uuid": "ea493f45-bda1-4bdb-8ec6-00bd590a83ba",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m32c45bf50-8132-4773-b7c7-6dafd35e3cd0"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10811574&h=2000"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:31-05:00",
+    "etiqueta": "c",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Siphotextularia",
+    "nombre_buscado": "Siphotextularia",
+    "especie": "Siphotextularia washitensis",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10811571&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/053c0137-c357-400c-bf32-f7e1d119361f",
+    "titulo": "Siphotextularia washitensis USNM CC 45602 holotype",
+    "autor": "Loren Petruny",
+    "descripcion": "Siphotextularia washitensis USNM CC 45602 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2558,
+    "alto": 1090,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "053c0137-c357-400c-bf32-f7e1d119361f",
+     "type": "mediarecords",
+     "etag": "0c4465c8526824c663b1cebf58c33d9d44730c66",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "1090",
+      "dc:creator": "Loren Petruny",
+      "dc:type": "image",
+      "dcterms:title": "Siphotextularia washitensis USNM CC 45602 holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/3a2e8c8b7-54ca-4729-9442-adff549f451a",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3251273a6-e9aa-4e44-ab32-fbd9f55b0f21",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Siphotextularia washitensis USNM CC 45602 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10811571&h=2000",
+      "exif:PixelYDimension": "2558",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Siphotextularia washitensis",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2558,
+      "uuid": "053c0137-c357-400c-bf32-f7e1d119361f",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 1090,
+      "records": [
+       "2df0ac0c-d604-4f36-adc5-7331dc588eb6"
+      ],
+      "etag": "0c4465c8526824c663b1cebf58c33d9d44730c66",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2558",
+       "coreid": "http://n2t.net/ark:/65665/3a2e8c8b7-54ca-4729-9442-adff549f451a",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3251273a6-e9aa-4e44-ab32-fbd9f55b0f21",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3251273a6-e9aa-4e44-ab32-fbd9f55b0f21"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Siphotextularia washitensis USNM CC 45602 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Loren Petruny",
+       "dcterms:title": "Siphotextularia washitensis USNM CC 45602 holotype",
+       "exif:PixelXDimension": "1090",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "2df0ac0c-d604-4f36-adc5-7331dc588eb6"
+        ]
+       },
+       "idigbio:etag": "0c4465c8526824c663b1cebf58c33d9d44730c66",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10811571&h=2000",
+       "dwc:scientificName": "Siphotextularia washitensis",
+       "idigbio:uuid": "053c0137-c357-400c-bf32-f7e1d119361f",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3251273a6-e9aa-4e44-ab32-fbd9f55b0f21"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10811571&h=2000"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:31-05:00",
+    "etiqueta": "d",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Siphotextularia",
+    "nombre_buscado": "Siphotextularia",
+    "especie": "Siphotextularia rolshauseni",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10811573&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/472c7687-1a8e-4fb3-86c9-7cf62760795e",
+    "titulo": "Siphotextularia rolshauseni USNM PAL 371520 holotype",
+    "autor": "Loren Petruny",
+    "descripcion": "Siphotextularia rolshauseni USNM PAL 371520 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2058,
+    "alto": 1026,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "472c7687-1a8e-4fb3-86c9-7cf62760795e",
+     "type": "mediarecords",
+     "etag": "c242b3afa250591afee6f41d00894cf9af10506f",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "1026",
+      "dc:creator": "Loren Petruny",
+      "dc:type": "image",
+      "dcterms:title": "Siphotextularia rolshauseni USNM PAL 371520 holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/3c8bf5418-06cb-4320-87b6-dcfbdb3d9d85",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3de0d4324-6634-4b8a-91a8-b71ea4c644e3",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Siphotextularia rolshauseni USNM PAL 371520 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10811573&h=2000",
+      "exif:PixelYDimension": "2058",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Siphotextularia rolshauseni",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2058,
+      "uuid": "472c7687-1a8e-4fb3-86c9-7cf62760795e",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 1026,
+      "records": [
+       "d7b760ff-60e4-4fea-be85-62d7aa00e1f8"
+      ],
+      "etag": "c242b3afa250591afee6f41d00894cf9af10506f",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2058",
+       "coreid": "http://n2t.net/ark:/65665/3c8bf5418-06cb-4320-87b6-dcfbdb3d9d85",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3de0d4324-6634-4b8a-91a8-b71ea4c644e3",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3de0d4324-6634-4b8a-91a8-b71ea4c644e3"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Siphotextularia rolshauseni USNM PAL 371520 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Loren Petruny",
+       "dcterms:title": "Siphotextularia rolshauseni USNM PAL 371520 holotype",
+       "exif:PixelXDimension": "1026",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "d7b760ff-60e4-4fea-be85-62d7aa00e1f8"
+        ]
+       },
+       "idigbio:etag": "c242b3afa250591afee6f41d00894cf9af10506f",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10811573&h=2000",
+       "dwc:scientificName": "Siphotextularia rolshauseni",
+       "idigbio:uuid": "472c7687-1a8e-4fb3-86c9-7cf62760795e",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3de0d4324-6634-4b8a-91a8-b71ea4c644e3"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10811573&h=2000"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:31-05:00",
+    "etiqueta": "e",
+    "rol": "alternativa"
+   }
+  ],
+  "nota_alternativas": "4 imagen(es) alternativa(s) del mismo género, verificadas con los mismos criterios, para elegir la mejor al ilustrar: b) Textularia subplana USNM PP 17045 holotype [iDigBio, CC0 1.0]; c) Siphotextularia rayi [iDigBio, CC0 1.0]; d) Siphotextularia washitensis [iDigBio, CC0 1.0]; e) Siphotextularia rolshauseni [iDigBio, CC0 1.0]. Se publica UNA; la elegida es la que hay que acreditar"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Wikimedia Commons",
+   "nombre_buscado": "Siphotextularia",
+   "especie": "Siphotextularia",
+   "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/0/04/Siphotextularia_hg.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Siphotextularia_hg.jpg",
+   "lic_id": "CC BY 3.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "Europe PMC (PMC OA)",
+   "nombre_buscado": "Siphotextularia",
+   "especie": "Siphotextularia sp.",
+   "url_imagen": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4b9a/7721140/1bf519a271dc/pone.0243481.g010.jpg",
+   "url_pagina": "https://europepmc.org/article/PMC/PMC7721140",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Siphotextularia",
+   "especie": "Siphotextularia sp.",
+   "url_imagen": "https://zenodo.org/api/records/13343443/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13343443",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Siphotextularia",
+   "especie": "Siphotextularia subcretacea",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-SiphotextulariasubcretaceaPAL371521holo1.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3376ffee6-2ad6-4796-b875-bab3d498a680",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Siphotextularia",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10783231&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/7fcc321b-5b9e-4723-b41d-36d4ddb7f785",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Siphotextularia",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10778446&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/8977d706-2db5-417c-9836-076937a8bf48",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Siphotextularia",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10783130&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/b286c1fb-c1e1-42a4-b942-064ad548638b",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Siphotextularia",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10783129&h=1926",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/5a2300b6-b0bd-4f65-a988-56b9008e4650",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Siphotextularia",
+   "especie": "Siphotextularia flintii",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-SiphotextulariaflintiipacificaMO625360holo.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/30989f54b-2749-4676-8c27-24876e445575",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Siphotextularia",
+   "especie": "Siphotextularia miocenica",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-SiphotextulariamiocenicaCC44244holo.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3de00ac30-553a-44ec-82f8-2421de198ad6",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Siphotextularia",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10778445&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/83bf1fb3-c705-4b3f-885b-95d9241d8d20",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Siphotextularia",
+   "especie": "Siphotextularia rayi",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10811574&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/ea493f45-bda1-4bdb-8ec6-00bd590a83ba",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "paneles": [
+  {
+   "genero": "Siphotextularia",
+   "nombre_buscado": "Siphotextularia",
+   "especie": "Siphotextularia subcretacea",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10811572&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/8eae190d-0867-4466-9597-6c44317cd70c",
+   "titulo": "Siphotextularia subcretacea USNM PAL 371521 holotype",
+   "autor": "Loren Petruny",
+   "descripcion": "Siphotextularia subcretacea USNM PAL 371521 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 1538,
+   "alto": 2000,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "8eae190d-0867-4466-9597-6c44317cd70c",
+    "type": "mediarecords",
+    "etag": "7912dc6789d04b65af35e0f3e6e7c6a6c6da5c21",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "1968",
+     "dc:creator": "Loren Petruny",
+     "dc:type": "image",
+     "dcterms:title": "Siphotextularia subcretacea USNM PAL 371521 holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/3376ffee6-2ad6-4796-b875-bab3d498a680",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m35c0006ec-303e-4d96-baf4-10bd82637b45",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Siphotextularia subcretacea USNM PAL 371521 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10811572&h=2000",
+     "exif:PixelYDimension": "2560",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Siphotextularia subcretacea",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2560,
+     "uuid": "8eae190d-0867-4466-9597-6c44317cd70c",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 1968,
+     "records": [
+      "1c8d88de-206b-47ed-9d26-b803ac196d29"
+     ],
+     "etag": "7912dc6789d04b65af35e0f3e6e7c6a6c6da5c21",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2560",
+      "coreid": "http://n2t.net/ark:/65665/3376ffee6-2ad6-4796-b875-bab3d498a680",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m35c0006ec-303e-4d96-baf4-10bd82637b45",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m35c0006ec-303e-4d96-baf4-10bd82637b45"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Siphotextularia subcretacea USNM PAL 371521 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Loren Petruny",
+      "dcterms:title": "Siphotextularia subcretacea USNM PAL 371521 holotype",
+      "exif:PixelXDimension": "1968",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "1c8d88de-206b-47ed-9d26-b803ac196d29"
+       ]
+      },
+      "idigbio:etag": "7912dc6789d04b65af35e0f3e6e7c6a6c6da5c21",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10811572&h=2000",
+      "dwc:scientificName": "Siphotextularia subcretacea",
+      "idigbio:uuid": "8eae190d-0867-4466-9597-6c44317cd70c",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m35c0006ec-303e-4d96-baf4-10bd82637b45"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10811572&h=2000"
+    },
+    "attribution": {
+     "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "name": "NMNH Paleobiology Specimen Records (USNM)",
+     "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+     "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+     "url": "http://collections.nmnh.si.edu/search/paleo/",
+     "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+     "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+     "contacts": [
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics and Data Science Center - Digital Stewardship",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      },
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics Office",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      },
+      {
+       "first_name": "Holly",
+       "last_name": "Little",
+       "role": "Collections Management",
+       "email": "littleh@si.edu"
+      },
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics and Data Science Center - Digital Stewardship",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      }
+     ],
+     "data_rights": "CC0",
+     "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+     "totalCount": 743561
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (1968x2560) en https://ids.si.edu/ids/download?id=NMNH-SiphotextulariasubcretaceaPAL371521holo1.tif",
+   "fecha_verificacion": "2026-08-11T01:53:03-05:00",
+   "alt_vista_unica_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Siphotextularia_hg.jpg",
+   "alt_vista_unica_nivel": 1,
+   "alt_vista_unica_lic": "CC BY 3.0",
+   "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/8eae190d-0867-4466-9597-6c44317cd70c",
+   "snapshot_nota": "pendiente de archivar",
+   "_crudo_smithsonian": {
+    "id": "ld1-1643414855765-1643414878956-1",
+    "title": "Siphotextularia subcretacea Tappan Loeblich, 1943",
+    "media": {
+     "id": "media:NMNH-SiphotextulariasubcretaceaPAL371521holo1",
+     "guid": "http://n2t.net/ark:/65665/m35c0006ec-303e-4d96-baf4-10bd82637b45",
+     "type": "Images",
+     "idsId": "ark:/65665/m35c0006ec303e4d96baf410bd82637b45",
+     "usage": {
+      "access": "CC0"
+     },
+     "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m35c0006ec303e4d96baf410bd82637b45",
+     "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m35c0006ec303e4d96baf410bd82637b45/90",
+     "altTextAccessibility": "",
+     "extDescrAccessibility": "",
+     "resources": [
+      {
+       "label": "High-resolution TIFF",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-SiphotextulariasubcretaceaPAL371521holo1.tif",
+       "width": 1968,
+       "height": 2560,
+       "dimensions": "1968x2560"
+      },
+      {
+       "label": "High-resolution JPEG",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-SiphotextulariasubcretaceaPAL371521holo1.jpg",
+       "width": 1968,
+       "height": 2560,
+       "dimensions": "1968x2560"
+      },
+      {
+       "label": "Screen Image",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-SiphotextulariasubcretaceaPAL371521holo1_screen"
+      },
+      {
+       "label": "Thumbnail Image",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-SiphotextulariasubcretaceaPAL371521holo1_thumb"
+      }
+     ]
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   },
+   "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-SiphotextulariasubcretaceaPAL371521holo1.tif",
+   "snapshot": "",
+   "especie_vigente": "Siphotextularia subcretacea",
+   "especie_etiqueta": "Siphotextularia subcretacea",
+   "especie_autor": "",
+   "especie_estado": "no_resoluble",
+   "especie_nota": "WoRMS no reconoce «Siphotextularia subcretacea»; se conserva el nombre de la ficha",
+   "obs_extra": [
+    "el ejemplar está etiquetado como «Siphotextularia subcretacea» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Minyaichme. Citar la imagen indicando ambas denominaciones",
+    "REVISAR: el género declarado por la fuente (Minyaichme) no coincide con Siphotextularia ni con sus sinónimos en WoRMS; confirmar la determinación antes de publicar"
+   ],
+   "taxon_fuente": {
+    "genero_api": "Minyaichme",
+    "nombre_vigente": "Siphotextularia subcretacea",
+    "etiqueta": "Siphotextularia subcretacea",
+    "estado": "",
+    "campo": "iDigBio indexTerms.genus del registro de espécimen"
+   },
+   "etiqueta": "a",
+   "rol": "principal"
+  },
+  {
+   "genero": "Siphotextularia",
+   "nombre_buscado": "Siphotextularia",
+   "especie": "",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10783231&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/7fcc321b-5b9e-4723-b41d-36d4ddb7f785",
+   "titulo": "Textularia subplana USNM PP 17045 holotype",
+   "autor": "Loren Petruny",
+   "descripcion": "Textularia subplana USNM PP 17045 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2560,
+   "alto": 1920,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "7fcc321b-5b9e-4723-b41d-36d4ddb7f785",
+    "type": "mediarecords",
+    "etag": "7671566d62b3778d1967b9059006709d9775d04c",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "1920",
+     "dc:creator": "Loren Petruny",
+     "dc:type": "image",
+     "dcterms:title": "Textularia subplana USNM PP 17045 holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/366986a66-a387-4b21-b682-27411c3bc726",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3d06f25cc-d174-404d-a339-cb892c4c4946",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Textularia subplana USNM PP 17045 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10783231&h=2000",
+     "exif:PixelYDimension": "2560",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Textularia subplana",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2560,
+     "uuid": "7fcc321b-5b9e-4723-b41d-36d4ddb7f785",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 1920,
+     "records": [
+      "a4ebdd2c-376a-4bd0-95d0-cac1a4711179"
+     ],
+     "etag": "7671566d62b3778d1967b9059006709d9775d04c",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2560",
+      "coreid": "http://n2t.net/ark:/65665/366986a66-a387-4b21-b682-27411c3bc726",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3d06f25cc-d174-404d-a339-cb892c4c4946",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3d06f25cc-d174-404d-a339-cb892c4c4946"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Textularia subplana USNM PP 17045 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Loren Petruny",
+      "dcterms:title": "Textularia subplana USNM PP 17045 holotype",
+      "exif:PixelXDimension": "1920",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "a4ebdd2c-376a-4bd0-95d0-cac1a4711179"
+       ]
+      },
+      "idigbio:etag": "7671566d62b3778d1967b9059006709d9775d04c",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10783231&h=2000",
+      "dwc:scientificName": "Textularia subplana",
+      "idigbio:uuid": "7fcc321b-5b9e-4723-b41d-36d4ddb7f785",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3d06f25cc-d174-404d-a339-cb892c4c4946"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10783231&h=2000"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:31-05:00",
+   "etiqueta": "b",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Siphotextularia",
+   "nombre_buscado": "Siphotextularia",
+   "especie": "Siphotextularia rayi",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10811574&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/ea493f45-bda1-4bdb-8ec6-00bd590a83ba",
+   "titulo": "Siphotextularia rayi USNM PR 4304 holotype",
+   "autor": "Loren Petruny",
+   "descripcion": "Siphotextularia rayi USNM PR 4304 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2474,
+   "alto": 1368,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "ea493f45-bda1-4bdb-8ec6-00bd590a83ba",
+    "type": "mediarecords",
+    "etag": "0ba5fdeda50ee4fded34a439620422401a24405c",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "1368",
+     "dc:creator": "Loren Petruny",
+     "dc:type": "image",
+     "dcterms:title": "Siphotextularia rayi USNM PR 4304 holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/3fdbce16c-fe92-4958-a5d5-7804141b5178",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m32c45bf50-8132-4773-b7c7-6dafd35e3cd0",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Siphotextularia rayi USNM PR 4304 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10811574&h=2000",
+     "exif:PixelYDimension": "2474",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Siphotextularia rayi",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2474,
+     "uuid": "ea493f45-bda1-4bdb-8ec6-00bd590a83ba",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 1368,
+     "records": [
+      "428c4b19-f7df-4aa8-beb7-46096eafb1b4"
+     ],
+     "etag": "0ba5fdeda50ee4fded34a439620422401a24405c",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2474",
+      "coreid": "http://n2t.net/ark:/65665/3fdbce16c-fe92-4958-a5d5-7804141b5178",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m32c45bf50-8132-4773-b7c7-6dafd35e3cd0",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m32c45bf50-8132-4773-b7c7-6dafd35e3cd0"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Siphotextularia rayi USNM PR 4304 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Loren Petruny",
+      "dcterms:title": "Siphotextularia rayi USNM PR 4304 holotype",
+      "exif:PixelXDimension": "1368",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "428c4b19-f7df-4aa8-beb7-46096eafb1b4"
+       ]
+      },
+      "idigbio:etag": "0ba5fdeda50ee4fded34a439620422401a24405c",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10811574&h=2000",
+      "dwc:scientificName": "Siphotextularia rayi",
+      "idigbio:uuid": "ea493f45-bda1-4bdb-8ec6-00bd590a83ba",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m32c45bf50-8132-4773-b7c7-6dafd35e3cd0"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10811574&h=2000"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:31-05:00",
+   "etiqueta": "c",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Siphotextularia",
+   "nombre_buscado": "Siphotextularia",
+   "especie": "Siphotextularia washitensis",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10811571&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/053c0137-c357-400c-bf32-f7e1d119361f",
+   "titulo": "Siphotextularia washitensis USNM CC 45602 holotype",
+   "autor": "Loren Petruny",
+   "descripcion": "Siphotextularia washitensis USNM CC 45602 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2558,
+   "alto": 1090,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "053c0137-c357-400c-bf32-f7e1d119361f",
+    "type": "mediarecords",
+    "etag": "0c4465c8526824c663b1cebf58c33d9d44730c66",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "1090",
+     "dc:creator": "Loren Petruny",
+     "dc:type": "image",
+     "dcterms:title": "Siphotextularia washitensis USNM CC 45602 holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/3a2e8c8b7-54ca-4729-9442-adff549f451a",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3251273a6-e9aa-4e44-ab32-fbd9f55b0f21",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Siphotextularia washitensis USNM CC 45602 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10811571&h=2000",
+     "exif:PixelYDimension": "2558",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Siphotextularia washitensis",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2558,
+     "uuid": "053c0137-c357-400c-bf32-f7e1d119361f",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 1090,
+     "records": [
+      "2df0ac0c-d604-4f36-adc5-7331dc588eb6"
+     ],
+     "etag": "0c4465c8526824c663b1cebf58c33d9d44730c66",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2558",
+      "coreid": "http://n2t.net/ark:/65665/3a2e8c8b7-54ca-4729-9442-adff549f451a",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3251273a6-e9aa-4e44-ab32-fbd9f55b0f21",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3251273a6-e9aa-4e44-ab32-fbd9f55b0f21"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Siphotextularia washitensis USNM CC 45602 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Loren Petruny",
+      "dcterms:title": "Siphotextularia washitensis USNM CC 45602 holotype",
+      "exif:PixelXDimension": "1090",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "2df0ac0c-d604-4f36-adc5-7331dc588eb6"
+       ]
+      },
+      "idigbio:etag": "0c4465c8526824c663b1cebf58c33d9d44730c66",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10811571&h=2000",
+      "dwc:scientificName": "Siphotextularia washitensis",
+      "idigbio:uuid": "053c0137-c357-400c-bf32-f7e1d119361f",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3251273a6-e9aa-4e44-ab32-fbd9f55b0f21"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10811571&h=2000"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:31-05:00",
+   "etiqueta": "d",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Siphotextularia",
+   "nombre_buscado": "Siphotextularia",
+   "especie": "Siphotextularia rolshauseni",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10811573&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/472c7687-1a8e-4fb3-86c9-7cf62760795e",
+   "titulo": "Siphotextularia rolshauseni USNM PAL 371520 holotype",
+   "autor": "Loren Petruny",
+   "descripcion": "Siphotextularia rolshauseni USNM PAL 371520 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2058,
+   "alto": 1026,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "472c7687-1a8e-4fb3-86c9-7cf62760795e",
+    "type": "mediarecords",
+    "etag": "c242b3afa250591afee6f41d00894cf9af10506f",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "1026",
+     "dc:creator": "Loren Petruny",
+     "dc:type": "image",
+     "dcterms:title": "Siphotextularia rolshauseni USNM PAL 371520 holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/3c8bf5418-06cb-4320-87b6-dcfbdb3d9d85",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3de0d4324-6634-4b8a-91a8-b71ea4c644e3",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Siphotextularia rolshauseni USNM PAL 371520 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10811573&h=2000",
+     "exif:PixelYDimension": "2058",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Siphotextularia rolshauseni",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2058,
+     "uuid": "472c7687-1a8e-4fb3-86c9-7cf62760795e",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 1026,
+     "records": [
+      "d7b760ff-60e4-4fea-be85-62d7aa00e1f8"
+     ],
+     "etag": "c242b3afa250591afee6f41d00894cf9af10506f",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2058",
+      "coreid": "http://n2t.net/ark:/65665/3c8bf5418-06cb-4320-87b6-dcfbdb3d9d85",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3de0d4324-6634-4b8a-91a8-b71ea4c644e3",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3de0d4324-6634-4b8a-91a8-b71ea4c644e3"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Siphotextularia rolshauseni USNM PAL 371520 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Loren Petruny",
+      "dcterms:title": "Siphotextularia rolshauseni USNM PAL 371520 holotype",
+      "exif:PixelXDimension": "1026",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "d7b760ff-60e4-4fea-be85-62d7aa00e1f8"
+       ]
+      },
+      "idigbio:etag": "c242b3afa250591afee6f41d00894cf9af10506f",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10811573&h=2000",
+      "dwc:scientificName": "Siphotextularia rolshauseni",
+      "idigbio:uuid": "472c7687-1a8e-4fb3-86c9-7cf62760795e",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3de0d4324-6634-4b8a-91a8-b71ea4c644e3"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10811573&h=2000"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:31-05:00",
+   "etiqueta": "e",
+   "rol": "alternativa"
+  }
+ ],
+ "nota_paneles": "cada panel es una imagen distinta con su propia licencia y su propia respuesta cruda en _crudo; los de rol «alternativa» son opciones para elegir, no partes de una misma figura"
+}

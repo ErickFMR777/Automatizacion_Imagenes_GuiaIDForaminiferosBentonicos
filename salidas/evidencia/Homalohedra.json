@@ -1,0 +1,389 @@
+{
+ "genero": "Homalohedra",
+ "fecha_verificacion": "2026-08-12T14:57:17-05:00",
+ "elegido": {
+  "genero": "Homalohedra",
+  "nombre_buscado": "Homalohedra",
+  "especie": "Homalohedra williamsoni",
+  "fuente": "Zenodo",
+  "institucion": "Zenodo",
+  "url_imagen": "https://zenodo.org/api/records/10081054/files/figure.png/content",
+  "url_pagina": "https://zenodo.org/records/10081054",
+  "titulo": "FIG. 3. — A, B in Étude critique des genres Favulina, Homalohedra, Oolina, Entosolenia et Pseudofavulina n. gen. du Pliocène et du Pléistocène inférieur de la France occidentale et du Sud de l'Angleterre",
+  "autor": "Margerel, Jean-Pierre",
+  "descripcion": "FIG. 3. — A, B, Favulina squamosa (Williamson, 1848), Brest-LRK2; A, vue interne; B, endoanulus; C-I, Homalohedra williamsoni (Alcock, 1865), Auxais T47; C- F, vues latérales et vues orales; G, vue interne; H, endoanulus; I, pores; J-M, Homalohedra? sp., Brest-LRK2; J, K, vue latérale et vue orale; L, M, endoanulus; N-P, Oolina barkeri n. sp. SG1; holotype vues latérale, orale et basale. Échelles: A, G, J-L, 50 µm; B, M, 10 µm; C-F, O, 100 µm; H, 20 µm; N, P, 200 µm; I, 5 µm.",
+  "lic_texto": "cc-zero",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "2016",
+  "_crudo": {
+   "id": 10081054,
+   "license": {
+    "id": "cc-zero"
+   },
+   "title": "FIG. 3. — A, B in Étude critique des genres Favulina, Homalohedra, Oolina, Entosolenia et Pseudofavulina n. gen. du Pliocène et du Pléistocène inférieur de la France occidentale et du Sud de l'Angleterre",
+   "creators": [
+    {
+     "name": "Margerel, Jean-Pierre",
+     "affiliation": null
+    }
+   ],
+   "file": "figure.png"
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:14-05:00",
+  "url_licencia_api": "https://zenodo.org/api/records/10081054",
+  "vistas_requeridas": 2,
+  "vistas_clase": "rectilineo",
+  "vistas_paneles": "1",
+  "vistas_estado": "revisar",
+  "nota_vistas": "vistas por confirmar a ojo: lámina en mosaico: los paneles se tocan y no se pueden contar; vale solo si el recorte conserva el grupo de vistas del taxón",
+  "especie_vigente": "Homalohedra williamsoni (Alcock, 1865)",
+  "especie_etiqueta": "Homalohedra williamsoni (Alcock, 1865)",
+  "especie_autor": "(Alcock, 1865)",
+  "especie_estado": "aceptado",
+  "especie_nota": "",
+  "pagina_licencia_alterna": "https://web.archive.org/web/20250811035630/https://zenodo.org/records/10081054",
+  "pagina_licencia_via": "copia archivada (creada ahora)",
+  "licencia_2a_pagina": "https://web.archive.org/web/20250811035630/https://zenodo.org/records/10081054",
+  "licencia_2a_nota": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)",
+  "paneles": [
+   {
+    "genero": "Homalohedra",
+    "nombre_buscado": "Homalohedra",
+    "especie": "Homalohedra williamsoni",
+    "fuente": "Zenodo",
+    "institucion": "Zenodo",
+    "url_imagen": "https://zenodo.org/api/records/10081054/files/figure.png/content",
+    "url_pagina": "https://zenodo.org/records/10081054",
+    "titulo": "FIG. 3. — A, B in Étude critique des genres Favulina, Homalohedra, Oolina, Entosolenia et Pseudofavulina n. gen. du Pliocène et du Pléistocène inférieur de la France occidentale et du Sud de l'Angleterre",
+    "autor": "Margerel, Jean-Pierre",
+    "descripcion": "FIG. 3. — A, B, Favulina squamosa (Williamson, 1848), Brest-LRK2; A, vue interne; B, endoanulus; C-I, Homalohedra williamsoni (Alcock, 1865), Auxais T47; C- F, vues latérales et vues orales; G, vue interne; H, endoanulus; I, pores; J-M, Homalohedra? sp., Brest-LRK2; J, K, vue latérale et vue orale; L, M, endoanulus; N-P, Oolina barkeri n. sp. SG1; holotype vues latérale, orale et basale. Échelles: A, G, J-L, 50 µm; B, M, 10 µm; C-F, O, 100 µm; H, 20 µm; N, P, 200 µm; I, 5 µm.",
+    "lic_texto": "cc-zero",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "2016",
+    "_crudo": {
+     "id": 10081054,
+     "license": {
+      "id": "cc-zero"
+     },
+     "title": "FIG. 3. — A, B in Étude critique des genres Favulina, Homalohedra, Oolina, Entosolenia et Pseudofavulina n. gen. du Pliocène et du Pléistocène inférieur de la France occidentale et du Sud de l'Angleterre",
+     "creators": [
+      {
+       "name": "Margerel, Jean-Pierre",
+       "affiliation": null
+      }
+     ],
+     "file": "figure.png"
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:14-05:00",
+    "url_licencia_api": "https://zenodo.org/api/records/10081054",
+    "especie_vigente": "Homalohedra williamsoni (Alcock, 1865)",
+    "especie_etiqueta": "Homalohedra williamsoni (Alcock, 1865)",
+    "especie_autor": "(Alcock, 1865)",
+    "especie_estado": "aceptado",
+    "especie_nota": "",
+    "pagina_licencia_alterna": "https://web.archive.org/web/20250811035630/https://zenodo.org/records/10081054",
+    "pagina_licencia_via": "copia archivada (creada ahora)",
+    "licencia_2a_pagina": "https://web.archive.org/web/20250811035630/https://zenodo.org/records/10081054",
+    "licencia_2a_nota": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)",
+    "etiqueta": "a",
+    "rol": "principal"
+   },
+   {
+    "genero": "Homalohedra",
+    "nombre_buscado": "Homalohedra",
+    "especie": "Homalohedra",
+    "fuente": "Zenodo",
+    "institucion": "Zenodo",
+    "url_imagen": "https://zenodo.org/api/records/10081056/files/figure.png/content",
+    "url_pagina": "https://zenodo.org/records/10081056",
+    "titulo": "FIG. 4. — A, Oolina barkeri n in Étude critique des genres Favulina, Homalohedra, Oolina, Entosolenia et Pseudofavulina n. gen. du Pliocène et du Pléistocène inférieur de la France occidentale et du Sud de l'Angleterre",
+    "autor": "Margerel, Jean-Pierre",
+    "descripcion": "FIG. 4. — A, Oolina barkeri n. sp., SG1, vue interne; B, C, paratype SG1, vue latérale et vue orale; D, SG1; E, endoanulus; F-H, LLM; F, G, vue latérale et vue orale; H, endoanulus; I, J, Saint-Nicolas-de-Pierrepont F2/F3 vue latérale et vue orale; K, L, SG1, vue latérale et vue orale; M-P, Oolina falsoscalariformis n. sp.; M, N, holotype, la Groussinière S15, vue latérale et vue orale; O, P, Brest-LRK2, paratype, vue latérale et vue orale. Échelles: A, C, D, G, I, J, L-P, 100 µm; B, F, K, 200 µm; E, H, 20 µm.",
+    "lic_texto": "cc-zero",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "2016",
+    "_crudo": {
+     "id": 10081056,
+     "license": {
+      "id": "cc-zero"
+     },
+     "title": "FIG. 4. — A, Oolina barkeri n in Étude critique des genres Favulina, Homalohedra, Oolina, Entosolenia et Pseudofavulina n. gen. du Pliocène et du Pléistocène inférieur de la France occidentale et du Sud de l'Angleterre",
+     "creators": [
+      {
+       "name": "Margerel, Jean-Pierre",
+       "affiliation": null
+      }
+     ],
+     "file": "figure.png"
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:14-05:00",
+    "etiqueta": "b",
+    "rol": "alternativa"
+   }
+  ],
+  "nota_alternativas": "1 imagen(es) alternativa(s) del mismo género, verificadas con los mismos criterios, para elegir la mejor al ilustrar: b) Homalohedra [Zenodo, CC0 1.0]. Se publica UNA; la elegida es la que hay que acreditar"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Homalohedra",
+   "especie": "Homalohedra williamsoni",
+   "url_imagen": "https://zenodo.org/api/records/10081054/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10081054",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Homalohedra",
+   "especie": "Homalohedra",
+   "url_imagen": "https://zenodo.org/api/records/10081056/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10081056",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Homalohedra",
+   "especie": "Homalohedra",
+   "url_imagen": "https://zenodo.org/api/records/10081064/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10081064",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Homalohedra",
+   "especie": "Homalohedra",
+   "url_imagen": "https://zenodo.org/api/records/10081052/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10081052",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Homalohedra",
+   "especie": "Homalohedra",
+   "url_imagen": "https://zenodo.org/api/records/10081050/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10081050",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Homalohedra",
+   "especie": "Homalohedra",
+   "url_imagen": "https://zenodo.org/api/records/10081066/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10081066",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Homalohedra",
+   "especie": "Homalohedra",
+   "url_imagen": "https://zenodo.org/api/records/10081058/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10081058",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Homalohedra",
+   "especie": "Homalohedra",
+   "url_imagen": "https://zenodo.org/api/records/10081062/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10081062",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Homalohedra",
+   "especie": "Homalohedra",
+   "url_imagen": "https://zenodo.org/api/records/10081060/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10081060",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "paneles": [
+  {
+   "genero": "Homalohedra",
+   "nombre_buscado": "Homalohedra",
+   "especie": "Homalohedra williamsoni",
+   "fuente": "Zenodo",
+   "institucion": "Zenodo",
+   "url_imagen": "https://zenodo.org/api/records/10081054/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10081054",
+   "titulo": "FIG. 3. — A, B in Étude critique des genres Favulina, Homalohedra, Oolina, Entosolenia et Pseudofavulina n. gen. du Pliocène et du Pléistocène inférieur de la France occidentale et du Sud de l'Angleterre",
+   "autor": "Margerel, Jean-Pierre",
+   "descripcion": "FIG. 3. — A, B, Favulina squamosa (Williamson, 1848), Brest-LRK2; A, vue interne; B, endoanulus; C-I, Homalohedra williamsoni (Alcock, 1865), Auxais T47; C- F, vues latérales et vues orales; G, vue interne; H, endoanulus; I, pores; J-M, Homalohedra? sp., Brest-LRK2; J, K, vue latérale et vue orale; L, M, endoanulus; N-P, Oolina barkeri n. sp. SG1; holotype vues latérale, orale et basale. Échelles: A, G, J-L, 50 µm; B, M, 10 µm; C-F, O, 100 µm; H, 20 µm; N, P, 200 µm; I, 5 µm.",
+   "lic_texto": "cc-zero",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "2016",
+   "_crudo": {
+    "id": 10081054,
+    "license": {
+     "id": "cc-zero"
+    },
+    "title": "FIG. 3. — A, B in Étude critique des genres Favulina, Homalohedra, Oolina, Entosolenia et Pseudofavulina n. gen. du Pliocène et du Pléistocène inférieur de la France occidentale et du Sud de l'Angleterre",
+    "creators": [
+     {
+      "name": "Margerel, Jean-Pierre",
+      "affiliation": null
+     }
+    ],
+    "file": "figure.png"
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:14-05:00",
+   "url_licencia_api": "https://zenodo.org/api/records/10081054",
+   "especie_vigente": "Homalohedra williamsoni (Alcock, 1865)",
+   "especie_etiqueta": "Homalohedra williamsoni (Alcock, 1865)",
+   "especie_autor": "(Alcock, 1865)",
+   "especie_estado": "aceptado",
+   "especie_nota": "",
+   "pagina_licencia_alterna": "https://web.archive.org/web/20250811035630/https://zenodo.org/records/10081054",
+   "pagina_licencia_via": "copia archivada (creada ahora)",
+   "licencia_2a_pagina": "https://web.archive.org/web/20250811035630/https://zenodo.org/records/10081054",
+   "licencia_2a_nota": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)",
+   "etiqueta": "a",
+   "rol": "principal"
+  },
+  {
+   "genero": "Homalohedra",
+   "nombre_buscado": "Homalohedra",
+   "especie": "Homalohedra",
+   "fuente": "Zenodo",
+   "institucion": "Zenodo",
+   "url_imagen": "https://zenodo.org/api/records/10081056/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10081056",
+   "titulo": "FIG. 4. — A, Oolina barkeri n in Étude critique des genres Favulina, Homalohedra, Oolina, Entosolenia et Pseudofavulina n. gen. du Pliocène et du Pléistocène inférieur de la France occidentale et du Sud de l'Angleterre",
+   "autor": "Margerel, Jean-Pierre",
+   "descripcion": "FIG. 4. — A, Oolina barkeri n. sp., SG1, vue interne; B, C, paratype SG1, vue latérale et vue orale; D, SG1; E, endoanulus; F-H, LLM; F, G, vue latérale et vue orale; H, endoanulus; I, J, Saint-Nicolas-de-Pierrepont F2/F3 vue latérale et vue orale; K, L, SG1, vue latérale et vue orale; M-P, Oolina falsoscalariformis n. sp.; M, N, holotype, la Groussinière S15, vue latérale et vue orale; O, P, Brest-LRK2, paratype, vue latérale et vue orale. Échelles: A, C, D, G, I, J, L-P, 100 µm; B, F, K, 200 µm; E, H, 20 µm.",
+   "lic_texto": "cc-zero",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "2016",
+   "_crudo": {
+    "id": 10081056,
+    "license": {
+     "id": "cc-zero"
+    },
+    "title": "FIG. 4. — A, Oolina barkeri n in Étude critique des genres Favulina, Homalohedra, Oolina, Entosolenia et Pseudofavulina n. gen. du Pliocène et du Pléistocène inférieur de la France occidentale et du Sud de l'Angleterre",
+    "creators": [
+     {
+      "name": "Margerel, Jean-Pierre",
+      "affiliation": null
+     }
+    ],
+    "file": "figure.png"
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:14-05:00",
+   "etiqueta": "b",
+   "rol": "alternativa"
+  }
+ ],
+ "nota_paneles": "cada panel es una imagen distinta con su propia licencia y su propia respuesta cruda en _crudo; los de rol «alternativa» son opciones para elegir, no partes de una misma figura"
+}

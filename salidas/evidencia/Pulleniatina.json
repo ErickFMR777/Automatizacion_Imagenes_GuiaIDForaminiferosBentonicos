@@ -1,0 +1,1118 @@
+{
+ "genero": "Pulleniatina",
+ "fecha_verificacion": "2026-08-12T14:57:18-05:00",
+ "elegido": {
+  "genero": "Pulleniatina",
+  "nombre_buscado": "Pulleniatina",
+  "especie": "Pulleniatina praepulleniatina",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=12455133&h=1702",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/0ea6e43f-cbad-45a9-842f-71494220a8f5",
+  "titulo": "Pulleniatina praepulleniatina USNM PAL 219448 holotype",
+  "autor": "Jennifer Jett",
+  "descripcion": "Pulleniatina praepulleniatina USNM PAL 219448 holotype",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 1701,
+  "alto": 947,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "0ea6e43f-cbad-45a9-842f-71494220a8f5",
+   "type": "mediarecords",
+   "etag": "bed8b61533492c44099cebc5a9d1c61c4b2c46d0",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "3057",
+    "dc:creator": "Jennifer Jett",
+    "dc:type": "image",
+    "dcterms:title": "Pulleniatina praepulleniatina USNM PAL 219448 holotype",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/3410a9c92-1422-4220-80a5-d3e06b4a1118",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m3a7282b85-3ba6-43c7-bb41-ce150ac34c19",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Pulleniatina praepulleniatina USNM PAL 219448 holotype",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12455133&h=1702",
+    "exif:PixelYDimension": "1702",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Pulleniatina praepulleniatina",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 1702,
+    "uuid": "0ea6e43f-cbad-45a9-842f-71494220a8f5",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 3057,
+    "records": [
+     "c5a9f1eb-6c7a-4e26-9d1a-f84f22317321"
+    ],
+    "etag": "bed8b61533492c44099cebc5a9d1c61c4b2c46d0",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "1702",
+     "coreid": "http://n2t.net/ark:/65665/3410a9c92-1422-4220-80a5-d3e06b4a1118",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3a7282b85-3ba6-43c7-bb41-ce150ac34c19",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3a7282b85-3ba6-43c7-bb41-ce150ac34c19"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Pulleniatina praepulleniatina USNM PAL 219448 holotype",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Jennifer Jett",
+     "dcterms:title": "Pulleniatina praepulleniatina USNM PAL 219448 holotype",
+     "exif:PixelXDimension": "3057",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "c5a9f1eb-6c7a-4e26-9d1a-f84f22317321"
+      ]
+     },
+     "idigbio:etag": "bed8b61533492c44099cebc5a9d1c61c4b2c46d0",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12455133&h=1702",
+     "dwc:scientificName": "Pulleniatina praepulleniatina",
+     "idigbio:uuid": "0ea6e43f-cbad-45a9-842f-71494220a8f5",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3a7282b85-3ba6-43c7-bb41-ce150ac34c19"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=12455133&h=1702"
+   },
+   "attribution": {
+    "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "name": "NMNH Paleobiology Specimen Records (USNM)",
+    "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+    "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+    "url": "http://collections.nmnh.si.edu/search/paleo/",
+    "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+    "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+    "contacts": [
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics Office",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Holly",
+      "last_name": "Little",
+      "role": "Collections Management",
+      "email": "littleh@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     }
+    ],
+    "data_rights": "CC0",
+    "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+    "totalCount": 743561
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (3057x1702) en https://ids.si.edu/ids/download?id=NMNH-PulleniatinapraepulleniatinaPAL219448v1.tif",
+  "fecha_verificacion": "2026-08-11T02:09:30-05:00",
+  "vistas_requeridas": 3,
+  "vistas_clase": "trocoespiral",
+  "vistas_estado": "sin_remedio",
+  "nota_vistas": "vista única; una forma trocoespiral se documenta idealmente con 3 vistas. no hay material libre para reunir 3 vistas: 14 alternativas revisadas",
+  "nota_genero": "sustituida: el ejemplar anterior («Globigerina atlantis») no es una especie aceptada de Pulleniatina",
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/0ea6e43f-cbad-45a9-842f-71494220a8f5",
+  "snapshot_nota": "pendiente de archivar",
+  "_crudo_smithsonian": {
+   "id": "ld1-1643414855765-1643414877749-0",
+   "title": "Pulleniatina praepulleniatina Brönnimann & Resig, 1971",
+   "media": {
+    "id": "media:NMNH-PulleniatinapraepulleniatinaPAL219448v1",
+    "guid": "http://n2t.net/ark:/65665/m3a7282b85-3ba6-43c7-bb41-ce150ac34c19",
+    "type": "Images",
+    "idsId": "ark:/65665/m3a7282b853ba643c7bb41ce150ac34c19",
+    "usage": {
+     "access": "CC0"
+    },
+    "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3a7282b853ba643c7bb41ce150ac34c19",
+    "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3a7282b853ba643c7bb41ce150ac34c19/90",
+    "altTextAccessibility": "",
+    "extDescrAccessibility": "",
+    "resources": [
+     {
+      "label": "High-resolution TIFF",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-PulleniatinapraepulleniatinaPAL219448v1.tif",
+      "width": 3057,
+      "height": 1702,
+      "dimensions": "3057x1702"
+     },
+     {
+      "label": "High-resolution JPEG",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-PulleniatinapraepulleniatinaPAL219448v1.jpg",
+      "width": 3057,
+      "height": 1702,
+      "dimensions": "3057x1702"
+     },
+     {
+      "label": "Screen Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-PulleniatinapraepulleniatinaPAL219448v1_screen"
+     },
+     {
+      "label": "Thumbnail Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-PulleniatinapraepulleniatinaPAL219448v1_thumb"
+     }
+    ]
+   },
+   "metadata_usage": {
+    "access": "CC0"
+   }
+  },
+  "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-PulleniatinapraepulleniatinaPAL219448v1.tif",
+  "snapshot": "",
+  "obs_extra": [],
+  "taxon_fuente": {
+   "genero_api": "Pulleniatina",
+   "nombre_vigente": "Pulleniatina praepulleniatina",
+   "etiqueta": "Pulleniatina praepulleniatina",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  },
+  "especie_vigente": "Pulleniatina praepulleniatina",
+  "especie_etiqueta": "Pulleniatina praepulleniatina",
+  "especie_autor": "",
+  "especie_estado": "no_resoluble",
+  "especie_nota": "WoRMS no reconoce «Pulleniatina praepulleniatina»; se conserva el nombre de la ficha",
+  "paneles": [
+   {
+    "genero": "Pulleniatina",
+    "nombre_buscado": "Pulleniatina",
+    "especie": "Pulleniatina praepulleniatina",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=12455133&h=1702",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/0ea6e43f-cbad-45a9-842f-71494220a8f5",
+    "titulo": "Pulleniatina praepulleniatina USNM PAL 219448 holotype",
+    "autor": "Jennifer Jett",
+    "descripcion": "Pulleniatina praepulleniatina USNM PAL 219448 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 1701,
+    "alto": 947,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "0ea6e43f-cbad-45a9-842f-71494220a8f5",
+     "type": "mediarecords",
+     "etag": "bed8b61533492c44099cebc5a9d1c61c4b2c46d0",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "3057",
+      "dc:creator": "Jennifer Jett",
+      "dc:type": "image",
+      "dcterms:title": "Pulleniatina praepulleniatina USNM PAL 219448 holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/3410a9c92-1422-4220-80a5-d3e06b4a1118",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3a7282b85-3ba6-43c7-bb41-ce150ac34c19",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Pulleniatina praepulleniatina USNM PAL 219448 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12455133&h=1702",
+      "exif:PixelYDimension": "1702",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Pulleniatina praepulleniatina",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 1702,
+      "uuid": "0ea6e43f-cbad-45a9-842f-71494220a8f5",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 3057,
+      "records": [
+       "c5a9f1eb-6c7a-4e26-9d1a-f84f22317321"
+      ],
+      "etag": "bed8b61533492c44099cebc5a9d1c61c4b2c46d0",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "1702",
+       "coreid": "http://n2t.net/ark:/65665/3410a9c92-1422-4220-80a5-d3e06b4a1118",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3a7282b85-3ba6-43c7-bb41-ce150ac34c19",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3a7282b85-3ba6-43c7-bb41-ce150ac34c19"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Pulleniatina praepulleniatina USNM PAL 219448 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Jennifer Jett",
+       "dcterms:title": "Pulleniatina praepulleniatina USNM PAL 219448 holotype",
+       "exif:PixelXDimension": "3057",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "c5a9f1eb-6c7a-4e26-9d1a-f84f22317321"
+        ]
+       },
+       "idigbio:etag": "bed8b61533492c44099cebc5a9d1c61c4b2c46d0",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12455133&h=1702",
+       "dwc:scientificName": "Pulleniatina praepulleniatina",
+       "idigbio:uuid": "0ea6e43f-cbad-45a9-842f-71494220a8f5",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3a7282b85-3ba6-43c7-bb41-ce150ac34c19"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=12455133&h=1702"
+     },
+     "attribution": {
+      "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "name": "NMNH Paleobiology Specimen Records (USNM)",
+      "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+      "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+      "url": "http://collections.nmnh.si.edu/search/paleo/",
+      "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+      "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+      "contacts": [
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics and Data Science Center - Digital Stewardship",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       },
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics Office",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       },
+       {
+        "first_name": "Holly",
+        "last_name": "Little",
+        "role": "Collections Management",
+        "email": "littleh@si.edu"
+       },
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics and Data Science Center - Digital Stewardship",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       }
+      ],
+      "data_rights": "CC0",
+      "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+      "totalCount": 743561
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (3057x1702) en https://ids.si.edu/ids/download?id=NMNH-PulleniatinapraepulleniatinaPAL219448v1.tif",
+    "fecha_verificacion": "2026-08-11T02:09:30-05:00",
+    "nota_genero": "sustituida: el ejemplar anterior («Globigerina atlantis») no es una especie aceptada de Pulleniatina",
+    "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/0ea6e43f-cbad-45a9-842f-71494220a8f5",
+    "snapshot_nota": "pendiente de archivar",
+    "_crudo_smithsonian": {
+     "id": "ld1-1643414855765-1643414877749-0",
+     "title": "Pulleniatina praepulleniatina Brönnimann & Resig, 1971",
+     "media": {
+      "id": "media:NMNH-PulleniatinapraepulleniatinaPAL219448v1",
+      "guid": "http://n2t.net/ark:/65665/m3a7282b85-3ba6-43c7-bb41-ce150ac34c19",
+      "type": "Images",
+      "idsId": "ark:/65665/m3a7282b853ba643c7bb41ce150ac34c19",
+      "usage": {
+       "access": "CC0"
+      },
+      "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3a7282b853ba643c7bb41ce150ac34c19",
+      "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3a7282b853ba643c7bb41ce150ac34c19/90",
+      "altTextAccessibility": "",
+      "extDescrAccessibility": "",
+      "resources": [
+       {
+        "label": "High-resolution TIFF",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-PulleniatinapraepulleniatinaPAL219448v1.tif",
+        "width": 3057,
+        "height": 1702,
+        "dimensions": "3057x1702"
+       },
+       {
+        "label": "High-resolution JPEG",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-PulleniatinapraepulleniatinaPAL219448v1.jpg",
+        "width": 3057,
+        "height": 1702,
+        "dimensions": "3057x1702"
+       },
+       {
+        "label": "Screen Image",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-PulleniatinapraepulleniatinaPAL219448v1_screen"
+       },
+       {
+        "label": "Thumbnail Image",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-PulleniatinapraepulleniatinaPAL219448v1_thumb"
+       }
+      ]
+     },
+     "metadata_usage": {
+      "access": "CC0"
+     }
+    },
+    "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-PulleniatinapraepulleniatinaPAL219448v1.tif",
+    "snapshot": "",
+    "obs_extra": [],
+    "taxon_fuente": {
+     "genero_api": "Pulleniatina",
+     "nombre_vigente": "Pulleniatina praepulleniatina",
+     "etiqueta": "Pulleniatina praepulleniatina",
+     "estado": "",
+     "campo": "iDigBio indexTerms.genus del registro de espécimen"
+    },
+    "especie_vigente": "Pulleniatina praepulleniatina",
+    "especie_etiqueta": "Pulleniatina praepulleniatina",
+    "especie_autor": "",
+    "especie_estado": "no_resoluble",
+    "especie_nota": "WoRMS no reconoce «Pulleniatina praepulleniatina»; se conserva el nombre de la ficha",
+    "etiqueta": "a",
+    "rol": "principal"
+   },
+   {
+    "genero": "Pulleniatina",
+    "nombre_buscado": "Pulleniatina",
+    "especie": "Pulleniatina obliquiloculata",
+    "fuente": "Zenodo",
+    "institucion": "Zenodo",
+    "url_imagen": "https://zenodo.org/api/records/7913473/files/figure.png/content",
+    "url_pagina": "https://zenodo.org/records/7913473",
+    "titulo": "Fig. 5 in Planktonic foraminiferal assemblage in surface sediments from the Thukela Shelf, South Africa",
+    "autor": "Ovechkina, Maria N., Bylinskaya, Marina E., Uken, Ron",
+    "descripcion": "Fig. 5. (A, D) Pulleniatina obliquiloculata (Parker & Jones, 1865), sample 26; (B, E) Globigerinita glutinata (Egger, 1893), sample 26; (C, F) Globigerina quinqueloba Natland, 1938, sample 2; (G–I) Globigerina bulloides d'Orbigny, 1826, sample 6.",
+    "lic_texto": "cc-by-4.0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "2010",
+    "_crudo": {
+     "id": 7913473,
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "title": "Fig. 5 in Planktonic foraminiferal assemblage in surface sediments from the Thukela Shelf, South Africa",
+     "creators": [
+      {
+       "name": "Ovechkina, Maria N.",
+       "affiliation": null
+      },
+      {
+       "name": "Bylinskaya, Marina E.",
+       "affiliation": null
+      },
+      {
+       "name": "Uken, Ron",
+       "affiliation": null
+      }
+     ],
+     "file": "figure.png"
+    },
+    "lic_id": "CC BY 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 2,
+    "requiere_atribucion": "Si",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:38-05:00",
+    "etiqueta": "b",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Pulleniatina",
+    "nombre_buscado": "Pulleniatina",
+    "especie": "Pulleniatina spp",
+    "fuente": "Zenodo",
+    "institucion": "Zenodo",
+    "url_imagen": "https://zenodo.org/api/records/7898373/files/TW_ODP1115B_10H4W_65-67cm_TsacN1.tif/content",
+    "url_pagina": "https://zenodo.org/records/7898373",
+    "titulo": "3D images of fossil planktonic foraminifera from the western Pacific Ocean: a database concerning two biostratigraphic events during the Early Pleistocene",
+    "autor": "Wei-Lun Chen, Jia-Cih Kang, Katsunori Kimoto, Yen-Fang Song, Gung-Chian Yin, Robert E. Swisher, Chen-Han Lu, Li-Wei Kuo, Li Lo",
+    "descripcion": "Here we present planktonic foraminifera X-ray images dataset during 1.72-2.15 million years ago using Microfocus X-ray CT (MXCT) and Projection X-ray Microscopy (PXM) technologies in a sedimentary core ODP Hole 1115B (9 11'S, 151 34E, water depth 1149 m) in the Solomon Sea. The species Globigeerinoideseela fistuolsa, Trilobatus sacculifer, and Pulleniatina spp. tests were hand-picked and gently cleaned for X-ray images. In total, there are 20 individuals with 20 images are presented in this dataset.-",
+    "lic_texto": "cc-by-4.0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "2023",
+    "_crudo": {
+     "id": 7898373,
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "title": "3D images of fossil planktonic foraminifera from the western Pacific Ocean: a database concerning two biostratigraphic events during the Early Pleistocene",
+     "creators": [
+      {
+       "name": "Wei-Lun Chen",
+       "affiliation": "Department of Geosciences, National Taiwan University, Taipei, Taiwan"
+      },
+      {
+       "name": "Jia-Cih Kang",
+       "affiliation": "Department of Geosciences, National Taiwan University, Taipei, Taiwan"
+      },
+      {
+       "name": "Katsunori Kimoto",
+       "affiliation": "Research Institute for Global Change, JAMSTEC, Yokosuka, Japan"
+      },
+      {
+       "name": "Yen-Fang Song",
+       "affiliation": "National Synchrotron Radiation Research Center, Hsinchu, Taiwan"
+      },
+      {
+       "name": "Gung-Chian Yin",
+       "affiliation": "National Synchrotron Radiation Research Center, Hsinchu, Taiwan"
+      },
+      {
+       "name": "Robert E. Swisher",
+       "affiliation": "Department of Geosciences, National Taiwan University, Taipei, Taiwan"
+      },
+      {
+       "name": "Chen-Han Lu",
+       "affiliation": "Taichung Municipal Taichung Girl's Senior High School, Taichung, Taiwan"
+      },
+      {
+       "name": "Li-Wei Kuo",
+       "affiliation": "Department of Earth Sciences, National Central University, Taoyuan, Taiwan"
+      },
+      {
+       "name": "Li Lo",
+       "affiliation": "Department of Geosciences, National Taiwan University, Taipei, Taiwan"
+      }
+     ],
+     "file": "TW_ODP1115B_10H4W_65-67cm_TsacN1.tif"
+    },
+    "lic_id": "CC BY 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 2,
+    "requiere_atribucion": "Si",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:38-05:00",
+    "etiqueta": "c",
+    "rol": "alternativa"
+   }
+  ],
+  "nota_alternativas": "2 imagen(es) alternativa(s) del mismo género, verificadas con los mismos criterios, para elegir la mejor al ilustrar: b) Pulleniatina obliquiloculata [Zenodo, CC BY 4.0]; c) Pulleniatina spp [Zenodo, CC BY 4.0]. Se publica UNA; la elegida es la que hay que acreditar"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pulleniatina",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=16988897&h=1094",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/4a773d90-3ef6-4228-ba12-47e664b1728c",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pulleniatina",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=16988898&h=1094",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/5984a863-131d-4c1a-9b83-7cf2c8fb2d65",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pulleniatina",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=16988899&h=1094",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/2a11a2fe-8d4a-43a5-8a62-23a239f6a943",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pulleniatina",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=16988900&h=1094",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/ecd549ce-a499-454c-a034-b50aa17af75b",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pulleniatina",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=16988885&h=1094",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/2eb66e29-c12a-4158-96eb-036486654a4e",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pulleniatina",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=16988886&h=1094",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/dd0f74a8-9a75-4094-82f7-d2b4af19b68e",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pulleniatina",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=16988887&h=1094",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/ab3e2544-41c8-4cb4-a8ea-c6668ac40964",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pulleniatina",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=16988888&h=1094",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/daa058e6-a687-4ecb-af23-46a105576dac",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pulleniatina",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=16988889&h=1094",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/48592cbc-bfe4-480a-9fb1-334b3d0276ab",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pulleniatina",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=16988890&h=1094",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/687c397e-04a4-43c7-80e7-156216e65c4f",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pulleniatina",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=16988891&h=1094",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/be65470a-f412-41fb-a4d4-e38e8c5955cd",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pulleniatina",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=16988892&h=1094",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/12bf746b-a333-4861-9ebf-fa07c865f170",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  }
+ ],
+ "paneles": [
+  {
+   "genero": "Pulleniatina",
+   "nombre_buscado": "Pulleniatina",
+   "especie": "Pulleniatina praepulleniatina",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=12455133&h=1702",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/0ea6e43f-cbad-45a9-842f-71494220a8f5",
+   "titulo": "Pulleniatina praepulleniatina USNM PAL 219448 holotype",
+   "autor": "Jennifer Jett",
+   "descripcion": "Pulleniatina praepulleniatina USNM PAL 219448 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 1701,
+   "alto": 947,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "0ea6e43f-cbad-45a9-842f-71494220a8f5",
+    "type": "mediarecords",
+    "etag": "bed8b61533492c44099cebc5a9d1c61c4b2c46d0",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "3057",
+     "dc:creator": "Jennifer Jett",
+     "dc:type": "image",
+     "dcterms:title": "Pulleniatina praepulleniatina USNM PAL 219448 holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/3410a9c92-1422-4220-80a5-d3e06b4a1118",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3a7282b85-3ba6-43c7-bb41-ce150ac34c19",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Pulleniatina praepulleniatina USNM PAL 219448 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12455133&h=1702",
+     "exif:PixelYDimension": "1702",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Pulleniatina praepulleniatina",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 1702,
+     "uuid": "0ea6e43f-cbad-45a9-842f-71494220a8f5",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 3057,
+     "records": [
+      "c5a9f1eb-6c7a-4e26-9d1a-f84f22317321"
+     ],
+     "etag": "bed8b61533492c44099cebc5a9d1c61c4b2c46d0",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "1702",
+      "coreid": "http://n2t.net/ark:/65665/3410a9c92-1422-4220-80a5-d3e06b4a1118",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3a7282b85-3ba6-43c7-bb41-ce150ac34c19",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3a7282b85-3ba6-43c7-bb41-ce150ac34c19"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Pulleniatina praepulleniatina USNM PAL 219448 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Jennifer Jett",
+      "dcterms:title": "Pulleniatina praepulleniatina USNM PAL 219448 holotype",
+      "exif:PixelXDimension": "3057",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "c5a9f1eb-6c7a-4e26-9d1a-f84f22317321"
+       ]
+      },
+      "idigbio:etag": "bed8b61533492c44099cebc5a9d1c61c4b2c46d0",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12455133&h=1702",
+      "dwc:scientificName": "Pulleniatina praepulleniatina",
+      "idigbio:uuid": "0ea6e43f-cbad-45a9-842f-71494220a8f5",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3a7282b85-3ba6-43c7-bb41-ce150ac34c19"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=12455133&h=1702"
+    },
+    "attribution": {
+     "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "name": "NMNH Paleobiology Specimen Records (USNM)",
+     "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+     "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+     "url": "http://collections.nmnh.si.edu/search/paleo/",
+     "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+     "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+     "contacts": [
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics and Data Science Center - Digital Stewardship",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      },
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics Office",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      },
+      {
+       "first_name": "Holly",
+       "last_name": "Little",
+       "role": "Collections Management",
+       "email": "littleh@si.edu"
+      },
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics and Data Science Center - Digital Stewardship",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      }
+     ],
+     "data_rights": "CC0",
+     "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+     "totalCount": 743561
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (3057x1702) en https://ids.si.edu/ids/download?id=NMNH-PulleniatinapraepulleniatinaPAL219448v1.tif",
+   "fecha_verificacion": "2026-08-11T02:09:30-05:00",
+   "nota_genero": "sustituida: el ejemplar anterior («Globigerina atlantis») no es una especie aceptada de Pulleniatina",
+   "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/0ea6e43f-cbad-45a9-842f-71494220a8f5",
+   "snapshot_nota": "pendiente de archivar",
+   "_crudo_smithsonian": {
+    "id": "ld1-1643414855765-1643414877749-0",
+    "title": "Pulleniatina praepulleniatina Brönnimann & Resig, 1971",
+    "media": {
+     "id": "media:NMNH-PulleniatinapraepulleniatinaPAL219448v1",
+     "guid": "http://n2t.net/ark:/65665/m3a7282b85-3ba6-43c7-bb41-ce150ac34c19",
+     "type": "Images",
+     "idsId": "ark:/65665/m3a7282b853ba643c7bb41ce150ac34c19",
+     "usage": {
+      "access": "CC0"
+     },
+     "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3a7282b853ba643c7bb41ce150ac34c19",
+     "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3a7282b853ba643c7bb41ce150ac34c19/90",
+     "altTextAccessibility": "",
+     "extDescrAccessibility": "",
+     "resources": [
+      {
+       "label": "High-resolution TIFF",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-PulleniatinapraepulleniatinaPAL219448v1.tif",
+       "width": 3057,
+       "height": 1702,
+       "dimensions": "3057x1702"
+      },
+      {
+       "label": "High-resolution JPEG",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-PulleniatinapraepulleniatinaPAL219448v1.jpg",
+       "width": 3057,
+       "height": 1702,
+       "dimensions": "3057x1702"
+      },
+      {
+       "label": "Screen Image",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-PulleniatinapraepulleniatinaPAL219448v1_screen"
+      },
+      {
+       "label": "Thumbnail Image",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-PulleniatinapraepulleniatinaPAL219448v1_thumb"
+      }
+     ]
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   },
+   "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-PulleniatinapraepulleniatinaPAL219448v1.tif",
+   "snapshot": "",
+   "obs_extra": [],
+   "taxon_fuente": {
+    "genero_api": "Pulleniatina",
+    "nombre_vigente": "Pulleniatina praepulleniatina",
+    "etiqueta": "Pulleniatina praepulleniatina",
+    "estado": "",
+    "campo": "iDigBio indexTerms.genus del registro de espécimen"
+   },
+   "especie_vigente": "Pulleniatina praepulleniatina",
+   "especie_etiqueta": "Pulleniatina praepulleniatina",
+   "especie_autor": "",
+   "especie_estado": "no_resoluble",
+   "especie_nota": "WoRMS no reconoce «Pulleniatina praepulleniatina»; se conserva el nombre de la ficha",
+   "etiqueta": "a",
+   "rol": "principal"
+  },
+  {
+   "genero": "Pulleniatina",
+   "nombre_buscado": "Pulleniatina",
+   "especie": "Pulleniatina obliquiloculata",
+   "fuente": "Zenodo",
+   "institucion": "Zenodo",
+   "url_imagen": "https://zenodo.org/api/records/7913473/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/7913473",
+   "titulo": "Fig. 5 in Planktonic foraminiferal assemblage in surface sediments from the Thukela Shelf, South Africa",
+   "autor": "Ovechkina, Maria N., Bylinskaya, Marina E., Uken, Ron",
+   "descripcion": "Fig. 5. (A, D) Pulleniatina obliquiloculata (Parker & Jones, 1865), sample 26; (B, E) Globigerinita glutinata (Egger, 1893), sample 26; (C, F) Globigerina quinqueloba Natland, 1938, sample 2; (G–I) Globigerina bulloides d'Orbigny, 1826, sample 6.",
+   "lic_texto": "cc-by-4.0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "2010",
+   "_crudo": {
+    "id": 7913473,
+    "license": {
+     "id": "cc-by-4.0"
+    },
+    "title": "Fig. 5 in Planktonic foraminiferal assemblage in surface sediments from the Thukela Shelf, South Africa",
+    "creators": [
+     {
+      "name": "Ovechkina, Maria N.",
+      "affiliation": null
+     },
+     {
+      "name": "Bylinskaya, Marina E.",
+      "affiliation": null
+     },
+     {
+      "name": "Uken, Ron",
+      "affiliation": null
+     }
+    ],
+    "file": "figure.png"
+   },
+   "lic_id": "CC BY 4.0",
+   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 2,
+   "requiere_atribucion": "Si",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:38-05:00",
+   "etiqueta": "b",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Pulleniatina",
+   "nombre_buscado": "Pulleniatina",
+   "especie": "Pulleniatina spp",
+   "fuente": "Zenodo",
+   "institucion": "Zenodo",
+   "url_imagen": "https://zenodo.org/api/records/7898373/files/TW_ODP1115B_10H4W_65-67cm_TsacN1.tif/content",
+   "url_pagina": "https://zenodo.org/records/7898373",
+   "titulo": "3D images of fossil planktonic foraminifera from the western Pacific Ocean: a database concerning two biostratigraphic events during the Early Pleistocene",
+   "autor": "Wei-Lun Chen, Jia-Cih Kang, Katsunori Kimoto, Yen-Fang Song, Gung-Chian Yin, Robert E. Swisher, Chen-Han Lu, Li-Wei Kuo, Li Lo",
+   "descripcion": "Here we present planktonic foraminifera X-ray images dataset during 1.72-2.15 million years ago using Microfocus X-ray CT (MXCT) and Projection X-ray Microscopy (PXM) technologies in a sedimentary core ODP Hole 1115B (9 11'S, 151 34E, water depth 1149 m) in the Solomon Sea. The species Globigeerinoideseela fistuolsa, Trilobatus sacculifer, and Pulleniatina spp. tests were hand-picked and gently cleaned for X-ray images. In total, there are 20 individuals with 20 images are presented in this dataset.-",
+   "lic_texto": "cc-by-4.0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "2023",
+   "_crudo": {
+    "id": 7898373,
+    "license": {
+     "id": "cc-by-4.0"
+    },
+    "title": "3D images of fossil planktonic foraminifera from the western Pacific Ocean: a database concerning two biostratigraphic events during the Early Pleistocene",
+    "creators": [
+     {
+      "name": "Wei-Lun Chen",
+      "affiliation": "Department of Geosciences, National Taiwan University, Taipei, Taiwan"
+     },
+     {
+      "name": "Jia-Cih Kang",
+      "affiliation": "Department of Geosciences, National Taiwan University, Taipei, Taiwan"
+     },
+     {
+      "name": "Katsunori Kimoto",
+      "affiliation": "Research Institute for Global Change, JAMSTEC, Yokosuka, Japan"
+     },
+     {
+      "name": "Yen-Fang Song",
+      "affiliation": "National Synchrotron Radiation Research Center, Hsinchu, Taiwan"
+     },
+     {
+      "name": "Gung-Chian Yin",
+      "affiliation": "National Synchrotron Radiation Research Center, Hsinchu, Taiwan"
+     },
+     {
+      "name": "Robert E. Swisher",
+      "affiliation": "Department of Geosciences, National Taiwan University, Taipei, Taiwan"
+     },
+     {
+      "name": "Chen-Han Lu",
+      "affiliation": "Taichung Municipal Taichung Girl's Senior High School, Taichung, Taiwan"
+     },
+     {
+      "name": "Li-Wei Kuo",
+      "affiliation": "Department of Earth Sciences, National Central University, Taoyuan, Taiwan"
+     },
+     {
+      "name": "Li Lo",
+      "affiliation": "Department of Geosciences, National Taiwan University, Taipei, Taiwan"
+     }
+    ],
+    "file": "TW_ODP1115B_10H4W_65-67cm_TsacN1.tif"
+   },
+   "lic_id": "CC BY 4.0",
+   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 2,
+   "requiere_atribucion": "Si",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:38-05:00",
+   "etiqueta": "c",
+   "rol": "alternativa"
+  }
+ ],
+ "nota_paneles": "cada panel es una imagen distinta con su propia licencia y su propia respuesta cruda en _crudo; los de rol «alternativa» son opciones para elegir, no partes de una misma figura"
+}

@@ -1,0 +1,147 @@
+{
+ "genero": "Nummulopyrgo",
+ "fecha_verificacion": "2026-08-11T12:33:08-05:00",
+ "elegido": {
+  "genero": "Nummulopyrgo",
+  "nombre_buscado": "Pseudopyrgo",
+  "especie": "",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=10702650&h=1920",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/0a2dc941-924c-4f6d-ae61-fdf4f52e5f7b",
+  "titulo": "Biloculina milletti PP9165 holo",
+  "autor": "Kris Hooks",
+  "descripcion": "Biloculina milletti USNM PP 9165 holotype",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 1920,
+  "alto": 2559,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "0a2dc941-924c-4f6d-ae61-fdf4f52e5f7b",
+   "type": "mediarecords",
+   "etag": "0ab9fbbcf466cf381aa6ba36f732f671ecc178e9",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "2559",
+    "dc:creator": "Kris Hooks",
+    "dc:type": "image",
+    "dcterms:title": "Biloculina milletti PP9165 holo",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/392779007-0f65-4e2b-a280-0c22deb64089",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m309e7232b-bcaa-4d7e-961e-e0032b3e8f3e",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Biloculina milletti USNM PP 9165 holotype",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10702650&h=1920",
+    "exif:PixelYDimension": "1920",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Biloculina millettii",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 1920,
+    "uuid": "0a2dc941-924c-4f6d-ae61-fdf4f52e5f7b",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 2559,
+    "records": [
+     "47324b8b-e236-4342-b889-34915b682288"
+    ],
+    "etag": "0ab9fbbcf466cf381aa6ba36f732f671ecc178e9",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "1920",
+     "coreid": "http://n2t.net/ark:/65665/392779007-0f65-4e2b-a280-0c22deb64089",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m309e7232b-bcaa-4d7e-961e-e0032b3e8f3e",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m309e7232b-bcaa-4d7e-961e-e0032b3e8f3e"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Biloculina milletti USNM PP 9165 holotype",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Kris Hooks",
+     "dcterms:title": "Biloculina milletti PP9165 holo",
+     "exif:PixelXDimension": "2559",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "47324b8b-e236-4342-b889-34915b682288"
+      ]
+     },
+     "idigbio:etag": "0ab9fbbcf466cf381aa6ba36f732f671ecc178e9",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10702650&h=1920",
+     "dwc:scientificName": "Biloculina millettii",
+     "idigbio:uuid": "0a2dc941-924c-4f6d-ae61-fdf4f52e5f7b",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m309e7232b-bcaa-4d7e-961e-e0032b3e8f3e"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=10702650&h=1920"
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:56-05:00",
+  "genero_sinonimo": "Pseudopyrgo",
+  "especie_sinonimia_nota": "(Pseudopyrgo es sinónimo de Nummulopyrgo en WoRMS: el ejemplar es del mismo taxón, publicado bajo el otro nombre genérico)",
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/0a2dc941-924c-4f6d-ae61-fdf4f52e5f7b"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pseudopyrgo",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10702650&h=1920",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/0a2dc941-924c-4f6d-ae61-fdf4f52e5f7b",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "correcciones": [
+  {
+   "fecha": "2026-08-11T12:33:45-05:00",
+   "motivo": "la selección cambió después de escribir esta evidencia; se sincronizan los campos afectados",
+   "campos": {
+    "url_licencia_api": {
+     "antes": null,
+     "ahora": "https://search.idigbio.org/v2/view/mediarecords/0a2dc941-924c-4f6d-ae61-fdf4f52e5f7b"
+    }
+   }
+  }
+ ]
+}

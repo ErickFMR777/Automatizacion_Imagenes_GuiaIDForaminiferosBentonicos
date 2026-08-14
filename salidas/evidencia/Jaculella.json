@@ -1,0 +1,40 @@
+{
+ "genero": "Jaculella",
+ "fecha_verificacion": "2026-07-29T23:33:45-05:00",
+ "elegido": null,
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Jaculella",
+   "especie": "",
+   "url_imagen": "https://medialib.naturalis.nl/file/id/RGM.906493/format/large",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/de78a3f5-d08d-4125-84d3-2c4c8d915b83",
+   "lic_id": "CC0 1.0",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Jaculella",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/ca4be5b9-c00c-45cd-b144-412b0257d2ea",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/980b1d9e-0174-4c97-a9de-3ab82aae73f4",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Jaculella",
+   "especie": "Jaculella",
+   "url_imagen": "https://data.nhm.ac.uk/media/846beea4-7feb-49fa-848d-dca05726a774",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/9edda069-cb76-4e17-bbb7-58035af7a17a",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  }
+ ]
+}

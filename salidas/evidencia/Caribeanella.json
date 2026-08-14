@@ -1,0 +1,118 @@
+{
+ "genero": "Caribeanella",
+ "fecha_verificacion": "2026-07-29T00:02:55-05:00",
+ "elegido": {
+  "genero": "Caribeanella",
+  "nombre_buscado": "Caribeanella",
+  "especie": "Caribeanella polystoma",
+  "fuente": "iDigBio",
+  "institucion": "",
+  "url_imagen": "https://medialib.naturalis.nl/file/id/RGM.986864/format/large",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/6600e15b-f92e-487b-9043-4a69ba7841ad",
+  "titulo": "",
+  "autor": "",
+  "descripcion": "",
+  "lic_texto": "",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "6600e15b-f92e-487b-9043-4a69ba7841ad",
+   "type": "mediarecords",
+   "etag": "3d4bc5eb32ed20a57923ae8cbd383d12b7e34c5b",
+   "data": {
+    "xmpRights:Owner": "Naturalis Biodiversity Center",
+    "dc:type": "StillImage",
+    "dcterms:format": "image/jpeg",
+    "coreid": "RGM.986864@CRS",
+    "dcterms:identifier": "https://medialib.naturalis.nl/file/id/RGM.986864/format/large",
+    "ac:caption": "RGM.986864_0",
+    "dcterms:rights": "CC0 1.0",
+    "ac:accessURI": "https://medialib.naturalis.nl/file/id/RGM.986864/format/large",
+    "ac:variant": "ac:GoodQuality"
+   },
+   "indexTerms": {
+    "hasSpecimen": true,
+    "uuid": "6600e15b-f92e-487b-9043-4a69ba7841ad",
+    "format": "image/jpeg",
+    "recordset": "8e58cd34-3cbb-46f7-9c25-527251881a6f",
+    "dqs": 0.2727272727272727,
+    "mediatype": "images",
+    "records": [
+     "fcf9b74e-5e7e-44f1-b167-21f715fdf926"
+    ],
+    "etag": "3d4bc5eb32ed20a57923ae8cbd383d12b7e34c5b",
+    "flags": [
+     "dwc_basisofrecord_invalid"
+    ],
+    "indexData": {
+     "idigbio:parent": "8e58cd34-3cbb-46f7-9c25-527251881a6f",
+     "dc:type": "StillImage",
+     "idigbio:uuid": "6600e15b-f92e-487b-9043-4a69ba7841ad",
+     "idigbio:etag": "3d4bc5eb32ed20a57923ae8cbd383d12b7e34c5b",
+     "ac:caption": "RGM.986864_0",
+     "dcterms:format": "image/jpeg",
+     "coreid": "RGM.986864@CRS",
+     "dcterms:identifier": "https://medialib.naturalis.nl/file/id/RGM.986864/format/large",
+     "xmpRights:Owner": "Naturalis Biodiversity Center",
+     "idigbio:recordIds": [
+      "8e58cd34-3cbb-46f7-9c25-527251881a6f\\media\\https://medialib.naturalis.nl/file/id/rgm.986864/format/large"
+     ],
+     "dcterms:rights": "CC0 1.0",
+     "idigbio:dateModified": "2020-09-09T13:11:46.029045",
+     "ac:accessURI": "https://medialib.naturalis.nl/file/id/RGM.986864/format/large",
+     "idigbio:siblings": {
+      "record": [
+       "fcf9b74e-5e7e-44f1-b167-21f715fdf926"
+      ]
+     },
+     "ac:variant": "ac:GoodQuality"
+    },
+    "recordids": [
+     "8e58cd34-3cbb-46f7-9c25-527251881a6f\\media\\https://medialib.naturalis.nl/file/id/rgm.986864/format/large"
+    ],
+    "type": "stillimage",
+    "datemodified": "2020-09-09T13:11:46.029045+00:00",
+    "accessuri": "https://medialib.naturalis.nl/file/id/RGM.986864/format/large"
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-28T23:45:33-05:00",
+  "snapshot_nota": "pendiente de archivar (ejecutar paso5b_archivar.py)",
+  "taxon_fuente": {
+   "genero_api": "Caribeanella",
+   "nombre_vigente": "Caribeanella polystoma",
+   "etiqueta": "Caribeanella polystoma Bermúdez, 1952",
+   "estado": "ACCEPTED",
+   "campo": "GBIF acceptedScientificName/species"
+  }
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Caribeanella",
+   "especie": "",
+   "url_imagen": "https://medialib.naturalis.nl/file/id/RGM.986864/format/large",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/6600e15b-f92e-487b-9043-4a69ba7841ad",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ]
+}

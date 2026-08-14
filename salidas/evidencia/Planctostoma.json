@@ -1,0 +1,111 @@
+{
+ "genero": "Planctostoma",
+ "fecha_verificacion": "2026-07-28T23:47:39-05:00",
+ "elegido": {
+  "genero": "Planctostoma",
+  "nombre_buscado": "Planctostoma",
+  "especie": "Planctostoma luculentum",
+  "fuente": "GBIF",
+  "institucion": "NHMUK",
+  "url_imagen": "https://data.nhm.ac.uk/media/1aacb9ca-8573-42d5-9270-a2807f101d87",
+  "url_pagina": "https://www.gbif.org/occurrence/1056374777",
+  "titulo": "ZF2455_43_5_Planctostoma_luculenta.jpg",
+  "autor": "Giles Miller",
+  "descripcion": "",
+  "lic_texto": "http://creativecommons.org/licenses/by/4.0/",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "",
+  "_crudo": {
+   "occurrence_key": 1056374777,
+   "basisOfRecord": "FOSSIL_SPECIMEN",
+   "scientificName": "Textularia luculenta Brady, 1884",
+   "datasetKey": "7e380070-f762-11e1-a439-00145eb45e9a",
+   "license_occurrence": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+   "media": {
+    "type": "StillImage",
+    "format": "image/jpeg",
+    "title": "ZF2455_43_5_Planctostoma_luculenta.jpg",
+    "created": "2014-03-31T19:35:11.000+00:00",
+    "creator": "Giles Miller",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "rightsHolder": "The Trustees of the Natural History Museum, London",
+    "identifier": "https://data.nhm.ac.uk/media/1aacb9ca-8573-42d5-9270-a2807f101d87"
+   }
+  },
+  "lic_id": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 2,
+  "requiere_atribucion": "Si",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-28T23:41:27-05:00",
+  "snapshot_nota": "pendiente de archivar (ejecutar paso5b_archivar.py)",
+  "obs_extra": [
+   "el ejemplar está etiquetado como «Textularia luculenta» (combinación original); GBIF acceptedScientificName/species lo sitúa en el género Planctostoma. Citar la imagen indicando ambas denominaciones"
+  ],
+  "taxon_fuente": {
+   "genero_api": "Planctostoma",
+   "nombre_vigente": "Planctostoma luculentum",
+   "etiqueta": "Textularia luculenta Brady, 1884",
+   "estado": "SYNONYM",
+   "campo": "GBIF acceptedScientificName/species"
+  }
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "GBIF",
+   "nombre_buscado": "Planctostoma",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/1aacb9ca-8573-42d5-9270-a2807f101d87",
+   "url_pagina": "https://www.gbif.org/occurrence/1056374777",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "GBIF",
+   "nombre_buscado": "Planctostoma",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/0a8fcd17-2d60-4089-9f51-864b5f7ec84c",
+   "url_pagina": "https://www.gbif.org/occurrence/1056374777",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "GBIF",
+   "nombre_buscado": "Planctostoma",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/4ff62d1a-7916-4fa5-b902-00f0d4fca626",
+   "url_pagina": "https://www.gbif.org/occurrence/1056374777",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "GBIF",
+   "nombre_buscado": "Planctostoma",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/0a1d452d-0397-4cbc-9511-2d3fafc70727",
+   "url_pagina": "https://www.gbif.org/occurrence/1825855835",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ]
+}

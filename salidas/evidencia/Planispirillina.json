@@ -1,0 +1,116 @@
+{
+ "genero": "Planispirillina",
+ "fecha_verificacion": "2026-07-29T23:43:33-05:00",
+ "elegido": {
+  "genero": "Planispirillina",
+  "nombre_buscado": "Planispirillina",
+  "especie": "Planispirillina denticulogranulata",
+  "fuente": "Zenodo",
+  "institucion": "Zenodo",
+  "url_imagen": "https://zenodo.org/api/records/12753316/files/figure.png/content",
+  "url_pagina": "https://zenodo.org/records/12753316",
+  "titulo": "Plate 1 in A report of three newly recorded benthic foraminiferal species from Korea",
+  "autor": "Lee, Somin, Lee, Fabrizio Frontalini and Wonchoel",
+  "descripcion": "Plate 1. Photomicrograph and SEM image of the newly recorded species. All scales are 100 μm. 1, 2. Planispirillina denticulogranulata (Chapman, 1907); 1. (a-h) MABIK PR00044173; 1a. Ventral side view, SEM image; 1b. Lateral side view, SEM image; 1c. Spiral side view, SEM image; 1d. Ventral side view, photomicrograph; 1e. Spiral side view, photomicrograph; 1f-h. Close-up of spiral suture ornamentation, SEM image. 2. (a, b) MABIK PR00044174; 2a. Spiral side view, SEM image; 2b. Close-up of spiral suture ornamentation, SEM image.",
+  "lic_texto": "cc-by-4.0",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "2023",
+  "_crudo": {
+   "id": 12753316,
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "title": "Plate 1 in A report of three newly recorded benthic foraminiferal species from Korea",
+   "creators": [
+    {
+     "name": "Lee, Somin",
+     "affiliation": "Department of Life Science, College of Natural Sciences, Hanyang University, Seoul 04763, Republic of Korea"
+    },
+    {
+     "name": "Lee, Fabrizio Frontalini and Wonchoel",
+     "affiliation": null
+    }
+   ],
+   "file": "figure.png"
+  },
+  "lic_id": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 2,
+  "requiere_atribucion": "Si",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 1,
+  "tipo_imagen": "MEB / SEM",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:39-05:00",
+  "snapshot": "http://web.archive.org/web/20250809054257/https://zenodo.org/records/12753316",
+  "snapshot_nota": "instantánea previa de 20250809054257",
+  "url_licencia_api": "https://zenodo.org/api/records/12753316"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Planispirillina",
+   "especie": "Planispirillina denticulogranulata",
+   "url_imagen": "https://zenodo.org/api/records/12753316/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/12753316",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Planispirillina",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=13578767&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/e1ed6579-d3a9-4760-9e24-4655ab794d81",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Planispirillina",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10808889&h=1920",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/10bbcfb2-b205-4b29-8def-9f52bf003494",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Europe PMC (PMC OA)",
+   "nombre_buscado": "Planispirillina",
+   "especie": "Planispirillina tuberculatolimbata",
+   "url_imagen": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7e3a/10776231/d7fbb6e7b9b9/rsos230997f08.jpg",
+   "url_pagina": "https://europepmc.org/article/PMC/PMC10776231",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "correcciones": [
+  {
+   "fecha": "2026-07-30T12:09:08-05:00",
+   "motivo": "se corrigió la página fuente para que declare la licencia de la imagen (paso 18b)",
+   "campos": {
+    "url_licencia_api": {
+     "antes": null,
+     "ahora": "https://zenodo.org/api/records/12753316"
+    }
+   }
+  }
+ ]
+}

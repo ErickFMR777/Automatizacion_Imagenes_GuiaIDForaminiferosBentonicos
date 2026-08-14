@@ -1,0 +1,357 @@
+{
+ "genero": "Cribrononion",
+ "fecha_verificacion": "2026-07-29T23:43:32-05:00",
+ "elegido": {
+  "genero": "Cribrononion",
+  "nombre_buscado": "Cribrononion",
+  "especie": "Cribrononion sandiegoense",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=10829906&h=1958",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/c8c56554-77f3-4cf3-a03e-a4b5af90a44c",
+  "titulo": "Cribrononion sandiegoensis USNM PAL 188027 holotype",
+  "autor": "Kris Hooks",
+  "descripcion": "Cribrononion sandiegoensis USNM PAL 188027 holotype",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 1958,
+  "alto": 953,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "c8c56554-77f3-4cf3-a03e-a4b5af90a44c",
+   "type": "mediarecords",
+   "etag": "e72fe43c2a1d26ca6e78488eae248f352d07aee5",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "4024",
+    "dc:creator": "Kris Hooks",
+    "dc:type": "image",
+    "dcterms:title": "Cribrononion sandiegoensis USNM PAL 188027 holotype",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/3310fbe02-d5c0-4251-b0a4-4ba18fa9cfd8",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m32e542180-f07a-4f0c-b4cf-920154271a37",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Cribrononion sandiegoensis USNM PAL 188027 holotype",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10829906&h=1958",
+    "exif:PixelYDimension": "1958",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Cribrononion sandiegoense",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 1958,
+    "uuid": "c8c56554-77f3-4cf3-a03e-a4b5af90a44c",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 4024,
+    "records": [
+     "d088efa2-7918-47c3-aa38-5eb0905a52d8"
+    ],
+    "etag": "e72fe43c2a1d26ca6e78488eae248f352d07aee5",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "1958",
+     "coreid": "http://n2t.net/ark:/65665/3310fbe02-d5c0-4251-b0a4-4ba18fa9cfd8",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m32e542180-f07a-4f0c-b4cf-920154271a37",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m32e542180-f07a-4f0c-b4cf-920154271a37"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Cribrononion sandiegoensis USNM PAL 188027 holotype",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Kris Hooks",
+     "dcterms:title": "Cribrononion sandiegoensis USNM PAL 188027 holotype",
+     "exif:PixelXDimension": "4024",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "d088efa2-7918-47c3-aa38-5eb0905a52d8"
+      ]
+     },
+     "idigbio:etag": "e72fe43c2a1d26ca6e78488eae248f352d07aee5",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10829906&h=1958",
+     "dwc:scientificName": "Cribrononion sandiegoense",
+     "idigbio:uuid": "c8c56554-77f3-4cf3-a03e-a4b5af90a44c",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m32e542180-f07a-4f0c-b4cf-920154271a37"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=10829906&h=1958"
+   },
+   "attribution": {
+    "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "name": "NMNH Paleobiology Specimen Records (USNM)",
+    "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+    "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+    "url": "http://collections.nmnh.si.edu/search/paleo/",
+    "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+    "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+    "contacts": [
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics Office",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Holly",
+      "last_name": "Little",
+      "role": "Collections Management",
+      "email": "littleh@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     }
+    ],
+    "data_rights": "CC0",
+    "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+    "totalCount": 743561
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (4024x1958) en https://ids.si.edu/ids/download?id=NMNH-CribrononionsandiegoensePAL188027holo1.tif",
+  "fecha_verificacion": "2026-07-30T20:42:01-05:00",
+  "snapshot_nota": "pendiente de archivar",
+  "ark_coleccion": "http://n2t.net/ark:/65665/3310fbe02-d5c0-4251-b0a4-4ba18fa9cfd8",
+  "url_pagina_anterior": "http://n2t.net/ark:/65665/3310fbe02-d5c0-4251-b0a4-4ba18fa9cfd8",
+  "licencia_visible_en": "https://www.si.edu/object/nmnhpaleobiology_3572659",
+  "licencia_prueba": "sólo API",
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/c8c56554-77f3-4cf3-a03e-a4b5af90a44c",
+  "snapshot": "",
+  "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-CribrononionsandiegoensePAL188027holo1.tif",
+  "_crudo_smithsonian": {
+   "id": "ld1-1643414619536-1643414647694-1",
+   "title": "Cribrononion sandiegoense Lankford, 1973",
+   "media": {
+    "id": "media:NMNH-CribrononionsandiegoensePAL188027holo1",
+    "guid": "http://n2t.net/ark:/65665/m32e542180-f07a-4f0c-b4cf-920154271a37",
+    "type": "Images",
+    "idsId": "ark:/65665/m32e542180f07a4f0cb4cf920154271a37",
+    "usage": {
+     "access": "CC0"
+    },
+    "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m32e542180f07a4f0cb4cf920154271a37",
+    "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m32e542180f07a4f0cb4cf920154271a37/90",
+    "altTextAccessibility": "",
+    "extDescrAccessibility": "",
+    "resources": [
+     {
+      "label": "High-resolution TIFF",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-CribrononionsandiegoensePAL188027holo1.tif",
+      "width": 4024,
+      "height": 1958,
+      "dimensions": "4024x1958"
+     },
+     {
+      "label": "High-resolution JPEG",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-CribrononionsandiegoensePAL188027holo1.jpg",
+      "width": 4024,
+      "height": 1958,
+      "dimensions": "4024x1958"
+     },
+     {
+      "label": "Screen Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-CribrononionsandiegoensePAL188027holo1_screen"
+     },
+     {
+      "label": "Thumbnail Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-CribrononionsandiegoensePAL188027holo1_thumb"
+     }
+    ]
+   },
+   "metadata_usage": {
+    "access": "CC0"
+   }
+  }
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Cribrononion",
+   "especie": "Cribrononion sandiegoense",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-CribrononionsandiegoensePAL188027holo1.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3310fbe02-d5c0-4251-b0a4-4ba18fa9cfd8",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "correcciones": [
+  {
+   "fecha": "2026-07-30T12:09:08-05:00",
+   "motivo": "se corrigió la página fuente para que declare la licencia de la imagen (paso 18b)",
+   "campos": {
+    "url_pagina": {
+     "antes": "http://n2t.net/ark:/65665/3310fbe02-d5c0-4251-b0a4-4ba18fa9cfd8",
+     "ahora": "https://www.si.edu/object/nmnhpaleobiology_3572659"
+    },
+    "snapshot_nota": {
+     "antes": null,
+     "ahora": "no se pudo archivar la ficha (HTTP 520); la licencia consta en la respuesta cruda de la API: media[].usage.access = CC0"
+    },
+    "ark_coleccion": {
+     "antes": null,
+     "ahora": "http://n2t.net/ark:/65665/3310fbe02-d5c0-4251-b0a4-4ba18fa9cfd8"
+    },
+    "url_pagina_anterior": {
+     "antes": null,
+     "ahora": "http://n2t.net/ark:/65665/3310fbe02-d5c0-4251-b0a4-4ba18fa9cfd8"
+    },
+    "licencia_visible_en": {
+     "antes": null,
+     "ahora": "https://www.si.edu/object/nmnhpaleobiology_3572659"
+    },
+    "licencia_prueba": {
+     "antes": null,
+     "ahora": "sólo API"
+    },
+    "url_licencia_api": {
+     "antes": null,
+     "ahora": "https://api.si.edu/openaccess/api/v1.0/content/ld1-1643414619536-1643414647694-1"
+    }
+   }
+  },
+  {
+   "fecha": "2026-07-30T20:42:34-05:00",
+   "motivo": "se corrigió la página fuente para que declare la licencia de la imagen (paso 18b)",
+   "campos": {
+    "url_pagina": {
+     "antes": "https://www.si.edu/object/nmnhpaleobiology_3572659",
+     "ahora": "https://portal.idigbio.org/portal/mediarecords/c8c56554-77f3-4cf3-a03e-a4b5af90a44c"
+    },
+    "snapshot": {
+     "antes": null,
+     "ahora": ""
+    },
+    "snapshot_nota": {
+     "antes": "no se pudo archivar la ficha (HTTP 520); la licencia consta en la respuesta cruda de la API: media[].usage.access = CC0",
+     "ahora": "pendiente de archivar"
+    },
+    "url_licencia_api": {
+     "antes": "https://api.si.edu/openaccess/api/v1.0/content/ld1-1643414619536-1643414647694-1",
+     "ahora": "https://search.idigbio.org/v2/view/mediarecords/c8c56554-77f3-4cf3-a03e-a4b5af90a44c"
+    },
+    "fecha_verificacion": {
+     "antes": "2026-07-29T00:12:34-05:00",
+     "ahora": "2026-07-30T20:42:01-05:00"
+    }
+   }
+  },
+  {
+   "fecha": "2026-07-30T20:43:23-05:00",
+   "motivo": "la selección cambió después de escribir esta evidencia; se sincronizan los campos afectados",
+   "campos": {
+    "url_imagen": {
+     "antes": "https://ids.si.edu/ids/download?id=NMNH-CribrononionsandiegoensePAL188027holo1.tif",
+     "ahora": "https://collections.nmnh.si.edu/media/?i=10829906&h=1958"
+    },
+    "fuente": {
+     "antes": "Smithsonian Open Access",
+     "ahora": "iDigBio"
+    },
+    "institucion": {
+     "antes": "NMNH - Paleobiology Dept.",
+     "ahora": "Smithsonian Institution, NMNH, Paleobiology"
+    },
+    "autor": {
+     "antes": "NMNH - Paleobiology Dept.",
+     "ahora": "Kris Hooks"
+    },
+    "titulo": {
+     "antes": "Cribrononion sandiegoense Lankford, 1973",
+     "ahora": "Cribrononion sandiegoensis USNM PAL 188027 holotype"
+    },
+    "descripcion": {
+     "antes": "",
+     "ahora": "Cribrononion sandiegoensis USNM PAL 188027 holotype"
+    },
+    "ancho": {
+     "antes": 4024,
+     "ahora": 1958
+    },
+    "alto": {
+     "antes": 1958,
+     "ahora": 953
+    },
+    "lic_texto": {
+     "antes": "CC0",
+     "ahora": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "notas": {
+     "antes": "",
+     "ahora": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (4024x1958) en https://ids.si.edu/ids/download?id=NMNH-CribrononionsandiegoensePAL188027holo1.tif"
+    },
+    "url_imagen_smithsonian": {
+     "antes": null,
+     "ahora": "https://ids.si.edu/ids/download?id=NMNH-CribrononionsandiegoensePAL188027holo1.tif"
+    },
+    "_crudo": {
+     "antes": "(respuesta cruda anterior)",
+     "ahora": "(respuesta cruda nueva)"
+    },
+    "_crudo_smithsonian": {
+     "antes": "(respuesta cruda anterior)",
+     "ahora": "(respuesta cruda nueva)"
+    }
+   }
+  }
+ ]
+}

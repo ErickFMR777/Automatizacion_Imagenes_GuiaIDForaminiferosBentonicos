@@ -1,0 +1,1778 @@
+{
+ "genero": "Cibicides",
+ "fecha_verificacion": "2026-08-12T14:57:16-05:00",
+ "elegido": {
+  "genero": "Cibicides",
+  "nombre_buscado": "Cibicides",
+  "especie": "Cibicides yaguatensis",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=11207587&h=2000",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/de61ffc9-f502-4fdf-9b21-829134e89b76",
+  "titulo": "Cibicides yaguatensis USNM CC 62861 holotype",
+  "autor": "Jennifer Jett",
+  "descripcion": "Cibicides yaguatensis USNM CC 62861 holotype",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 2000,
+  "alto": 1010,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "de61ffc9-f502-4fdf-9b21-829134e89b76",
+   "type": "mediarecords",
+   "etag": "dd55a3264003825499aff9eb82cef0145ae164e8",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "4774",
+    "dc:creator": "Jennifer Jett",
+    "dc:type": "image",
+    "dcterms:title": "Cibicides yaguatensis USNM CC 62861 holotype",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/305a59ee2-d3d1-4565-a504-42f56a78dcc5",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m362be482e-de09-4753-be88-713e34feb5ac",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Cibicides yaguatensis USNM CC 62861 holotype",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=11207587&h=2000",
+    "exif:PixelYDimension": "2409",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Cibicides yaguatensis",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 2409,
+    "uuid": "de61ffc9-f502-4fdf-9b21-829134e89b76",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 4774,
+    "records": [
+     "8e0eee58-91cc-44e5-8270-fae2afb524af"
+    ],
+    "etag": "dd55a3264003825499aff9eb82cef0145ae164e8",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "2409",
+     "coreid": "http://n2t.net/ark:/65665/305a59ee2-d3d1-4565-a504-42f56a78dcc5",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m362be482e-de09-4753-be88-713e34feb5ac",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m362be482e-de09-4753-be88-713e34feb5ac"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Cibicides yaguatensis USNM CC 62861 holotype",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Jennifer Jett",
+     "dcterms:title": "Cibicides yaguatensis USNM CC 62861 holotype",
+     "exif:PixelXDimension": "4774",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "8e0eee58-91cc-44e5-8270-fae2afb524af"
+      ]
+     },
+     "idigbio:etag": "dd55a3264003825499aff9eb82cef0145ae164e8",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=11207587&h=2000",
+     "dwc:scientificName": "Cibicides yaguatensis",
+     "idigbio:uuid": "de61ffc9-f502-4fdf-9b21-829134e89b76",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m362be482e-de09-4753-be88-713e34feb5ac"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=11207587&h=2000"
+   },
+   "attribution": {
+    "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "name": "NMNH Paleobiology Specimen Records (USNM)",
+    "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+    "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+    "url": "http://collections.nmnh.si.edu/search/paleo/",
+    "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+    "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+    "contacts": [
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics Office",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Holly",
+      "last_name": "Little",
+      "role": "Collections Management",
+      "email": "littleh@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     }
+    ],
+    "data_rights": "CC0",
+    "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+    "totalCount": 743561
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (4774x2409) en https://ids.si.edu/ids/download?id=NMNH-CibicidesyaguatensisCC62861holo1.tif",
+  "fecha_verificacion": "2026-08-11T02:09:29-05:00",
+  "vistas_requeridas": 3,
+  "vistas_clase": "trocoespiral",
+  "vistas_estado": "suficiente",
+  "nota_vistas": "imagen elegida por mostrar las 3 vistas que requiere una forma trocoespiral; sustituye a una de vista única",
+  "nota_genero": "sustituida: el ejemplar anterior («Cibicides concentricus») no es una especie aceptada de Cibicides",
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/de61ffc9-f502-4fdf-9b21-829134e89b76",
+  "snapshot_nota": "pendiente de archivar",
+  "_crudo_smithsonian": {
+   "id": "ld1-1643414855765-1643414875102-0",
+   "title": "Cibicides yaguatensis Bermudez, 1949",
+   "media": {
+    "id": "media:NMNH-CibicidesyaguatensisCC62861holo1",
+    "guid": "http://n2t.net/ark:/65665/m362be482e-de09-4753-be88-713e34feb5ac",
+    "type": "Images",
+    "idsId": "ark:/65665/m362be482ede094753be88713e34feb5ac",
+    "usage": {
+     "access": "CC0"
+    },
+    "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m362be482ede094753be88713e34feb5ac",
+    "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m362be482ede094753be88713e34feb5ac/90",
+    "altTextAccessibility": "",
+    "extDescrAccessibility": "",
+    "resources": [
+     {
+      "label": "High-resolution TIFF",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-CibicidesyaguatensisCC62861holo1.tif",
+      "width": 4774,
+      "height": 2409,
+      "dimensions": "4774x2409"
+     },
+     {
+      "label": "High-resolution JPEG",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-CibicidesyaguatensisCC62861holo1.jpg",
+      "width": 4774,
+      "height": 2409,
+      "dimensions": "4774x2409"
+     },
+     {
+      "label": "Screen Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-CibicidesyaguatensisCC62861holo1_screen"
+     },
+     {
+      "label": "Thumbnail Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-CibicidesyaguatensisCC62861holo1_thumb"
+     }
+    ]
+   },
+   "metadata_usage": {
+    "access": "CC0"
+   }
+  },
+  "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-CibicidesyaguatensisCC62861holo1.tif",
+  "snapshot": "",
+  "obs_extra": [],
+  "taxon_fuente": {
+   "genero_api": "Cibicides",
+   "nombre_vigente": "Cibicides yaguatensis",
+   "etiqueta": "Cibicides yaguatensis",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  },
+  "especie_vigente": "Cibicides yaguatensis",
+  "especie_etiqueta": "Cibicides yaguatensis",
+  "especie_autor": "",
+  "especie_estado": "no_resoluble",
+  "especie_nota": "WoRMS no reconoce «Cibicides yaguatensis»; se conserva el nombre de la ficha",
+  "paneles": [
+   {
+    "genero": "Cibicides",
+    "nombre_buscado": "Cibicides",
+    "especie": "Cibicides yaguatensis",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=11207587&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/de61ffc9-f502-4fdf-9b21-829134e89b76",
+    "titulo": "Cibicides yaguatensis USNM CC 62861 holotype",
+    "autor": "Jennifer Jett",
+    "descripcion": "Cibicides yaguatensis USNM CC 62861 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2000,
+    "alto": 1010,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "de61ffc9-f502-4fdf-9b21-829134e89b76",
+     "type": "mediarecords",
+     "etag": "dd55a3264003825499aff9eb82cef0145ae164e8",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "4774",
+      "dc:creator": "Jennifer Jett",
+      "dc:type": "image",
+      "dcterms:title": "Cibicides yaguatensis USNM CC 62861 holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/305a59ee2-d3d1-4565-a504-42f56a78dcc5",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m362be482e-de09-4753-be88-713e34feb5ac",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Cibicides yaguatensis USNM CC 62861 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=11207587&h=2000",
+      "exif:PixelYDimension": "2409",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Cibicides yaguatensis",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2409,
+      "uuid": "de61ffc9-f502-4fdf-9b21-829134e89b76",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 4774,
+      "records": [
+       "8e0eee58-91cc-44e5-8270-fae2afb524af"
+      ],
+      "etag": "dd55a3264003825499aff9eb82cef0145ae164e8",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2409",
+       "coreid": "http://n2t.net/ark:/65665/305a59ee2-d3d1-4565-a504-42f56a78dcc5",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m362be482e-de09-4753-be88-713e34feb5ac",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m362be482e-de09-4753-be88-713e34feb5ac"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Cibicides yaguatensis USNM CC 62861 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Jennifer Jett",
+       "dcterms:title": "Cibicides yaguatensis USNM CC 62861 holotype",
+       "exif:PixelXDimension": "4774",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "8e0eee58-91cc-44e5-8270-fae2afb524af"
+        ]
+       },
+       "idigbio:etag": "dd55a3264003825499aff9eb82cef0145ae164e8",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=11207587&h=2000",
+       "dwc:scientificName": "Cibicides yaguatensis",
+       "idigbio:uuid": "de61ffc9-f502-4fdf-9b21-829134e89b76",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m362be482e-de09-4753-be88-713e34feb5ac"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=11207587&h=2000"
+     },
+     "attribution": {
+      "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "name": "NMNH Paleobiology Specimen Records (USNM)",
+      "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+      "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+      "url": "http://collections.nmnh.si.edu/search/paleo/",
+      "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+      "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+      "contacts": [
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics and Data Science Center - Digital Stewardship",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       },
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics Office",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       },
+       {
+        "first_name": "Holly",
+        "last_name": "Little",
+        "role": "Collections Management",
+        "email": "littleh@si.edu"
+       },
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics and Data Science Center - Digital Stewardship",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       }
+      ],
+      "data_rights": "CC0",
+      "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+      "totalCount": 743561
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (4774x2409) en https://ids.si.edu/ids/download?id=NMNH-CibicidesyaguatensisCC62861holo1.tif",
+    "fecha_verificacion": "2026-08-11T02:09:29-05:00",
+    "nota_genero": "sustituida: el ejemplar anterior («Cibicides concentricus») no es una especie aceptada de Cibicides",
+    "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/de61ffc9-f502-4fdf-9b21-829134e89b76",
+    "snapshot_nota": "pendiente de archivar",
+    "_crudo_smithsonian": {
+     "id": "ld1-1643414855765-1643414875102-0",
+     "title": "Cibicides yaguatensis Bermudez, 1949",
+     "media": {
+      "id": "media:NMNH-CibicidesyaguatensisCC62861holo1",
+      "guid": "http://n2t.net/ark:/65665/m362be482e-de09-4753-be88-713e34feb5ac",
+      "type": "Images",
+      "idsId": "ark:/65665/m362be482ede094753be88713e34feb5ac",
+      "usage": {
+       "access": "CC0"
+      },
+      "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m362be482ede094753be88713e34feb5ac",
+      "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m362be482ede094753be88713e34feb5ac/90",
+      "altTextAccessibility": "",
+      "extDescrAccessibility": "",
+      "resources": [
+       {
+        "label": "High-resolution TIFF",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-CibicidesyaguatensisCC62861holo1.tif",
+        "width": 4774,
+        "height": 2409,
+        "dimensions": "4774x2409"
+       },
+       {
+        "label": "High-resolution JPEG",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-CibicidesyaguatensisCC62861holo1.jpg",
+        "width": 4774,
+        "height": 2409,
+        "dimensions": "4774x2409"
+       },
+       {
+        "label": "Screen Image",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-CibicidesyaguatensisCC62861holo1_screen"
+       },
+       {
+        "label": "Thumbnail Image",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-CibicidesyaguatensisCC62861holo1_thumb"
+       }
+      ]
+     },
+     "metadata_usage": {
+      "access": "CC0"
+     }
+    },
+    "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-CibicidesyaguatensisCC62861holo1.tif",
+    "snapshot": "",
+    "obs_extra": [],
+    "taxon_fuente": {
+     "genero_api": "Cibicides",
+     "nombre_vigente": "Cibicides yaguatensis",
+     "etiqueta": "Cibicides yaguatensis",
+     "estado": "",
+     "campo": "iDigBio indexTerms.genus del registro de espécimen"
+    },
+    "especie_vigente": "Cibicides yaguatensis",
+    "especie_etiqueta": "Cibicides yaguatensis",
+    "especie_autor": "",
+    "especie_estado": "no_resoluble",
+    "especie_nota": "WoRMS no reconoce «Cibicides yaguatensis»; se conserva el nombre de la ficha",
+    "etiqueta": "a",
+    "rol": "principal"
+   },
+   {
+    "genero": "Cibicides",
+    "nombre_buscado": "Cibicides",
+    "especie": "Cibicides loeblichi",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10884700&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/d212a2e8-46f2-4700-8dcd-7c3dcfc735a0",
+    "titulo": "Cibicides loeblichi USNM PR 4193 holotype",
+    "autor": "Kris Hooks",
+    "descripcion": "Cibicides loeblichi USNM PR 4193 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2380,
+    "alto": 4758,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "d212a2e8-46f2-4700-8dcd-7c3dcfc735a0",
+     "type": "mediarecords",
+     "etag": "9b76d8639a8d53a27c2e5f88787e2aa7f7947dd0",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "4758",
+      "dc:creator": "Kris Hooks",
+      "dc:type": "image",
+      "dcterms:title": "Cibicides loeblichi USNM PR 4193 holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/3e6329c6e-881b-4243-b49f-7249ccca18e0",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m385ed318a-0796-45bf-b822-35c57b4ec9c5",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Cibicides loeblichi USNM PR 4193 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10884700&h=2000",
+      "exif:PixelYDimension": "2380",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Cibicides loeblichi",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2380,
+      "uuid": "d212a2e8-46f2-4700-8dcd-7c3dcfc735a0",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 4758,
+      "records": [
+       "7faa747f-4384-4d12-800a-8e577406c5a5"
+      ],
+      "etag": "9b76d8639a8d53a27c2e5f88787e2aa7f7947dd0",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2380",
+       "coreid": "http://n2t.net/ark:/65665/3e6329c6e-881b-4243-b49f-7249ccca18e0",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m385ed318a-0796-45bf-b822-35c57b4ec9c5",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m385ed318a-0796-45bf-b822-35c57b4ec9c5"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Cibicides loeblichi USNM PR 4193 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Kris Hooks",
+       "dcterms:title": "Cibicides loeblichi USNM PR 4193 holotype",
+       "exif:PixelXDimension": "4758",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "7faa747f-4384-4d12-800a-8e577406c5a5"
+        ]
+       },
+       "idigbio:etag": "9b76d8639a8d53a27c2e5f88787e2aa7f7947dd0",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10884700&h=2000",
+       "dwc:scientificName": "Cibicides loeblichi",
+       "idigbio:uuid": "d212a2e8-46f2-4700-8dcd-7c3dcfc735a0",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m385ed318a-0796-45bf-b822-35c57b4ec9c5"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10884700&h=2000"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:22-05:00",
+    "etiqueta": "b",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Cibicides",
+    "nombre_buscado": "Cibicides",
+    "especie": "Cibicides nekhliana",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10938383&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/cdf71566-50a3-4942-a3cd-830d893f883f",
+    "titulo": "Cibicides nekhliana USNM PR 4195 holotype",
+    "autor": "Kris Hooks",
+    "descripcion": "Cibicides nekhliana USNM PR 4195 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2354,
+    "alto": 4777,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "cdf71566-50a3-4942-a3cd-830d893f883f",
+     "type": "mediarecords",
+     "etag": "9ea84f39b3e8ea2c2fed1a0f38d3d1f23fb88de1",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "4777",
+      "dc:creator": "Kris Hooks",
+      "dc:type": "image",
+      "dcterms:title": "Cibicides nekhliana USNM PR 4195 holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/3f440f317-a96d-4471-af86-d5b530fa9ff5",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m30ff0d952-3ff1-44f8-a9b8-58afbd089aa1",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Cibicides nekhliana USNM PR 4195 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10938383&h=2000",
+      "exif:PixelYDimension": "2354",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Cibicides nekhliana",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2354,
+      "uuid": "cdf71566-50a3-4942-a3cd-830d893f883f",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 4777,
+      "records": [
+       "8137e5cb-ae4f-4848-abd3-3bd8954f240a"
+      ],
+      "etag": "9ea84f39b3e8ea2c2fed1a0f38d3d1f23fb88de1",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2354",
+       "coreid": "http://n2t.net/ark:/65665/3f440f317-a96d-4471-af86-d5b530fa9ff5",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m30ff0d952-3ff1-44f8-a9b8-58afbd089aa1",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m30ff0d952-3ff1-44f8-a9b8-58afbd089aa1"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Cibicides nekhliana USNM PR 4195 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Kris Hooks",
+       "dcterms:title": "Cibicides nekhliana USNM PR 4195 holotype",
+       "exif:PixelXDimension": "4777",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "8137e5cb-ae4f-4848-abd3-3bd8954f240a"
+        ]
+       },
+       "idigbio:etag": "9ea84f39b3e8ea2c2fed1a0f38d3d1f23fb88de1",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10938383&h=2000",
+       "dwc:scientificName": "Cibicides nekhliana",
+       "idigbio:uuid": "cdf71566-50a3-4942-a3cd-830d893f883f",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m30ff0d952-3ff1-44f8-a9b8-58afbd089aa1"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10938383&h=2000"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:22-05:00",
+    "etiqueta": "c",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Cibicides",
+    "nombre_buscado": "Cibicides",
+    "especie": "Cibicides pungoensis",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10858883&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/8bd34e71-c347-452a-9eff-4b9b964ecd40",
+    "titulo": "Cibicides pungoensis USNM PAL 252541 holotype",
+    "autor": "Kris Hooks",
+    "descripcion": "Cibicides pungoensis USNM PAL 252541 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2484,
+    "alto": 4408,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "8bd34e71-c347-452a-9eff-4b9b964ecd40",
+     "type": "mediarecords",
+     "etag": "851ed2d49514e29f6071ea5405c2d794d18a1266",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "4408",
+      "dc:creator": "Kris Hooks",
+      "dc:type": "image",
+      "dcterms:title": "Cibicides pungoensis USNM PAL 252541 holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/3a5f49534-643e-42e9-a8e8-f5953deeb308",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m346062f2a-bbba-47f4-8dac-3f09e0a7fccc",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Cibicides pungoensis USNM PAL 252541 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10858883&h=2000",
+      "exif:PixelYDimension": "2484",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Cibicides pungoensis",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2484,
+      "uuid": "8bd34e71-c347-452a-9eff-4b9b964ecd40",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 4408,
+      "records": [
+       "367c186f-b3e0-4996-9eea-81cfe1f2c28e"
+      ],
+      "etag": "851ed2d49514e29f6071ea5405c2d794d18a1266",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2484",
+       "coreid": "http://n2t.net/ark:/65665/3a5f49534-643e-42e9-a8e8-f5953deeb308",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m346062f2a-bbba-47f4-8dac-3f09e0a7fccc",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m346062f2a-bbba-47f4-8dac-3f09e0a7fccc"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Cibicides pungoensis USNM PAL 252541 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Kris Hooks",
+       "dcterms:title": "Cibicides pungoensis USNM PAL 252541 holotype",
+       "exif:PixelXDimension": "4408",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "367c186f-b3e0-4996-9eea-81cfe1f2c28e"
+        ]
+       },
+       "idigbio:etag": "851ed2d49514e29f6071ea5405c2d794d18a1266",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10858883&h=2000",
+       "dwc:scientificName": "Cibicides pungoensis",
+       "idigbio:uuid": "8bd34e71-c347-452a-9eff-4b9b964ecd40",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m346062f2a-bbba-47f4-8dac-3f09e0a7fccc"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10858883&h=2000"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:22-05:00",
+    "etiqueta": "d",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Cibicides",
+    "nombre_buscado": "Cibicides",
+    "especie": "Cibicides filisolaensis",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10796087&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/a64a8898-aa3e-4ff4-b20f-112533bded98",
+    "titulo": "Cibicides filisolaensis USNM CC 12560 syntype",
+    "autor": "Kris Hooks",
+    "descripcion": "Cibicides filisolaensis USNM CC 12560 syntype on left",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2366,
+    "alto": 4618,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "a64a8898-aa3e-4ff4-b20f-112533bded98",
+     "type": "mediarecords",
+     "etag": "e0cd4856799b62af3ec0049ed4368f3c970ba2e1",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "4618",
+      "dc:creator": "Kris Hooks",
+      "dc:type": "image",
+      "dcterms:title": "Cibicides filisolaensis USNM CC 12560 syntype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/35018f4db-d7cb-40ea-939c-664c6dd51714",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3fde273f6-34d4-4896-9ff9-1a6ac56495cb",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Cibicides filisolaensis USNM CC 12560 syntype on left",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10796087&h=2000",
+      "exif:PixelYDimension": "2366",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Cibicides filisolaensis",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2366,
+      "uuid": "a64a8898-aa3e-4ff4-b20f-112533bded98",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 4618,
+      "records": [
+       "b4437d27-8f55-41c0-83f6-39b72956328a"
+      ],
+      "etag": "e0cd4856799b62af3ec0049ed4368f3c970ba2e1",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2366",
+       "coreid": "http://n2t.net/ark:/65665/35018f4db-d7cb-40ea-939c-664c6dd51714",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3fde273f6-34d4-4896-9ff9-1a6ac56495cb",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3fde273f6-34d4-4896-9ff9-1a6ac56495cb"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Cibicides filisolaensis USNM CC 12560 syntype on left",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Kris Hooks",
+       "dcterms:title": "Cibicides filisolaensis USNM CC 12560 syntype",
+       "exif:PixelXDimension": "4618",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "b4437d27-8f55-41c0-83f6-39b72956328a"
+        ]
+       },
+       "idigbio:etag": "e0cd4856799b62af3ec0049ed4368f3c970ba2e1",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10796087&h=2000",
+       "dwc:scientificName": "Cibicides filisolaensis",
+       "idigbio:uuid": "a64a8898-aa3e-4ff4-b20f-112533bded98",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3fde273f6-34d4-4896-9ff9-1a6ac56495cb"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10796087&h=2000"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:22-05:00",
+    "etiqueta": "e",
+    "rol": "alternativa"
+   }
+  ],
+  "nota_alternativas": "4 imagen(es) alternativa(s) del mismo género, verificadas con los mismos criterios, para elegir la mejor al ilustrar: b) Cibicides loeblichi [iDigBio, CC0 1.0]; c) Cibicides nekhliana [iDigBio, CC0 1.0]; d) Cibicides pungoensis [iDigBio, CC0 1.0]; e) Cibicides filisolaensis [iDigBio, CC0 1.0]. Se publica UNA; la elegida es la que hay que acreditar"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Wikimedia Commons",
+   "nombre_buscado": "Cibicides",
+   "especie": "Cibicides lobatulus",
+   "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/d/de/Cibicides-lobatulus_hg.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Cibicides-lobatulus_hg.jpg",
+   "lic_id": "CC BY 3.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "Europe PMC (PMC OA)",
+   "nombre_buscado": "Cibicides",
+   "especie": "Cibicides ellisi",
+   "url_imagen": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4cc4/12672564/06540b65250a/41598_2025_26923_Fig4_HTML.jpg",
+   "url_pagina": "https://europepmc.org/article/PMC/PMC12672564",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Cibicides",
+   "especie": "Cibicides mckannai",
+   "url_imagen": "https://zenodo.org/api/records/13344307/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13344307",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Cibicides",
+   "especie": "Cibicides concentricus",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10795337&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/7cdf46fd-a2b6-4d18-a1dd-f372c4cf8ca1",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Cibicides",
+   "especie": "Cibicides yaguatensis",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-CibicidesyaguatensisCC62861holo1.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/305a59ee2-d3d1-4565-a504-42f56a78dcc5",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Cibicides",
+   "especie": "Cibicides loeblichi",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10884700&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/d212a2e8-46f2-4700-8dcd-7c3dcfc735a0",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Cibicides",
+   "especie": "Cibicides nekhliana",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10938383&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/cdf71566-50a3-4942-a3cd-830d893f883f",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Cibicides",
+   "especie": "Cibicides subtenuissimus",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-CibicidessubtenuissimusguazumalensisCC63077holo1.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/36d18e1c8-1096-4f16-83d2-8550462b8837",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Cibicides",
+   "especie": "Cibicides pungoensis",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10858883&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/8bd34e71-c347-452a-9eff-4b9b964ecd40",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Cibicides",
+   "especie": "Cibicides filisolaensis",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10796087&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/a64a8898-aa3e-4ff4-b20f-112533bded98",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Cibicides",
+   "especie": "Cibicides protuberans",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10866055&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/b4132bd8-1bf5-41bd-9331-6d52473f769c",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Cibicides",
+   "especie": "Cibicides speciosus",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-CibicidesspeciosusCC45540holo1.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3a8154240-c22d-4e48-a2d6-5533f5785b41",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "paneles": [
+  {
+   "genero": "Cibicides",
+   "nombre_buscado": "Cibicides",
+   "especie": "Cibicides yaguatensis",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=11207587&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/de61ffc9-f502-4fdf-9b21-829134e89b76",
+   "titulo": "Cibicides yaguatensis USNM CC 62861 holotype",
+   "autor": "Jennifer Jett",
+   "descripcion": "Cibicides yaguatensis USNM CC 62861 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2000,
+   "alto": 1010,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "de61ffc9-f502-4fdf-9b21-829134e89b76",
+    "type": "mediarecords",
+    "etag": "dd55a3264003825499aff9eb82cef0145ae164e8",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "4774",
+     "dc:creator": "Jennifer Jett",
+     "dc:type": "image",
+     "dcterms:title": "Cibicides yaguatensis USNM CC 62861 holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/305a59ee2-d3d1-4565-a504-42f56a78dcc5",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m362be482e-de09-4753-be88-713e34feb5ac",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Cibicides yaguatensis USNM CC 62861 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=11207587&h=2000",
+     "exif:PixelYDimension": "2409",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Cibicides yaguatensis",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2409,
+     "uuid": "de61ffc9-f502-4fdf-9b21-829134e89b76",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 4774,
+     "records": [
+      "8e0eee58-91cc-44e5-8270-fae2afb524af"
+     ],
+     "etag": "dd55a3264003825499aff9eb82cef0145ae164e8",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2409",
+      "coreid": "http://n2t.net/ark:/65665/305a59ee2-d3d1-4565-a504-42f56a78dcc5",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m362be482e-de09-4753-be88-713e34feb5ac",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m362be482e-de09-4753-be88-713e34feb5ac"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Cibicides yaguatensis USNM CC 62861 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Jennifer Jett",
+      "dcterms:title": "Cibicides yaguatensis USNM CC 62861 holotype",
+      "exif:PixelXDimension": "4774",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "8e0eee58-91cc-44e5-8270-fae2afb524af"
+       ]
+      },
+      "idigbio:etag": "dd55a3264003825499aff9eb82cef0145ae164e8",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=11207587&h=2000",
+      "dwc:scientificName": "Cibicides yaguatensis",
+      "idigbio:uuid": "de61ffc9-f502-4fdf-9b21-829134e89b76",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m362be482e-de09-4753-be88-713e34feb5ac"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=11207587&h=2000"
+    },
+    "attribution": {
+     "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "name": "NMNH Paleobiology Specimen Records (USNM)",
+     "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+     "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+     "url": "http://collections.nmnh.si.edu/search/paleo/",
+     "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+     "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+     "contacts": [
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics and Data Science Center - Digital Stewardship",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      },
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics Office",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      },
+      {
+       "first_name": "Holly",
+       "last_name": "Little",
+       "role": "Collections Management",
+       "email": "littleh@si.edu"
+      },
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics and Data Science Center - Digital Stewardship",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      }
+     ],
+     "data_rights": "CC0",
+     "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+     "totalCount": 743561
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (4774x2409) en https://ids.si.edu/ids/download?id=NMNH-CibicidesyaguatensisCC62861holo1.tif",
+   "fecha_verificacion": "2026-08-11T02:09:29-05:00",
+   "nota_genero": "sustituida: el ejemplar anterior («Cibicides concentricus») no es una especie aceptada de Cibicides",
+   "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/de61ffc9-f502-4fdf-9b21-829134e89b76",
+   "snapshot_nota": "pendiente de archivar",
+   "_crudo_smithsonian": {
+    "id": "ld1-1643414855765-1643414875102-0",
+    "title": "Cibicides yaguatensis Bermudez, 1949",
+    "media": {
+     "id": "media:NMNH-CibicidesyaguatensisCC62861holo1",
+     "guid": "http://n2t.net/ark:/65665/m362be482e-de09-4753-be88-713e34feb5ac",
+     "type": "Images",
+     "idsId": "ark:/65665/m362be482ede094753be88713e34feb5ac",
+     "usage": {
+      "access": "CC0"
+     },
+     "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m362be482ede094753be88713e34feb5ac",
+     "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m362be482ede094753be88713e34feb5ac/90",
+     "altTextAccessibility": "",
+     "extDescrAccessibility": "",
+     "resources": [
+      {
+       "label": "High-resolution TIFF",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-CibicidesyaguatensisCC62861holo1.tif",
+       "width": 4774,
+       "height": 2409,
+       "dimensions": "4774x2409"
+      },
+      {
+       "label": "High-resolution JPEG",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-CibicidesyaguatensisCC62861holo1.jpg",
+       "width": 4774,
+       "height": 2409,
+       "dimensions": "4774x2409"
+      },
+      {
+       "label": "Screen Image",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-CibicidesyaguatensisCC62861holo1_screen"
+      },
+      {
+       "label": "Thumbnail Image",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-CibicidesyaguatensisCC62861holo1_thumb"
+      }
+     ]
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   },
+   "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-CibicidesyaguatensisCC62861holo1.tif",
+   "snapshot": "",
+   "obs_extra": [],
+   "taxon_fuente": {
+    "genero_api": "Cibicides",
+    "nombre_vigente": "Cibicides yaguatensis",
+    "etiqueta": "Cibicides yaguatensis",
+    "estado": "",
+    "campo": "iDigBio indexTerms.genus del registro de espécimen"
+   },
+   "especie_vigente": "Cibicides yaguatensis",
+   "especie_etiqueta": "Cibicides yaguatensis",
+   "especie_autor": "",
+   "especie_estado": "no_resoluble",
+   "especie_nota": "WoRMS no reconoce «Cibicides yaguatensis»; se conserva el nombre de la ficha",
+   "etiqueta": "a",
+   "rol": "principal"
+  },
+  {
+   "genero": "Cibicides",
+   "nombre_buscado": "Cibicides",
+   "especie": "Cibicides loeblichi",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10884700&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/d212a2e8-46f2-4700-8dcd-7c3dcfc735a0",
+   "titulo": "Cibicides loeblichi USNM PR 4193 holotype",
+   "autor": "Kris Hooks",
+   "descripcion": "Cibicides loeblichi USNM PR 4193 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2380,
+   "alto": 4758,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "d212a2e8-46f2-4700-8dcd-7c3dcfc735a0",
+    "type": "mediarecords",
+    "etag": "9b76d8639a8d53a27c2e5f88787e2aa7f7947dd0",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "4758",
+     "dc:creator": "Kris Hooks",
+     "dc:type": "image",
+     "dcterms:title": "Cibicides loeblichi USNM PR 4193 holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/3e6329c6e-881b-4243-b49f-7249ccca18e0",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m385ed318a-0796-45bf-b822-35c57b4ec9c5",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Cibicides loeblichi USNM PR 4193 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10884700&h=2000",
+     "exif:PixelYDimension": "2380",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Cibicides loeblichi",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2380,
+     "uuid": "d212a2e8-46f2-4700-8dcd-7c3dcfc735a0",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 4758,
+     "records": [
+      "7faa747f-4384-4d12-800a-8e577406c5a5"
+     ],
+     "etag": "9b76d8639a8d53a27c2e5f88787e2aa7f7947dd0",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2380",
+      "coreid": "http://n2t.net/ark:/65665/3e6329c6e-881b-4243-b49f-7249ccca18e0",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m385ed318a-0796-45bf-b822-35c57b4ec9c5",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m385ed318a-0796-45bf-b822-35c57b4ec9c5"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Cibicides loeblichi USNM PR 4193 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Kris Hooks",
+      "dcterms:title": "Cibicides loeblichi USNM PR 4193 holotype",
+      "exif:PixelXDimension": "4758",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "7faa747f-4384-4d12-800a-8e577406c5a5"
+       ]
+      },
+      "idigbio:etag": "9b76d8639a8d53a27c2e5f88787e2aa7f7947dd0",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10884700&h=2000",
+      "dwc:scientificName": "Cibicides loeblichi",
+      "idigbio:uuid": "d212a2e8-46f2-4700-8dcd-7c3dcfc735a0",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m385ed318a-0796-45bf-b822-35c57b4ec9c5"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10884700&h=2000"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:22-05:00",
+   "etiqueta": "b",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Cibicides",
+   "nombre_buscado": "Cibicides",
+   "especie": "Cibicides nekhliana",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10938383&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/cdf71566-50a3-4942-a3cd-830d893f883f",
+   "titulo": "Cibicides nekhliana USNM PR 4195 holotype",
+   "autor": "Kris Hooks",
+   "descripcion": "Cibicides nekhliana USNM PR 4195 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2354,
+   "alto": 4777,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "cdf71566-50a3-4942-a3cd-830d893f883f",
+    "type": "mediarecords",
+    "etag": "9ea84f39b3e8ea2c2fed1a0f38d3d1f23fb88de1",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "4777",
+     "dc:creator": "Kris Hooks",
+     "dc:type": "image",
+     "dcterms:title": "Cibicides nekhliana USNM PR 4195 holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/3f440f317-a96d-4471-af86-d5b530fa9ff5",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m30ff0d952-3ff1-44f8-a9b8-58afbd089aa1",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Cibicides nekhliana USNM PR 4195 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10938383&h=2000",
+     "exif:PixelYDimension": "2354",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Cibicides nekhliana",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2354,
+     "uuid": "cdf71566-50a3-4942-a3cd-830d893f883f",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 4777,
+     "records": [
+      "8137e5cb-ae4f-4848-abd3-3bd8954f240a"
+     ],
+     "etag": "9ea84f39b3e8ea2c2fed1a0f38d3d1f23fb88de1",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2354",
+      "coreid": "http://n2t.net/ark:/65665/3f440f317-a96d-4471-af86-d5b530fa9ff5",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m30ff0d952-3ff1-44f8-a9b8-58afbd089aa1",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m30ff0d952-3ff1-44f8-a9b8-58afbd089aa1"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Cibicides nekhliana USNM PR 4195 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Kris Hooks",
+      "dcterms:title": "Cibicides nekhliana USNM PR 4195 holotype",
+      "exif:PixelXDimension": "4777",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "8137e5cb-ae4f-4848-abd3-3bd8954f240a"
+       ]
+      },
+      "idigbio:etag": "9ea84f39b3e8ea2c2fed1a0f38d3d1f23fb88de1",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10938383&h=2000",
+      "dwc:scientificName": "Cibicides nekhliana",
+      "idigbio:uuid": "cdf71566-50a3-4942-a3cd-830d893f883f",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m30ff0d952-3ff1-44f8-a9b8-58afbd089aa1"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10938383&h=2000"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:22-05:00",
+   "etiqueta": "c",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Cibicides",
+   "nombre_buscado": "Cibicides",
+   "especie": "Cibicides pungoensis",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10858883&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/8bd34e71-c347-452a-9eff-4b9b964ecd40",
+   "titulo": "Cibicides pungoensis USNM PAL 252541 holotype",
+   "autor": "Kris Hooks",
+   "descripcion": "Cibicides pungoensis USNM PAL 252541 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2484,
+   "alto": 4408,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "8bd34e71-c347-452a-9eff-4b9b964ecd40",
+    "type": "mediarecords",
+    "etag": "851ed2d49514e29f6071ea5405c2d794d18a1266",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "4408",
+     "dc:creator": "Kris Hooks",
+     "dc:type": "image",
+     "dcterms:title": "Cibicides pungoensis USNM PAL 252541 holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/3a5f49534-643e-42e9-a8e8-f5953deeb308",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m346062f2a-bbba-47f4-8dac-3f09e0a7fccc",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Cibicides pungoensis USNM PAL 252541 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10858883&h=2000",
+     "exif:PixelYDimension": "2484",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Cibicides pungoensis",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2484,
+     "uuid": "8bd34e71-c347-452a-9eff-4b9b964ecd40",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 4408,
+     "records": [
+      "367c186f-b3e0-4996-9eea-81cfe1f2c28e"
+     ],
+     "etag": "851ed2d49514e29f6071ea5405c2d794d18a1266",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2484",
+      "coreid": "http://n2t.net/ark:/65665/3a5f49534-643e-42e9-a8e8-f5953deeb308",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m346062f2a-bbba-47f4-8dac-3f09e0a7fccc",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m346062f2a-bbba-47f4-8dac-3f09e0a7fccc"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Cibicides pungoensis USNM PAL 252541 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Kris Hooks",
+      "dcterms:title": "Cibicides pungoensis USNM PAL 252541 holotype",
+      "exif:PixelXDimension": "4408",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "367c186f-b3e0-4996-9eea-81cfe1f2c28e"
+       ]
+      },
+      "idigbio:etag": "851ed2d49514e29f6071ea5405c2d794d18a1266",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10858883&h=2000",
+      "dwc:scientificName": "Cibicides pungoensis",
+      "idigbio:uuid": "8bd34e71-c347-452a-9eff-4b9b964ecd40",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m346062f2a-bbba-47f4-8dac-3f09e0a7fccc"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10858883&h=2000"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:22-05:00",
+   "etiqueta": "d",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Cibicides",
+   "nombre_buscado": "Cibicides",
+   "especie": "Cibicides filisolaensis",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10796087&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/a64a8898-aa3e-4ff4-b20f-112533bded98",
+   "titulo": "Cibicides filisolaensis USNM CC 12560 syntype",
+   "autor": "Kris Hooks",
+   "descripcion": "Cibicides filisolaensis USNM CC 12560 syntype on left",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2366,
+   "alto": 4618,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "a64a8898-aa3e-4ff4-b20f-112533bded98",
+    "type": "mediarecords",
+    "etag": "e0cd4856799b62af3ec0049ed4368f3c970ba2e1",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "4618",
+     "dc:creator": "Kris Hooks",
+     "dc:type": "image",
+     "dcterms:title": "Cibicides filisolaensis USNM CC 12560 syntype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/35018f4db-d7cb-40ea-939c-664c6dd51714",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3fde273f6-34d4-4896-9ff9-1a6ac56495cb",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Cibicides filisolaensis USNM CC 12560 syntype on left",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10796087&h=2000",
+     "exif:PixelYDimension": "2366",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Cibicides filisolaensis",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2366,
+     "uuid": "a64a8898-aa3e-4ff4-b20f-112533bded98",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 4618,
+     "records": [
+      "b4437d27-8f55-41c0-83f6-39b72956328a"
+     ],
+     "etag": "e0cd4856799b62af3ec0049ed4368f3c970ba2e1",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2366",
+      "coreid": "http://n2t.net/ark:/65665/35018f4db-d7cb-40ea-939c-664c6dd51714",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3fde273f6-34d4-4896-9ff9-1a6ac56495cb",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3fde273f6-34d4-4896-9ff9-1a6ac56495cb"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Cibicides filisolaensis USNM CC 12560 syntype on left",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Kris Hooks",
+      "dcterms:title": "Cibicides filisolaensis USNM CC 12560 syntype",
+      "exif:PixelXDimension": "4618",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "b4437d27-8f55-41c0-83f6-39b72956328a"
+       ]
+      },
+      "idigbio:etag": "e0cd4856799b62af3ec0049ed4368f3c970ba2e1",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10796087&h=2000",
+      "dwc:scientificName": "Cibicides filisolaensis",
+      "idigbio:uuid": "a64a8898-aa3e-4ff4-b20f-112533bded98",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3fde273f6-34d4-4896-9ff9-1a6ac56495cb"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10796087&h=2000"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:22-05:00",
+   "etiqueta": "e",
+   "rol": "alternativa"
+  }
+ ],
+ "nota_paneles": "cada panel es una imagen distinta con su propia licencia y su propia respuesta cruda en _crudo; los de rol «alternativa» son opciones para elegir, no partes de una misma figura"
+}

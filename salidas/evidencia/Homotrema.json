@@ -1,0 +1,251 @@
+{
+ "genero": "Homotrema",
+ "fecha_verificacion": "2026-07-29T23:33:55-05:00",
+ "elegido": {
+  "genero": "Homotrema",
+  "nombre_buscado": "Homotrema",
+  "especie": "Homotrema sp.",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=16569410&h=2000",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/8790a98e-686b-4a9e-bcbb-5d622f9dfea1",
+  "titulo": "USNM 1676311 DeckImage 1",
+  "autor": "Nina Ramos",
+  "descripcion": "USNM 1676311 DeckImage; PC22_0266; PC2202L1_20220708_S07_357B_A02",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 3456,
+  "alto": 4608,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "8790a98e-686b-4a9e-bcbb-5d622f9dfea1",
+   "type": "mediarecords",
+   "etag": "7678bc80fa0e46ba62db60ab65938b2ef995c45b",
+   "data": {
+    "exif:PixelXDimension": "4608",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "dc:creator": "Nina Ramos",
+    "dc:type": "image",
+    "dcterms:title": "USNM 1676311 DeckImage 1",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/3d222e2cd-d450-4ebc-a056-2a53cf0701f0",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m3c032c6f4-968c-45d4-b411-26aa30fbc791",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "USNM 1676311 DeckImage; PC22_0266; PC2202L1_20220708_S07_357B_A02",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=16569410&h=2000",
+    "exif:PixelYDimension": "3456",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+    "dwc:scientificName": "Homotrema sp.",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 3456,
+    "uuid": "8790a98e-686b-4a9e-bcbb-5d622f9dfea1",
+    "format": "image/jpeg",
+    "recordset": "a6eee223-cf3b-4079-8bb2-b77dad8cae9d",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 4608,
+    "records": [
+     "f39c590d-fb87-4834-b018-2e2158d0b5b7"
+    ],
+    "etag": "7678bc80fa0e46ba62db60ab65938b2ef995c45b",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "3456",
+     "coreid": "http://n2t.net/ark:/65665/3d222e2cd-d450-4ebc-a056-2a53cf0701f0",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3c032c6f4-968c-45d4-b411-26aa30fbc791",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "a6eee223-cf3b-4079-8bb2-b77dad8cae9d\\media\\http://n2t.net/ark:/65665/m3c032c6f4-968c-45d4-b411-26aa30fbc791"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:53:13.500160",
+     "dcterms:description": "USNM 1676311 DeckImage; PC22_0266; PC2202L1_20220708_S07_357B_A02",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+     "idigbio:parent": "a6eee223-cf3b-4079-8bb2-b77dad8cae9d",
+     "dc:creator": "Nina Ramos",
+     "dcterms:title": "USNM 1676311 DeckImage 1",
+     "exif:PixelXDimension": "4608",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "f39c590d-fb87-4834-b018-2e2158d0b5b7"
+      ]
+     },
+     "idigbio:etag": "7678bc80fa0e46ba62db60ab65938b2ef995c45b",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=16569410&h=2000",
+     "dwc:scientificName": "Homotrema sp.",
+     "idigbio:uuid": "8790a98e-686b-4a9e-bcbb-5d622f9dfea1",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "a6eee223-cf3b-4079-8bb2-b77dad8cae9d\\media\\http://n2t.net/ark:/65665/m3c032c6f4-968c-45d4-b411-26aa30fbc791"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:53:13.500160+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=16569410&h=2000"
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:08-05:00"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Homotrema",
+   "especie": "Homotrema sp.",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=16569410&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/8790a98e-686b-4a9e-bcbb-5d622f9dfea1",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Homotrema",
+   "especie": "Homotrema sp.",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=16569411&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/9fa114d1-c7f4-4e7e-a4fe-a532e5ff5d29",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Homotrema",
+   "especie": "Homotrema sp.",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=16569412&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/9949972e-5b21-4f98-b3d7-7340b5512a56",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Homotrema",
+   "especie": "Homotrema sp.",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=16569414&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/8affb65b-611e-4ce6-88b0-beab6c4f4642",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Homotrema",
+   "especie": "Homotrema sp.",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?irn=16569410",
+   "url_pagina": "http://n2t.net/ark:/65665/3d222e2cd-d450-4ebc-a056-2a53cf0701f0",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Homotrema",
+   "especie": "Homotrema sp.",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?irn=16569411",
+   "url_pagina": "http://n2t.net/ark:/65665/3d222e2cd-d450-4ebc-a056-2a53cf0701f0",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Homotrema",
+   "especie": "Homotrema sp.",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?irn=16569412",
+   "url_pagina": "http://n2t.net/ark:/65665/3d222e2cd-d450-4ebc-a056-2a53cf0701f0",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Homotrema",
+   "especie": "Homotrema sp.",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?irn=16569414",
+   "url_pagina": "http://n2t.net/ark:/65665/3d222e2cd-d450-4ebc-a056-2a53cf0701f0",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Europe PMC (PMC OA)",
+   "nombre_buscado": "Homotrema",
+   "especie": "Homotrema rubrum",
+   "url_imagen": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e0d5/6135564/bc7a0a21fe17/pone.0202887.g003.jpg",
+   "url_pagina": "https://europepmc.org/article/PMC/PMC6135564",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Europe PMC (PMC OA)",
+   "nombre_buscado": "Homotrema",
+   "especie": "Homotrema rubrum",
+   "url_imagen": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7e3a/10776231/b0b1ac36db4e/rsos230997f06.jpg",
+   "url_pagina": "https://europepmc.org/article/PMC/PMC10776231",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Wikimedia Commons",
+   "nombre_buscado": "Homotrema",
+   "especie": "Homotrema rubrum",
+   "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/5/56/00290_IMG_6291_037_Bermuda_coral_sand_32_mm.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:00290_IMG_6291_037_Bermuda_coral_sand_32_mm.jpg",
+   "lic_id": "CC BY-SA 3.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Wikimedia Commons",
+   "nombre_buscado": "Homotrema",
+   "especie": "Homotrema rubrum",
+   "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/1/14/Homotrema_rubrum_%28encrusting_foraminifera%29_%28modern%3B_San_Salvador_Island%2C_Bahamas%29_3_%2849719120366%29.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Homotrema_rubrum_(encrusting_foraminifera)_(modern;_San_Salvador_Island,_Bahamas)_3_(49719120366).jpg",
+   "lic_id": "CC BY 2.0",
+   "estado_final": "dudosa",
+   "nivel": 2,
+   "motivo": "archivo de Commons sin subida institucional ni 'own work' verificable"
+  }
+ ]
+}

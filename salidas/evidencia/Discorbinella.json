@@ -1,0 +1,1796 @@
+{
+ "genero": "Discorbinella",
+ "fecha_verificacion": "2026-08-12T14:57:16-05:00",
+ "elegido": {
+  "genero": "Discorbinella",
+  "nombre_buscado": "Discorbinella",
+  "especie": "Discorbinella valmonteensis",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=10872594&h=2000",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/2b5d99f9-fab5-427c-885f-de01de3f34e4",
+  "titulo": "Discorbinella valmonteensis USNM MO 497214 holotype",
+  "autor": "Kris Hooks",
+  "descripcion": "Discorbinella valmonteensis USNM MO 497214 holotype",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 2000,
+  "alto": 1113,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "2b5d99f9-fab5-427c-885f-de01de3f34e4",
+   "type": "mediarecords",
+   "etag": "4bd04e52a0805520428d6b15e446ca4321dca9c2",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "4565",
+    "dc:creator": "Kris Hooks",
+    "dc:type": "image",
+    "dcterms:title": "Discorbinella valmonteensis USNM MO 497214 holotype",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/33a934bc4-cab8-41ef-b959-e77d6e99a7c7",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m351acb0d9-f9f5-4405-9f4f-b0f429e65f05",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Discorbinella valmonteensis USNM MO 497214 holotype",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10872594&h=2000",
+    "exif:PixelYDimension": "2540",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Discorbinella valmonteensis",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 2540,
+    "uuid": "2b5d99f9-fab5-427c-885f-de01de3f34e4",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 4565,
+    "records": [
+     "a55d7d60-d38e-40f6-a6c0-1f430dc608a7"
+    ],
+    "etag": "4bd04e52a0805520428d6b15e446ca4321dca9c2",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "2540",
+     "coreid": "http://n2t.net/ark:/65665/33a934bc4-cab8-41ef-b959-e77d6e99a7c7",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m351acb0d9-f9f5-4405-9f4f-b0f429e65f05",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m351acb0d9-f9f5-4405-9f4f-b0f429e65f05"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Discorbinella valmonteensis USNM MO 497214 holotype",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Kris Hooks",
+     "dcterms:title": "Discorbinella valmonteensis USNM MO 497214 holotype",
+     "exif:PixelXDimension": "4565",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "a55d7d60-d38e-40f6-a6c0-1f430dc608a7"
+      ]
+     },
+     "idigbio:etag": "4bd04e52a0805520428d6b15e446ca4321dca9c2",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10872594&h=2000",
+     "dwc:scientificName": "Discorbinella valmonteensis",
+     "idigbio:uuid": "2b5d99f9-fab5-427c-885f-de01de3f34e4",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m351acb0d9-f9f5-4405-9f4f-b0f429e65f05"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=10872594&h=2000"
+   },
+   "attribution": {
+    "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "name": "NMNH Paleobiology Specimen Records (USNM)",
+    "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+    "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+    "url": "http://collections.nmnh.si.edu/search/paleo/",
+    "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+    "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+    "contacts": [
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics Office",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Holly",
+      "last_name": "Little",
+      "role": "Collections Management",
+      "email": "littleh@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     }
+    ],
+    "data_rights": "CC0",
+    "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+    "totalCount": 743561
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (4565x2540) en https://ids.si.edu/ids/download?id=NMNH-DiscorbinellavalmonteensisMO497214holo1.tif",
+  "fecha_verificacion": "2026-07-30T20:41:56-05:00",
+  "alt_meb_url": "https://zenodo.org/api/records/12583364/files/figure.png/content",
+  "alt_meb_pagina": "https://zenodo.org/records/12583364",
+  "alt_meb_lic": "CC BY 4.0",
+  "alt_meb_titulo": "Fig. 6 in Ponto-Caspian And Mediterranean Faunal And Floral Records Of Upper Pleistocene-Holocene Sediments From The İzmit Gulf (Marmara Sea, Turkey)",
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/2b5d99f9-fab5-427c-885f-de01de3f34e4",
+  "snapshot_nota": "pendiente de archivar",
+  "_crudo_smithsonian": {
+   "id": "ld1-1643414855765-1643414875188-0",
+   "title": "Discorbinella valmonteensis Kleinpell, 1938",
+   "media": {
+    "id": "media:NMNH-DiscorbinellavalmonteensisMO497214holo1",
+    "guid": "http://n2t.net/ark:/65665/m351acb0d9-f9f5-4405-9f4f-b0f429e65f05",
+    "type": "Images",
+    "idsId": "ark:/65665/m351acb0d9f9f544059f4fb0f429e65f05",
+    "usage": {
+     "access": "CC0"
+    },
+    "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m351acb0d9f9f544059f4fb0f429e65f05",
+    "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m351acb0d9f9f544059f4fb0f429e65f05/90",
+    "altTextAccessibility": "",
+    "extDescrAccessibility": "",
+    "resources": [
+     {
+      "label": "High-resolution TIFF",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-DiscorbinellavalmonteensisMO497214holo1.tif",
+      "width": 4565,
+      "height": 2540,
+      "dimensions": "4565x2540"
+     },
+     {
+      "label": "High-resolution JPEG",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-DiscorbinellavalmonteensisMO497214holo1.jpg",
+      "width": 4565,
+      "height": 2540,
+      "dimensions": "4565x2540"
+     },
+     {
+      "label": "Screen Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-DiscorbinellavalmonteensisMO497214holo1_screen"
+     },
+     {
+      "label": "Thumbnail Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-DiscorbinellavalmonteensisMO497214holo1_thumb"
+     }
+    ]
+   },
+   "metadata_usage": {
+    "access": "CC0"
+   }
+  },
+  "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-DiscorbinellavalmonteensisMO497214holo1.tif",
+  "snapshot": "",
+  "vistas_requeridas": 3,
+  "vistas_clase": "trocoespiral",
+  "vistas_paneles": "3",
+  "vistas_estado": "suficiente",
+  "obs_extra": [
+   "el ejemplar está etiquetado como «Discorbinella valmonteensis» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Holmanella. Citar la imagen indicando ambas denominaciones",
+   "REVISAR: el género declarado por la fuente (Holmanella) no coincide con Discorbinella ni con sus sinónimos en WoRMS; confirmar la determinación antes de publicar"
+  ],
+  "taxon_fuente": {
+   "genero_api": "Holmanella",
+   "nombre_vigente": "Discorbinella valmonteensis",
+   "etiqueta": "Discorbinella valmonteensis",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  },
+  "especie_vigente": "Discorbinella valmonteensis",
+  "especie_etiqueta": "Discorbinella valmonteensis",
+  "especie_autor": "",
+  "especie_estado": "no_resoluble",
+  "especie_nota": "WoRMS no reconoce «Discorbinella valmonteensis»; se conserva el nombre de la ficha",
+  "paneles": [
+   {
+    "genero": "Discorbinella",
+    "nombre_buscado": "Discorbinella",
+    "especie": "Discorbinella valmonteensis",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10872594&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/2b5d99f9-fab5-427c-885f-de01de3f34e4",
+    "titulo": "Discorbinella valmonteensis USNM MO 497214 holotype",
+    "autor": "Kris Hooks",
+    "descripcion": "Discorbinella valmonteensis USNM MO 497214 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2000,
+    "alto": 1113,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "2b5d99f9-fab5-427c-885f-de01de3f34e4",
+     "type": "mediarecords",
+     "etag": "4bd04e52a0805520428d6b15e446ca4321dca9c2",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "4565",
+      "dc:creator": "Kris Hooks",
+      "dc:type": "image",
+      "dcterms:title": "Discorbinella valmonteensis USNM MO 497214 holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/33a934bc4-cab8-41ef-b959-e77d6e99a7c7",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m351acb0d9-f9f5-4405-9f4f-b0f429e65f05",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Discorbinella valmonteensis USNM MO 497214 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10872594&h=2000",
+      "exif:PixelYDimension": "2540",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Discorbinella valmonteensis",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2540,
+      "uuid": "2b5d99f9-fab5-427c-885f-de01de3f34e4",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 4565,
+      "records": [
+       "a55d7d60-d38e-40f6-a6c0-1f430dc608a7"
+      ],
+      "etag": "4bd04e52a0805520428d6b15e446ca4321dca9c2",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2540",
+       "coreid": "http://n2t.net/ark:/65665/33a934bc4-cab8-41ef-b959-e77d6e99a7c7",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m351acb0d9-f9f5-4405-9f4f-b0f429e65f05",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m351acb0d9-f9f5-4405-9f4f-b0f429e65f05"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Discorbinella valmonteensis USNM MO 497214 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Kris Hooks",
+       "dcterms:title": "Discorbinella valmonteensis USNM MO 497214 holotype",
+       "exif:PixelXDimension": "4565",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "a55d7d60-d38e-40f6-a6c0-1f430dc608a7"
+        ]
+       },
+       "idigbio:etag": "4bd04e52a0805520428d6b15e446ca4321dca9c2",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10872594&h=2000",
+       "dwc:scientificName": "Discorbinella valmonteensis",
+       "idigbio:uuid": "2b5d99f9-fab5-427c-885f-de01de3f34e4",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m351acb0d9-f9f5-4405-9f4f-b0f429e65f05"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10872594&h=2000"
+     },
+     "attribution": {
+      "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "name": "NMNH Paleobiology Specimen Records (USNM)",
+      "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+      "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+      "url": "http://collections.nmnh.si.edu/search/paleo/",
+      "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+      "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+      "contacts": [
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics and Data Science Center - Digital Stewardship",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       },
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics Office",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       },
+       {
+        "first_name": "Holly",
+        "last_name": "Little",
+        "role": "Collections Management",
+        "email": "littleh@si.edu"
+       },
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics and Data Science Center - Digital Stewardship",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       }
+      ],
+      "data_rights": "CC0",
+      "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+      "totalCount": 743561
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (4565x2540) en https://ids.si.edu/ids/download?id=NMNH-DiscorbinellavalmonteensisMO497214holo1.tif",
+    "fecha_verificacion": "2026-07-30T20:41:56-05:00",
+    "alt_meb_url": "https://zenodo.org/api/records/12583364/files/figure.png/content",
+    "alt_meb_pagina": "https://zenodo.org/records/12583364",
+    "alt_meb_lic": "CC BY 4.0",
+    "alt_meb_titulo": "Fig. 6 in Ponto-Caspian And Mediterranean Faunal And Floral Records Of Upper Pleistocene-Holocene Sediments From The İzmit Gulf (Marmara Sea, Turkey)",
+    "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/2b5d99f9-fab5-427c-885f-de01de3f34e4",
+    "snapshot_nota": "pendiente de archivar",
+    "_crudo_smithsonian": {
+     "id": "ld1-1643414855765-1643414875188-0",
+     "title": "Discorbinella valmonteensis Kleinpell, 1938",
+     "media": {
+      "id": "media:NMNH-DiscorbinellavalmonteensisMO497214holo1",
+      "guid": "http://n2t.net/ark:/65665/m351acb0d9-f9f5-4405-9f4f-b0f429e65f05",
+      "type": "Images",
+      "idsId": "ark:/65665/m351acb0d9f9f544059f4fb0f429e65f05",
+      "usage": {
+       "access": "CC0"
+      },
+      "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m351acb0d9f9f544059f4fb0f429e65f05",
+      "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m351acb0d9f9f544059f4fb0f429e65f05/90",
+      "altTextAccessibility": "",
+      "extDescrAccessibility": "",
+      "resources": [
+       {
+        "label": "High-resolution TIFF",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-DiscorbinellavalmonteensisMO497214holo1.tif",
+        "width": 4565,
+        "height": 2540,
+        "dimensions": "4565x2540"
+       },
+       {
+        "label": "High-resolution JPEG",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-DiscorbinellavalmonteensisMO497214holo1.jpg",
+        "width": 4565,
+        "height": 2540,
+        "dimensions": "4565x2540"
+       },
+       {
+        "label": "Screen Image",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-DiscorbinellavalmonteensisMO497214holo1_screen"
+       },
+       {
+        "label": "Thumbnail Image",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-DiscorbinellavalmonteensisMO497214holo1_thumb"
+       }
+      ]
+     },
+     "metadata_usage": {
+      "access": "CC0"
+     }
+    },
+    "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-DiscorbinellavalmonteensisMO497214holo1.tif",
+    "snapshot": "",
+    "obs_extra": [
+     "el ejemplar está etiquetado como «Discorbinella valmonteensis» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Holmanella. Citar la imagen indicando ambas denominaciones",
+     "REVISAR: el género declarado por la fuente (Holmanella) no coincide con Discorbinella ni con sus sinónimos en WoRMS; confirmar la determinación antes de publicar"
+    ],
+    "taxon_fuente": {
+     "genero_api": "Holmanella",
+     "nombre_vigente": "Discorbinella valmonteensis",
+     "etiqueta": "Discorbinella valmonteensis",
+     "estado": "",
+     "campo": "iDigBio indexTerms.genus del registro de espécimen"
+    },
+    "especie_vigente": "Discorbinella valmonteensis",
+    "especie_etiqueta": "Discorbinella valmonteensis",
+    "especie_autor": "",
+    "especie_estado": "no_resoluble",
+    "especie_nota": "WoRMS no reconoce «Discorbinella valmonteensis»; se conserva el nombre de la ficha",
+    "etiqueta": "a",
+    "rol": "principal"
+   },
+   {
+    "genero": "Discorbinella",
+    "nombre_buscado": "Discorbinella",
+    "especie": "Discorbinella serangodes",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10872593&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/2ce2128f-5821-467f-af08-6707011c0175",
+    "titulo": "Discorbinella serangodes USNM PAL 471298 holotype",
+    "autor": "Kris Hooks",
+    "descripcion": "Discorbinella serangodes USNM PAL 471298 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2305,
+    "alto": 4407,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "2ce2128f-5821-467f-af08-6707011c0175",
+     "type": "mediarecords",
+     "etag": "ea2a3909f8ba868e80e3be593295df9388fdb82b",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "4407",
+      "dc:creator": "Kris Hooks",
+      "dc:type": "image",
+      "dcterms:title": "Discorbinella serangodes USNM PAL 471298 holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/3b2e94db0-c722-4795-bd24-33e7a12c8687",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3ef3fc6f9-be2c-49b6-8e15-3b6e9a13035c",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Discorbinella serangodes USNM PAL 471298 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10872593&h=2000",
+      "exif:PixelYDimension": "2305",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Discorbinella serangodes",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2305,
+      "uuid": "2ce2128f-5821-467f-af08-6707011c0175",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 4407,
+      "records": [
+       "ea3ad1e2-0dca-4ced-9c79-bc25d3d9cb04"
+      ],
+      "etag": "ea2a3909f8ba868e80e3be593295df9388fdb82b",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2305",
+       "coreid": "http://n2t.net/ark:/65665/3b2e94db0-c722-4795-bd24-33e7a12c8687",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3ef3fc6f9-be2c-49b6-8e15-3b6e9a13035c",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3ef3fc6f9-be2c-49b6-8e15-3b6e9a13035c"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Discorbinella serangodes USNM PAL 471298 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Kris Hooks",
+       "dcterms:title": "Discorbinella serangodes USNM PAL 471298 holotype",
+       "exif:PixelXDimension": "4407",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "ea3ad1e2-0dca-4ced-9c79-bc25d3d9cb04"
+        ]
+       },
+       "idigbio:etag": "ea2a3909f8ba868e80e3be593295df9388fdb82b",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10872593&h=2000",
+       "dwc:scientificName": "Discorbinella serangodes",
+       "idigbio:uuid": "2ce2128f-5821-467f-af08-6707011c0175",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3ef3fc6f9-be2c-49b6-8e15-3b6e9a13035c"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10872593&h=2000"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:16-05:00",
+    "etiqueta": "b",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Discorbinella",
+    "nombre_buscado": "Discorbinella",
+    "especie": "Discorbinella montereyensis",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10872592&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/192a526c-5bbb-4f76-8898-ba56700803ed",
+    "titulo": "Discorbinella montereyensis USNM CC 22345 holotype",
+    "autor": "Kris Hooks",
+    "descripcion": "Discorbinella montereyensis USNM CC 22345 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2123,
+    "alto": 3075,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "192a526c-5bbb-4f76-8898-ba56700803ed",
+     "type": "mediarecords",
+     "etag": "59dc959f697608d225093b5c56c5c145fb96b812",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "3075",
+      "dc:creator": "Kris Hooks",
+      "dc:type": "image",
+      "dcterms:title": "Discorbinella montereyensis USNM CC 22345 holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/394237ac8-5430-419e-a375-b915f84ce42a",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m32488e7ff-c26e-49ad-be49-823cef1aa287",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Discorbinella montereyensis USNM CC 22345 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10872592&h=2000",
+      "exif:PixelYDimension": "2123",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Discorbinella montereyensis",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2123,
+      "uuid": "192a526c-5bbb-4f76-8898-ba56700803ed",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 3075,
+      "records": [
+       "3822ec45-0ecb-4159-b4ed-89a59eea7f15"
+      ],
+      "etag": "59dc959f697608d225093b5c56c5c145fb96b812",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2123",
+       "coreid": "http://n2t.net/ark:/65665/394237ac8-5430-419e-a375-b915f84ce42a",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m32488e7ff-c26e-49ad-be49-823cef1aa287",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m32488e7ff-c26e-49ad-be49-823cef1aa287"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Discorbinella montereyensis USNM CC 22345 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Kris Hooks",
+       "dcterms:title": "Discorbinella montereyensis USNM CC 22345 holotype",
+       "exif:PixelXDimension": "3075",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "3822ec45-0ecb-4159-b4ed-89a59eea7f15"
+        ]
+       },
+       "idigbio:etag": "59dc959f697608d225093b5c56c5c145fb96b812",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10872592&h=2000",
+       "dwc:scientificName": "Discorbinella montereyensis",
+       "idigbio:uuid": "192a526c-5bbb-4f76-8898-ba56700803ed",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m32488e7ff-c26e-49ad-be49-823cef1aa287"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10872592&h=2000"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:16-05:00",
+    "etiqueta": "c",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Discorbinella",
+    "nombre_buscado": "Discorbinella",
+    "especie": "",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=16594618&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/4ca69f98-3497-47c2-bef0-eced481ea049",
+    "titulo": "USNM PAL 258877 Discorbis bodjongensis Umbilical View",
+    "autor": "Jessica DePaolis",
+    "descripcion": "Fossil Foram Discorbis bodjongensis; Holotype; Umbilical View",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2043,
+    "alto": 2872,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "4ca69f98-3497-47c2-bef0-eced481ea049",
+     "type": "mediarecords",
+     "etag": "5b6a0ee0e7d0444ebeed8af3ce0c94f1b3156312",
+     "data": {
+      "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "2872",
+      "dc:creator": "Jessica DePaolis",
+      "dc:type": "image",
+      "dcterms:title": "USNM PAL 258877 Discorbis bodjongensis Umbilical View",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/351bfbb75-66aa-4068-a799-7243c8737a87",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3350f55f1-6582-46e0-b737-85b53da7947b",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Fossil Foram Discorbis bodjongensis; Holotype; Umbilical View",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=16594618&h=2000",
+      "exif:PixelYDimension": "2043",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Discorbis bodjongensis",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2043,
+      "uuid": "4ca69f98-3497-47c2-bef0-eced481ea049",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 2872,
+      "records": [
+       "3004fcf4-ec03-44bc-ae3d-d29c71c38945"
+      ],
+      "etag": "5b6a0ee0e7d0444ebeed8af3ce0c94f1b3156312",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2043",
+       "coreid": "http://n2t.net/ark:/65665/351bfbb75-66aa-4068-a799-7243c8737a87",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3350f55f1-6582-46e0-b737-85b53da7947b",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3350f55f1-6582-46e0-b737-85b53da7947b"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Fossil Foram Discorbis bodjongensis; Holotype; Umbilical View",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+       "dc:creator": "Jessica DePaolis",
+       "dcterms:title": "USNM PAL 258877 Discorbis bodjongensis Umbilical View",
+       "exif:PixelXDimension": "2872",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "3004fcf4-ec03-44bc-ae3d-d29c71c38945"
+        ]
+       },
+       "idigbio:etag": "5b6a0ee0e7d0444ebeed8af3ce0c94f1b3156312",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=16594618&h=2000",
+       "dwc:scientificName": "Discorbis bodjongensis",
+       "idigbio:uuid": "4ca69f98-3497-47c2-bef0-eced481ea049",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3350f55f1-6582-46e0-b737-85b53da7947b"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=16594618&h=2000"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:16-05:00",
+    "etiqueta": "d",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Discorbinella",
+    "nombre_buscado": "Discorbinella",
+    "especie": "Discorbinella minuta",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10872591&h=1386",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/600c256e-f50e-497a-8de7-843216951b76",
+    "titulo": "Discorbinella minuta USNM PAL 211163 holotype",
+    "autor": "Kris Hooks",
+    "descripcion": "Discorbinella minuta USNM PAL 211163 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 1386,
+    "alto": 2007,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "600c256e-f50e-497a-8de7-843216951b76",
+     "type": "mediarecords",
+     "etag": "914fc9ad70c9c8df565bdefb73312dbe7aa1744d",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "2007",
+      "dc:creator": "Kris Hooks",
+      "dc:type": "image",
+      "dcterms:title": "Discorbinella minuta USNM PAL 211163 holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/363f80fcc-dc4c-404e-a298-73c184a094e3",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3d4f6289c-322a-4c23-97be-9a027e4f317a",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Discorbinella minuta USNM PAL 211163 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10872591&h=1386",
+      "exif:PixelYDimension": "1386",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Discorbinella minuta",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 1386,
+      "uuid": "600c256e-f50e-497a-8de7-843216951b76",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 2007,
+      "records": [
+       "667bf40d-0db7-4b37-84ed-a7ea59ee9fb0"
+      ],
+      "etag": "914fc9ad70c9c8df565bdefb73312dbe7aa1744d",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "1386",
+       "coreid": "http://n2t.net/ark:/65665/363f80fcc-dc4c-404e-a298-73c184a094e3",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3d4f6289c-322a-4c23-97be-9a027e4f317a",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3d4f6289c-322a-4c23-97be-9a027e4f317a"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Discorbinella minuta USNM PAL 211163 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Kris Hooks",
+       "dcterms:title": "Discorbinella minuta USNM PAL 211163 holotype",
+       "exif:PixelXDimension": "2007",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "667bf40d-0db7-4b37-84ed-a7ea59ee9fb0"
+        ]
+       },
+       "idigbio:etag": "914fc9ad70c9c8df565bdefb73312dbe7aa1744d",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10872591&h=1386",
+       "dwc:scientificName": "Discorbinella minuta",
+       "idigbio:uuid": "600c256e-f50e-497a-8de7-843216951b76",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3d4f6289c-322a-4c23-97be-9a027e4f317a"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10872591&h=1386"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:16-05:00",
+    "etiqueta": "e",
+    "rol": "alternativa"
+   }
+  ],
+  "nota_alternativas": "4 imagen(es) alternativa(s) del mismo género, verificadas con los mismos criterios, para elegir la mejor al ilustrar: b) Discorbinella serangodes [iDigBio, CC0 1.0]; c) Discorbinella montereyensis [iDigBio, CC0 1.0]; d) USNM PAL 258877 Discorbis bodjongensis Umbilical View [iDigBio, CC0 1.0]; e) Discorbinella minuta [iDigBio, CC0 1.0]. Se publica UNA; la elegida es la que hay que acreditar"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Discorbinella",
+   "especie": "Discorbinella bertheloti",
+   "url_imagen": "https://zenodo.org/api/records/12583364/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/12583364",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Discorbinella",
+   "especie": "Discorbinella valmonteensis",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-DiscorbinellavalmonteensisMO497214holo1.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/33a934bc4-cab8-41ef-b959-e77d6e99a7c7",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Discorbinella",
+   "especie": "Discorbinella serangodes",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10872593&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/2ce2128f-5821-467f-af08-6707011c0175",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Discorbinella",
+   "especie": "Discorbinella serangodes",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-DiscorbinellaserangodesPAL471298holo1.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3b2e94db0-c722-4795-bd24-33e7a12c8687",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Discorbinella",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10918103&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/74be9061-2b88-443e-8428-55e7b59fefab",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Discorbinella",
+   "especie": "Discorbinella montereyensis",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10872592&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/192a526c-5bbb-4f76-8898-ba56700803ed",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Discorbinella",
+   "especie": "Discorbinella montereyensis",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-DiscorbinellamontereyensisCC22345holo1.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/394237ac8-5430-419e-a375-b915f84ce42a",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Discorbinella",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=16594618&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/4ca69f98-3497-47c2-bef0-eced481ea049",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Discorbinella",
+   "especie": "Discorbinella minuta",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10872591&h=1386",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/600c256e-f50e-497a-8de7-843216951b76",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Discorbinella",
+   "especie": "Discorbinella minuta",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-DiscorbinellaminutaPAL211163holo1.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/363f80fcc-dc4c-404e-a298-73c184a094e3",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Discorbinella",
+   "especie": "Discorbinella minuta",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=16534119&h=1094",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/535ae4da-a56b-4f59-895c-e87a8e59e2cd",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Discorbinella",
+   "especie": "Discorbinella minuta",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=16534120&h=1094",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/c380d196-f3b9-4066-a4bc-3f0f4090738e",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "paneles": [
+  {
+   "genero": "Discorbinella",
+   "nombre_buscado": "Discorbinella",
+   "especie": "Discorbinella valmonteensis",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10872594&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/2b5d99f9-fab5-427c-885f-de01de3f34e4",
+   "titulo": "Discorbinella valmonteensis USNM MO 497214 holotype",
+   "autor": "Kris Hooks",
+   "descripcion": "Discorbinella valmonteensis USNM MO 497214 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2000,
+   "alto": 1113,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "2b5d99f9-fab5-427c-885f-de01de3f34e4",
+    "type": "mediarecords",
+    "etag": "4bd04e52a0805520428d6b15e446ca4321dca9c2",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "4565",
+     "dc:creator": "Kris Hooks",
+     "dc:type": "image",
+     "dcterms:title": "Discorbinella valmonteensis USNM MO 497214 holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/33a934bc4-cab8-41ef-b959-e77d6e99a7c7",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m351acb0d9-f9f5-4405-9f4f-b0f429e65f05",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Discorbinella valmonteensis USNM MO 497214 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10872594&h=2000",
+     "exif:PixelYDimension": "2540",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Discorbinella valmonteensis",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2540,
+     "uuid": "2b5d99f9-fab5-427c-885f-de01de3f34e4",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 4565,
+     "records": [
+      "a55d7d60-d38e-40f6-a6c0-1f430dc608a7"
+     ],
+     "etag": "4bd04e52a0805520428d6b15e446ca4321dca9c2",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2540",
+      "coreid": "http://n2t.net/ark:/65665/33a934bc4-cab8-41ef-b959-e77d6e99a7c7",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m351acb0d9-f9f5-4405-9f4f-b0f429e65f05",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m351acb0d9-f9f5-4405-9f4f-b0f429e65f05"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Discorbinella valmonteensis USNM MO 497214 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Kris Hooks",
+      "dcterms:title": "Discorbinella valmonteensis USNM MO 497214 holotype",
+      "exif:PixelXDimension": "4565",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "a55d7d60-d38e-40f6-a6c0-1f430dc608a7"
+       ]
+      },
+      "idigbio:etag": "4bd04e52a0805520428d6b15e446ca4321dca9c2",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10872594&h=2000",
+      "dwc:scientificName": "Discorbinella valmonteensis",
+      "idigbio:uuid": "2b5d99f9-fab5-427c-885f-de01de3f34e4",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m351acb0d9-f9f5-4405-9f4f-b0f429e65f05"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10872594&h=2000"
+    },
+    "attribution": {
+     "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "name": "NMNH Paleobiology Specimen Records (USNM)",
+     "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+     "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+     "url": "http://collections.nmnh.si.edu/search/paleo/",
+     "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+     "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+     "contacts": [
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics and Data Science Center - Digital Stewardship",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      },
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics Office",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      },
+      {
+       "first_name": "Holly",
+       "last_name": "Little",
+       "role": "Collections Management",
+       "email": "littleh@si.edu"
+      },
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics and Data Science Center - Digital Stewardship",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      }
+     ],
+     "data_rights": "CC0",
+     "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+     "totalCount": 743561
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (4565x2540) en https://ids.si.edu/ids/download?id=NMNH-DiscorbinellavalmonteensisMO497214holo1.tif",
+   "fecha_verificacion": "2026-07-30T20:41:56-05:00",
+   "alt_meb_url": "https://zenodo.org/api/records/12583364/files/figure.png/content",
+   "alt_meb_pagina": "https://zenodo.org/records/12583364",
+   "alt_meb_lic": "CC BY 4.0",
+   "alt_meb_titulo": "Fig. 6 in Ponto-Caspian And Mediterranean Faunal And Floral Records Of Upper Pleistocene-Holocene Sediments From The İzmit Gulf (Marmara Sea, Turkey)",
+   "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/2b5d99f9-fab5-427c-885f-de01de3f34e4",
+   "snapshot_nota": "pendiente de archivar",
+   "_crudo_smithsonian": {
+    "id": "ld1-1643414855765-1643414875188-0",
+    "title": "Discorbinella valmonteensis Kleinpell, 1938",
+    "media": {
+     "id": "media:NMNH-DiscorbinellavalmonteensisMO497214holo1",
+     "guid": "http://n2t.net/ark:/65665/m351acb0d9-f9f5-4405-9f4f-b0f429e65f05",
+     "type": "Images",
+     "idsId": "ark:/65665/m351acb0d9f9f544059f4fb0f429e65f05",
+     "usage": {
+      "access": "CC0"
+     },
+     "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m351acb0d9f9f544059f4fb0f429e65f05",
+     "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m351acb0d9f9f544059f4fb0f429e65f05/90",
+     "altTextAccessibility": "",
+     "extDescrAccessibility": "",
+     "resources": [
+      {
+       "label": "High-resolution TIFF",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-DiscorbinellavalmonteensisMO497214holo1.tif",
+       "width": 4565,
+       "height": 2540,
+       "dimensions": "4565x2540"
+      },
+      {
+       "label": "High-resolution JPEG",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-DiscorbinellavalmonteensisMO497214holo1.jpg",
+       "width": 4565,
+       "height": 2540,
+       "dimensions": "4565x2540"
+      },
+      {
+       "label": "Screen Image",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-DiscorbinellavalmonteensisMO497214holo1_screen"
+      },
+      {
+       "label": "Thumbnail Image",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-DiscorbinellavalmonteensisMO497214holo1_thumb"
+      }
+     ]
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   },
+   "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-DiscorbinellavalmonteensisMO497214holo1.tif",
+   "snapshot": "",
+   "obs_extra": [
+    "el ejemplar está etiquetado como «Discorbinella valmonteensis» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Holmanella. Citar la imagen indicando ambas denominaciones",
+    "REVISAR: el género declarado por la fuente (Holmanella) no coincide con Discorbinella ni con sus sinónimos en WoRMS; confirmar la determinación antes de publicar"
+   ],
+   "taxon_fuente": {
+    "genero_api": "Holmanella",
+    "nombre_vigente": "Discorbinella valmonteensis",
+    "etiqueta": "Discorbinella valmonteensis",
+    "estado": "",
+    "campo": "iDigBio indexTerms.genus del registro de espécimen"
+   },
+   "especie_vigente": "Discorbinella valmonteensis",
+   "especie_etiqueta": "Discorbinella valmonteensis",
+   "especie_autor": "",
+   "especie_estado": "no_resoluble",
+   "especie_nota": "WoRMS no reconoce «Discorbinella valmonteensis»; se conserva el nombre de la ficha",
+   "etiqueta": "a",
+   "rol": "principal"
+  },
+  {
+   "genero": "Discorbinella",
+   "nombre_buscado": "Discorbinella",
+   "especie": "Discorbinella serangodes",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10872593&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/2ce2128f-5821-467f-af08-6707011c0175",
+   "titulo": "Discorbinella serangodes USNM PAL 471298 holotype",
+   "autor": "Kris Hooks",
+   "descripcion": "Discorbinella serangodes USNM PAL 471298 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2305,
+   "alto": 4407,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "2ce2128f-5821-467f-af08-6707011c0175",
+    "type": "mediarecords",
+    "etag": "ea2a3909f8ba868e80e3be593295df9388fdb82b",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "4407",
+     "dc:creator": "Kris Hooks",
+     "dc:type": "image",
+     "dcterms:title": "Discorbinella serangodes USNM PAL 471298 holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/3b2e94db0-c722-4795-bd24-33e7a12c8687",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3ef3fc6f9-be2c-49b6-8e15-3b6e9a13035c",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Discorbinella serangodes USNM PAL 471298 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10872593&h=2000",
+     "exif:PixelYDimension": "2305",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Discorbinella serangodes",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2305,
+     "uuid": "2ce2128f-5821-467f-af08-6707011c0175",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 4407,
+     "records": [
+      "ea3ad1e2-0dca-4ced-9c79-bc25d3d9cb04"
+     ],
+     "etag": "ea2a3909f8ba868e80e3be593295df9388fdb82b",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2305",
+      "coreid": "http://n2t.net/ark:/65665/3b2e94db0-c722-4795-bd24-33e7a12c8687",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3ef3fc6f9-be2c-49b6-8e15-3b6e9a13035c",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3ef3fc6f9-be2c-49b6-8e15-3b6e9a13035c"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Discorbinella serangodes USNM PAL 471298 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Kris Hooks",
+      "dcterms:title": "Discorbinella serangodes USNM PAL 471298 holotype",
+      "exif:PixelXDimension": "4407",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "ea3ad1e2-0dca-4ced-9c79-bc25d3d9cb04"
+       ]
+      },
+      "idigbio:etag": "ea2a3909f8ba868e80e3be593295df9388fdb82b",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10872593&h=2000",
+      "dwc:scientificName": "Discorbinella serangodes",
+      "idigbio:uuid": "2ce2128f-5821-467f-af08-6707011c0175",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3ef3fc6f9-be2c-49b6-8e15-3b6e9a13035c"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10872593&h=2000"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:16-05:00",
+   "etiqueta": "b",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Discorbinella",
+   "nombre_buscado": "Discorbinella",
+   "especie": "Discorbinella montereyensis",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10872592&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/192a526c-5bbb-4f76-8898-ba56700803ed",
+   "titulo": "Discorbinella montereyensis USNM CC 22345 holotype",
+   "autor": "Kris Hooks",
+   "descripcion": "Discorbinella montereyensis USNM CC 22345 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2123,
+   "alto": 3075,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "192a526c-5bbb-4f76-8898-ba56700803ed",
+    "type": "mediarecords",
+    "etag": "59dc959f697608d225093b5c56c5c145fb96b812",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "3075",
+     "dc:creator": "Kris Hooks",
+     "dc:type": "image",
+     "dcterms:title": "Discorbinella montereyensis USNM CC 22345 holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/394237ac8-5430-419e-a375-b915f84ce42a",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m32488e7ff-c26e-49ad-be49-823cef1aa287",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Discorbinella montereyensis USNM CC 22345 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10872592&h=2000",
+     "exif:PixelYDimension": "2123",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Discorbinella montereyensis",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2123,
+     "uuid": "192a526c-5bbb-4f76-8898-ba56700803ed",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 3075,
+     "records": [
+      "3822ec45-0ecb-4159-b4ed-89a59eea7f15"
+     ],
+     "etag": "59dc959f697608d225093b5c56c5c145fb96b812",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2123",
+      "coreid": "http://n2t.net/ark:/65665/394237ac8-5430-419e-a375-b915f84ce42a",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m32488e7ff-c26e-49ad-be49-823cef1aa287",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m32488e7ff-c26e-49ad-be49-823cef1aa287"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Discorbinella montereyensis USNM CC 22345 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Kris Hooks",
+      "dcterms:title": "Discorbinella montereyensis USNM CC 22345 holotype",
+      "exif:PixelXDimension": "3075",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "3822ec45-0ecb-4159-b4ed-89a59eea7f15"
+       ]
+      },
+      "idigbio:etag": "59dc959f697608d225093b5c56c5c145fb96b812",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10872592&h=2000",
+      "dwc:scientificName": "Discorbinella montereyensis",
+      "idigbio:uuid": "192a526c-5bbb-4f76-8898-ba56700803ed",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m32488e7ff-c26e-49ad-be49-823cef1aa287"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10872592&h=2000"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:16-05:00",
+   "etiqueta": "c",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Discorbinella",
+   "nombre_buscado": "Discorbinella",
+   "especie": "",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=16594618&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/4ca69f98-3497-47c2-bef0-eced481ea049",
+   "titulo": "USNM PAL 258877 Discorbis bodjongensis Umbilical View",
+   "autor": "Jessica DePaolis",
+   "descripcion": "Fossil Foram Discorbis bodjongensis; Holotype; Umbilical View",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2043,
+   "alto": 2872,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "4ca69f98-3497-47c2-bef0-eced481ea049",
+    "type": "mediarecords",
+    "etag": "5b6a0ee0e7d0444ebeed8af3ce0c94f1b3156312",
+    "data": {
+     "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "2872",
+     "dc:creator": "Jessica DePaolis",
+     "dc:type": "image",
+     "dcterms:title": "USNM PAL 258877 Discorbis bodjongensis Umbilical View",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/351bfbb75-66aa-4068-a799-7243c8737a87",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3350f55f1-6582-46e0-b737-85b53da7947b",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Fossil Foram Discorbis bodjongensis; Holotype; Umbilical View",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=16594618&h=2000",
+     "exif:PixelYDimension": "2043",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Discorbis bodjongensis",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2043,
+     "uuid": "4ca69f98-3497-47c2-bef0-eced481ea049",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 2872,
+     "records": [
+      "3004fcf4-ec03-44bc-ae3d-d29c71c38945"
+     ],
+     "etag": "5b6a0ee0e7d0444ebeed8af3ce0c94f1b3156312",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2043",
+      "coreid": "http://n2t.net/ark:/65665/351bfbb75-66aa-4068-a799-7243c8737a87",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3350f55f1-6582-46e0-b737-85b53da7947b",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3350f55f1-6582-46e0-b737-85b53da7947b"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Fossil Foram Discorbis bodjongensis; Holotype; Umbilical View",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Department of Paleobiology, National Museum of Natural History, Smithsonian Institution",
+      "dc:creator": "Jessica DePaolis",
+      "dcterms:title": "USNM PAL 258877 Discorbis bodjongensis Umbilical View",
+      "exif:PixelXDimension": "2872",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "3004fcf4-ec03-44bc-ae3d-d29c71c38945"
+       ]
+      },
+      "idigbio:etag": "5b6a0ee0e7d0444ebeed8af3ce0c94f1b3156312",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=16594618&h=2000",
+      "dwc:scientificName": "Discorbis bodjongensis",
+      "idigbio:uuid": "4ca69f98-3497-47c2-bef0-eced481ea049",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3350f55f1-6582-46e0-b737-85b53da7947b"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=16594618&h=2000"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:16-05:00",
+   "etiqueta": "d",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Discorbinella",
+   "nombre_buscado": "Discorbinella",
+   "especie": "Discorbinella minuta",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10872591&h=1386",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/600c256e-f50e-497a-8de7-843216951b76",
+   "titulo": "Discorbinella minuta USNM PAL 211163 holotype",
+   "autor": "Kris Hooks",
+   "descripcion": "Discorbinella minuta USNM PAL 211163 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 1386,
+   "alto": 2007,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "600c256e-f50e-497a-8de7-843216951b76",
+    "type": "mediarecords",
+    "etag": "914fc9ad70c9c8df565bdefb73312dbe7aa1744d",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "2007",
+     "dc:creator": "Kris Hooks",
+     "dc:type": "image",
+     "dcterms:title": "Discorbinella minuta USNM PAL 211163 holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/363f80fcc-dc4c-404e-a298-73c184a094e3",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3d4f6289c-322a-4c23-97be-9a027e4f317a",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Discorbinella minuta USNM PAL 211163 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10872591&h=1386",
+     "exif:PixelYDimension": "1386",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Discorbinella minuta",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 1386,
+     "uuid": "600c256e-f50e-497a-8de7-843216951b76",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 2007,
+     "records": [
+      "667bf40d-0db7-4b37-84ed-a7ea59ee9fb0"
+     ],
+     "etag": "914fc9ad70c9c8df565bdefb73312dbe7aa1744d",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "1386",
+      "coreid": "http://n2t.net/ark:/65665/363f80fcc-dc4c-404e-a298-73c184a094e3",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3d4f6289c-322a-4c23-97be-9a027e4f317a",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3d4f6289c-322a-4c23-97be-9a027e4f317a"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Discorbinella minuta USNM PAL 211163 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Kris Hooks",
+      "dcterms:title": "Discorbinella minuta USNM PAL 211163 holotype",
+      "exif:PixelXDimension": "2007",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "667bf40d-0db7-4b37-84ed-a7ea59ee9fb0"
+       ]
+      },
+      "idigbio:etag": "914fc9ad70c9c8df565bdefb73312dbe7aa1744d",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10872591&h=1386",
+      "dwc:scientificName": "Discorbinella minuta",
+      "idigbio:uuid": "600c256e-f50e-497a-8de7-843216951b76",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3d4f6289c-322a-4c23-97be-9a027e4f317a"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10872591&h=1386"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:16-05:00",
+   "etiqueta": "e",
+   "rol": "alternativa"
+  }
+ ],
+ "nota_paneles": "cada panel es una imagen distinta con su propia licencia y su propia respuesta cruda en _crudo; los de rol «alternativa» son opciones para elegir, no partes de una misma figura"
+}

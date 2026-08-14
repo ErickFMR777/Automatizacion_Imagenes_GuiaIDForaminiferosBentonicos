@@ -1,0 +1,1497 @@
+{
+ "genero": "Candeina",
+ "fecha_verificacion": "2026-08-12T14:57:16-05:00",
+ "elegido": {
+  "genero": "Candeina",
+  "nombre_buscado": "Candeina",
+  "especie": "Candeina antarctica",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=10783121&h=1722",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/9311cc1b-f45d-4a7d-a2c8-4c41e7f7ac81",
+  "titulo": "Candeina antarctica USNM PAL 385215 holotype",
+  "autor": "Kris Hooks",
+  "descripcion": "Candeina antarctica USNM PAL 385215 holotype",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 1547,
+  "alto": 1600,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "9311cc1b-f45d-4a7d-a2c8-4c41e7f7ac81",
+   "type": "mediarecords",
+   "etag": "0590cd7a34d5cbf9b46d8d34cc93c8588bad9bb7",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "1665",
+    "dc:creator": "Kris Hooks",
+    "dc:type": "image",
+    "dcterms:title": "Candeina antarctica USNM PAL 385215 holotype",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/3f0935372-dd78-4d5a-9685-3b0df2026178",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m3f88623eb-666c-4d4f-93e0-93cb30a6e2b9",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Candeina antarctica USNM PAL 385215 holotype",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10783121&h=1722",
+    "exif:PixelYDimension": "1722",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Candeina antarctica",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 1722,
+    "uuid": "9311cc1b-f45d-4a7d-a2c8-4c41e7f7ac81",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 1665,
+    "records": [
+     "dcf0a463-7d7e-4822-9b34-e6514f47b2b6"
+    ],
+    "etag": "0590cd7a34d5cbf9b46d8d34cc93c8588bad9bb7",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "1722",
+     "coreid": "http://n2t.net/ark:/65665/3f0935372-dd78-4d5a-9685-3b0df2026178",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3f88623eb-666c-4d4f-93e0-93cb30a6e2b9",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3f88623eb-666c-4d4f-93e0-93cb30a6e2b9"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Candeina antarctica USNM PAL 385215 holotype",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Kris Hooks",
+     "dcterms:title": "Candeina antarctica USNM PAL 385215 holotype",
+     "exif:PixelXDimension": "1665",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "dcf0a463-7d7e-4822-9b34-e6514f47b2b6"
+      ]
+     },
+     "idigbio:etag": "0590cd7a34d5cbf9b46d8d34cc93c8588bad9bb7",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10783121&h=1722",
+     "dwc:scientificName": "Candeina antarctica",
+     "idigbio:uuid": "9311cc1b-f45d-4a7d-a2c8-4c41e7f7ac81",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3f88623eb-666c-4d4f-93e0-93cb30a6e2b9"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=10783121&h=1722"
+   },
+   "attribution": {
+    "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "name": "NMNH Paleobiology Specimen Records (USNM)",
+    "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+    "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+    "url": "http://collections.nmnh.si.edu/search/paleo/",
+    "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+    "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+    "contacts": [
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics Office",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Holly",
+      "last_name": "Little",
+      "role": "Collections Management",
+      "email": "littleh@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     }
+    ],
+    "data_rights": "CC0",
+    "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+    "totalCount": 743561
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (1665x1722) en https://ids.si.edu/ids/download?id=NMNH-CandeinaantarcticaPAL385215holo.tif",
+  "fecha_verificacion": "2026-08-11T01:53:00-05:00",
+  "etiqueta": "a",
+  "paneles_detectados": 2,
+  "paneles": [
+   {
+    "genero": "Candeina",
+    "nombre_buscado": "Candeina",
+    "especie": "Candeina antarctica",
+    "fuente": "Smithsonian Open Access",
+    "institucion": "NMNH - Paleobiology Dept.",
+    "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-CandeinaantarcticaPAL385215holo.tif",
+    "url_pagina": "http://n2t.net/ark:/65665/3f0935372-dd78-4d5a-9685-3b0df2026178",
+    "titulo": "Candeina antarctica Leckie & Webb, 1985",
+    "autor": "NMNH - Paleobiology Dept.",
+    "descripcion": "",
+    "lic_texto": "CC0",
+    "ancho": 1665,
+    "alto": 1722,
+    "anio_obra": "",
+    "_crudo": {
+     "id": "ld1-1643414855765-1643414878517-1",
+     "title": "Candeina antarctica Leckie & Webb, 1985",
+     "media": {
+      "id": "media:NMNH-CandeinaantarcticaPAL385215holo",
+      "guid": "http://n2t.net/ark:/65665/m3f88623eb-666c-4d4f-93e0-93cb30a6e2b9",
+      "type": "Images",
+      "idsId": "ark:/65665/m3f88623eb666c4d4f93e093cb30a6e2b9",
+      "usage": {
+       "access": "CC0"
+      },
+      "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3f88623eb666c4d4f93e093cb30a6e2b9",
+      "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3f88623eb666c4d4f93e093cb30a6e2b9/90",
+      "altTextAccessibility": "",
+      "extDescrAccessibility": "",
+      "resources": [
+       {
+        "label": "High-resolution TIFF",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-CandeinaantarcticaPAL385215holo.tif",
+        "width": 1665,
+        "height": 1722,
+        "dimensions": "1665x1722"
+       },
+       {
+        "label": "High-resolution JPEG",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-CandeinaantarcticaPAL385215holo.jpg",
+        "width": 1665,
+        "height": 1722,
+        "dimensions": "1665x1722"
+       },
+       {
+        "label": "Screen Image",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-CandeinaantarcticaPAL385215holo_screen"
+       },
+       {
+        "label": "Thumbnail Image",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-CandeinaantarcticaPAL385215holo_thumb"
+       }
+      ]
+     },
+     "metadata_usage": {
+      "access": "CC0"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:36-05:00",
+    "etiqueta": "a",
+    "paneles_detectados": 2,
+    "especie_vigente": "Candeina antarctica",
+    "especie_etiqueta": "Candeina antarctica",
+    "especie_autor": "",
+    "especie_estado": "no_resoluble",
+    "especie_nota": "WoRMS no reconoce «Candeina antarctica»; se conserva el nombre de la ficha",
+    "rol": "composicion"
+   },
+   {
+    "genero": "Candeina",
+    "nombre_buscado": "Candeina",
+    "especie": "Candeina nitida",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10783123&h=1836",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/f547b315-f279-4614-afbf-cb5071566203",
+    "titulo": "Candeina nitida triloba USNM PP 14388 holotype 1",
+    "autor": "Kris Hooks",
+    "descripcion": "Candeina nitida triloba USNM PP 14388 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 1836,
+    "alto": 1413,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "f547b315-f279-4614-afbf-cb5071566203",
+     "type": "mediarecords",
+     "etag": "0abedbb868054ca82c729460376b32a15518e37a",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "1413",
+      "dc:creator": "Kris Hooks",
+      "dc:type": "image",
+      "dcterms:title": "Candeina nitida triloba USNM PP 14388 holotype 1",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/3a072622f-be87-4599-b80d-db6fedf6184a",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m33c50a4b4-8d43-496b-9237-3ce2600d8b6c",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Candeina nitida triloba USNM PP 14388 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10783123&h=1836",
+      "exif:PixelYDimension": "1836",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Candeina nitida var. triloba",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 1836,
+      "uuid": "f547b315-f279-4614-afbf-cb5071566203",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 1413,
+      "records": [
+       "bdd40e9f-1887-442f-8382-5811fce267fe"
+      ],
+      "etag": "0abedbb868054ca82c729460376b32a15518e37a",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "1836",
+       "coreid": "http://n2t.net/ark:/65665/3a072622f-be87-4599-b80d-db6fedf6184a",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m33c50a4b4-8d43-496b-9237-3ce2600d8b6c",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m33c50a4b4-8d43-496b-9237-3ce2600d8b6c"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Candeina nitida triloba USNM PP 14388 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Kris Hooks",
+       "dcterms:title": "Candeina nitida triloba USNM PP 14388 holotype 1",
+       "exif:PixelXDimension": "1413",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "bdd40e9f-1887-442f-8382-5811fce267fe"
+        ]
+       },
+       "idigbio:etag": "0abedbb868054ca82c729460376b32a15518e37a",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10783123&h=1836",
+       "dwc:scientificName": "Candeina nitida var. triloba",
+       "idigbio:uuid": "f547b315-f279-4614-afbf-cb5071566203",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m33c50a4b4-8d43-496b-9237-3ce2600d8b6c"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10783123&h=1836"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:27-05:00",
+    "etiqueta": "b",
+    "paneles_detectados": 1,
+    "especie_vigente": "Candeina nitida d'Orbigny, 1839",
+    "especie_etiqueta": "Candeina nitida d'Orbigny, 1839",
+    "especie_autor": "d'Orbigny, 1839",
+    "especie_estado": "aceptado",
+    "especie_nota": "",
+    "rol": "composicion"
+   },
+   {
+    "genero": "Candeina",
+    "nombre_buscado": "Candeina",
+    "especie": "Candeina nitida",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10783122&h=1809",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/7cd0fcf3-8b15-42af-9789-98431a1ada46",
+    "titulo": "Candeina nitida triloba USNM PP 14388 holotype 2",
+    "autor": "Kris Hooks",
+    "descripcion": "Candeina nitida triloba USNM PP 14388 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 1809,
+    "alto": 1344,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "7cd0fcf3-8b15-42af-9789-98431a1ada46",
+     "type": "mediarecords",
+     "etag": "964dd373cf0d7178a4b39ee83f31910a528b315a",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "1344",
+      "dc:creator": "Kris Hooks",
+      "dc:type": "image",
+      "dcterms:title": "Candeina nitida triloba USNM PP 14388 holotype 2",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/3a072622f-be87-4599-b80d-db6fedf6184a",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3728a696a-a840-4739-89f3-eb5ebc2f5def",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Candeina nitida triloba USNM PP 14388 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10783122&h=1809",
+      "exif:PixelYDimension": "1809",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Candeina nitida var. triloba",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 1809,
+      "uuid": "7cd0fcf3-8b15-42af-9789-98431a1ada46",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 1344,
+      "records": [
+       "bdd40e9f-1887-442f-8382-5811fce267fe"
+      ],
+      "etag": "964dd373cf0d7178a4b39ee83f31910a528b315a",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "1809",
+       "coreid": "http://n2t.net/ark:/65665/3a072622f-be87-4599-b80d-db6fedf6184a",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3728a696a-a840-4739-89f3-eb5ebc2f5def",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3728a696a-a840-4739-89f3-eb5ebc2f5def"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Candeina nitida triloba USNM PP 14388 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Kris Hooks",
+       "dcterms:title": "Candeina nitida triloba USNM PP 14388 holotype 2",
+       "exif:PixelXDimension": "1344",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "bdd40e9f-1887-442f-8382-5811fce267fe"
+        ]
+       },
+       "idigbio:etag": "964dd373cf0d7178a4b39ee83f31910a528b315a",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10783122&h=1809",
+       "dwc:scientificName": "Candeina nitida var. triloba",
+       "idigbio:uuid": "7cd0fcf3-8b15-42af-9789-98431a1ada46",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3728a696a-a840-4739-89f3-eb5ebc2f5def"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10783122&h=1809"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:27-05:00",
+    "etiqueta": "c",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Candeina",
+    "nombre_buscado": "Candeina",
+    "especie": "Candeina nitida",
+    "fuente": "iDigBio",
+    "institucion": "",
+    "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:890c45ab-df84-4bde-a086-afa1525efcb2/full/full/0/default.jpg",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/da43bd34-1205-40dd-abf2-71afcb395975",
+    "titulo": "Candeina nitida (YPM IP 736360). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+    "autor": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+    "descripcion": "",
+    "lic_texto": "CC0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "da43bd34-1205-40dd-abf2-71afcb395975",
+     "type": "mediarecords",
+     "etag": "a5d7717a93dcb3bd3a4d93111781626b3e6265d6",
+     "data": {
+      "dcterms:type": "StillImage",
+      "ac:providerManagedID": "urn:uuid:890c45ab-df84-4bde-a086-afa1525efcb2",
+      "dc:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+      "dc:type": "StillImage",
+      "dcterms:title": "Candeina nitida (YPM IP 736360). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+      "ac:comments": "irn:236419",
+      "ac:digitizationDate": "2018",
+      "dcterms:format": "image/jpeg",
+      "dc:format": "image/jpeg",
+      "coreid": "urn:uuid:badb7ae7-9ab1-43a1-95eb-e559a38adbc6",
+      "dcterms:identifier": "urn:uuid:890c45ab-df84-4bde-a086-afa1525efcb2",
+      "ac:metadataLanguage": "en",
+      "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:890c45ab-df84-4bde-a086-afa1525efcb2/full/full/0/default.jpg",
+      "xmp:MetadataDate": "2020-03-21T18:18:26Z",
+      "dcterms:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "uuid": "da43bd34-1205-40dd-abf2-71afcb395975",
+      "format": "image/jpeg",
+      "recordset": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+      "dqs": 0.5454545454545454,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "records": [
+       "3d4423ec-9371-45d3-b3fd-0b93026855be"
+      ],
+      "etag": "a5d7717a93dcb3bd3a4d93111781626b3e6265d6",
+      "flags": [
+       "dwc_basisofrecord_invalid"
+      ],
+      "indexData": {
+       "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+       "dc:type": "StillImage",
+       "idigbio:etag": "a5d7717a93dcb3bd3a4d93111781626b3e6265d6",
+       "idigbio:uuid": "da43bd34-1205-40dd-abf2-71afcb395975",
+       "ac:comments": "irn:236419",
+       "coreid": "urn:uuid:badb7ae7-9ab1-43a1-95eb-e559a38adbc6",
+       "dcterms:identifier": "urn:uuid:890c45ab-df84-4bde-a086-afa1525efcb2",
+       "idigbio:recordIds": [
+        "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:890c45ab-df84-4bde-a086-afa1525efcb2"
+       ],
+       "idigbio:dateModified": "2022-12-06T21:22:39.577182",
+       "ac:metadataLanguage": "en",
+       "dcterms:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+       "idigbio:parent": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+       "dcterms:type": "StillImage",
+       "ac:providerManagedID": "urn:uuid:890c45ab-df84-4bde-a086-afa1525efcb2",
+       "dc:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+       "dcterms:title": "Candeina nitida (YPM IP 736360). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+       "ac:digitizationDate": "2018",
+       "dcterms:format": "image/jpeg",
+       "dc:format": "image/jpeg",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:890c45ab-df84-4bde-a086-afa1525efcb2/full/full/0/default.jpg",
+       "xmp:MetadataDate": "2020-03-21T18:18:26Z",
+       "idigbio:siblings": {
+        "record": [
+         "3d4423ec-9371-45d3-b3fd-0b93026855be"
+        ]
+       },
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:890c45ab-df84-4bde-a086-afa1525efcb2"
+      ],
+      "type": "stillimage",
+      "datemodified": "2022-12-06T21:22:39.577182+00:00",
+      "accessuri": "https://images.collections.yale.edu/iiif/2/ypm:890c45ab-df84-4bde-a086-afa1525efcb2/full/full/0/default.jpg"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:27-05:00",
+    "etiqueta": "d",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Candeina",
+    "nombre_buscado": "Candeina",
+    "especie": "Candeina nitida",
+    "fuente": "iDigBio",
+    "institucion": "",
+    "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:f84ed9a7-09c4-4784-8a3e-aacc9792d47f/full/full/0/default.jpg",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/a50ec8b1-305b-4237-8c68-acf42640ec81",
+    "titulo": "Candeina nitida (YPM IP 727270). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+    "autor": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+    "descripcion": "",
+    "lic_texto": "CC0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "a50ec8b1-305b-4237-8c68-acf42640ec81",
+     "type": "mediarecords",
+     "etag": "2239eee5e1ddf0f10498c679af303549501b172b",
+     "data": {
+      "dcterms:type": "StillImage",
+      "ac:providerManagedID": "urn:uuid:f84ed9a7-09c4-4784-8a3e-aacc9792d47f",
+      "dc:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+      "dc:type": "StillImage",
+      "dcterms:title": "Candeina nitida (YPM IP 727270). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+      "ac:comments": "irn:162620",
+      "ac:digitizationDate": "2018",
+      "dcterms:format": "image/jpeg",
+      "dc:format": "image/jpeg",
+      "coreid": "urn:uuid:19451672-11d7-435a-88f7-8076c2fd8cda",
+      "dcterms:identifier": "urn:uuid:f84ed9a7-09c4-4784-8a3e-aacc9792d47f",
+      "ac:metadataLanguage": "en",
+      "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:f84ed9a7-09c4-4784-8a3e-aacc9792d47f/full/full/0/default.jpg",
+      "xmp:MetadataDate": "2020-03-21T18:28:43Z",
+      "dcterms:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "uuid": "a50ec8b1-305b-4237-8c68-acf42640ec81",
+      "format": "image/jpeg",
+      "recordset": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+      "dqs": 0.5454545454545454,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "records": [
+       "a43cb57a-4be6-4784-a36a-81374231b614"
+      ],
+      "etag": "2239eee5e1ddf0f10498c679af303549501b172b",
+      "flags": [
+       "dwc_basisofrecord_invalid"
+      ],
+      "indexData": {
+       "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+       "dc:type": "StillImage",
+       "idigbio:etag": "2239eee5e1ddf0f10498c679af303549501b172b",
+       "idigbio:uuid": "a50ec8b1-305b-4237-8c68-acf42640ec81",
+       "ac:comments": "irn:162620",
+       "coreid": "urn:uuid:19451672-11d7-435a-88f7-8076c2fd8cda",
+       "dcterms:identifier": "urn:uuid:f84ed9a7-09c4-4784-8a3e-aacc9792d47f",
+       "idigbio:recordIds": [
+        "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:f84ed9a7-09c4-4784-8a3e-aacc9792d47f"
+       ],
+       "idigbio:dateModified": "2022-12-06T21:22:39.577182",
+       "ac:metadataLanguage": "en",
+       "dcterms:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+       "idigbio:parent": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+       "dcterms:type": "StillImage",
+       "ac:providerManagedID": "urn:uuid:f84ed9a7-09c4-4784-8a3e-aacc9792d47f",
+       "dc:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+       "dcterms:title": "Candeina nitida (YPM IP 727270). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+       "ac:digitizationDate": "2018",
+       "dcterms:format": "image/jpeg",
+       "dc:format": "image/jpeg",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:f84ed9a7-09c4-4784-8a3e-aacc9792d47f/full/full/0/default.jpg",
+       "xmp:MetadataDate": "2020-03-21T18:28:43Z",
+       "idigbio:siblings": {
+        "record": [
+         "a43cb57a-4be6-4784-a36a-81374231b614"
+        ]
+       },
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:f84ed9a7-09c4-4784-8a3e-aacc9792d47f"
+      ],
+      "type": "stillimage",
+      "datemodified": "2022-12-06T21:22:39.577182+00:00",
+      "accessuri": "https://images.collections.yale.edu/iiif/2/ypm:f84ed9a7-09c4-4784-8a3e-aacc9792d47f/full/full/0/default.jpg"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:27-05:00",
+    "etiqueta": "e",
+    "rol": "alternativa"
+   }
+  ],
+  "vistas_requeridas": 3,
+  "vistas_clase": "trocoespiral",
+  "vistas_reunidas": 3,
+  "vistas_estado": "compuesta",
+  "nota_vistas": "figura compuesta, montar con los paneles: a) Candeina antarctica [Smithsonian Open Access, CC0 1.0]; b) Candeina nitida [iDigBio, CC0 1.0]. Cada panel conserva su propia licencia y su propio crédito; ver la hoja «Paneles» para los enlaces y la atribución de cada uno. COMPROBADO: son fotografías distintas entre sí y cada una cumple el filtro de licencia. POR CONFIRMAR A OJO: que entre ellas cubran las vistas necesarias; las fichas no declaran la orientación del ejemplar. Los paneles no son todos de la misma especie: indicar la especie de cada uno en el pie de figura",
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/9311cc1b-f45d-4a7d-a2c8-4c41e7f7ac81",
+  "snapshot_nota": "pendiente de archivar",
+  "_crudo_smithsonian": {
+   "id": "ld1-1643414855765-1643414878517-1",
+   "title": "Candeina antarctica Leckie & Webb, 1985",
+   "media": {
+    "id": "media:NMNH-CandeinaantarcticaPAL385215holo",
+    "guid": "http://n2t.net/ark:/65665/m3f88623eb-666c-4d4f-93e0-93cb30a6e2b9",
+    "type": "Images",
+    "idsId": "ark:/65665/m3f88623eb666c4d4f93e093cb30a6e2b9",
+    "usage": {
+     "access": "CC0"
+    },
+    "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3f88623eb666c4d4f93e093cb30a6e2b9",
+    "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3f88623eb666c4d4f93e093cb30a6e2b9/90",
+    "altTextAccessibility": "",
+    "extDescrAccessibility": "",
+    "resources": [
+     {
+      "label": "High-resolution TIFF",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-CandeinaantarcticaPAL385215holo.tif",
+      "width": 1665,
+      "height": 1722,
+      "dimensions": "1665x1722"
+     },
+     {
+      "label": "High-resolution JPEG",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-CandeinaantarcticaPAL385215holo.jpg",
+      "width": 1665,
+      "height": 1722,
+      "dimensions": "1665x1722"
+     },
+     {
+      "label": "Screen Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-CandeinaantarcticaPAL385215holo_screen"
+     },
+     {
+      "label": "Thumbnail Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-CandeinaantarcticaPAL385215holo_thumb"
+     }
+    ]
+   },
+   "metadata_usage": {
+    "access": "CC0"
+   }
+  },
+  "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-CandeinaantarcticaPAL385215holo.tif",
+  "snapshot": "",
+  "especie_vigente": "Candeina antarctica",
+  "especie_etiqueta": "Candeina antarctica",
+  "especie_autor": "",
+  "especie_estado": "no_resoluble",
+  "especie_nota": "WoRMS no reconoce «Candeina antarctica»; se conserva el nombre de la ficha",
+  "obs_extra": [
+   "el ejemplar está etiquetado como «Candeina antarctica» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Antarcticella. Citar la imagen indicando ambas denominaciones",
+   "REVISAR: el género declarado por la fuente (Antarcticella) no coincide con Candeina ni con sus sinónimos en WoRMS; confirmar la determinación antes de publicar"
+  ],
+  "taxon_fuente": {
+   "genero_api": "Antarcticella",
+   "nombre_vigente": "Candeina antarctica",
+   "etiqueta": "Candeina antarctica",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  },
+  "nota_alternativas": "3 imagen(es) alternativa(s) del mismo género, verificadas con los mismos criterios, para elegir la mejor al ilustrar: c) Candeina nitida [iDigBio, CC0 1.0]; d) Candeina nitida [iDigBio, CC0 1.0]; e) Candeina nitida [iDigBio, CC0 1.0]. Se publica UNA; la elegida es la que hay que acreditar"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Candeina",
+   "especie": "Candeina antarctica",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-CandeinaantarcticaPAL385215holo.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3f0935372-dd78-4d5a-9685-3b0df2026178",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Candeina",
+   "especie": "Candeina nitida",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10783123&h=1836",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/f547b315-f279-4614-afbf-cb5071566203",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Candeina",
+   "especie": "Candeina nitida",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-CandeinanitidavartribloaPP14388holo1.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3a072622f-be87-4599-b80d-db6fedf6184a",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Candeina",
+   "especie": "Candeina nitida",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10783122&h=1809",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/7cd0fcf3-8b15-42af-9789-98431a1ada46",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Candeina",
+   "especie": "Candeina nitida",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-CandeinanitidavartribloaPP14388holo2.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3a072622f-be87-4599-b80d-db6fedf6184a",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Candeina",
+   "especie": "Candeina nitida",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:890c45ab-df84-4bde-a086-afa1525efcb2/full/full/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/da43bd34-1205-40dd-abf2-71afcb395975",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Candeina",
+   "especie": "Candeina nitida",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:f84ed9a7-09c4-4784-8a3e-aacc9792d47f/full/full/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/a50ec8b1-305b-4237-8c68-acf42640ec81",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Candeina",
+   "especie": "Candeina nitida",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:5c6df36e-d70d-44c7-a2b0-6ab6d2e3af2c/full/full/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/ca2494cc-ae65-4866-a1af-3d6e33879ec2",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Candeina",
+   "especie": "Candeina nitida",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:74557835-6a09-4bde-90ae-b7fd695287e0/full/full/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/18e9ff34-c2e1-42d6-9eef-1931af36d6ee",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Candeina",
+   "especie": "Candeina nitida",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:dab4a541-398f-4cc2-af8d-e01fe711f114/full/full/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/f23322c9-d67a-4d11-a2bd-e483777c565e",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Candeina",
+   "especie": "Candeina nitida",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:50f70f8c-854a-446e-81bf-335ab981f9db/full/full/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/b39247a1-a727-4e15-a8a0-ac9b16e9a3f0",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Candeina",
+   "especie": "Candeina nitida",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:736abb5c-71e4-44ad-941b-d98878174cec/full/full/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/71a7c3ba-3852-44ae-991c-4e43da4e8e1f",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "paneles": [
+  {
+   "genero": "Candeina",
+   "nombre_buscado": "Candeina",
+   "especie": "Candeina antarctica",
+   "fuente": "Smithsonian Open Access",
+   "institucion": "NMNH - Paleobiology Dept.",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-CandeinaantarcticaPAL385215holo.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3f0935372-dd78-4d5a-9685-3b0df2026178",
+   "titulo": "Candeina antarctica Leckie & Webb, 1985",
+   "autor": "NMNH - Paleobiology Dept.",
+   "descripcion": "",
+   "lic_texto": "CC0",
+   "ancho": 1665,
+   "alto": 1722,
+   "anio_obra": "",
+   "_crudo": {
+    "id": "ld1-1643414855765-1643414878517-1",
+    "title": "Candeina antarctica Leckie & Webb, 1985",
+    "media": {
+     "id": "media:NMNH-CandeinaantarcticaPAL385215holo",
+     "guid": "http://n2t.net/ark:/65665/m3f88623eb-666c-4d4f-93e0-93cb30a6e2b9",
+     "type": "Images",
+     "idsId": "ark:/65665/m3f88623eb666c4d4f93e093cb30a6e2b9",
+     "usage": {
+      "access": "CC0"
+     },
+     "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3f88623eb666c4d4f93e093cb30a6e2b9",
+     "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3f88623eb666c4d4f93e093cb30a6e2b9/90",
+     "altTextAccessibility": "",
+     "extDescrAccessibility": "",
+     "resources": [
+      {
+       "label": "High-resolution TIFF",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-CandeinaantarcticaPAL385215holo.tif",
+       "width": 1665,
+       "height": 1722,
+       "dimensions": "1665x1722"
+      },
+      {
+       "label": "High-resolution JPEG",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-CandeinaantarcticaPAL385215holo.jpg",
+       "width": 1665,
+       "height": 1722,
+       "dimensions": "1665x1722"
+      },
+      {
+       "label": "Screen Image",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-CandeinaantarcticaPAL385215holo_screen"
+      },
+      {
+       "label": "Thumbnail Image",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-CandeinaantarcticaPAL385215holo_thumb"
+      }
+     ]
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:36-05:00",
+   "etiqueta": "a",
+   "paneles_detectados": 2,
+   "especie_vigente": "Candeina antarctica",
+   "especie_etiqueta": "Candeina antarctica",
+   "especie_autor": "",
+   "especie_estado": "no_resoluble",
+   "especie_nota": "WoRMS no reconoce «Candeina antarctica»; se conserva el nombre de la ficha",
+   "rol": "composicion"
+  },
+  {
+   "genero": "Candeina",
+   "nombre_buscado": "Candeina",
+   "especie": "Candeina nitida",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10783123&h=1836",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/f547b315-f279-4614-afbf-cb5071566203",
+   "titulo": "Candeina nitida triloba USNM PP 14388 holotype 1",
+   "autor": "Kris Hooks",
+   "descripcion": "Candeina nitida triloba USNM PP 14388 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 1836,
+   "alto": 1413,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "f547b315-f279-4614-afbf-cb5071566203",
+    "type": "mediarecords",
+    "etag": "0abedbb868054ca82c729460376b32a15518e37a",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "1413",
+     "dc:creator": "Kris Hooks",
+     "dc:type": "image",
+     "dcterms:title": "Candeina nitida triloba USNM PP 14388 holotype 1",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/3a072622f-be87-4599-b80d-db6fedf6184a",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m33c50a4b4-8d43-496b-9237-3ce2600d8b6c",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Candeina nitida triloba USNM PP 14388 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10783123&h=1836",
+     "exif:PixelYDimension": "1836",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Candeina nitida var. triloba",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 1836,
+     "uuid": "f547b315-f279-4614-afbf-cb5071566203",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 1413,
+     "records": [
+      "bdd40e9f-1887-442f-8382-5811fce267fe"
+     ],
+     "etag": "0abedbb868054ca82c729460376b32a15518e37a",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "1836",
+      "coreid": "http://n2t.net/ark:/65665/3a072622f-be87-4599-b80d-db6fedf6184a",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m33c50a4b4-8d43-496b-9237-3ce2600d8b6c",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m33c50a4b4-8d43-496b-9237-3ce2600d8b6c"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Candeina nitida triloba USNM PP 14388 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Kris Hooks",
+      "dcterms:title": "Candeina nitida triloba USNM PP 14388 holotype 1",
+      "exif:PixelXDimension": "1413",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "bdd40e9f-1887-442f-8382-5811fce267fe"
+       ]
+      },
+      "idigbio:etag": "0abedbb868054ca82c729460376b32a15518e37a",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10783123&h=1836",
+      "dwc:scientificName": "Candeina nitida var. triloba",
+      "idigbio:uuid": "f547b315-f279-4614-afbf-cb5071566203",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m33c50a4b4-8d43-496b-9237-3ce2600d8b6c"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10783123&h=1836"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:27-05:00",
+   "etiqueta": "b",
+   "paneles_detectados": 1,
+   "especie_vigente": "Candeina nitida d'Orbigny, 1839",
+   "especie_etiqueta": "Candeina nitida d'Orbigny, 1839",
+   "especie_autor": "d'Orbigny, 1839",
+   "especie_estado": "aceptado",
+   "especie_nota": "",
+   "rol": "composicion"
+  },
+  {
+   "genero": "Candeina",
+   "nombre_buscado": "Candeina",
+   "especie": "Candeina nitida",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10783122&h=1809",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/7cd0fcf3-8b15-42af-9789-98431a1ada46",
+   "titulo": "Candeina nitida triloba USNM PP 14388 holotype 2",
+   "autor": "Kris Hooks",
+   "descripcion": "Candeina nitida triloba USNM PP 14388 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 1809,
+   "alto": 1344,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "7cd0fcf3-8b15-42af-9789-98431a1ada46",
+    "type": "mediarecords",
+    "etag": "964dd373cf0d7178a4b39ee83f31910a528b315a",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "1344",
+     "dc:creator": "Kris Hooks",
+     "dc:type": "image",
+     "dcterms:title": "Candeina nitida triloba USNM PP 14388 holotype 2",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/3a072622f-be87-4599-b80d-db6fedf6184a",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3728a696a-a840-4739-89f3-eb5ebc2f5def",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Candeina nitida triloba USNM PP 14388 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10783122&h=1809",
+     "exif:PixelYDimension": "1809",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Candeina nitida var. triloba",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 1809,
+     "uuid": "7cd0fcf3-8b15-42af-9789-98431a1ada46",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 1344,
+     "records": [
+      "bdd40e9f-1887-442f-8382-5811fce267fe"
+     ],
+     "etag": "964dd373cf0d7178a4b39ee83f31910a528b315a",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "1809",
+      "coreid": "http://n2t.net/ark:/65665/3a072622f-be87-4599-b80d-db6fedf6184a",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3728a696a-a840-4739-89f3-eb5ebc2f5def",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3728a696a-a840-4739-89f3-eb5ebc2f5def"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Candeina nitida triloba USNM PP 14388 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Kris Hooks",
+      "dcterms:title": "Candeina nitida triloba USNM PP 14388 holotype 2",
+      "exif:PixelXDimension": "1344",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "bdd40e9f-1887-442f-8382-5811fce267fe"
+       ]
+      },
+      "idigbio:etag": "964dd373cf0d7178a4b39ee83f31910a528b315a",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10783122&h=1809",
+      "dwc:scientificName": "Candeina nitida var. triloba",
+      "idigbio:uuid": "7cd0fcf3-8b15-42af-9789-98431a1ada46",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3728a696a-a840-4739-89f3-eb5ebc2f5def"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10783122&h=1809"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:27-05:00",
+   "etiqueta": "c",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Candeina",
+   "nombre_buscado": "Candeina",
+   "especie": "Candeina nitida",
+   "fuente": "iDigBio",
+   "institucion": "",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:890c45ab-df84-4bde-a086-afa1525efcb2/full/full/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/da43bd34-1205-40dd-abf2-71afcb395975",
+   "titulo": "Candeina nitida (YPM IP 736360). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+   "autor": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+   "descripcion": "",
+   "lic_texto": "CC0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "da43bd34-1205-40dd-abf2-71afcb395975",
+    "type": "mediarecords",
+    "etag": "a5d7717a93dcb3bd3a4d93111781626b3e6265d6",
+    "data": {
+     "dcterms:type": "StillImage",
+     "ac:providerManagedID": "urn:uuid:890c45ab-df84-4bde-a086-afa1525efcb2",
+     "dc:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+     "dc:type": "StillImage",
+     "dcterms:title": "Candeina nitida (YPM IP 736360). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+     "ac:comments": "irn:236419",
+     "ac:digitizationDate": "2018",
+     "dcterms:format": "image/jpeg",
+     "dc:format": "image/jpeg",
+     "coreid": "urn:uuid:badb7ae7-9ab1-43a1-95eb-e559a38adbc6",
+     "dcterms:identifier": "urn:uuid:890c45ab-df84-4bde-a086-afa1525efcb2",
+     "ac:metadataLanguage": "en",
+     "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:890c45ab-df84-4bde-a086-afa1525efcb2/full/full/0/default.jpg",
+     "xmp:MetadataDate": "2020-03-21T18:18:26Z",
+     "dcterms:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "uuid": "da43bd34-1205-40dd-abf2-71afcb395975",
+     "format": "image/jpeg",
+     "recordset": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+     "dqs": 0.5454545454545454,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "records": [
+      "3d4423ec-9371-45d3-b3fd-0b93026855be"
+     ],
+     "etag": "a5d7717a93dcb3bd3a4d93111781626b3e6265d6",
+     "flags": [
+      "dwc_basisofrecord_invalid"
+     ],
+     "indexData": {
+      "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+      "dc:type": "StillImage",
+      "idigbio:etag": "a5d7717a93dcb3bd3a4d93111781626b3e6265d6",
+      "idigbio:uuid": "da43bd34-1205-40dd-abf2-71afcb395975",
+      "ac:comments": "irn:236419",
+      "coreid": "urn:uuid:badb7ae7-9ab1-43a1-95eb-e559a38adbc6",
+      "dcterms:identifier": "urn:uuid:890c45ab-df84-4bde-a086-afa1525efcb2",
+      "idigbio:recordIds": [
+       "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:890c45ab-df84-4bde-a086-afa1525efcb2"
+      ],
+      "idigbio:dateModified": "2022-12-06T21:22:39.577182",
+      "ac:metadataLanguage": "en",
+      "dcterms:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+      "idigbio:parent": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+      "dcterms:type": "StillImage",
+      "ac:providerManagedID": "urn:uuid:890c45ab-df84-4bde-a086-afa1525efcb2",
+      "dc:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+      "dcterms:title": "Candeina nitida (YPM IP 736360). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+      "ac:digitizationDate": "2018",
+      "dcterms:format": "image/jpeg",
+      "dc:format": "image/jpeg",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:890c45ab-df84-4bde-a086-afa1525efcb2/full/full/0/default.jpg",
+      "xmp:MetadataDate": "2020-03-21T18:18:26Z",
+      "idigbio:siblings": {
+       "record": [
+        "3d4423ec-9371-45d3-b3fd-0b93026855be"
+       ]
+      },
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:890c45ab-df84-4bde-a086-afa1525efcb2"
+     ],
+     "type": "stillimage",
+     "datemodified": "2022-12-06T21:22:39.577182+00:00",
+     "accessuri": "https://images.collections.yale.edu/iiif/2/ypm:890c45ab-df84-4bde-a086-afa1525efcb2/full/full/0/default.jpg"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:27-05:00",
+   "etiqueta": "d",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Candeina",
+   "nombre_buscado": "Candeina",
+   "especie": "Candeina nitida",
+   "fuente": "iDigBio",
+   "institucion": "",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:f84ed9a7-09c4-4784-8a3e-aacc9792d47f/full/full/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/a50ec8b1-305b-4237-8c68-acf42640ec81",
+   "titulo": "Candeina nitida (YPM IP 727270). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+   "autor": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+   "descripcion": "",
+   "lic_texto": "CC0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "a50ec8b1-305b-4237-8c68-acf42640ec81",
+    "type": "mediarecords",
+    "etag": "2239eee5e1ddf0f10498c679af303549501b172b",
+    "data": {
+     "dcterms:type": "StillImage",
+     "ac:providerManagedID": "urn:uuid:f84ed9a7-09c4-4784-8a3e-aacc9792d47f",
+     "dc:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+     "dc:type": "StillImage",
+     "dcterms:title": "Candeina nitida (YPM IP 727270). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+     "ac:comments": "irn:162620",
+     "ac:digitizationDate": "2018",
+     "dcterms:format": "image/jpeg",
+     "dc:format": "image/jpeg",
+     "coreid": "urn:uuid:19451672-11d7-435a-88f7-8076c2fd8cda",
+     "dcterms:identifier": "urn:uuid:f84ed9a7-09c4-4784-8a3e-aacc9792d47f",
+     "ac:metadataLanguage": "en",
+     "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:f84ed9a7-09c4-4784-8a3e-aacc9792d47f/full/full/0/default.jpg",
+     "xmp:MetadataDate": "2020-03-21T18:28:43Z",
+     "dcterms:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "uuid": "a50ec8b1-305b-4237-8c68-acf42640ec81",
+     "format": "image/jpeg",
+     "recordset": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+     "dqs": 0.5454545454545454,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "records": [
+      "a43cb57a-4be6-4784-a36a-81374231b614"
+     ],
+     "etag": "2239eee5e1ddf0f10498c679af303549501b172b",
+     "flags": [
+      "dwc_basisofrecord_invalid"
+     ],
+     "indexData": {
+      "xmpRights:WebStatement": "http://hdl.handle.net/10079/8931zqj/",
+      "dc:type": "StillImage",
+      "idigbio:etag": "2239eee5e1ddf0f10498c679af303549501b172b",
+      "idigbio:uuid": "a50ec8b1-305b-4237-8c68-acf42640ec81",
+      "ac:comments": "irn:162620",
+      "coreid": "urn:uuid:19451672-11d7-435a-88f7-8076c2fd8cda",
+      "dcterms:identifier": "urn:uuid:f84ed9a7-09c4-4784-8a3e-aacc9792d47f",
+      "idigbio:recordIds": [
+       "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:f84ed9a7-09c4-4784-8a3e-aacc9792d47f"
+      ],
+      "idigbio:dateModified": "2022-12-06T21:22:39.577182",
+      "ac:metadataLanguage": "en",
+      "dcterms:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+      "idigbio:parent": "137ed4cd-5172-45a5-acdb-8e1de9a64e32",
+      "dcterms:type": "StillImage",
+      "ac:providerManagedID": "urn:uuid:f84ed9a7-09c4-4784-8a3e-aacc9792d47f",
+      "dc:creator": "Division of Invertebrate Paleontology, Yale Peabody Museum",
+      "dcterms:title": "Candeina nitida (YPM IP 727270). Digital Image: Yale Peabody Museum; photo by Division of Invertebrate Paleontology, Yale Peabody Museum 2018",
+      "ac:digitizationDate": "2018",
+      "dcterms:format": "image/jpeg",
+      "dc:format": "image/jpeg",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://images.collections.yale.edu/iiif/2/ypm:f84ed9a7-09c4-4784-8a3e-aacc9792d47f/full/full/0/default.jpg",
+      "xmp:MetadataDate": "2020-03-21T18:28:43Z",
+      "idigbio:siblings": {
+       "record": [
+        "a43cb57a-4be6-4784-a36a-81374231b614"
+       ]
+      },
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "137ed4cd-5172-45a5-acdb-8e1de9a64e32\\media\\urn:uuid:f84ed9a7-09c4-4784-8a3e-aacc9792d47f"
+     ],
+     "type": "stillimage",
+     "datemodified": "2022-12-06T21:22:39.577182+00:00",
+     "accessuri": "https://images.collections.yale.edu/iiif/2/ypm:f84ed9a7-09c4-4784-8a3e-aacc9792d47f/full/full/0/default.jpg"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:27-05:00",
+   "etiqueta": "e",
+   "rol": "alternativa"
+  }
+ ],
+ "nota_paneles": "cada panel es una imagen distinta con su propia licencia y su propia respuesta cruda en _crudo; los de rol «alternativa» son opciones para elegir, no partes de una misma figura"
+}

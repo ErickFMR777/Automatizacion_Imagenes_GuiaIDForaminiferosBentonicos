@@ -1,0 +1,62 @@
+{
+ "genero": "Favocassidulina",
+ "fecha_verificacion": "2026-07-29T23:33:57-05:00",
+ "elegido": null,
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Favocassidulina",
+   "especie": "Favocassidulina",
+   "url_imagen": "https://data.nhm.ac.uk/media/f10ba27b-c2c8-4dcf-884e-b9d4082cf1d3",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/3645be5f-7d61-4a04-a1ef-2d169aea071c",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Favocassidulina",
+   "especie": "Favocassidulina",
+   "url_imagen": "https://data.nhm.ac.uk/media/8983bdeb-61bd-4ffc-b61b-83516b8f5323",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/46d936c9-f04e-4a83-a34d-b6510f688c81",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Favocassidulina",
+   "especie": "Favocassidulina",
+   "url_imagen": "https://data.nhm.ac.uk/media/f2095e07-6d4c-41a8-86f2-835b4d1976c3",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/8b8c70ef-5eb8-4b9d-b97f-3ba5a1c0691a",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Favocassidulina",
+   "especie": "Favocassidulina favus",
+   "url_imagen": "https://zenodo.org/api/records/272941/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/272941",
+   "lic_id": "",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "licencia no reconocida: 'notspecified'"
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Favocassidulina",
+   "especie": "Favocassidulina favus",
+   "url_imagen": "https://zenodo.org/api/records/253175/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/253175",
+   "lic_id": "",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "licencia no reconocida: 'notspecified'"
+  }
+ ]
+}

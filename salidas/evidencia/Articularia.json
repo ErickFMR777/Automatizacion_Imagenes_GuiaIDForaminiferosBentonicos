@@ -1,0 +1,51 @@
+{
+ "genero": "Articularia",
+ "fecha_verificacion": "2026-07-29T23:33:50-05:00",
+ "elegido": null,
+ "alternativas_consideradas": [
+  {
+   "fuente": "Wikimedia Commons",
+   "nombre_buscado": "Articularia",
+   "especie": "Articularia sagra",
+   "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Haeckel_Thalamophora_12.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Haeckel_Thalamophora_12.jpg",
+   "lic_id": "Dominio publico",
+   "estado_final": "dudosa",
+   "nivel": 3,
+   "motivo": "archivo de Commons sin subida institucional ni 'own work' verificable"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Articularia",
+   "especie": "Articularia",
+   "url_imagen": "https://data.nhm.ac.uk/media/9b228f89-59aa-4421-8ae6-5b050d8a2f4f",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/df0a8e7c-3722-4668-9c34-0f44f25a39a4",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Articularia",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/47b1456d-81c9-4e99-bf4e-33b3bc943119",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/ffd92583-ded7-4079-b0f9-fa06dc5f9aa0",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Articularia",
+   "especie": "Articularia",
+   "url_imagen": "https://data.nhm.ac.uk/media/e210ec06-d050-4ab4-84c3-c6101ac4754b",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/2a2cc45a-02f5-407d-b4aa-76bce337baf2",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  }
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "genero": "Hastigerinella",
+ "fecha_verificacion": "2026-07-29T01:12:53-05:00",
+ "elegido": {
+  "genero": "Hastigerinella",
+  "nombre_buscado": "Hastigerinella",
+  "especie": "Hastigerinella digitata",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=17168314&h=2000",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/a42af2c1-c97a-4e71-b060-5d99faab6e67",
+  "titulo": "USNM 1755785 Lab image 2",
+  "autor": "NOAA",
+  "descripcion": "USNM_1755785_Lab image_2.jpg: EX2503_IMG_20250422T002016Z_SMPSTL_D08_08B_L04.jpg",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 3648,
+  "alto": 5472,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "a42af2c1-c97a-4e71-b060-5d99faab6e67",
+   "type": "mediarecords",
+   "etag": "bb60103ed9dc8a121bf87643458b378254fb1509",
+   "data": {
+    "exif:PixelXDimension": "5472",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "dc:creator": "NOAA",
+    "dc:type": "image",
+    "dcterms:title": "USNM 1755785 Lab image 2",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/36bb869c6-f6e2-479e-91d1-1faac3d76d83",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m36d5ba819-4f5b-4412-9e2a-52b89d91f8f7",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "USNM_1755785_Lab image_2.jpg: EX2503_IMG_20250422T002016Z_SMPSTL_D08_08B_L04.jpg",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17168314&h=2000",
+    "exif:PixelYDimension": "3648",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+    "dwc:scientificName": "Hastigerinella digitata",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 3648,
+    "uuid": "a42af2c1-c97a-4e71-b060-5d99faab6e67",
+    "format": "image/jpeg",
+    "recordset": "a6eee223-cf3b-4079-8bb2-b77dad8cae9d",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 5472,
+    "records": [
+     "024d0e64-49c3-4436-8b99-00ba58876f43"
+    ],
+    "etag": "bb60103ed9dc8a121bf87643458b378254fb1509",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "3648",
+     "coreid": "http://n2t.net/ark:/65665/36bb869c6-f6e2-479e-91d1-1faac3d76d83",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m36d5ba819-4f5b-4412-9e2a-52b89d91f8f7",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "a6eee223-cf3b-4079-8bb2-b77dad8cae9d\\media\\http://n2t.net/ark:/65665/m36d5ba819-4f5b-4412-9e2a-52b89d91f8f7"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:53:13.500160",
+     "dcterms:description": "USNM_1755785_Lab image_2.jpg: EX2503_IMG_20250422T002016Z_SMPSTL_D08_08B_L04.jpg",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Invertebrate Zoology",
+     "idigbio:parent": "a6eee223-cf3b-4079-8bb2-b77dad8cae9d",
+     "dc:creator": "NOAA",
+     "dcterms:title": "USNM 1755785 Lab image 2",
+     "exif:PixelXDimension": "5472",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "024d0e64-49c3-4436-8b99-00ba58876f43"
+      ]
+     },
+     "idigbio:etag": "bb60103ed9dc8a121bf87643458b378254fb1509",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=17168314&h=2000",
+     "dwc:scientificName": "Hastigerinella digitata",
+     "idigbio:uuid": "a42af2c1-c97a-4e71-b060-5d99faab6e67",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "a6eee223-cf3b-4079-8bb2-b77dad8cae9d\\media\\http://n2t.net/ark:/65665/m36d5ba819-4f5b-4412-9e2a-52b89d91f8f7"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:53:13.500160+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=17168314&h=2000"
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:27-05:00",
+  "taxon_fuente": {
+   "genero_api": "Hastigerinella",
+   "nombre_vigente": "Hastigerinella digitata",
+   "etiqueta": "Hastigerinella digitata",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  }
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Hastigerinella",
+   "especie": "Hastigerinella digitata",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17168304&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/535f3664-c2fd-43f8-bf3e-830db0f4e146",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Hastigerinella",
+   "especie": "Hastigerinella digitata",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17168313&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/5c79c50e-f08f-4edb-b1dd-f1f11ada234f",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Hastigerinella",
+   "especie": "Hastigerinella digitata",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17168314&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/a42af2c1-c97a-4e71-b060-5d99faab6e67",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Hastigerinella",
+   "especie": "Hastigerinella digitata",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-USNM_1755785_ColorPalette_1.jpg",
+   "url_pagina": "http://n2t.net/ark:/65665/36bb869c6-f6e2-479e-91d1-1faac3d76d83",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Hastigerinella",
+   "especie": "Hastigerinella digitata",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-USNM_1755785_Labimage_1.jpg",
+   "url_pagina": "http://n2t.net/ark:/65665/36bb869c6-f6e2-479e-91d1-1faac3d76d83",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Hastigerinella",
+   "especie": "Hastigerinella digitata",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-USNM_1755785_Labimage_2.jpg",
+   "url_pagina": "http://n2t.net/ark:/65665/36bb869c6-f6e2-479e-91d1-1faac3d76d83",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Hastigerinella",
+   "especie": "Hastigerinella digitata",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-USNM_1755785_Label_1.jpg",
+   "url_pagina": "http://n2t.net/ark:/65665/36bb869c6-f6e2-479e-91d1-1faac3d76d83",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Hastigerinella",
+   "especie": "Hastigerinella digitata",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17168316&h=1840",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/12bf213a-7255-4605-b5cd-d4faa9faa2ef",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Hastigerinella",
+   "especie": "Hastigerinella digitata",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17168317&h=1840",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/78eaf738-2553-4ca3-a784-d456c4046d49",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Hastigerinella",
+   "especie": "Hastigerinella digitata",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17168318&h=1840",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/3d4f176b-8b35-48ce-9987-6f7eb9ecbaee",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Hastigerinella",
+   "especie": "Hastigerinella digitata",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17168319&h=1840",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/c05201c0-865a-423e-82b4-64b4e272143b",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Hastigerinella",
+   "especie": "Hastigerinella digitata",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=17168320&h=1840",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/bd95ffa2-930f-4773-9a35-0117296b84fa",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ]
+}

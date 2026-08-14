@@ -1,0 +1,18 @@
+{
+ "genero": "Androsina",
+ "fecha_verificacion": "2026-07-29T23:33:52-05:00",
+ "elegido": null,
+ "alternativas_consideradas": [
+  {
+   "fuente": "Wikimedia Commons",
+   "nombre_buscado": "Androsina",
+   "especie": "Androsina",
+   "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/6/68/The_adventures_of_Prince_Prigio_and_of_his_son%2C_Prince_Ricardo_%281900%29_%2814753461516%29.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:The_adventures_of_Prince_Prigio_and_of_his_son,_Prince_Ricardo_(1900)_(14753461516).jpg",
+   "lic_id": "Dominio publico",
+   "estado_final": "rechazada",
+   "nivel": 3,
+   "motivo": "material de terceros dentro de obra abierta: \"rops ofsilver, set like this: Text Appearing After Image: Hm! SAID THE King. Very curious and pretty!\""
+  }
+ ]
+}

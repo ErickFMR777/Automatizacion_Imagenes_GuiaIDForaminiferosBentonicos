@@ -1,0 +1,56 @@
+{
+ "Cibicides": {
+  "estado": "trasladado",
+  "antes": {
+   "fuente": "Smithsonian Open Access",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-CibicidesyaguatensisCC62861holo1.tif",
+   "url_pagina": "https://www.si.edu/object/nmnhpaleobiology_3146173",
+   "px": "4774x2409"
+  },
+  "ahora": {
+   "fuente": "iDigBio",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=11207587&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/de61ffc9-f502-4fdf-9b21-829134e89b76",
+   "px": "2000x1010",
+   "formato": "JPEG"
+  },
+  "maestro_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-CibicidesyaguatensisCC62861holo1.tif",
+  "titulo": "Cibicides yaguatensis USNM CC 62861 holotype"
+ },
+ "Pulleniatina": {
+  "estado": "trasladado",
+  "antes": {
+   "fuente": "Smithsonian Open Access",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-PulleniatinapraepulleniatinaPAL219448v1.tif",
+   "url_pagina": "https://www.si.edu/object/nmnhpaleobiology_3150583",
+   "px": "3057x1702"
+  },
+  "ahora": {
+   "fuente": "iDigBio",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=12455133&h=1702",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/0ea6e43f-cbad-45a9-842f-71494220a8f5",
+   "px": "1701x947",
+   "formato": "JPEG"
+  },
+  "maestro_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-PulleniatinapraepulleniatinaPAL219448v1.tif",
+  "titulo": "Pulleniatina praepulleniatina USNM PAL 219448 holotype"
+ },
+ "Bigenerina": {
+  "estado": "trasladado",
+  "antes": {
+   "fuente": "Smithsonian Open Access",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-BigenerinawintoniCC12508holo.tif",
+   "url_pagina": "https://www.si.edu/object/nmnhpaleobiology_3139898",
+   "px": "1920x2560"
+  },
+  "ahora": {
+   "fuente": "iDigBio",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10702646&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/90ecbd92-3f1d-4b62-8725-1deea7aab59c",
+   "px": "1500x2000",
+   "formato": "JPEG"
+  },
+  "maestro_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-BigenerinawintoniCC12508holo.tif",
+  "titulo": "Bigenerina wintoni CC12508 holo"
+ }
+}

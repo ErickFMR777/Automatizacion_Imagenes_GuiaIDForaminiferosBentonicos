@@ -1,0 +1,93 @@
+{
+ "genero": "Ammoglobigerina",
+ "fecha_verificacion": "2026-07-29T23:33:49-05:00",
+ "elegido": {
+  "genero": "Ammoglobigerina",
+  "nombre_buscado": "Ammoglobigerina",
+  "especie": "Ammoglobigerina globigeriniformis",
+  "fuente": "Europe PMC (PMC OA)",
+  "institucion": "",
+  "url_imagen": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1aa3/7144591/f2c2b412d372/peerj-08-8839-g006.jpg",
+  "url_pagina": "https://europepmc.org/article/PMC/PMC7144591",
+  "titulo": "Figure 6 - Living (stained) foraminifera in the Lesser Syrtis (Tunisia): influence of pollution and substratum.",
+  "autor": "El Kateb A, Beccari V, Stainbank S, Spezzaferri S, Coletti G.",
+  "descripcion": "Figure 6 Images of selected foraminifera species. (A–B) Ammoglobigerina globigeriniformis (Parker and Jones, 1865): (A) spiral view; (B) umbilical view. (C–D) Ammoscalaria runiuina (Heron-Allen and Earland, 1916): C spiral view; D umbilical view. (E–G) Clavulina difformis (Brady, 1884): E, G side view; F top view. (H–I) Eggerelloides scaber (Williamson, 1858): side view. (J–K) Glomospira charoides (Jones and Parker, 1860): side view. (L–M) Glomospira gordialis (Jones and Parker, 1860): L spiral view; M umbilical view. (N–O) Lagenammina fusiformis (Williamson, 1858): side view. (P–Q) Paratrochammina challengeri (Brönnimann and Whittaker, 1988): P spiral view; Q umbilical view. (R–S) Paratrochammina madeirae (Brönnimann, 1979): R spiral view; S umbilical view. (T–U) Trochammina inflata (Montagu, 1803): T spiral view; U umbilical view. (V–W) Psammosphaera fusca (Schulze, 1825): V spiral vie",
+  "lic_texto": "https://creativecommons.org/licenses/by/4.0/",
+  "ancho": "2256",
+  "alto": "3009",
+  "anio_obra": "2020",
+  "_crudo": {
+   "pmcid": "PMC7144591",
+   "doi": "10.7717/peerj.8839",
+   "license_buscador": "cc by",
+   "permissions": "©2020 El Kateb et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, reproduction and adaptation in any medium and for any purpose provided that it is properly attributed. For attribution, the original author(s), title, publication source (PeerJ) and either DOI or URL of the article must be cited.",
+   "journal": null,
+   "fichero_figura": "peerj-08-8839-g006.jpg",
+   "dimensiones_declaradas": "2256x3009",
+   "pie_figura": "Figure 6 Images of selected foraminifera species. (A–B) Ammoglobigerina globigeriniformis (Parker and Jones, 1865): (A) spiral view; (B) umbilical view. (C–D) Ammoscalaria runiuina (Heron-Allen and Earland, 1916): C spiral view; D umbilical view. (E–G) Clavulina difformis (Brady, 1884): E, G side view; F top view. (H–I) Eggerelloides scaber (Williamson, 1858): side view. (J–K) Glomospira charoides (Jones and Parker, 1860): side view. (L–M) Glomospira gordialis (Jones and Parker, 1860): L spiral view; M umbilical view. (N–O) Lagenammina fusiformis (Williamson, 1858): side view. (P–Q) Paratrochammina challengeri (Brönnimann and Whittaker, 1988): P spiral view; Q umbilical view. (R–S) Paratrochammina madeirae (Brönnimann, 1979): R spiral view; S umbilical view. (T–U) Trochammina inflata (Montagu, 1803): T spiral view; U umbilical view. (V–W) Psammosphaera fusca (Schulze, 1825): V spiral view; W umbilical view. (X–Y) Textularia sp.: side views. (Z–AA) Textularia conica (d’Orbigny, 1839): side views. BB-CC Textularia pseudorugosa (Lacroix, 1932). (DD–EE) Textularia agglutinans (d’Orbigny, 1839): side views. (FF–HH) Textularia calva (Lalicker, 1935): FF, HH side views; GG top view. (II–JJ) Mychostomina revertens (Rhumbler, 1906): II spiral view; JJ umbilical view."
+  },
+  "lic_id": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 2,
+  "requiere_atribucion": "Si",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:07-05:00"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Europe PMC (PMC OA)",
+   "nombre_buscado": "Ammoglobigerina",
+   "especie": "Ammoglobigerina globigeriniformis",
+   "url_imagen": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1aa3/7144591/f2c2b412d372/peerj-08-8839-g006.jpg",
+   "url_pagina": "https://europepmc.org/article/PMC/PMC7144591",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Ammoglobigerina",
+   "especie": "",
+   "url_imagen": "https://medialib.naturalis.nl/file/id/RGM.559648/format/large",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/85decfba-cb45-426b-b224-29572248ea51",
+   "lic_id": "CC0 1.0",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Ammoglobigerina",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/66b3d7c6-ad7c-4b99-baa4-c6017a2d079e",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/5448029e-fee9-4e89-b900-6187e24ac7e1",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Ammoglobigerina",
+   "especie": "",
+   "url_imagen": "https://data.nhm.ac.uk/media/5d0961fc-7c78-4e8e-bee0-f1541dd05b28",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/e697981d-5b2f-4574-94f4-616804f8bb4e",
+   "lic_id": "CC BY",
+   "estado_final": "rechazada",
+   "nivel": 2,
+   "motivo": "el servidor de origen publica documentación curatorial (portaobjetos y libros de registro), no fotografía del espécimen; comprobado visualmente"
+  }
+ ]
+}

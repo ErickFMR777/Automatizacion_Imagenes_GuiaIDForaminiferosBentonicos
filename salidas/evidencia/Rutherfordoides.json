@@ -1,0 +1,610 @@
+{
+ "genero": "Rutherfordoides",
+ "fecha_verificacion": "2026-08-12T14:57:18-05:00",
+ "elegido": {
+  "genero": "Rutherfordoides",
+  "nombre_buscado": "Rutherfordoides",
+  "especie": "Virgulina mexicana",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=10661115&h=1887",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/b6ffcc60-a6fa-4b40-8cd1-40c052cef687",
+  "titulo": "Virgulina mexicana PP16277 holo 1",
+  "autor": "Loren Petruny",
+  "descripcion": "Virgulina mexicana USNM PP 16277 holotype",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 1887,
+  "alto": 1542,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "b6ffcc60-a6fa-4b40-8cd1-40c052cef687",
+   "type": "mediarecords",
+   "etag": "8475ec1551134766ccdaee2049a4a7e6907fc081",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "1542",
+    "dc:creator": "Loren Petruny",
+    "dc:type": "image",
+    "dcterms:title": "Virgulina mexicana PP16277 holo 1",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/39eb48de1-e7c3-42c7-8102-ab306a884120",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m38a78c593-7fb0-49d6-8d63-47101e7f60ba",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Virgulina mexicana USNM PP 16277 holotype",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10661115&h=1887",
+    "exif:PixelYDimension": "1887",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Virgulina mexicana",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 1887,
+    "uuid": "b6ffcc60-a6fa-4b40-8cd1-40c052cef687",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 1542,
+    "records": [
+     "4826cc28-34f2-440b-b732-244456715e48"
+    ],
+    "etag": "8475ec1551134766ccdaee2049a4a7e6907fc081",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "1887",
+     "coreid": "http://n2t.net/ark:/65665/39eb48de1-e7c3-42c7-8102-ab306a884120",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m38a78c593-7fb0-49d6-8d63-47101e7f60ba",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m38a78c593-7fb0-49d6-8d63-47101e7f60ba"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Virgulina mexicana USNM PP 16277 holotype",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Loren Petruny",
+     "dcterms:title": "Virgulina mexicana PP16277 holo 1",
+     "exif:PixelXDimension": "1542",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "4826cc28-34f2-440b-b732-244456715e48"
+      ]
+     },
+     "idigbio:etag": "8475ec1551134766ccdaee2049a4a7e6907fc081",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10661115&h=1887",
+     "dwc:scientificName": "Virgulina mexicana",
+     "idigbio:uuid": "b6ffcc60-a6fa-4b40-8cd1-40c052cef687",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m38a78c593-7fb0-49d6-8d63-47101e7f60ba"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=10661115&h=1887"
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:12-05:00",
+  "vistas_requeridas": 2,
+  "vistas_clase": "rectilineo",
+  "vistas_estado": "lamina_por_recortar",
+  "nota_vistas": "lámina de varios taxones: su pie declara 2 o más vistas. Localizar en el pie las figuras de Rutherfordoides y recortar EL GRUPO COMPLETO de sus vistas, no una sola; comprobar a ojo antes de publicar",
+  "nota_genero": "sustituida: el ejemplar anterior («Rutherfordoides tenuis») no es una especie aceptada de Rutherfordoides",
+  "obs_extra": [
+   "el ejemplar está etiquetado como «Virgulina mexicana» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Rutherfordoides. Citar la imagen indicando ambas denominaciones"
+  ],
+  "taxon_fuente": {
+   "genero_api": "Rutherfordoides",
+   "nombre_vigente": "Virgulina mexicana",
+   "etiqueta": "Virgulina mexicana",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  },
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/b6ffcc60-a6fa-4b40-8cd1-40c052cef687",
+  "especie_vigente": "Rutherfordoides mexicanus (Cushman, 1922)",
+  "especie_etiqueta": "Virgulina mexicana Cushman, 1922",
+  "especie_autor": "(Cushman, 1922)",
+  "especie_estado": "unaccepted",
+  "especie_nota": "el nombre de la etiqueta está unaccepted en WoRMS; la combinación vigente es «Rutherfordoides mexicanus (Cushman, 1922)»",
+  "paneles": [
+   {
+    "genero": "Rutherfordoides",
+    "nombre_buscado": "Rutherfordoides",
+    "especie": "Virgulina mexicana",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10661115&h=1887",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/b6ffcc60-a6fa-4b40-8cd1-40c052cef687",
+    "titulo": "Virgulina mexicana PP16277 holo 1",
+    "autor": "Loren Petruny",
+    "descripcion": "Virgulina mexicana USNM PP 16277 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 1887,
+    "alto": 1542,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "b6ffcc60-a6fa-4b40-8cd1-40c052cef687",
+     "type": "mediarecords",
+     "etag": "8475ec1551134766ccdaee2049a4a7e6907fc081",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "1542",
+      "dc:creator": "Loren Petruny",
+      "dc:type": "image",
+      "dcterms:title": "Virgulina mexicana PP16277 holo 1",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/39eb48de1-e7c3-42c7-8102-ab306a884120",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m38a78c593-7fb0-49d6-8d63-47101e7f60ba",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Virgulina mexicana USNM PP 16277 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10661115&h=1887",
+      "exif:PixelYDimension": "1887",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Virgulina mexicana",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 1887,
+      "uuid": "b6ffcc60-a6fa-4b40-8cd1-40c052cef687",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 1542,
+      "records": [
+       "4826cc28-34f2-440b-b732-244456715e48"
+      ],
+      "etag": "8475ec1551134766ccdaee2049a4a7e6907fc081",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "1887",
+       "coreid": "http://n2t.net/ark:/65665/39eb48de1-e7c3-42c7-8102-ab306a884120",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m38a78c593-7fb0-49d6-8d63-47101e7f60ba",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m38a78c593-7fb0-49d6-8d63-47101e7f60ba"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Virgulina mexicana USNM PP 16277 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Loren Petruny",
+       "dcterms:title": "Virgulina mexicana PP16277 holo 1",
+       "exif:PixelXDimension": "1542",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "4826cc28-34f2-440b-b732-244456715e48"
+        ]
+       },
+       "idigbio:etag": "8475ec1551134766ccdaee2049a4a7e6907fc081",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10661115&h=1887",
+       "dwc:scientificName": "Virgulina mexicana",
+       "idigbio:uuid": "b6ffcc60-a6fa-4b40-8cd1-40c052cef687",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m38a78c593-7fb0-49d6-8d63-47101e7f60ba"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10661115&h=1887"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:12-05:00",
+    "nota_genero": "sustituida: el ejemplar anterior («Rutherfordoides tenuis») no es una especie aceptada de Rutherfordoides",
+    "obs_extra": [
+     "el ejemplar está etiquetado como «Virgulina mexicana» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Rutherfordoides. Citar la imagen indicando ambas denominaciones"
+    ],
+    "taxon_fuente": {
+     "genero_api": "Rutherfordoides",
+     "nombre_vigente": "Virgulina mexicana",
+     "etiqueta": "Virgulina mexicana",
+     "estado": "",
+     "campo": "iDigBio indexTerms.genus del registro de espécimen"
+    },
+    "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/b6ffcc60-a6fa-4b40-8cd1-40c052cef687",
+    "especie_vigente": "Rutherfordoides mexicanus (Cushman, 1922)",
+    "especie_etiqueta": "Virgulina mexicana Cushman, 1922",
+    "especie_autor": "(Cushman, 1922)",
+    "especie_estado": "unaccepted",
+    "especie_nota": "el nombre de la etiqueta está unaccepted en WoRMS; la combinación vigente es «Rutherfordoides mexicanus (Cushman, 1922)»",
+    "etiqueta": "a",
+    "rol": "principal"
+   },
+   {
+    "genero": "Rutherfordoides",
+    "nombre_buscado": "Rutherfordoides",
+    "especie": "Rutherfordoides mexicanus",
+    "fuente": "Zenodo",
+    "institucion": "Zenodo",
+    "url_imagen": "https://zenodo.org/api/records/13311154/files/figure.png/content",
+    "url_pagina": "https://zenodo.org/records/13311154",
+    "titulo": "FIGURE 27 in Illustrated guide to Pliocene foraminifera from Miyakojima, Ryukyu Island Arc, with comments on biostratigraph",
+    "autor": "Hanagata, S, Nobuhara, T",
+    "descripcion": "FIGURE 27. Family Uvigerinidae, Reussellidae, Fursenkoinidae, and Pleurostomellidae. All scale bars = 0.1mm. 1, 2. Euuvigerina vadescens (Cushman), 1: MPC-26247 from sample 10 (Onogoshi Formation, PL2); 2: MPC-26248 from sample 11 (Onogoshi F.,?PL1). 3—5. Uvigerina flintii Cushman, 3: MPC-26519 from sample 2-2 (Minebari F., PL5); 4: MPC-26520 from sample 3 (Onogoshi F., PL1); 5: MPC-26521 from sample 17 (Yonahama F., PL2). 6, 7. Uvigerina peregrina Cushman, 6: MPC-26522 from sample 6 (Yonahama F., PL2); 7: MPC-26523 from sample 6-2 (Yonahama F., PL2). 8. Uvigerina schencki Asano, MPC-26524 fro",
+    "lic_texto": "cc-by-4.0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "2015",
+    "_crudo": {
+     "id": 13311154,
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "title": "FIGURE 27 in Illustrated guide to Pliocene foraminifera from Miyakojima, Ryukyu Island Arc, with comments on biostratigraph",
+     "creators": [
+      {
+       "name": "Hanagata, S",
+       "affiliation": null
+      },
+      {
+       "name": "Nobuhara, T",
+       "affiliation": null
+      }
+     ],
+     "file": "figure.png"
+    },
+    "lic_id": "CC BY 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 2,
+    "requiere_atribucion": "Si",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:22-05:00",
+    "etiqueta": "b",
+    "rol": "alternativa"
+   }
+  ],
+  "nota_alternativas": "1 imagen(es) alternativa(s) del mismo género, verificadas con los mismos criterios, para elegir la mejor al ilustrar: b) Rutherfordoides mexicanus [Zenodo, CC BY 4.0]. Se publica UNA; la elegida es la que hay que acreditar"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Rutherfordoides",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10788479&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/5ecf4c33-a18d-4632-aa1a-2dae9c957ef0",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Rutherfordoides",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10788478&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/11e8779a-37b0-415f-97c7-79dc4f1fbe40",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Rutherfordoides",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10788480&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/aff36bb4-912b-40a9-9a27-9568e5753fdd",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Rutherfordoides",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10661115&h=1887",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/b6ffcc60-a6fa-4b40-8cd1-40c052cef687",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Rutherfordoides",
+   "especie": "Rutherfordoides tenuis",
+   "url_imagen": "https://zenodo.org/api/records/13305637/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13305637",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Rutherfordoides",
+   "especie": "Rutherfordoides mexicanus",
+   "url_imagen": "https://zenodo.org/api/records/13311154/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13311154",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Rutherfordoides",
+   "especie": "Rutherfordoides erectus",
+   "url_imagen": "https://zenodo.org/api/records/13305629/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13305629",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Rutherfordoides",
+   "especie": "Rutherfordoides tenuis",
+   "url_imagen": "https://zenodo.org/api/records/13305627/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13305627",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "paneles": [
+  {
+   "genero": "Rutherfordoides",
+   "nombre_buscado": "Rutherfordoides",
+   "especie": "Virgulina mexicana",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10661115&h=1887",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/b6ffcc60-a6fa-4b40-8cd1-40c052cef687",
+   "titulo": "Virgulina mexicana PP16277 holo 1",
+   "autor": "Loren Petruny",
+   "descripcion": "Virgulina mexicana USNM PP 16277 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 1887,
+   "alto": 1542,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "b6ffcc60-a6fa-4b40-8cd1-40c052cef687",
+    "type": "mediarecords",
+    "etag": "8475ec1551134766ccdaee2049a4a7e6907fc081",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "1542",
+     "dc:creator": "Loren Petruny",
+     "dc:type": "image",
+     "dcterms:title": "Virgulina mexicana PP16277 holo 1",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/39eb48de1-e7c3-42c7-8102-ab306a884120",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m38a78c593-7fb0-49d6-8d63-47101e7f60ba",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Virgulina mexicana USNM PP 16277 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10661115&h=1887",
+     "exif:PixelYDimension": "1887",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Virgulina mexicana",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 1887,
+     "uuid": "b6ffcc60-a6fa-4b40-8cd1-40c052cef687",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 1542,
+     "records": [
+      "4826cc28-34f2-440b-b732-244456715e48"
+     ],
+     "etag": "8475ec1551134766ccdaee2049a4a7e6907fc081",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "1887",
+      "coreid": "http://n2t.net/ark:/65665/39eb48de1-e7c3-42c7-8102-ab306a884120",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m38a78c593-7fb0-49d6-8d63-47101e7f60ba",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m38a78c593-7fb0-49d6-8d63-47101e7f60ba"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Virgulina mexicana USNM PP 16277 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Loren Petruny",
+      "dcterms:title": "Virgulina mexicana PP16277 holo 1",
+      "exif:PixelXDimension": "1542",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "4826cc28-34f2-440b-b732-244456715e48"
+       ]
+      },
+      "idigbio:etag": "8475ec1551134766ccdaee2049a4a7e6907fc081",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10661115&h=1887",
+      "dwc:scientificName": "Virgulina mexicana",
+      "idigbio:uuid": "b6ffcc60-a6fa-4b40-8cd1-40c052cef687",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m38a78c593-7fb0-49d6-8d63-47101e7f60ba"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10661115&h=1887"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:12-05:00",
+   "nota_genero": "sustituida: el ejemplar anterior («Rutherfordoides tenuis») no es una especie aceptada de Rutherfordoides",
+   "obs_extra": [
+    "el ejemplar está etiquetado como «Virgulina mexicana» (combinación original); iDigBio indexTerms.genus del registro de espécimen lo sitúa en el género Rutherfordoides. Citar la imagen indicando ambas denominaciones"
+   ],
+   "taxon_fuente": {
+    "genero_api": "Rutherfordoides",
+    "nombre_vigente": "Virgulina mexicana",
+    "etiqueta": "Virgulina mexicana",
+    "estado": "",
+    "campo": "iDigBio indexTerms.genus del registro de espécimen"
+   },
+   "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/b6ffcc60-a6fa-4b40-8cd1-40c052cef687",
+   "especie_vigente": "Rutherfordoides mexicanus (Cushman, 1922)",
+   "especie_etiqueta": "Virgulina mexicana Cushman, 1922",
+   "especie_autor": "(Cushman, 1922)",
+   "especie_estado": "unaccepted",
+   "especie_nota": "el nombre de la etiqueta está unaccepted en WoRMS; la combinación vigente es «Rutherfordoides mexicanus (Cushman, 1922)»",
+   "etiqueta": "a",
+   "rol": "principal"
+  },
+  {
+   "genero": "Rutherfordoides",
+   "nombre_buscado": "Rutherfordoides",
+   "especie": "Rutherfordoides mexicanus",
+   "fuente": "Zenodo",
+   "institucion": "Zenodo",
+   "url_imagen": "https://zenodo.org/api/records/13311154/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13311154",
+   "titulo": "FIGURE 27 in Illustrated guide to Pliocene foraminifera from Miyakojima, Ryukyu Island Arc, with comments on biostratigraph",
+   "autor": "Hanagata, S, Nobuhara, T",
+   "descripcion": "FIGURE 27. Family Uvigerinidae, Reussellidae, Fursenkoinidae, and Pleurostomellidae. All scale bars = 0.1mm. 1, 2. Euuvigerina vadescens (Cushman), 1: MPC-26247 from sample 10 (Onogoshi Formation, PL2); 2: MPC-26248 from sample 11 (Onogoshi F.,?PL1). 3—5. Uvigerina flintii Cushman, 3: MPC-26519 from sample 2-2 (Minebari F., PL5); 4: MPC-26520 from sample 3 (Onogoshi F., PL1); 5: MPC-26521 from sample 17 (Yonahama F., PL2). 6, 7. Uvigerina peregrina Cushman, 6: MPC-26522 from sample 6 (Yonahama F., PL2); 7: MPC-26523 from sample 6-2 (Yonahama F., PL2). 8. Uvigerina schencki Asano, MPC-26524 fro",
+   "lic_texto": "cc-by-4.0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "2015",
+   "_crudo": {
+    "id": 13311154,
+    "license": {
+     "id": "cc-by-4.0"
+    },
+    "title": "FIGURE 27 in Illustrated guide to Pliocene foraminifera from Miyakojima, Ryukyu Island Arc, with comments on biostratigraph",
+    "creators": [
+     {
+      "name": "Hanagata, S",
+      "affiliation": null
+     },
+     {
+      "name": "Nobuhara, T",
+      "affiliation": null
+     }
+    ],
+    "file": "figure.png"
+   },
+   "lic_id": "CC BY 4.0",
+   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 2,
+   "requiere_atribucion": "Si",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:22-05:00",
+   "etiqueta": "b",
+   "rol": "alternativa"
+  }
+ ],
+ "nota_paneles": "cada panel es una imagen distinta con su propia licencia y su propia respuesta cruda en _crudo; los de rol «alternativa» son opciones para elegir, no partes de una misma figura"
+}

@@ -1,0 +1,1786 @@
+{
+ "genero": "Pararotalia",
+ "fecha_verificacion": "2026-08-12T14:57:17-05:00",
+ "elegido": {
+  "genero": "Pararotalia",
+  "nombre_buscado": "Pararotalia",
+  "especie": "Pararotalia yonabaruensis",
+  "fuente": "iDigBio",
+  "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+  "url_imagen": "https://collections.nmnh.si.edu/media/?i=12773930&h=2000",
+  "url_pagina": "https://portal.idigbio.org/portal/mediarecords/cee5f838-da13-4b37-abca-2860e16cc0c9",
+  "titulo": "Pararotalia yonabaruensis USNM MO 625367 holotype",
+  "autor": "Jennifer Jett",
+  "descripcion": "Pararotalia yonabaruensis USNM MO 625367 holotype",
+  "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "ancho": 2000,
+  "alto": 1004,
+  "anio_obra": "",
+  "_crudo": {
+   "uuid": "cee5f838-da13-4b37-abca-2860e16cc0c9",
+   "type": "mediarecords",
+   "etag": "817d38e9ab524be78204cd473163393223d0ea00",
+   "data": {
+    "dc:source": "Specimen from Department of Pale",
+    "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+    "exif:PixelXDimension": "4581",
+    "dc:creator": "Jennifer Jett",
+    "dc:type": "image",
+    "dcterms:title": "Pararotalia yonabaruensis USNM MO 625367 holotype",
+    "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+    "dc:format": "image/jpeg",
+    "coreid": "http://n2t.net/ark:/65665/31a870cbc-9da2-4861-94b6-7c2445b54258",
+    "dcterms:identifier": "http://n2t.net/ark:/65665/m37ccadf6b-1b4f-4fe9-8bc3-8c1a619cf2de",
+    "ac:subjectCategoryVocabulary": "Specimen/Object",
+    "dcterms:rights": "CC0",
+    "dcterms:description": "Pararotalia yonabaruensis USNM MO 625367 holotype",
+    "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12773930&h=2000",
+    "exif:PixelYDimension": "2299",
+    "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+    "dwc:scientificName": "Pararotalia yonabaruensis",
+    "dc:rights": "CC0"
+   },
+   "indexTerms": {
+    "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+    "xpixels": 2299,
+    "uuid": "cee5f838-da13-4b37-abca-2860e16cc0c9",
+    "format": "image/jpeg",
+    "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "dqs": 0.8181818181818182,
+    "rights": "CC0",
+    "mediatype": "images",
+    "hasSpecimen": true,
+    "ypixels": 4581,
+    "records": [
+     "bb379615-7254-4c79-839b-261a34d4eb99"
+    ],
+    "etag": "817d38e9ab524be78204cd473163393223d0ea00",
+    "indexData": {
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dc:type": "image",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "exif:PixelYDimension": "2299",
+     "coreid": "http://n2t.net/ark:/65665/31a870cbc-9da2-4861-94b6-7c2445b54258",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m37ccadf6b-1b4f-4fe9-8bc3-8c1a619cf2de",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "idigbio:recordIds": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m37ccadf6b-1b4f-4fe9-8bc3-8c1a619cf2de"
+     ],
+     "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+     "dcterms:description": "Pararotalia yonabaruensis USNM MO 625367 holotype",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dc:source": "Specimen from Department of Pale",
+     "dc:creator": "Jennifer Jett",
+     "dcterms:title": "Pararotalia yonabaruensis USNM MO 625367 holotype",
+     "exif:PixelXDimension": "4581",
+     "dc:format": "image/jpeg",
+     "idigbio:siblings": {
+      "record": [
+       "bb379615-7254-4c79-839b-261a34d4eb99"
+      ]
+     },
+     "idigbio:etag": "817d38e9ab524be78204cd473163393223d0ea00",
+     "dcterms:rights": "CC0",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12773930&h=2000",
+     "dwc:scientificName": "Pararotalia yonabaruensis",
+     "idigbio:uuid": "cee5f838-da13-4b37-abca-2860e16cc0c9",
+     "dc:rights": "CC0"
+    },
+    "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "recordids": [
+     "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m37ccadf6b-1b4f-4fe9-8bc3-8c1a619cf2de"
+    ],
+    "type": "image",
+    "datemodified": "2025-10-29T16:50:35.155237+00:00",
+    "accessuri": "https://collections.nmnh.si.edu/media/?i=12773930&h=2000"
+   },
+   "attribution": {
+    "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+    "name": "NMNH Paleobiology Specimen Records (USNM)",
+    "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+    "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+    "url": "http://collections.nmnh.si.edu/search/paleo/",
+    "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+    "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+    "contacts": [
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics Office",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     },
+     {
+      "first_name": "Holly",
+      "last_name": "Little",
+      "role": "Collections Management",
+      "email": "littleh@si.edu"
+     },
+     {
+      "first_name": "Thomas",
+      "last_name": "Orrell",
+      "role": "Deputy Director, Research Informatics Program",
+      "email": "orrellt@si.edu"
+     },
+     {
+      "last_name": "Informatics and Data Science Center - Digital Stewardship",
+      "role": "IPT Administrator",
+      "email": "informaticshelp@si.edu"
+     }
+    ],
+    "data_rights": "CC0",
+    "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+    "totalCount": 743561
+   }
+  },
+  "lic_id": "CC0 1.0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 1,
+  "requiere_atribucion": "No",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (4581x2299) en https://ids.si.edu/ids/download?id=NMNH-PararotaliayonabaruensisMO625367holo1.tif",
+  "fecha_verificacion": "2026-08-11T01:52:56-05:00",
+  "alt_vista_unica_url": "https://collections.nmnh.si.edu/media/?i=13049005&h=2000",
+  "alt_vista_unica_nivel": 2,
+  "alt_vista_unica_lic": "CC0 1.0",
+  "vistas_requeridas": 3,
+  "vistas_clase": "trocoespiral",
+  "vistas_paneles": 3,
+  "vistas_prueba": "imagen",
+  "vistas_estado": "suficiente",
+  "nota_vistas": "imagen elegida por mostrar las 3 vistas que requiere una forma trocoespiral; sustituye a una de vista única",
+  "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/cee5f838-da13-4b37-abca-2860e16cc0c9",
+  "snapshot_nota": "pendiente de archivar",
+  "_crudo_smithsonian": {
+   "id": "ld1-1643414855765-1643414875726-0",
+   "title": "Pararotalia yonabaruensis LeRoy, 1964",
+   "media": {
+    "id": "media:NMNH-PararotaliayonabaruensisMO625367holo1",
+    "guid": "http://n2t.net/ark:/65665/m37ccadf6b-1b4f-4fe9-8bc3-8c1a619cf2de",
+    "type": "Images",
+    "idsId": "ark:/65665/m37ccadf6b1b4f4fe98bc38c1a619cf2de",
+    "usage": {
+     "access": "CC0"
+    },
+    "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m37ccadf6b1b4f4fe98bc38c1a619cf2de",
+    "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m37ccadf6b1b4f4fe98bc38c1a619cf2de/90",
+    "altTextAccessibility": "",
+    "extDescrAccessibility": "",
+    "resources": [
+     {
+      "label": "High-resolution TIFF",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-PararotaliayonabaruensisMO625367holo1.tif",
+      "width": 4581,
+      "height": 2299,
+      "dimensions": "4581x2299"
+     },
+     {
+      "label": "High-resolution JPEG",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-PararotaliayonabaruensisMO625367holo1.jpg",
+      "width": 4581,
+      "height": 2299,
+      "dimensions": "4581x2299"
+     },
+     {
+      "label": "Screen Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-PararotaliayonabaruensisMO625367holo1_screen"
+     },
+     {
+      "label": "Thumbnail Image",
+      "url": "https://ids.si.edu/ids/download?id=NMNH-PararotaliayonabaruensisMO625367holo1_thumb"
+     }
+    ]
+   },
+   "metadata_usage": {
+    "access": "CC0"
+   }
+  },
+  "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-PararotaliayonabaruensisMO625367holo1.tif",
+  "snapshot": "",
+  "especie_vigente": "Pararotalia yonabaruensis",
+  "especie_etiqueta": "Pararotalia yonabaruensis",
+  "especie_autor": "",
+  "especie_estado": "no_resoluble",
+  "especie_nota": "WoRMS no reconoce «Pararotalia yonabaruensis»; se conserva el nombre de la ficha",
+  "obs_extra": [],
+  "taxon_fuente": {
+   "genero_api": "Pararotalia",
+   "nombre_vigente": "Pararotalia yonabaruensis",
+   "etiqueta": "Pararotalia yonabaruensis",
+   "estado": "",
+   "campo": "iDigBio indexTerms.genus del registro de espécimen"
+  },
+  "paneles": [
+   {
+    "genero": "Pararotalia",
+    "nombre_buscado": "Pararotalia",
+    "especie": "Pararotalia yonabaruensis",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=12773930&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/cee5f838-da13-4b37-abca-2860e16cc0c9",
+    "titulo": "Pararotalia yonabaruensis USNM MO 625367 holotype",
+    "autor": "Jennifer Jett",
+    "descripcion": "Pararotalia yonabaruensis USNM MO 625367 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2000,
+    "alto": 1004,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "cee5f838-da13-4b37-abca-2860e16cc0c9",
+     "type": "mediarecords",
+     "etag": "817d38e9ab524be78204cd473163393223d0ea00",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "4581",
+      "dc:creator": "Jennifer Jett",
+      "dc:type": "image",
+      "dcterms:title": "Pararotalia yonabaruensis USNM MO 625367 holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/31a870cbc-9da2-4861-94b6-7c2445b54258",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m37ccadf6b-1b4f-4fe9-8bc3-8c1a619cf2de",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Pararotalia yonabaruensis USNM MO 625367 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12773930&h=2000",
+      "exif:PixelYDimension": "2299",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Pararotalia yonabaruensis",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2299,
+      "uuid": "cee5f838-da13-4b37-abca-2860e16cc0c9",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 4581,
+      "records": [
+       "bb379615-7254-4c79-839b-261a34d4eb99"
+      ],
+      "etag": "817d38e9ab524be78204cd473163393223d0ea00",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2299",
+       "coreid": "http://n2t.net/ark:/65665/31a870cbc-9da2-4861-94b6-7c2445b54258",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m37ccadf6b-1b4f-4fe9-8bc3-8c1a619cf2de",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m37ccadf6b-1b4f-4fe9-8bc3-8c1a619cf2de"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Pararotalia yonabaruensis USNM MO 625367 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Jennifer Jett",
+       "dcterms:title": "Pararotalia yonabaruensis USNM MO 625367 holotype",
+       "exif:PixelXDimension": "4581",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "bb379615-7254-4c79-839b-261a34d4eb99"
+        ]
+       },
+       "idigbio:etag": "817d38e9ab524be78204cd473163393223d0ea00",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12773930&h=2000",
+       "dwc:scientificName": "Pararotalia yonabaruensis",
+       "idigbio:uuid": "cee5f838-da13-4b37-abca-2860e16cc0c9",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m37ccadf6b-1b4f-4fe9-8bc3-8c1a619cf2de"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=12773930&h=2000"
+     },
+     "attribution": {
+      "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "name": "NMNH Paleobiology Specimen Records (USNM)",
+      "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+      "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+      "url": "http://collections.nmnh.si.edu/search/paleo/",
+      "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+      "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+      "contacts": [
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics and Data Science Center - Digital Stewardship",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       },
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics Office",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       },
+       {
+        "first_name": "Holly",
+        "last_name": "Little",
+        "role": "Collections Management",
+        "email": "littleh@si.edu"
+       },
+       {
+        "first_name": "Thomas",
+        "last_name": "Orrell",
+        "role": "Deputy Director, Research Informatics Program",
+        "email": "orrellt@si.edu"
+       },
+       {
+        "last_name": "Informatics and Data Science Center - Digital Stewardship",
+        "role": "IPT Administrator",
+        "email": "informaticshelp@si.edu"
+       }
+      ],
+      "data_rights": "CC0",
+      "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+      "totalCount": 743561
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (4581x2299) en https://ids.si.edu/ids/download?id=NMNH-PararotaliayonabaruensisMO625367holo1.tif",
+    "fecha_verificacion": "2026-08-11T01:52:56-05:00",
+    "alt_vista_unica_url": "https://collections.nmnh.si.edu/media/?i=13049005&h=2000",
+    "alt_vista_unica_nivel": 2,
+    "alt_vista_unica_lic": "CC0 1.0",
+    "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/cee5f838-da13-4b37-abca-2860e16cc0c9",
+    "snapshot_nota": "pendiente de archivar",
+    "_crudo_smithsonian": {
+     "id": "ld1-1643414855765-1643414875726-0",
+     "title": "Pararotalia yonabaruensis LeRoy, 1964",
+     "media": {
+      "id": "media:NMNH-PararotaliayonabaruensisMO625367holo1",
+      "guid": "http://n2t.net/ark:/65665/m37ccadf6b-1b4f-4fe9-8bc3-8c1a619cf2de",
+      "type": "Images",
+      "idsId": "ark:/65665/m37ccadf6b1b4f4fe98bc38c1a619cf2de",
+      "usage": {
+       "access": "CC0"
+      },
+      "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m37ccadf6b1b4f4fe98bc38c1a619cf2de",
+      "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m37ccadf6b1b4f4fe98bc38c1a619cf2de/90",
+      "altTextAccessibility": "",
+      "extDescrAccessibility": "",
+      "resources": [
+       {
+        "label": "High-resolution TIFF",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-PararotaliayonabaruensisMO625367holo1.tif",
+        "width": 4581,
+        "height": 2299,
+        "dimensions": "4581x2299"
+       },
+       {
+        "label": "High-resolution JPEG",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-PararotaliayonabaruensisMO625367holo1.jpg",
+        "width": 4581,
+        "height": 2299,
+        "dimensions": "4581x2299"
+       },
+       {
+        "label": "Screen Image",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-PararotaliayonabaruensisMO625367holo1_screen"
+       },
+       {
+        "label": "Thumbnail Image",
+        "url": "https://ids.si.edu/ids/download?id=NMNH-PararotaliayonabaruensisMO625367holo1_thumb"
+       }
+      ]
+     },
+     "metadata_usage": {
+      "access": "CC0"
+     }
+    },
+    "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-PararotaliayonabaruensisMO625367holo1.tif",
+    "snapshot": "",
+    "especie_vigente": "Pararotalia yonabaruensis",
+    "especie_etiqueta": "Pararotalia yonabaruensis",
+    "especie_autor": "",
+    "especie_estado": "no_resoluble",
+    "especie_nota": "WoRMS no reconoce «Pararotalia yonabaruensis»; se conserva el nombre de la ficha",
+    "obs_extra": [],
+    "taxon_fuente": {
+     "genero_api": "Pararotalia",
+     "nombre_vigente": "Pararotalia yonabaruensis",
+     "etiqueta": "Pararotalia yonabaruensis",
+     "estado": "",
+     "campo": "iDigBio indexTerms.genus del registro de espécimen"
+    },
+    "etiqueta": "a",
+    "rol": "principal"
+   },
+   {
+    "genero": "Pararotalia",
+    "nombre_buscado": "Pararotalia",
+    "especie": "",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10940460&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/543f2617-2bd5-406b-8a35-8cea2154d45d",
+    "titulo": "Rotalia orientalis USNM CC 48708 holotype",
+    "autor": "Loren Petruny",
+    "descripcion": "Rotalia orientalis USNM CC 48708 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2135,
+    "alto": 4521,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "543f2617-2bd5-406b-8a35-8cea2154d45d",
+     "type": "mediarecords",
+     "etag": "2419a119903c147c22d8d29c0cb5301d6656ec67",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "4521",
+      "dc:creator": "Loren Petruny",
+      "dc:type": "image",
+      "dcterms:title": "Rotalia orientalis USNM CC 48708 holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/3a50c2873-0e52-43e4-b70d-2b8f9dd1ac7c",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3677ea955-d8fe-4b45-a736-a1e99e63a522",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Rotalia orientalis USNM CC 48708 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10940460&h=2000",
+      "exif:PixelYDimension": "2135",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Rotalia orientalis",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2135,
+      "uuid": "543f2617-2bd5-406b-8a35-8cea2154d45d",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 4521,
+      "records": [
+       "e7def021-254b-44e2-b925-1348ce2f5a7a"
+      ],
+      "etag": "2419a119903c147c22d8d29c0cb5301d6656ec67",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2135",
+       "coreid": "http://n2t.net/ark:/65665/3a50c2873-0e52-43e4-b70d-2b8f9dd1ac7c",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3677ea955-d8fe-4b45-a736-a1e99e63a522",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3677ea955-d8fe-4b45-a736-a1e99e63a522"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Rotalia orientalis USNM CC 48708 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Loren Petruny",
+       "dcterms:title": "Rotalia orientalis USNM CC 48708 holotype",
+       "exif:PixelXDimension": "4521",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "e7def021-254b-44e2-b925-1348ce2f5a7a"
+        ]
+       },
+       "idigbio:etag": "2419a119903c147c22d8d29c0cb5301d6656ec67",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10940460&h=2000",
+       "dwc:scientificName": "Rotalia orientalis",
+       "idigbio:uuid": "543f2617-2bd5-406b-8a35-8cea2154d45d",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3677ea955-d8fe-4b45-a736-a1e99e63a522"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10940460&h=2000"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:10-05:00",
+    "etiqueta": "b",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Pararotalia",
+    "nombre_buscado": "Pararotalia",
+    "especie": "Pararotalia calvezae",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=12773937&h=2000",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/780fd22f-27c7-4652-a45f-78404885f435",
+    "titulo": "Pararotalia calvezae USNM PR 5686 holotype",
+    "autor": "Jennifer Jett",
+    "descripcion": "Pararotalia calvezae USNM PR 5686 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 2045,
+    "alto": 3828,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "780fd22f-27c7-4652-a45f-78404885f435",
+     "type": "mediarecords",
+     "etag": "84ea17d687b9b322e07fe6f4d0ab89cd6ad99fd0",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "3828",
+      "dc:creator": "Jennifer Jett",
+      "dc:type": "image",
+      "dcterms:title": "Pararotalia calvezae USNM PR 5686 holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/363da569c-4a4e-4d5a-99ed-574e05e9895b",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3c9125ade-bdfc-4512-902a-b649cde229cb",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Pararotalia calvezae USNM PR 5686 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12773937&h=2000",
+      "exif:PixelYDimension": "2045",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Pararotalia calvezae",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 2045,
+      "uuid": "780fd22f-27c7-4652-a45f-78404885f435",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 3828,
+      "records": [
+       "b4ea9e46-c871-4421-a6cc-5c98eb792024"
+      ],
+      "etag": "84ea17d687b9b322e07fe6f4d0ab89cd6ad99fd0",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "2045",
+       "coreid": "http://n2t.net/ark:/65665/363da569c-4a4e-4d5a-99ed-574e05e9895b",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3c9125ade-bdfc-4512-902a-b649cde229cb",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3c9125ade-bdfc-4512-902a-b649cde229cb"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Pararotalia calvezae USNM PR 5686 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Jennifer Jett",
+       "dcterms:title": "Pararotalia calvezae USNM PR 5686 holotype",
+       "exif:PixelXDimension": "3828",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "b4ea9e46-c871-4421-a6cc-5c98eb792024"
+        ]
+       },
+       "idigbio:etag": "84ea17d687b9b322e07fe6f4d0ab89cd6ad99fd0",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12773937&h=2000",
+       "dwc:scientificName": "Pararotalia calvezae",
+       "idigbio:uuid": "780fd22f-27c7-4652-a45f-78404885f435",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3c9125ade-bdfc-4512-902a-b649cde229cb"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=12773937&h=2000"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:10-05:00",
+    "etiqueta": "c",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Pararotalia",
+    "nombre_buscado": "Pararotalia",
+    "especie": "Pararotalia curryi",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=12773935&h=1535",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/5c84630e-64ee-4b12-85fc-fc0d3f038a32",
+    "titulo": "Pararotalia curryi USNM PR 5808 holotype",
+    "autor": "Jennifer Jett",
+    "descripcion": "Pararotalia curryi USNM PR 5808 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 1535,
+    "alto": 2923,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "5c84630e-64ee-4b12-85fc-fc0d3f038a32",
+     "type": "mediarecords",
+     "etag": "9c3fbd6973e8fbe757f96c788cdf66c367afe77d",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "2923",
+      "dc:creator": "Jennifer Jett",
+      "dc:type": "image",
+      "dcterms:title": "Pararotalia curryi USNM PR 5808 holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/3b533a6c4-bab1-4c5c-9372-97657cf55999",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3c2115469-9d56-45f6-bc67-ebf6b335d573",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Pararotalia curryi USNM PR 5808 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12773935&h=1535",
+      "exif:PixelYDimension": "1535",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Pararotalia curryi",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 1535,
+      "uuid": "5c84630e-64ee-4b12-85fc-fc0d3f038a32",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 2923,
+      "records": [
+       "8e7ba8dd-5127-4c48-84c2-6457581cec6e"
+      ],
+      "etag": "9c3fbd6973e8fbe757f96c788cdf66c367afe77d",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "1535",
+       "coreid": "http://n2t.net/ark:/65665/3b533a6c4-bab1-4c5c-9372-97657cf55999",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3c2115469-9d56-45f6-bc67-ebf6b335d573",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3c2115469-9d56-45f6-bc67-ebf6b335d573"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Pararotalia curryi USNM PR 5808 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Jennifer Jett",
+       "dcterms:title": "Pararotalia curryi USNM PR 5808 holotype",
+       "exif:PixelXDimension": "2923",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "8e7ba8dd-5127-4c48-84c2-6457581cec6e"
+        ]
+       },
+       "idigbio:etag": "9c3fbd6973e8fbe757f96c788cdf66c367afe77d",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12773935&h=1535",
+       "dwc:scientificName": "Pararotalia curryi",
+       "idigbio:uuid": "5c84630e-64ee-4b12-85fc-fc0d3f038a32",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3c2115469-9d56-45f6-bc67-ebf6b335d573"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=12773935&h=1535"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:10-05:00",
+    "etiqueta": "d",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Pararotalia",
+    "nombre_buscado": "Pararotalia",
+    "especie": "Pararotalia macneili",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=12773933&h=1419",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/11f8f892-a8fb-4f6d-a838-0ee2788a7ed8",
+    "titulo": "Pararotalia macneili USNM PR 5694 holotype",
+    "autor": "Jennifer Jett",
+    "descripcion": "Pararotalia macneili USNM PR 5694 holotype",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 1419,
+    "alto": 2795,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "11f8f892-a8fb-4f6d-a838-0ee2788a7ed8",
+     "type": "mediarecords",
+     "etag": "0a8787f9704b6dd16cbaa63d6d563c99bca60e52",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "2795",
+      "dc:creator": "Jennifer Jett",
+      "dc:type": "image",
+      "dcterms:title": "Pararotalia macneili USNM PR 5694 holotype",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/314c4e9e7-da63-4263-b515-72fc6f38bcb1",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3b512598c-448b-4d2f-9cb0-3c443193b14a",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Pararotalia macneili USNM PR 5694 holotype",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12773933&h=1419",
+      "exif:PixelYDimension": "1419",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Pararotalia macneili",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 1419,
+      "uuid": "11f8f892-a8fb-4f6d-a838-0ee2788a7ed8",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 2795,
+      "records": [
+       "13ea165a-a9ec-45ae-8239-e29532f47cc8"
+      ],
+      "etag": "0a8787f9704b6dd16cbaa63d6d563c99bca60e52",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "1419",
+       "coreid": "http://n2t.net/ark:/65665/314c4e9e7-da63-4263-b515-72fc6f38bcb1",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3b512598c-448b-4d2f-9cb0-3c443193b14a",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3b512598c-448b-4d2f-9cb0-3c443193b14a"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Pararotalia macneili USNM PR 5694 holotype",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Jennifer Jett",
+       "dcterms:title": "Pararotalia macneili USNM PR 5694 holotype",
+       "exif:PixelXDimension": "2795",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "13ea165a-a9ec-45ae-8239-e29532f47cc8"
+        ]
+       },
+       "idigbio:etag": "0a8787f9704b6dd16cbaa63d6d563c99bca60e52",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12773933&h=1419",
+       "dwc:scientificName": "Pararotalia macneili",
+       "idigbio:uuid": "11f8f892-a8fb-4f6d-a838-0ee2788a7ed8",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3b512598c-448b-4d2f-9cb0-3c443193b14a"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=12773933&h=1419"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:10-05:00",
+    "etiqueta": "e",
+    "rol": "alternativa"
+   }
+  ],
+  "nota_alternativas": "4 imagen(es) alternativa(s) del mismo género, verificadas con los mismos criterios, para elegir la mejor al ilustrar: b) Rotalia orientalis USNM CC 48708 holotype [iDigBio, CC0 1.0]; c) Pararotalia calvezae [iDigBio, CC0 1.0]; d) Pararotalia curryi [iDigBio, CC0 1.0]; e) Pararotalia macneili [iDigBio, CC0 1.0]. Se publica UNA; la elegida es la que hay que acreditar"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pararotalia",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=13049005&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/58bd38e2-865c-44fa-9961-eac880b984c3",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pararotalia",
+   "especie": "Pararotalia yonabaruensis",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=12773930&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/cee5f838-da13-4b37-abca-2860e16cc0c9",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Pararotalia",
+   "especie": "Pararotalia yonabaruensis",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-PararotaliayonabaruensisMO625367holo1.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/31a870cbc-9da2-4861-94b6-7c2445b54258",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pararotalia",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10940482&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/52129f2b-583f-4b0b-a165-416bea93f250",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pararotalia",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10940476&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/4671c8e0-799a-4c35-aef8-d592b82755ed",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pararotalia",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10940460&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/543f2617-2bd5-406b-8a35-8cea2154d45d",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pararotalia",
+   "especie": "Pararotalia calvezae",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=12773937&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/780fd22f-27c7-4652-a45f-78404885f435",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Pararotalia",
+   "especie": "Pararotalia calvezae",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-PararotaliacalvezaePR5686holo1.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/363da569c-4a4e-4d5a-99ed-574e05e9895b",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Pararotalia",
+   "especie": "Pararotalia magdalenensis",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-PararotaliamagdalenensisPAL188076holo1.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/38fad0daa-7c84-4c7d-aa0b-5daa8f46d1af",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pararotalia",
+   "especie": "Pararotalia curryi",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=12773935&h=1535",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/5c84630e-64ee-4b12-85fc-fc0d3f038a32",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Pararotalia",
+   "especie": "Pararotalia curryi",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-PararotaliacurryiPR5808holo1.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3b533a6c4-bab1-4c5c-9372-97657cf55999",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pararotalia",
+   "especie": "Pararotalia macneili",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=12773933&h=1419",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/11f8f892-a8fb-4f6d-a838-0ee2788a7ed8",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "paneles": [
+  {
+   "genero": "Pararotalia",
+   "nombre_buscado": "Pararotalia",
+   "especie": "Pararotalia yonabaruensis",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=12773930&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/cee5f838-da13-4b37-abca-2860e16cc0c9",
+   "titulo": "Pararotalia yonabaruensis USNM MO 625367 holotype",
+   "autor": "Jennifer Jett",
+   "descripcion": "Pararotalia yonabaruensis USNM MO 625367 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2000,
+   "alto": 1004,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "cee5f838-da13-4b37-abca-2860e16cc0c9",
+    "type": "mediarecords",
+    "etag": "817d38e9ab524be78204cd473163393223d0ea00",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "4581",
+     "dc:creator": "Jennifer Jett",
+     "dc:type": "image",
+     "dcterms:title": "Pararotalia yonabaruensis USNM MO 625367 holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/31a870cbc-9da2-4861-94b6-7c2445b54258",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m37ccadf6b-1b4f-4fe9-8bc3-8c1a619cf2de",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Pararotalia yonabaruensis USNM MO 625367 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12773930&h=2000",
+     "exif:PixelYDimension": "2299",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Pararotalia yonabaruensis",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2299,
+     "uuid": "cee5f838-da13-4b37-abca-2860e16cc0c9",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 4581,
+     "records": [
+      "bb379615-7254-4c79-839b-261a34d4eb99"
+     ],
+     "etag": "817d38e9ab524be78204cd473163393223d0ea00",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2299",
+      "coreid": "http://n2t.net/ark:/65665/31a870cbc-9da2-4861-94b6-7c2445b54258",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m37ccadf6b-1b4f-4fe9-8bc3-8c1a619cf2de",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m37ccadf6b-1b4f-4fe9-8bc3-8c1a619cf2de"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Pararotalia yonabaruensis USNM MO 625367 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Jennifer Jett",
+      "dcterms:title": "Pararotalia yonabaruensis USNM MO 625367 holotype",
+      "exif:PixelXDimension": "4581",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "bb379615-7254-4c79-839b-261a34d4eb99"
+       ]
+      },
+      "idigbio:etag": "817d38e9ab524be78204cd473163393223d0ea00",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12773930&h=2000",
+      "dwc:scientificName": "Pararotalia yonabaruensis",
+      "idigbio:uuid": "cee5f838-da13-4b37-abca-2860e16cc0c9",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m37ccadf6b-1b4f-4fe9-8bc3-8c1a619cf2de"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=12773930&h=2000"
+    },
+    "attribution": {
+     "uuid": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "name": "NMNH Paleobiology Specimen Records (USNM)",
+     "description": "Public records from the Department of Paleobiology, National Museum of Natural History, Smithsonian Institution. These data cover accessioned specimens representing fossil invertebrates, vertebrates, and plants from all over the world and include more than 139,000 paleobiological type specimen records.",
+     "logo": "http://collections.nmnh.si.edu/ipt/logo.do?r=nmnh_paleo_dwc-a",
+     "url": "http://collections.nmnh.si.edu/search/paleo/",
+     "emllink": "https://collections.nmnh.si.edu/ipt/eml.do?r=nmnh_paleo_dwc-a",
+     "archivelink": "https://collections.nmnh.si.edu/ipt/archive.do?r=nmnh_paleo_dwc-a",
+     "contacts": [
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics and Data Science Center - Digital Stewardship",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      },
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics Office",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      },
+      {
+       "first_name": "Holly",
+       "last_name": "Little",
+       "role": "Collections Management",
+       "email": "littleh@si.edu"
+      },
+      {
+       "first_name": "Thomas",
+       "last_name": "Orrell",
+       "role": "Deputy Director, Research Informatics Program",
+       "email": "orrellt@si.edu"
+      },
+      {
+       "last_name": "Informatics and Data Science Center - Digital Stewardship",
+       "role": "IPT Administrator",
+       "email": "informaticshelp@si.edu"
+      }
+     ],
+     "data_rights": "CC0",
+     "publisher": "32069b11-a9d2-42e2-aa9c-b16350444909",
+     "totalCount": 743561
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "trasladada del portal del Smithsonian a iDigBio porque allí la licencia de la imagen aparece escrita en el registro; fichero maestro del NMNH (4581x2299) en https://ids.si.edu/ids/download?id=NMNH-PararotaliayonabaruensisMO625367holo1.tif",
+   "fecha_verificacion": "2026-08-11T01:52:56-05:00",
+   "alt_vista_unica_url": "https://collections.nmnh.si.edu/media/?i=13049005&h=2000",
+   "alt_vista_unica_nivel": 2,
+   "alt_vista_unica_lic": "CC0 1.0",
+   "url_licencia_api": "https://search.idigbio.org/v2/view/mediarecords/cee5f838-da13-4b37-abca-2860e16cc0c9",
+   "snapshot_nota": "pendiente de archivar",
+   "_crudo_smithsonian": {
+    "id": "ld1-1643414855765-1643414875726-0",
+    "title": "Pararotalia yonabaruensis LeRoy, 1964",
+    "media": {
+     "id": "media:NMNH-PararotaliayonabaruensisMO625367holo1",
+     "guid": "http://n2t.net/ark:/65665/m37ccadf6b-1b4f-4fe9-8bc3-8c1a619cf2de",
+     "type": "Images",
+     "idsId": "ark:/65665/m37ccadf6b1b4f4fe98bc38c1a619cf2de",
+     "usage": {
+      "access": "CC0"
+     },
+     "content": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m37ccadf6b1b4f4fe98bc38c1a619cf2de",
+     "thumbnail": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m37ccadf6b1b4f4fe98bc38c1a619cf2de/90",
+     "altTextAccessibility": "",
+     "extDescrAccessibility": "",
+     "resources": [
+      {
+       "label": "High-resolution TIFF",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-PararotaliayonabaruensisMO625367holo1.tif",
+       "width": 4581,
+       "height": 2299,
+       "dimensions": "4581x2299"
+      },
+      {
+       "label": "High-resolution JPEG",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-PararotaliayonabaruensisMO625367holo1.jpg",
+       "width": 4581,
+       "height": 2299,
+       "dimensions": "4581x2299"
+      },
+      {
+       "label": "Screen Image",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-PararotaliayonabaruensisMO625367holo1_screen"
+      },
+      {
+       "label": "Thumbnail Image",
+       "url": "https://ids.si.edu/ids/download?id=NMNH-PararotaliayonabaruensisMO625367holo1_thumb"
+      }
+     ]
+    },
+    "metadata_usage": {
+     "access": "CC0"
+    }
+   },
+   "url_imagen_smithsonian": "https://ids.si.edu/ids/download?id=NMNH-PararotaliayonabaruensisMO625367holo1.tif",
+   "snapshot": "",
+   "especie_vigente": "Pararotalia yonabaruensis",
+   "especie_etiqueta": "Pararotalia yonabaruensis",
+   "especie_autor": "",
+   "especie_estado": "no_resoluble",
+   "especie_nota": "WoRMS no reconoce «Pararotalia yonabaruensis»; se conserva el nombre de la ficha",
+   "obs_extra": [],
+   "taxon_fuente": {
+    "genero_api": "Pararotalia",
+    "nombre_vigente": "Pararotalia yonabaruensis",
+    "etiqueta": "Pararotalia yonabaruensis",
+    "estado": "",
+    "campo": "iDigBio indexTerms.genus del registro de espécimen"
+   },
+   "etiqueta": "a",
+   "rol": "principal"
+  },
+  {
+   "genero": "Pararotalia",
+   "nombre_buscado": "Pararotalia",
+   "especie": "",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10940460&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/543f2617-2bd5-406b-8a35-8cea2154d45d",
+   "titulo": "Rotalia orientalis USNM CC 48708 holotype",
+   "autor": "Loren Petruny",
+   "descripcion": "Rotalia orientalis USNM CC 48708 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2135,
+   "alto": 4521,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "543f2617-2bd5-406b-8a35-8cea2154d45d",
+    "type": "mediarecords",
+    "etag": "2419a119903c147c22d8d29c0cb5301d6656ec67",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "4521",
+     "dc:creator": "Loren Petruny",
+     "dc:type": "image",
+     "dcterms:title": "Rotalia orientalis USNM CC 48708 holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/3a50c2873-0e52-43e4-b70d-2b8f9dd1ac7c",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3677ea955-d8fe-4b45-a736-a1e99e63a522",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Rotalia orientalis USNM CC 48708 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10940460&h=2000",
+     "exif:PixelYDimension": "2135",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Rotalia orientalis",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2135,
+     "uuid": "543f2617-2bd5-406b-8a35-8cea2154d45d",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 4521,
+     "records": [
+      "e7def021-254b-44e2-b925-1348ce2f5a7a"
+     ],
+     "etag": "2419a119903c147c22d8d29c0cb5301d6656ec67",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2135",
+      "coreid": "http://n2t.net/ark:/65665/3a50c2873-0e52-43e4-b70d-2b8f9dd1ac7c",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3677ea955-d8fe-4b45-a736-a1e99e63a522",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3677ea955-d8fe-4b45-a736-a1e99e63a522"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Rotalia orientalis USNM CC 48708 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Loren Petruny",
+      "dcterms:title": "Rotalia orientalis USNM CC 48708 holotype",
+      "exif:PixelXDimension": "4521",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "e7def021-254b-44e2-b925-1348ce2f5a7a"
+       ]
+      },
+      "idigbio:etag": "2419a119903c147c22d8d29c0cb5301d6656ec67",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10940460&h=2000",
+      "dwc:scientificName": "Rotalia orientalis",
+      "idigbio:uuid": "543f2617-2bd5-406b-8a35-8cea2154d45d",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3677ea955-d8fe-4b45-a736-a1e99e63a522"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10940460&h=2000"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:10-05:00",
+   "etiqueta": "b",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Pararotalia",
+   "nombre_buscado": "Pararotalia",
+   "especie": "Pararotalia calvezae",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=12773937&h=2000",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/780fd22f-27c7-4652-a45f-78404885f435",
+   "titulo": "Pararotalia calvezae USNM PR 5686 holotype",
+   "autor": "Jennifer Jett",
+   "descripcion": "Pararotalia calvezae USNM PR 5686 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 2045,
+   "alto": 3828,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "780fd22f-27c7-4652-a45f-78404885f435",
+    "type": "mediarecords",
+    "etag": "84ea17d687b9b322e07fe6f4d0ab89cd6ad99fd0",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "3828",
+     "dc:creator": "Jennifer Jett",
+     "dc:type": "image",
+     "dcterms:title": "Pararotalia calvezae USNM PR 5686 holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/363da569c-4a4e-4d5a-99ed-574e05e9895b",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3c9125ade-bdfc-4512-902a-b649cde229cb",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Pararotalia calvezae USNM PR 5686 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12773937&h=2000",
+     "exif:PixelYDimension": "2045",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Pararotalia calvezae",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 2045,
+     "uuid": "780fd22f-27c7-4652-a45f-78404885f435",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 3828,
+     "records": [
+      "b4ea9e46-c871-4421-a6cc-5c98eb792024"
+     ],
+     "etag": "84ea17d687b9b322e07fe6f4d0ab89cd6ad99fd0",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "2045",
+      "coreid": "http://n2t.net/ark:/65665/363da569c-4a4e-4d5a-99ed-574e05e9895b",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3c9125ade-bdfc-4512-902a-b649cde229cb",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3c9125ade-bdfc-4512-902a-b649cde229cb"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Pararotalia calvezae USNM PR 5686 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Jennifer Jett",
+      "dcterms:title": "Pararotalia calvezae USNM PR 5686 holotype",
+      "exif:PixelXDimension": "3828",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "b4ea9e46-c871-4421-a6cc-5c98eb792024"
+       ]
+      },
+      "idigbio:etag": "84ea17d687b9b322e07fe6f4d0ab89cd6ad99fd0",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12773937&h=2000",
+      "dwc:scientificName": "Pararotalia calvezae",
+      "idigbio:uuid": "780fd22f-27c7-4652-a45f-78404885f435",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3c9125ade-bdfc-4512-902a-b649cde229cb"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=12773937&h=2000"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:10-05:00",
+   "etiqueta": "c",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Pararotalia",
+   "nombre_buscado": "Pararotalia",
+   "especie": "Pararotalia curryi",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=12773935&h=1535",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/5c84630e-64ee-4b12-85fc-fc0d3f038a32",
+   "titulo": "Pararotalia curryi USNM PR 5808 holotype",
+   "autor": "Jennifer Jett",
+   "descripcion": "Pararotalia curryi USNM PR 5808 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 1535,
+   "alto": 2923,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "5c84630e-64ee-4b12-85fc-fc0d3f038a32",
+    "type": "mediarecords",
+    "etag": "9c3fbd6973e8fbe757f96c788cdf66c367afe77d",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "2923",
+     "dc:creator": "Jennifer Jett",
+     "dc:type": "image",
+     "dcterms:title": "Pararotalia curryi USNM PR 5808 holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/3b533a6c4-bab1-4c5c-9372-97657cf55999",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3c2115469-9d56-45f6-bc67-ebf6b335d573",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Pararotalia curryi USNM PR 5808 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12773935&h=1535",
+     "exif:PixelYDimension": "1535",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Pararotalia curryi",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 1535,
+     "uuid": "5c84630e-64ee-4b12-85fc-fc0d3f038a32",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 2923,
+     "records": [
+      "8e7ba8dd-5127-4c48-84c2-6457581cec6e"
+     ],
+     "etag": "9c3fbd6973e8fbe757f96c788cdf66c367afe77d",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "1535",
+      "coreid": "http://n2t.net/ark:/65665/3b533a6c4-bab1-4c5c-9372-97657cf55999",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3c2115469-9d56-45f6-bc67-ebf6b335d573",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3c2115469-9d56-45f6-bc67-ebf6b335d573"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Pararotalia curryi USNM PR 5808 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Jennifer Jett",
+      "dcterms:title": "Pararotalia curryi USNM PR 5808 holotype",
+      "exif:PixelXDimension": "2923",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "8e7ba8dd-5127-4c48-84c2-6457581cec6e"
+       ]
+      },
+      "idigbio:etag": "9c3fbd6973e8fbe757f96c788cdf66c367afe77d",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12773935&h=1535",
+      "dwc:scientificName": "Pararotalia curryi",
+      "idigbio:uuid": "5c84630e-64ee-4b12-85fc-fc0d3f038a32",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3c2115469-9d56-45f6-bc67-ebf6b335d573"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=12773935&h=1535"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:10-05:00",
+   "etiqueta": "d",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Pararotalia",
+   "nombre_buscado": "Pararotalia",
+   "especie": "Pararotalia macneili",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=12773933&h=1419",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/11f8f892-a8fb-4f6d-a838-0ee2788a7ed8",
+   "titulo": "Pararotalia macneili USNM PR 5694 holotype",
+   "autor": "Jennifer Jett",
+   "descripcion": "Pararotalia macneili USNM PR 5694 holotype",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 1419,
+   "alto": 2795,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "11f8f892-a8fb-4f6d-a838-0ee2788a7ed8",
+    "type": "mediarecords",
+    "etag": "0a8787f9704b6dd16cbaa63d6d563c99bca60e52",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "2795",
+     "dc:creator": "Jennifer Jett",
+     "dc:type": "image",
+     "dcterms:title": "Pararotalia macneili USNM PR 5694 holotype",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/314c4e9e7-da63-4263-b515-72fc6f38bcb1",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3b512598c-448b-4d2f-9cb0-3c443193b14a",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Pararotalia macneili USNM PR 5694 holotype",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12773933&h=1419",
+     "exif:PixelYDimension": "1419",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Pararotalia macneili",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 1419,
+     "uuid": "11f8f892-a8fb-4f6d-a838-0ee2788a7ed8",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 2795,
+     "records": [
+      "13ea165a-a9ec-45ae-8239-e29532f47cc8"
+     ],
+     "etag": "0a8787f9704b6dd16cbaa63d6d563c99bca60e52",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "1419",
+      "coreid": "http://n2t.net/ark:/65665/314c4e9e7-da63-4263-b515-72fc6f38bcb1",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3b512598c-448b-4d2f-9cb0-3c443193b14a",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3b512598c-448b-4d2f-9cb0-3c443193b14a"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Pararotalia macneili USNM PR 5694 holotype",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Jennifer Jett",
+      "dcterms:title": "Pararotalia macneili USNM PR 5694 holotype",
+      "exif:PixelXDimension": "2795",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "13ea165a-a9ec-45ae-8239-e29532f47cc8"
+       ]
+      },
+      "idigbio:etag": "0a8787f9704b6dd16cbaa63d6d563c99bca60e52",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=12773933&h=1419",
+      "dwc:scientificName": "Pararotalia macneili",
+      "idigbio:uuid": "11f8f892-a8fb-4f6d-a838-0ee2788a7ed8",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3b512598c-448b-4d2f-9cb0-3c443193b14a"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=12773933&h=1419"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:10-05:00",
+   "etiqueta": "e",
+   "rol": "alternativa"
+  }
+ ],
+ "nota_paneles": "cada panel es una imagen distinta con su propia licencia y su propia respuesta cruda en _crudo; los de rol «alternativa» son opciones para elegir, no partes de una misma figura"
+}

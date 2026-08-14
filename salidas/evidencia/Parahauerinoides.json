@@ -1,0 +1,83 @@
+{
+ "genero": "Parahauerinoides",
+ "fecha_verificacion": "2026-07-29T23:43:31-05:00",
+ "elegido": {
+  "genero": "Parahauerinoides",
+  "nombre_buscado": "Parahauerinoides",
+  "especie": "Parahauerinoides fragilissima",
+  "fuente": "Zenodo",
+  "institucion": "Zenodo",
+  "url_imagen": "https://zenodo.org/api/records/10961696/files/figure.png/content",
+  "url_pagina": "https://zenodo.org/records/10961696",
+  "titulo": "FIGURE 20. 1 in Taxonomic notes on Recent Foraminifera from the Continental Shelf-Slope Region of Southwestern Bay of Bengal, East Coast of India",
+  "autor": "Symphonia, Tabita K., Senthil, Nathan D.",
+  "descripcion": "FIGURE 20. 1, Parahauerinoides fragilissima (Brady, 1884) in dorsal view (scale equals 300 μm). 2, Pseudotriloculina sp., in dorsal view (scale equals 100 μm). 3, Pyrgo denticulata (Brady, 1884) in ventral view (scale equals 500 μm). 4. Pyrgo inornata (d'Orbigny, 1846) in ventral view (scale equals 300 μm). 5-6, Pyrgo oblonga (d'Orbigny, 1839a) in dorsal view (scale equals 300 μm) (5) and in ventral view (scale equals 300 μm) (6). 7, Pyrgo sp. in ventral view (scale equals 300 μm). 8, Pyrgo williamsoni (Silvestri, 1923) in ventral view (scale equals 300 μm). 9-10, Triloculina echinata d'Orbign",
+  "lic_texto": "cc-by-4.0",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "2019",
+  "_crudo": {
+   "id": 10961696,
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "title": "FIGURE 20. 1 in Taxonomic notes on Recent Foraminifera from the Continental Shelf-Slope Region of Southwestern Bay of Bengal, East Coast of India",
+   "creators": [
+    {
+     "name": "Symphonia, Tabita K.",
+     "affiliation": null
+    },
+    {
+     "name": "Senthil, Nathan D.",
+     "affiliation": null
+    }
+   ],
+   "file": "figure.png"
+  },
+  "lic_id": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 2,
+  "requiere_atribucion": "Si",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 2,
+  "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:05-05:00",
+  "snapshot": "http://web.archive.org/web/20250805051740/https://zenodo.org/records/10961696",
+  "snapshot_nota": "instantánea previa de 20250805051740",
+  "url_licencia_api": "https://zenodo.org/api/records/10961696"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Parahauerinoides",
+   "especie": "Parahauerinoides fragilissima",
+   "url_imagen": "https://zenodo.org/api/records/10961696/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10961696",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "correcciones": [
+  {
+   "fecha": "2026-07-30T12:09:07-05:00",
+   "motivo": "se corrigió la página fuente para que declare la licencia de la imagen (paso 18b)",
+   "campos": {
+    "url_licencia_api": {
+     "antes": null,
+     "ahora": "https://zenodo.org/api/records/10961696"
+    }
+   }
+  }
+ ]
+}

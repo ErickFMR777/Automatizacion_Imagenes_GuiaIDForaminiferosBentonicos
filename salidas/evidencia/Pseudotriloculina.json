@@ -1,0 +1,1234 @@
+{
+ "genero": "Pseudotriloculina",
+ "fecha_verificacion": "2026-08-12T14:57:18-05:00",
+ "elegido": {
+  "genero": "Pseudotriloculina",
+  "nombre_buscado": "Pseudotriloculina",
+  "especie": "Pseudotriloculina lecalvezae",
+  "fuente": "Zenodo",
+  "institucion": "Zenodo",
+  "url_imagen": "https://zenodo.org/api/records/12583368/files/figure.png/content",
+  "url_pagina": "https://zenodo.org/records/12583368",
+  "titulo": "Fig. 8 in Ponto-Caspian And Mediterranean Faunal And Floral Records Of Upper Pleistocene-Holocene Sediments From The İzmit Gulf (Marmara Sea, Turkey)",
+  "autor": "KIRCI-ELMAS, ELMAS, NAZIK, ATIKE, KAPAN, SEVINÇ, MERIÇ, ENGIN, ŞEKER ZOR, EMINE, KALKAN, BESTE, DOGAN, TAMER, GÜNEY, AYŞEGÜL",
+  "descripcion": "Fig. 8 Scanning electron micrographs of selected benthic foraminiferal species identified from the İzmit Gulf drilling cores. a. Planodiscorbis sp., 205/1.5 m: a1, spiral view; a2, umbilical view. b. Planorbulina mediterranensis, 201/1 m. c. Polymorphina sp., 206/41 m. d. Porosononion subgranosus, 207/31 m. e. Pseudotriloculina lecalvezae, 207/1 m. f. Pyrgo elongata, 201/1 m. g. Quinqueloculina berthelotiana, 208/1 m. k. Quinqueloculina laevigata, 208/9 m. i. Quinqueloculina laevigata, 208/2 m. j. Quinqueloculina parvula, 208/5 m: j1, side view; j2, apertural edge view. k. Quinqueloculina semi",
+  "lic_texto": "cc-by-4.0",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "2021",
+  "_crudo": {
+   "id": 12583368,
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "title": "Fig. 8 in Ponto-Caspian And Mediterranean Faunal And Floral Records Of Upper Pleistocene-Holocene Sediments From The İzmit Gulf (Marmara Sea, Turkey)",
+   "creators": [
+    {
+     "name": "KIRCI-ELMAS, ELMAS",
+     "affiliation": null
+    },
+    {
+     "name": "NAZIK, ATIKE",
+     "affiliation": null
+    },
+    {
+     "name": "KAPAN, SEVINÇ",
+     "affiliation": null
+    },
+    {
+     "name": "MERIÇ, ENGIN",
+     "affiliation": null
+    },
+    {
+     "name": "ŞEKER ZOR, EMINE",
+     "affiliation": null
+    },
+    {
+     "name": "KALKAN, BESTE",
+     "affiliation": null
+    },
+    {
+     "name": "DOGAN, TAMER",
+     "affiliation": null
+    },
+    {
+     "name": "GÜNEY, AYŞEGÜL",
+     "affiliation": null
+    }
+   ],
+   "file": "figure.png"
+  },
+  "lic_id": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 2,
+  "requiere_atribucion": "Si",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 1,
+  "tipo_imagen": "MEB / SEM",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:05-05:00",
+  "alt_vista_unica_url": "https://collections.nmnh.si.edu/media/?i=10785184&h=1920",
+  "alt_vista_unica_nivel": 2,
+  "alt_vista_unica_lic": "CC0 1.0",
+  "vistas_requeridas": 3,
+  "vistas_clase": "miliolino",
+  "vistas_paneles": 1,
+  "vistas_prueba": "pie de figura",
+  "vistas_estado": "lamina_por_recortar",
+  "nota_vistas": "lámina de varios taxones: su pie declara 3 o más vistas. Localizar en el pie las figuras de Pseudotriloculina y recortar EL GRUPO COMPLETO de sus vistas, no una sola; comprobar a ojo antes de publicar",
+  "url_licencia_api": "https://zenodo.org/api/records/12583368",
+  "pagina_licencia_alterna": "https://web.archive.org/web/20260811211046/https://zenodo.org/records/12583368",
+  "pagina_licencia_via": "copia archivada (creada ahora)",
+  "especie_vigente": "Pseudotriloculina lecalvezae (Kaasschieter, 1961)",
+  "especie_etiqueta": "Pseudotriloculina lecalvezae (Kaasschieter, 1961)",
+  "especie_autor": "(Kaasschieter, 1961)",
+  "especie_estado": "aceptado",
+  "especie_nota": "",
+  "licencia_2a_pagina": "https://web.archive.org/web/20260811211046/https://zenodo.org/records/12583368",
+  "licencia_2a_nota": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)",
+  "paneles": [
+   {
+    "genero": "Pseudotriloculina",
+    "nombre_buscado": "Pseudotriloculina",
+    "especie": "Pseudotriloculina lecalvezae",
+    "fuente": "Zenodo",
+    "institucion": "Zenodo",
+    "url_imagen": "https://zenodo.org/api/records/12583368/files/figure.png/content",
+    "url_pagina": "https://zenodo.org/records/12583368",
+    "titulo": "Fig. 8 in Ponto-Caspian And Mediterranean Faunal And Floral Records Of Upper Pleistocene-Holocene Sediments From The İzmit Gulf (Marmara Sea, Turkey)",
+    "autor": "KIRCI-ELMAS, ELMAS, NAZIK, ATIKE, KAPAN, SEVINÇ, MERIÇ, ENGIN, ŞEKER ZOR, EMINE, KALKAN, BESTE, DOGAN, TAMER, GÜNEY, AYŞEGÜL",
+    "descripcion": "Fig. 8 Scanning electron micrographs of selected benthic foraminiferal species identified from the İzmit Gulf drilling cores. a. Planodiscorbis sp., 205/1.5 m: a1, spiral view; a2, umbilical view. b. Planorbulina mediterranensis, 201/1 m. c. Polymorphina sp., 206/41 m. d. Porosononion subgranosus, 207/31 m. e. Pseudotriloculina lecalvezae, 207/1 m. f. Pyrgo elongata, 201/1 m. g. Quinqueloculina berthelotiana, 208/1 m. k. Quinqueloculina laevigata, 208/9 m. i. Quinqueloculina laevigata, 208/2 m. j. Quinqueloculina parvula, 208/5 m: j1, side view; j2, apertural edge view. k. Quinqueloculina semi",
+    "lic_texto": "cc-by-4.0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "2021",
+    "_crudo": {
+     "id": 12583368,
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "title": "Fig. 8 in Ponto-Caspian And Mediterranean Faunal And Floral Records Of Upper Pleistocene-Holocene Sediments From The İzmit Gulf (Marmara Sea, Turkey)",
+     "creators": [
+      {
+       "name": "KIRCI-ELMAS, ELMAS",
+       "affiliation": null
+      },
+      {
+       "name": "NAZIK, ATIKE",
+       "affiliation": null
+      },
+      {
+       "name": "KAPAN, SEVINÇ",
+       "affiliation": null
+      },
+      {
+       "name": "MERIÇ, ENGIN",
+       "affiliation": null
+      },
+      {
+       "name": "ŞEKER ZOR, EMINE",
+       "affiliation": null
+      },
+      {
+       "name": "KALKAN, BESTE",
+       "affiliation": null
+      },
+      {
+       "name": "DOGAN, TAMER",
+       "affiliation": null
+      },
+      {
+       "name": "GÜNEY, AYŞEGÜL",
+       "affiliation": null
+      }
+     ],
+     "file": "figure.png"
+    },
+    "lic_id": "CC BY 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 2,
+    "requiere_atribucion": "Si",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 1,
+    "tipo_imagen": "MEB / SEM",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:05-05:00",
+    "alt_vista_unica_url": "https://collections.nmnh.si.edu/media/?i=10785184&h=1920",
+    "alt_vista_unica_nivel": 2,
+    "alt_vista_unica_lic": "CC0 1.0",
+    "url_licencia_api": "https://zenodo.org/api/records/12583368",
+    "pagina_licencia_alterna": "https://web.archive.org/web/20260811211046/https://zenodo.org/records/12583368",
+    "pagina_licencia_via": "copia archivada (creada ahora)",
+    "especie_vigente": "Pseudotriloculina lecalvezae (Kaasschieter, 1961)",
+    "especie_etiqueta": "Pseudotriloculina lecalvezae (Kaasschieter, 1961)",
+    "especie_autor": "(Kaasschieter, 1961)",
+    "especie_estado": "aceptado",
+    "especie_nota": "",
+    "licencia_2a_pagina": "https://web.archive.org/web/20260811211046/https://zenodo.org/records/12583368",
+    "licencia_2a_nota": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)",
+    "etiqueta": "a",
+    "rol": "principal"
+   },
+   {
+    "genero": "Pseudotriloculina",
+    "nombre_buscado": "Pseudotriloculina",
+    "especie": "Pseudotriloculina rotunda",
+    "fuente": "Zenodo",
+    "institucion": "Zenodo",
+    "url_imagen": "https://zenodo.org/api/records/13193209/files/figure.png/content",
+    "url_pagina": "https://zenodo.org/records/13193209",
+    "titulo": "Fig. 1. a in Experimental Chronic Exposure rotunda to Zinc of the Foraminifer Pseudotriloculina",
+    "autor": "Nardelli, Maria Pia, Sabbatini, Anna, Negri, Alessandra",
+    "descripcion": "Fig. 1. a) SEM image of aperture view of a specimen of Pseudotriloculina rotunda. Magnification: 200 ×. Scale bar: 100 µm. b) Cross section of a specimen of P. rotunda under stereo microscope. Scale bar: 200 µm.",
+    "lic_texto": "cc-by-4.0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "2013",
+    "_crudo": {
+     "id": 13193209,
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "title": "Fig. 1. a in Experimental Chronic Exposure rotunda to Zinc of the Foraminifer Pseudotriloculina",
+     "creators": [
+      {
+       "name": "Nardelli, Maria Pia",
+       "affiliation": null
+      },
+      {
+       "name": "Sabbatini, Anna",
+       "affiliation": null
+      },
+      {
+       "name": "Negri, Alessandra",
+       "affiliation": null
+      }
+     ],
+     "file": "figure.png"
+    },
+    "lic_id": "CC BY 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 2,
+    "requiere_atribucion": "Si",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 1,
+    "tipo_imagen": "MEB / SEM",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:05-05:00",
+    "etiqueta": "b",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Pseudotriloculina",
+    "nombre_buscado": "Pseudotriloculina",
+    "especie": "",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10785184&h=1920",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/c377b0fd-534b-4506-9608-a1ecb37fcb5c",
+    "titulo": "Triloculina subgranulata USNM CC 4598 syn bottom",
+    "autor": "Loren Petruny",
+    "descripcion": "Triloculina subgranulata USNM CC 4598 syntypes 2 specimens on bottom",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 1920,
+    "alto": 2559,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "c377b0fd-534b-4506-9608-a1ecb37fcb5c",
+     "type": "mediarecords",
+     "etag": "a448e5eba40002ed5cb0afb82c81c9497a6d3e43",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "2559",
+      "dc:creator": "Loren Petruny",
+      "dc:type": "image",
+      "dcterms:title": "Triloculina subgranulata USNM CC 4598 syn bottom",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/337e63a49-2aae-4493-81d5-bd779ccfc4bd",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m36c886515-175a-4ff6-9fbc-17c2ea572ab1",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Triloculina subgranulata USNM CC 4598 syntypes 2 specimens on bottom",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10785184&h=1920",
+      "exif:PixelYDimension": "1920",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Triloculina subgranulata",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 1920,
+      "uuid": "c377b0fd-534b-4506-9608-a1ecb37fcb5c",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 2559,
+      "records": [
+       "b587fbcb-7c55-4248-b8dd-2dbe54c9675e"
+      ],
+      "etag": "a448e5eba40002ed5cb0afb82c81c9497a6d3e43",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "1920",
+       "coreid": "http://n2t.net/ark:/65665/337e63a49-2aae-4493-81d5-bd779ccfc4bd",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m36c886515-175a-4ff6-9fbc-17c2ea572ab1",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m36c886515-175a-4ff6-9fbc-17c2ea572ab1"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Triloculina subgranulata USNM CC 4598 syntypes 2 specimens on bottom",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Loren Petruny",
+       "dcterms:title": "Triloculina subgranulata USNM CC 4598 syn bottom",
+       "exif:PixelXDimension": "2559",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "b587fbcb-7c55-4248-b8dd-2dbe54c9675e"
+        ]
+       },
+       "idigbio:etag": "a448e5eba40002ed5cb0afb82c81c9497a6d3e43",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10785184&h=1920",
+       "dwc:scientificName": "Triloculina subgranulata",
+       "idigbio:uuid": "c377b0fd-534b-4506-9608-a1ecb37fcb5c",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m36c886515-175a-4ff6-9fbc-17c2ea572ab1"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10785184&h=1920"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:00-05:00",
+    "etiqueta": "c",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Pseudotriloculina",
+    "nombre_buscado": "Pseudotriloculina",
+    "especie": "",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10785185&h=1919",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/d5646167-6ae1-411b-9c68-9acf0fbb4ca1",
+    "titulo": "Triloculina subgranulata USNM CC 4598 syn top lft ap",
+    "autor": "Loren Petruny",
+    "descripcion": "Triloculina subgranulata USNM CC 4598 syntype top left specimen aperture",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 1919,
+    "alto": 2560,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "d5646167-6ae1-411b-9c68-9acf0fbb4ca1",
+     "type": "mediarecords",
+     "etag": "82c4f6f680b6abf4dfcb9774ac914dab6608d57d",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "2560",
+      "dc:creator": "Loren Petruny",
+      "dc:type": "image",
+      "dcterms:title": "Triloculina subgranulata USNM CC 4598 syn top lft ap",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/337e63a49-2aae-4493-81d5-bd779ccfc4bd",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3ae2fd11d-94e4-43d6-9e54-eeb5be928f3a",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Triloculina subgranulata USNM CC 4598 syntype top left specimen aperture",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10785185&h=1919",
+      "exif:PixelYDimension": "1919",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Triloculina subgranulata",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 1919,
+      "uuid": "d5646167-6ae1-411b-9c68-9acf0fbb4ca1",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 2560,
+      "records": [
+       "b587fbcb-7c55-4248-b8dd-2dbe54c9675e"
+      ],
+      "etag": "82c4f6f680b6abf4dfcb9774ac914dab6608d57d",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "1919",
+       "coreid": "http://n2t.net/ark:/65665/337e63a49-2aae-4493-81d5-bd779ccfc4bd",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m3ae2fd11d-94e4-43d6-9e54-eeb5be928f3a",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3ae2fd11d-94e4-43d6-9e54-eeb5be928f3a"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Triloculina subgranulata USNM CC 4598 syntype top left specimen aperture",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Loren Petruny",
+       "dcterms:title": "Triloculina subgranulata USNM CC 4598 syn top lft ap",
+       "exif:PixelXDimension": "2560",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "b587fbcb-7c55-4248-b8dd-2dbe54c9675e"
+        ]
+       },
+       "idigbio:etag": "82c4f6f680b6abf4dfcb9774ac914dab6608d57d",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10785185&h=1919",
+       "dwc:scientificName": "Triloculina subgranulata",
+       "idigbio:uuid": "d5646167-6ae1-411b-9c68-9acf0fbb4ca1",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3ae2fd11d-94e4-43d6-9e54-eeb5be928f3a"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10785185&h=1919"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:00-05:00",
+    "etiqueta": "d",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Pseudotriloculina",
+    "nombre_buscado": "Pseudotriloculina",
+    "especie": "",
+    "fuente": "iDigBio",
+    "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+    "url_imagen": "https://collections.nmnh.si.edu/media/?i=10785187&h=1918",
+    "url_pagina": "https://portal.idigbio.org/portal/mediarecords/1510d398-97a0-43c7-8d18-b348768d17d2",
+    "titulo": "Triloculina subgranulata USNM CC 4598 syn top",
+    "autor": "Loren Petruny",
+    "descripcion": "Triloculina subgranulata USNM CC 4598 syntype top two specimens",
+    "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ancho": 1918,
+    "alto": 2555,
+    "anio_obra": "",
+    "_crudo": {
+     "uuid": "1510d398-97a0-43c7-8d18-b348768d17d2",
+     "type": "mediarecords",
+     "etag": "cd7a37648718901d24c73d0258391417b5419849",
+     "data": {
+      "dc:source": "Specimen from Department of Pale",
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "exif:PixelXDimension": "2555",
+      "dc:creator": "Loren Petruny",
+      "dc:type": "image",
+      "dcterms:title": "Triloculina subgranulata USNM CC 4598 syn top",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "dc:format": "image/jpeg",
+      "coreid": "http://n2t.net/ark:/65665/337e63a49-2aae-4493-81d5-bd779ccfc4bd",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m34be8ac48-43ee-4016-9d26-458ac91e8564",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "dcterms:rights": "CC0",
+      "dcterms:description": "Triloculina subgranulata USNM CC 4598 syntype top two specimens",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10785187&h=1918",
+      "exif:PixelYDimension": "1918",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dwc:scientificName": "Triloculina subgranulata",
+      "dc:rights": "CC0"
+     },
+     "indexTerms": {
+      "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+      "xpixels": 1918,
+      "uuid": "1510d398-97a0-43c7-8d18-b348768d17d2",
+      "format": "image/jpeg",
+      "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dqs": 0.8181818181818182,
+      "rights": "CC0",
+      "mediatype": "images",
+      "hasSpecimen": true,
+      "ypixels": 2555,
+      "records": [
+       "b587fbcb-7c55-4248-b8dd-2dbe54c9675e"
+      ],
+      "etag": "cd7a37648718901d24c73d0258391417b5419849",
+      "indexData": {
+       "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+       "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+       "dc:type": "image",
+       "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+       "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+       "exif:PixelYDimension": "1918",
+       "coreid": "http://n2t.net/ark:/65665/337e63a49-2aae-4493-81d5-bd779ccfc4bd",
+       "dcterms:identifier": "http://n2t.net/ark:/65665/m34be8ac48-43ee-4016-9d26-458ac91e8564",
+       "ac:subjectCategoryVocabulary": "Specimen/Object",
+       "idigbio:recordIds": [
+        "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m34be8ac48-43ee-4016-9d26-458ac91e8564"
+       ],
+       "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+       "dcterms:description": "Triloculina subgranulata USNM CC 4598 syntype top two specimens",
+       "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+       "dc:source": "Specimen from Department of Pale",
+       "dc:creator": "Loren Petruny",
+       "dcterms:title": "Triloculina subgranulata USNM CC 4598 syn top",
+       "exif:PixelXDimension": "2555",
+       "dc:format": "image/jpeg",
+       "idigbio:siblings": {
+        "record": [
+         "b587fbcb-7c55-4248-b8dd-2dbe54c9675e"
+        ]
+       },
+       "idigbio:etag": "cd7a37648718901d24c73d0258391417b5419849",
+       "dcterms:rights": "CC0",
+       "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10785187&h=1918",
+       "dwc:scientificName": "Triloculina subgranulata",
+       "idigbio:uuid": "1510d398-97a0-43c7-8d18-b348768d17d2",
+       "dc:rights": "CC0"
+      },
+      "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "recordids": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m34be8ac48-43ee-4016-9d26-458ac91e8564"
+      ],
+      "type": "image",
+      "datemodified": "2025-10-29T16:50:35.155237+00:00",
+      "accessuri": "https://collections.nmnh.si.edu/media/?i=10785187&h=1918"
+     }
+    },
+    "lic_id": "CC0 1.0",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 1,
+    "requiere_atribucion": "No",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 2,
+    "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:00-05:00",
+    "etiqueta": "e",
+    "rol": "alternativa"
+   }
+  ],
+  "nota_alternativas": "4 imagen(es) alternativa(s) del mismo género, verificadas con los mismos criterios, para elegir la mejor al ilustrar: b) Pseudotriloculina rotunda [Zenodo, CC BY 4.0]; c) Triloculina subgranulata USNM CC 4598 syn bottom [iDigBio, CC0 1.0]; d) Triloculina subgranulata USNM CC 4598 syn top lft ap [iDigBio, CC0 1.0]; e) Triloculina subgranulata USNM CC 4598 syn top [iDigBio, CC0 1.0]. Se publica UNA; la elegida es la que hay que acreditar"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Pseudotriloculina",
+   "especie": "Pseudotriloculina rotunda",
+   "url_imagen": "https://zenodo.org/api/records/13193209/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13193209",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Pseudotriloculina",
+   "especie": "Pseudotriloculina lecalvezae",
+   "url_imagen": "https://zenodo.org/api/records/12583368/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/12583368",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pseudotriloculina",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10785184&h=1920",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/c377b0fd-534b-4506-9608-a1ecb37fcb5c",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pseudotriloculina",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10785185&h=1919",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/d5646167-6ae1-411b-9c68-9acf0fbb4ca1",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Pseudotriloculina",
+   "especie": "",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10785187&h=1918",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/1510d398-97a0-43c7-8d18-b348768d17d2",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Pseudotriloculina",
+   "especie": "Pseudotriloculina kerimbatica",
+   "url_imagen": "https://zenodo.org/api/records/10961694/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10961694",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Pseudotriloculina",
+   "especie": "Pseudotriloculina",
+   "url_imagen": "https://zenodo.org/api/records/13193221/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13193221",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Pseudotriloculina",
+   "especie": "Pseudotriloculina",
+   "url_imagen": "https://zenodo.org/api/records/13193211/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13193211",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Pseudotriloculina",
+   "especie": "Pseudotriloculina",
+   "url_imagen": "https://zenodo.org/api/records/13193215/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13193215",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Pseudotriloculina",
+   "especie": "Pseudotriloculina",
+   "url_imagen": "https://zenodo.org/api/records/13193219/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13193219",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Pseudotriloculina",
+   "especie": "Pseudotriloculina",
+   "url_imagen": "https://zenodo.org/api/records/13193213/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13193213",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Pseudotriloculina",
+   "especie": "Pseudotriloculina sp.",
+   "url_imagen": "https://zenodo.org/api/records/10961696/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/10961696",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "paneles": [
+  {
+   "genero": "Pseudotriloculina",
+   "nombre_buscado": "Pseudotriloculina",
+   "especie": "Pseudotriloculina lecalvezae",
+   "fuente": "Zenodo",
+   "institucion": "Zenodo",
+   "url_imagen": "https://zenodo.org/api/records/12583368/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/12583368",
+   "titulo": "Fig. 8 in Ponto-Caspian And Mediterranean Faunal And Floral Records Of Upper Pleistocene-Holocene Sediments From The İzmit Gulf (Marmara Sea, Turkey)",
+   "autor": "KIRCI-ELMAS, ELMAS, NAZIK, ATIKE, KAPAN, SEVINÇ, MERIÇ, ENGIN, ŞEKER ZOR, EMINE, KALKAN, BESTE, DOGAN, TAMER, GÜNEY, AYŞEGÜL",
+   "descripcion": "Fig. 8 Scanning electron micrographs of selected benthic foraminiferal species identified from the İzmit Gulf drilling cores. a. Planodiscorbis sp., 205/1.5 m: a1, spiral view; a2, umbilical view. b. Planorbulina mediterranensis, 201/1 m. c. Polymorphina sp., 206/41 m. d. Porosononion subgranosus, 207/31 m. e. Pseudotriloculina lecalvezae, 207/1 m. f. Pyrgo elongata, 201/1 m. g. Quinqueloculina berthelotiana, 208/1 m. k. Quinqueloculina laevigata, 208/9 m. i. Quinqueloculina laevigata, 208/2 m. j. Quinqueloculina parvula, 208/5 m: j1, side view; j2, apertural edge view. k. Quinqueloculina semi",
+   "lic_texto": "cc-by-4.0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "2021",
+   "_crudo": {
+    "id": 12583368,
+    "license": {
+     "id": "cc-by-4.0"
+    },
+    "title": "Fig. 8 in Ponto-Caspian And Mediterranean Faunal And Floral Records Of Upper Pleistocene-Holocene Sediments From The İzmit Gulf (Marmara Sea, Turkey)",
+    "creators": [
+     {
+      "name": "KIRCI-ELMAS, ELMAS",
+      "affiliation": null
+     },
+     {
+      "name": "NAZIK, ATIKE",
+      "affiliation": null
+     },
+     {
+      "name": "KAPAN, SEVINÇ",
+      "affiliation": null
+     },
+     {
+      "name": "MERIÇ, ENGIN",
+      "affiliation": null
+     },
+     {
+      "name": "ŞEKER ZOR, EMINE",
+      "affiliation": null
+     },
+     {
+      "name": "KALKAN, BESTE",
+      "affiliation": null
+     },
+     {
+      "name": "DOGAN, TAMER",
+      "affiliation": null
+     },
+     {
+      "name": "GÜNEY, AYŞEGÜL",
+      "affiliation": null
+     }
+    ],
+    "file": "figure.png"
+   },
+   "lic_id": "CC BY 4.0",
+   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 2,
+   "requiere_atribucion": "Si",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 1,
+   "tipo_imagen": "MEB / SEM",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:05-05:00",
+   "alt_vista_unica_url": "https://collections.nmnh.si.edu/media/?i=10785184&h=1920",
+   "alt_vista_unica_nivel": 2,
+   "alt_vista_unica_lic": "CC0 1.0",
+   "url_licencia_api": "https://zenodo.org/api/records/12583368",
+   "pagina_licencia_alterna": "https://web.archive.org/web/20260811211046/https://zenodo.org/records/12583368",
+   "pagina_licencia_via": "copia archivada (creada ahora)",
+   "especie_vigente": "Pseudotriloculina lecalvezae (Kaasschieter, 1961)",
+   "especie_etiqueta": "Pseudotriloculina lecalvezae (Kaasschieter, 1961)",
+   "especie_autor": "(Kaasschieter, 1961)",
+   "especie_estado": "aceptado",
+   "especie_nota": "",
+   "licencia_2a_pagina": "https://web.archive.org/web/20260811211046/https://zenodo.org/records/12583368",
+   "licencia_2a_nota": "copia archivada de la ficha, donde se lee la licencia (el repositorio sirve un interstitial al cliente automatizado)",
+   "etiqueta": "a",
+   "rol": "principal"
+  },
+  {
+   "genero": "Pseudotriloculina",
+   "nombre_buscado": "Pseudotriloculina",
+   "especie": "Pseudotriloculina rotunda",
+   "fuente": "Zenodo",
+   "institucion": "Zenodo",
+   "url_imagen": "https://zenodo.org/api/records/13193209/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13193209",
+   "titulo": "Fig. 1. a in Experimental Chronic Exposure rotunda to Zinc of the Foraminifer Pseudotriloculina",
+   "autor": "Nardelli, Maria Pia, Sabbatini, Anna, Negri, Alessandra",
+   "descripcion": "Fig. 1. a) SEM image of aperture view of a specimen of Pseudotriloculina rotunda. Magnification: 200 ×. Scale bar: 100 µm. b) Cross section of a specimen of P. rotunda under stereo microscope. Scale bar: 200 µm.",
+   "lic_texto": "cc-by-4.0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "2013",
+   "_crudo": {
+    "id": 13193209,
+    "license": {
+     "id": "cc-by-4.0"
+    },
+    "title": "Fig. 1. a in Experimental Chronic Exposure rotunda to Zinc of the Foraminifer Pseudotriloculina",
+    "creators": [
+     {
+      "name": "Nardelli, Maria Pia",
+      "affiliation": null
+     },
+     {
+      "name": "Sabbatini, Anna",
+      "affiliation": null
+     },
+     {
+      "name": "Negri, Alessandra",
+      "affiliation": null
+     }
+    ],
+    "file": "figure.png"
+   },
+   "lic_id": "CC BY 4.0",
+   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 2,
+   "requiere_atribucion": "Si",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 1,
+   "tipo_imagen": "MEB / SEM",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:05-05:00",
+   "etiqueta": "b",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Pseudotriloculina",
+   "nombre_buscado": "Pseudotriloculina",
+   "especie": "",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10785184&h=1920",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/c377b0fd-534b-4506-9608-a1ecb37fcb5c",
+   "titulo": "Triloculina subgranulata USNM CC 4598 syn bottom",
+   "autor": "Loren Petruny",
+   "descripcion": "Triloculina subgranulata USNM CC 4598 syntypes 2 specimens on bottom",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 1920,
+   "alto": 2559,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "c377b0fd-534b-4506-9608-a1ecb37fcb5c",
+    "type": "mediarecords",
+    "etag": "a448e5eba40002ed5cb0afb82c81c9497a6d3e43",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "2559",
+     "dc:creator": "Loren Petruny",
+     "dc:type": "image",
+     "dcterms:title": "Triloculina subgranulata USNM CC 4598 syn bottom",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/337e63a49-2aae-4493-81d5-bd779ccfc4bd",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m36c886515-175a-4ff6-9fbc-17c2ea572ab1",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Triloculina subgranulata USNM CC 4598 syntypes 2 specimens on bottom",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10785184&h=1920",
+     "exif:PixelYDimension": "1920",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Triloculina subgranulata",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 1920,
+     "uuid": "c377b0fd-534b-4506-9608-a1ecb37fcb5c",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 2559,
+     "records": [
+      "b587fbcb-7c55-4248-b8dd-2dbe54c9675e"
+     ],
+     "etag": "a448e5eba40002ed5cb0afb82c81c9497a6d3e43",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "1920",
+      "coreid": "http://n2t.net/ark:/65665/337e63a49-2aae-4493-81d5-bd779ccfc4bd",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m36c886515-175a-4ff6-9fbc-17c2ea572ab1",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m36c886515-175a-4ff6-9fbc-17c2ea572ab1"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Triloculina subgranulata USNM CC 4598 syntypes 2 specimens on bottom",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Loren Petruny",
+      "dcterms:title": "Triloculina subgranulata USNM CC 4598 syn bottom",
+      "exif:PixelXDimension": "2559",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "b587fbcb-7c55-4248-b8dd-2dbe54c9675e"
+       ]
+      },
+      "idigbio:etag": "a448e5eba40002ed5cb0afb82c81c9497a6d3e43",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10785184&h=1920",
+      "dwc:scientificName": "Triloculina subgranulata",
+      "idigbio:uuid": "c377b0fd-534b-4506-9608-a1ecb37fcb5c",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m36c886515-175a-4ff6-9fbc-17c2ea572ab1"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10785184&h=1920"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:00-05:00",
+   "etiqueta": "c",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Pseudotriloculina",
+   "nombre_buscado": "Pseudotriloculina",
+   "especie": "",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10785185&h=1919",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/d5646167-6ae1-411b-9c68-9acf0fbb4ca1",
+   "titulo": "Triloculina subgranulata USNM CC 4598 syn top lft ap",
+   "autor": "Loren Petruny",
+   "descripcion": "Triloculina subgranulata USNM CC 4598 syntype top left specimen aperture",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 1919,
+   "alto": 2560,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "d5646167-6ae1-411b-9c68-9acf0fbb4ca1",
+    "type": "mediarecords",
+    "etag": "82c4f6f680b6abf4dfcb9774ac914dab6608d57d",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "2560",
+     "dc:creator": "Loren Petruny",
+     "dc:type": "image",
+     "dcterms:title": "Triloculina subgranulata USNM CC 4598 syn top lft ap",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/337e63a49-2aae-4493-81d5-bd779ccfc4bd",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m3ae2fd11d-94e4-43d6-9e54-eeb5be928f3a",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Triloculina subgranulata USNM CC 4598 syntype top left specimen aperture",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10785185&h=1919",
+     "exif:PixelYDimension": "1919",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Triloculina subgranulata",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 1919,
+     "uuid": "d5646167-6ae1-411b-9c68-9acf0fbb4ca1",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 2560,
+     "records": [
+      "b587fbcb-7c55-4248-b8dd-2dbe54c9675e"
+     ],
+     "etag": "82c4f6f680b6abf4dfcb9774ac914dab6608d57d",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "1919",
+      "coreid": "http://n2t.net/ark:/65665/337e63a49-2aae-4493-81d5-bd779ccfc4bd",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m3ae2fd11d-94e4-43d6-9e54-eeb5be928f3a",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3ae2fd11d-94e4-43d6-9e54-eeb5be928f3a"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Triloculina subgranulata USNM CC 4598 syntype top left specimen aperture",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Loren Petruny",
+      "dcterms:title": "Triloculina subgranulata USNM CC 4598 syn top lft ap",
+      "exif:PixelXDimension": "2560",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "b587fbcb-7c55-4248-b8dd-2dbe54c9675e"
+       ]
+      },
+      "idigbio:etag": "82c4f6f680b6abf4dfcb9774ac914dab6608d57d",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10785185&h=1919",
+      "dwc:scientificName": "Triloculina subgranulata",
+      "idigbio:uuid": "d5646167-6ae1-411b-9c68-9acf0fbb4ca1",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m3ae2fd11d-94e4-43d6-9e54-eeb5be928f3a"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10785185&h=1919"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:00-05:00",
+   "etiqueta": "d",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Pseudotriloculina",
+   "nombre_buscado": "Pseudotriloculina",
+   "especie": "",
+   "fuente": "iDigBio",
+   "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10785187&h=1918",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/1510d398-97a0-43c7-8d18-b348768d17d2",
+   "titulo": "Triloculina subgranulata USNM CC 4598 syn top",
+   "autor": "Loren Petruny",
+   "descripcion": "Triloculina subgranulata USNM CC 4598 syntype top two specimens",
+   "lic_texto": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "ancho": 1918,
+   "alto": 2555,
+   "anio_obra": "",
+   "_crudo": {
+    "uuid": "1510d398-97a0-43c7-8d18-b348768d17d2",
+    "type": "mediarecords",
+    "etag": "cd7a37648718901d24c73d0258391417b5419849",
+    "data": {
+     "dc:source": "Specimen from Department of Pale",
+     "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+     "exif:PixelXDimension": "2555",
+     "dc:creator": "Loren Petruny",
+     "dc:type": "image",
+     "dcterms:title": "Triloculina subgranulata USNM CC 4598 syn top",
+     "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+     "dc:format": "image/jpeg",
+     "coreid": "http://n2t.net/ark:/65665/337e63a49-2aae-4493-81d5-bd779ccfc4bd",
+     "dcterms:identifier": "http://n2t.net/ark:/65665/m34be8ac48-43ee-4016-9d26-458ac91e8564",
+     "ac:subjectCategoryVocabulary": "Specimen/Object",
+     "dcterms:rights": "CC0",
+     "dcterms:description": "Triloculina subgranulata USNM CC 4598 syntype top two specimens",
+     "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10785187&h=1918",
+     "exif:PixelYDimension": "1918",
+     "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+     "dwc:scientificName": "Triloculina subgranulata",
+     "dc:rights": "CC0"
+    },
+    "indexTerms": {
+     "licenselogourl": "http://i.creativecommons.org/p/zero/1.0/88x31.png",
+     "xpixels": 1918,
+     "uuid": "1510d398-97a0-43c7-8d18-b348768d17d2",
+     "format": "image/jpeg",
+     "recordset": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+     "dqs": 0.8181818181818182,
+     "rights": "CC0",
+     "mediatype": "images",
+     "hasSpecimen": true,
+     "ypixels": 2555,
+     "records": [
+      "b587fbcb-7c55-4248-b8dd-2dbe54c9675e"
+     ],
+     "etag": "cd7a37648718901d24c73d0258391417b5419849",
+     "indexData": {
+      "xmpRights:WebStatement": "https://naturalhistory.si.edu/research/nmnh-collections/museum-collections-policies",
+      "idigbio:parent": "6c6f34ed-58a4-4ba2-b9c7-34524f79a349",
+      "dc:type": "image",
+      "ac:licenseLogoURL": "https://www.si.edu/sites/default/files/icons/cc0.svg",
+      "xmpRights:UsageTerms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "exif:PixelYDimension": "1918",
+      "coreid": "http://n2t.net/ark:/65665/337e63a49-2aae-4493-81d5-bd779ccfc4bd",
+      "dcterms:identifier": "http://n2t.net/ark:/65665/m34be8ac48-43ee-4016-9d26-458ac91e8564",
+      "ac:subjectCategoryVocabulary": "Specimen/Object",
+      "idigbio:recordIds": [
+       "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m34be8ac48-43ee-4016-9d26-458ac91e8564"
+      ],
+      "idigbio:dateModified": "2025-10-29T16:50:35.155237",
+      "dcterms:description": "Triloculina subgranulata USNM CC 4598 syntype top two specimens",
+      "ac:providerLiteral": "Smithsonian Institution, NMNH, Paleobiology",
+      "dc:source": "Specimen from Department of Pale",
+      "dc:creator": "Loren Petruny",
+      "dcterms:title": "Triloculina subgranulata USNM CC 4598 syn top",
+      "exif:PixelXDimension": "2555",
+      "dc:format": "image/jpeg",
+      "idigbio:siblings": {
+       "record": [
+        "b587fbcb-7c55-4248-b8dd-2dbe54c9675e"
+       ]
+      },
+      "idigbio:etag": "cd7a37648718901d24c73d0258391417b5419849",
+      "dcterms:rights": "CC0",
+      "ac:accessURI": "https://collections.nmnh.si.edu/media/?i=10785187&h=1918",
+      "dwc:scientificName": "Triloculina subgranulata",
+      "idigbio:uuid": "1510d398-97a0-43c7-8d18-b348768d17d2",
+      "dc:rights": "CC0"
+     },
+     "webstatement": "http://creativecommons.org/publicdomain/zero/1.0/",
+     "recordids": [
+      "6c6f34ed-58a4-4ba2-b9c7-34524f79a349\\media\\http://n2t.net/ark:/65665/m34be8ac48-43ee-4016-9d26-458ac91e8564"
+     ],
+     "type": "image",
+     "datemodified": "2025-10-29T16:50:35.155237+00:00",
+     "accessuri": "https://collections.nmnh.si.edu/media/?i=10785187&h=1918"
+    }
+   },
+   "lic_id": "CC0 1.0",
+   "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 1,
+   "requiere_atribucion": "No",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 2,
+   "tipo_imagen": "fotografía de espécimen (técnica no declarada)",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:00-05:00",
+   "etiqueta": "e",
+   "rol": "alternativa"
+  }
+ ],
+ "nota_paneles": "cada panel es una imagen distinta con su propia licencia y su propia respuesta cruda en _crudo; los de rol «alternativa» son opciones para elegir, no partes de una misma figura"
+}

@@ -1,0 +1,255 @@
+{
+ "_nota": "Plan de corrección de vistas. Lo aplica el PASO 21 sobre elegidos.json.",
+ "_fecha": "2026-08-11T17:24:32-05:00",
+ "plan": {
+  "Veleroninoides": {
+   "accion": "sin_remedio",
+   "clase": "planiespiral",
+   "vistas_requeridas": 2,
+   "sustituye_a": "https://collections.nmnh.si.edu/media/?i=13064140&h=2000",
+   "paneles": [],
+   "motivo": "no hay material libre para reunir 2 vistas: 0 alternativas revisadas"
+  },
+  "Ammobaculites": {
+   "accion": "sustituir",
+   "clase": "planiespiral",
+   "vistas_requeridas": 2,
+   "sustituye_a": "https://collections.nmnh.si.edu/media/?i=10011006&h=2000",
+   "paneles": [
+    {
+     "etiqueta": "a",
+     "url_imagen": "https://zenodo.org/api/records/10961662/files/figure.png/content",
+     "url_pagina": "https://zenodo.org/records/10961662",
+     "fuente": "Zenodo",
+     "institucion": "Zenodo",
+     "especie": "Ammobaculites agglutinans",
+     "titulo": "FIGURE 3. 1 in Taxonomic notes on Recent Foraminifera from the Continental Shelf-Slope Region of Southwestern Bay of Bengal, East Coast of India",
+     "autor": "Symphonia, Tabita K., Senthil, Nathan D.",
+     "lic_id": "CC BY 4.0",
+     "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+     "nivel": 2,
+     "requiere_atribucion": "Si",
+     "paneles_detectados": 1
+    }
+   ],
+   "prueba_vistas": "pie de figura",
+   "motivo": "la ficha nombra 3 vistas: apertural, dorsal, lateral"
+  },
+  "Paratrochammina": {
+   "accion": "sin_remedio",
+   "clase": "trocoespiral",
+   "vistas_requeridas": 3,
+   "sustituye_a": "https://collections.nmnh.si.edu/media/?i=10717698&h=1902",
+   "paneles": [],
+   "motivo": "no hay material libre para reunir 3 vistas: 1 alternativas revisadas"
+  },
+  "Rotaliammina": {
+   "accion": "sin_remedio",
+   "clase": "trocoespiral",
+   "vistas_requeridas": 3,
+   "sustituye_a": "https://collections.nmnh.si.edu/media/?i=10940432&h=1854",
+   "paneles": [],
+   "motivo": "no hay material libre para reunir 3 vistas: 1 alternativas revisadas"
+  },
+  "Siphotrochammina": {
+   "accion": "sin_remedio",
+   "clase": "trocoespiral",
+   "vistas_requeridas": 3,
+   "sustituye_a": "https://collections.nmnh.si.edu/media/?i=10811570&h=2000",
+   "paneles": [],
+   "motivo": "no hay material libre para reunir 3 vistas: 1 alternativas revisadas"
+  },
+  "Ammomassilina": {
+   "accion": "sin_remedio",
+   "clase": "planiespiral",
+   "vistas_requeridas": 2,
+   "sustituye_a": "https://collections.nmnh.si.edu/media/?i=10670628&h=1920",
+   "paneles": [],
+   "motivo": "no hay material libre para reunir 2 vistas: 1 alternativas revisadas"
+  },
+  "Cribropyrgo": {
+   "accion": "sin_remedio",
+   "clase": "miliolino",
+   "vistas_requeridas": 3,
+   "sustituye_a": "https://collections.nmnh.si.edu/media/?i=10829907&h=2000",
+   "paneles": [],
+   "motivo": "no hay material libre para reunir 3 vistas: 0 alternativas revisadas"
+  },
+  "Cruciloculina": {
+   "accion": "sin_remedio",
+   "clase": "miliolino",
+   "vistas_requeridas": 3,
+   "sustituye_a": "https://collections.nmnh.si.edu/media/?i=10866073&h=2000",
+   "paneles": [],
+   "motivo": "no hay material libre para reunir 3 vistas: 0 alternativas revisadas"
+  },
+  "Quinqueloculina": {
+   "accion": "componer",
+   "clase": "miliolino",
+   "vistas_requeridas": 3,
+   "vistas_reunidas": 3,
+   "sustituye_a": "https://collections.nmnh.si.edu/media/?i=10944530&h=2000",
+   "paneles": [
+    {
+     "etiqueta": "a",
+     "url_imagen": "https://collections.nmnh.si.edu/media/?i=10944530&h=2000",
+     "url_pagina": "https://portal.idigbio.org/portal/mediarecords/7a1248a0-397a-4a31-b49c-053bb340b840",
+     "fuente": "iDigBio",
+     "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+     "especie": "Quinqueloculina danvillensis",
+     "titulo": "Quinqueloculina danvillensis USNM CC 18922 paratypes",
+     "autor": "Loren Petruny",
+     "lic_id": "CC0 1.0",
+     "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "nivel": 2,
+     "requiere_atribucion": "No",
+     "paneles_detectados": 1
+    },
+    {
+     "etiqueta": "b",
+     "url_imagen": "https://collections.nmnh.si.edu/media/?i=11015110&h=2000",
+     "url_pagina": "https://portal.idigbio.org/portal/mediarecords/30737e5e-3380-4496-bc6e-305d763a9dd0",
+     "fuente": "iDigBio",
+     "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+     "especie": "Quinqueloculina parkeri",
+     "titulo": "Quinqueloculina parkeri var. bowdenensis USNM MO 328200 holotype",
+     "autor": "Jennifer Jett",
+     "lic_id": "CC0 1.0",
+     "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "nivel": 2,
+     "requiere_atribucion": "No",
+     "paneles_detectados": 1
+    },
+    {
+     "etiqueta": "c",
+     "url_imagen": "https://collections.nmnh.si.edu/media/?i=11024801&h=1821",
+     "url_pagina": "https://portal.idigbio.org/portal/mediarecords/baa1d669-0906-42c4-9844-09c9a8641d37",
+     "fuente": "iDigBio",
+     "institucion": "Smithsonian Institution, NMNH, Paleobiology",
+     "especie": "Quinqueloculina albatrossi",
+     "titulo": "Quinqueloculina albatrossi USNM PP13877 holotype ap",
+     "autor": "Jennifer Jett",
+     "lic_id": "CC0 1.0",
+     "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "nivel": 2,
+     "requiere_atribucion": "No",
+     "paneles_detectados": 1
+    }
+   ],
+   "especies_mezcladas": true,
+   "motivo": "ninguna imagen sola reúne 3 vistas; se compone con 3 imágenes (3 paneles)"
+  },
+  "Rectomassilina": {
+   "accion": "sin_remedio",
+   "clase": "miliolino",
+   "vistas_requeridas": 3,
+   "sustituye_a": "https://collections.nmnh.si.edu/media/?i=10962953&h=2000",
+   "paneles": [],
+   "motivo": "no hay material libre para reunir 3 vistas: 0 alternativas revisadas"
+  },
+  "Tubinella": {
+   "accion": "sin_remedio",
+   "clase": "miliolino",
+   "vistas_requeridas": 3,
+   "sustituye_a": "https://collections.nmnh.si.edu/media/?i=10700867&h=2000",
+   "paneles": [],
+   "motivo": "no hay material libre para reunir 3 vistas: 1 alternativas revisadas"
+  },
+  "Vertebrasigmoilina": {
+   "accion": "sin_remedio",
+   "clase": "miliolino",
+   "vistas_requeridas": 3,
+   "sustituye_a": "https://collections.nmnh.si.edu/media/?i=10698097&h=1848",
+   "paneles": [],
+   "motivo": "no hay material libre para reunir 3 vistas: 0 alternativas revisadas"
+  },
+  "Parasorites": {
+   "accion": "sin_remedio",
+   "clase": "planiespiral",
+   "vistas_requeridas": 2,
+   "sustituye_a": "https://collections.nmnh.si.edu/media/?i=12773929&h=1824",
+   "paneles": [],
+   "motivo": "no hay material libre para reunir 2 vistas: 0 alternativas revisadas"
+  },
+  "Enantiodentalina": {
+   "accion": "aceptar_una_vista",
+   "clase": "rectilineo",
+   "vistas_requeridas": 2,
+   "sustituye_a": "https://collections.nmnh.si.edu/media/?i=10924662&h=2000",
+   "paneles": [],
+   "motivo": "no hay ninguna imagen libre con 2 vistas (0 alternativas revisadas); en una forma rectilínea la abertura terminal se aprecia en la vista lateral, así que se conserva y se declara"
+  },
+  "Palliolatella": {
+   "accion": "aceptar_una_vista",
+   "clase": "rectilineo",
+   "vistas_requeridas": 2,
+   "sustituye_a": "https://collections.nmnh.si.edu/media/?i=12778874&h=1689",
+   "paneles": [],
+   "motivo": "no hay ninguna imagen libre con 2 vistas (6 alternativas revisadas); en una forma rectilínea la abertura terminal se aprecia en la vista lateral, así que se conserva y se declara"
+  },
+  "Saintclairoides": {
+   "accion": "sin_remedio",
+   "clase": "trocoespiral",
+   "vistas_requeridas": 3,
+   "sustituye_a": "https://collections.nmnh.si.edu/media/?i=10858897&h=2000",
+   "paneles": [],
+   "motivo": "no hay material libre para reunir 3 vistas: 0 alternativas revisadas"
+  },
+  "Tosaia": {
+   "accion": "sin_remedio",
+   "clase": "trocoespiral",
+   "vistas_requeridas": 3,
+   "sustituye_a": "https://collections.nmnh.si.edu/media/?i=10737521&h=1797",
+   "paneles": [],
+   "motivo": "no hay material libre para reunir 3 vistas: 1 alternativas revisadas"
+  },
+  "Rotorbis": {
+   "accion": "sin_remedio",
+   "clase": "trocoespiral",
+   "vistas_requeridas": 3,
+   "sustituye_a": "https://collections.nmnh.si.edu/media/?i=10918074&h=2000",
+   "paneles": [],
+   "motivo": "no hay material libre para reunir 3 vistas: 1 alternativas revisadas"
+  },
+  "Lobatula": {
+   "accion": "sin_remedio",
+   "clase": "trocoespiral",
+   "vistas_requeridas": 3,
+   "sustituye_a": "https://collections.nmnh.si.edu/media/?i=10710677&h=1875",
+   "paneles": [],
+   "motivo": "no hay material libre para reunir 3 vistas: 2 alternativas revisadas"
+  },
+  "Pulleniatina": {
+   "accion": "sin_remedio",
+   "clase": "trocoespiral",
+   "vistas_requeridas": 3,
+   "sustituye_a": "https://collections.nmnh.si.edu/media/?i=12455133&h=1702",
+   "paneles": [],
+   "motivo": "no hay material libre para reunir 3 vistas: 14 alternativas revisadas"
+  },
+  "Plotnikovina": {
+   "accion": "aceptar_una_vista",
+   "clase": "rectilineo",
+   "vistas_requeridas": 2,
+   "sustituye_a": "https://collections.nmnh.si.edu/media/?i=12675105&h=2000",
+   "paneles": [],
+   "motivo": "no hay ninguna imagen libre con 2 vistas (0 alternativas revisadas); en una forma rectilínea la abertura terminal se aprecia en la vista lateral, así que se conserva y se declara"
+  },
+  "Poritextularia": {
+   "accion": "aceptar_una_vista",
+   "clase": "rectilineo",
+   "vistas_requeridas": 2,
+   "sustituye_a": "https://collections.nmnh.si.edu/media/?i=12635488&h=1971",
+   "paneles": [],
+   "motivo": "no hay ninguna imagen libre con 2 vistas (0 alternativas revisadas); en una forma rectilínea la abertura terminal se aprecia en la vista lateral, así que se conserva y se declara"
+  },
+  "Neolenticulina": {
+   "accion": "aceptar_una_vista",
+   "clase": "rectilineo",
+   "vistas_requeridas": 2,
+   "sustituye_a": "https://collections.nmnh.si.edu/media/?i=10840766&h=1941",
+   "paneles": [],
+   "motivo": "no hay ninguna imagen libre con 2 vistas (2 alternativas revisadas); en una forma rectilínea la abertura terminal se aprecia en la vista lateral, así que se conserva y se declara"
+  }
+ }
+}

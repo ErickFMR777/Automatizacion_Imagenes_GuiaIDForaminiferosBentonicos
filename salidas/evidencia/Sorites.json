@@ -1,0 +1,754 @@
+{
+ "genero": "Sorites",
+ "fecha_verificacion": "2026-08-12T14:57:18-05:00",
+ "elegido": {
+  "genero": "Sorites",
+  "nombre_buscado": "Sorites",
+  "especie": "Sorites orbiculus",
+  "fuente": "Zenodo",
+  "institucion": "Zenodo",
+  "url_imagen": "https://zenodo.org/api/records/13164337/files/figure.png/content",
+  "url_pagina": "https://zenodo.org/records/13164337",
+  "titulo": "Plate 2 in A new record of larger benthic foraminifera from Jeju Island (South Korea)",
+  "autor": "Lee, Somin, Lee, Fabrizio Frontalini and Wonchoel",
+  "descripcion": "Plate 2. Scanning electron microscope images of the newly recorded LBF, Sorites orbiculus (Forsskål in Niebuhr, 1775). A. peripheral, apertural view; B-I. close-up of apertures. Scales = 100 μm.",
+  "lic_texto": "cc-by-4.0",
+  "ancho": "",
+  "alto": "",
+  "anio_obra": "2024",
+  "_crudo": {
+   "id": 13164337,
+   "license": {
+    "id": "cc-by-4.0"
+   },
+   "title": "Plate 2 in A new record of larger benthic foraminifera from Jeju Island (South Korea)",
+   "creators": [
+    {
+     "name": "Lee, Somin",
+     "affiliation": "Department of Life Science, College of Natural Sciences, Hanyang University, 04763 Seoul, Republic of Korea"
+    },
+    {
+     "name": "Lee, Fabrizio Frontalini and Wonchoel",
+     "affiliation": null
+    }
+   ],
+   "file": "figure.png"
+  },
+  "lic_id": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+  "lic_estado": "libre",
+  "lic_nivel": 2,
+  "requiere_atribucion": "Si",
+  "share_alike": false,
+  "lic_motivo": "",
+  "nivel": 1,
+  "tipo_imagen": "MEB / SEM",
+  "terceros": "limpio",
+  "terceros_frase": "",
+  "procedencia": "limpio",
+  "procedencia_motivo": "",
+  "estado_final": "aceptada",
+  "motivo": "",
+  "notas": "",
+  "fecha_verificacion": "2026-07-29T00:12:10-05:00",
+  "snapshot": "http://web.archive.org/web/20250819065740/https://zenodo.org/records/13164337",
+  "snapshot_nota": "instantánea previa de 20250819065740",
+  "url_licencia_api": "https://zenodo.org/api/records/13164337",
+  "vistas_requeridas": 2,
+  "vistas_clase": "planiespiral",
+  "vistas_paneles": "1",
+  "vistas_estado": "revisar",
+  "nota_vistas": "vistas por confirmar a ojo: lámina en mosaico: los paneles se tocan y no se pueden contar; vale solo si el recorte conserva el grupo de vistas del taxón",
+  "especie_vigente": "Sorites orbiculus (Forsskål in Niebuhr, 1775)",
+  "especie_etiqueta": "Sorites orbiculus (Forsskål in Niebuhr, 1775)",
+  "especie_autor": "(Forsskål in Niebuhr, 1775)",
+  "especie_estado": "aceptado",
+  "especie_nota": "",
+  "paneles": [
+   {
+    "genero": "Sorites",
+    "nombre_buscado": "Sorites",
+    "especie": "Sorites orbiculus",
+    "fuente": "Zenodo",
+    "institucion": "Zenodo",
+    "url_imagen": "https://zenodo.org/api/records/13164337/files/figure.png/content",
+    "url_pagina": "https://zenodo.org/records/13164337",
+    "titulo": "Plate 2 in A new record of larger benthic foraminifera from Jeju Island (South Korea)",
+    "autor": "Lee, Somin, Lee, Fabrizio Frontalini and Wonchoel",
+    "descripcion": "Plate 2. Scanning electron microscope images of the newly recorded LBF, Sorites orbiculus (Forsskål in Niebuhr, 1775). A. peripheral, apertural view; B-I. close-up of apertures. Scales = 100 μm.",
+    "lic_texto": "cc-by-4.0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "2024",
+    "_crudo": {
+     "id": 13164337,
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "title": "Plate 2 in A new record of larger benthic foraminifera from Jeju Island (South Korea)",
+     "creators": [
+      {
+       "name": "Lee, Somin",
+       "affiliation": "Department of Life Science, College of Natural Sciences, Hanyang University, 04763 Seoul, Republic of Korea"
+      },
+      {
+       "name": "Lee, Fabrizio Frontalini and Wonchoel",
+       "affiliation": null
+      }
+     ],
+     "file": "figure.png"
+    },
+    "lic_id": "CC BY 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 2,
+    "requiere_atribucion": "Si",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 1,
+    "tipo_imagen": "MEB / SEM",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:10-05:00",
+    "snapshot": "http://web.archive.org/web/20250819065740/https://zenodo.org/records/13164337",
+    "snapshot_nota": "instantánea previa de 20250819065740",
+    "url_licencia_api": "https://zenodo.org/api/records/13164337",
+    "especie_vigente": "Sorites orbiculus (Forsskål in Niebuhr, 1775)",
+    "especie_etiqueta": "Sorites orbiculus (Forsskål in Niebuhr, 1775)",
+    "especie_autor": "(Forsskål in Niebuhr, 1775)",
+    "especie_estado": "aceptado",
+    "especie_nota": "",
+    "etiqueta": "a",
+    "rol": "principal"
+   },
+   {
+    "genero": "Sorites",
+    "nombre_buscado": "Sorites",
+    "especie": "Sorites orbiculus",
+    "fuente": "Zenodo",
+    "institucion": "Zenodo",
+    "url_imagen": "https://zenodo.org/api/records/13164339/files/figure.png/content",
+    "url_pagina": "https://zenodo.org/records/13164339",
+    "titulo": "Plate 3 in A new record of larger benthic foraminifera from Jeju Island (South Korea)",
+    "autor": "Lee, Somin, Lee, Fabrizio Frontalini and Wonchoel",
+    "descripcion": "Plate 3. Scanning electron microscope images of the newly recorded LBF, Sorites orbiculus (Forsskål in Niebuhr, 1775). A. peripheral, apertural view; B-I. close-up of apertures. The '8' shaped aperture is indicated with * symbol. Scales = 100 μm.",
+    "lic_texto": "cc-by-4.0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "2024",
+    "_crudo": {
+     "id": 13164339,
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "title": "Plate 3 in A new record of larger benthic foraminifera from Jeju Island (South Korea)",
+     "creators": [
+      {
+       "name": "Lee, Somin",
+       "affiliation": "Department of Life Science, College of Natural Sciences, Hanyang University, 04763 Seoul, Republic of Korea"
+      },
+      {
+       "name": "Lee, Fabrizio Frontalini and Wonchoel",
+       "affiliation": null
+      }
+     ],
+     "file": "figure.png"
+    },
+    "lic_id": "CC BY 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 2,
+    "requiere_atribucion": "Si",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 1,
+    "tipo_imagen": "MEB / SEM",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:10-05:00",
+    "etiqueta": "b",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Sorites",
+    "nombre_buscado": "Sorites",
+    "especie": "Sorites orbiculus",
+    "fuente": "Zenodo",
+    "institucion": "Zenodo",
+    "url_imagen": "https://zenodo.org/api/records/13164335/files/figure.png/content",
+    "url_pagina": "https://zenodo.org/records/13164335",
+    "titulo": "Plate 1 in A new record of larger benthic foraminifera from Jeju Island (South Korea)",
+    "autor": "Lee, Somin, Lee, Fabrizio Frontalini and Wonchoel",
+    "descripcion": "Plate 1. Scanning electron microscope (SEM) images and photomicrographs of Sorites orbiculus (Forsskål in Niebuhr, 1775). A-C. SEM image; A. peripheral, apertural view; B, C. lateral view. Scales= 100 μm. D, E. photomicrographs of the lateral view. Scales = 100 μm.",
+    "lic_texto": "cc-by-4.0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "2024",
+    "_crudo": {
+     "id": 13164335,
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "title": "Plate 1 in A new record of larger benthic foraminifera from Jeju Island (South Korea)",
+     "creators": [
+      {
+       "name": "Lee, Somin",
+       "affiliation": "Department of Life Science, College of Natural Sciences, Hanyang University, 04763 Seoul, Republic of Korea"
+      },
+      {
+       "name": "Lee, Fabrizio Frontalini and Wonchoel",
+       "affiliation": null
+      }
+     ],
+     "file": "figure.png"
+    },
+    "lic_id": "CC BY 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 2,
+    "requiere_atribucion": "Si",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 1,
+    "tipo_imagen": "MEB / SEM",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:10-05:00",
+    "etiqueta": "c",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Sorites",
+    "nombre_buscado": "Sorites",
+    "especie": "Sorites orbiculus",
+    "fuente": "Zenodo",
+    "institucion": "Zenodo",
+    "url_imagen": "https://zenodo.org/api/records/13164343/files/figure.png/content",
+    "url_pagina": "https://zenodo.org/records/13164343",
+    "titulo": "Plate 5 in A new record of larger benthic foraminifera from Jeju Island (South Korea)",
+    "autor": "Lee, Somin, Lee, Fabrizio Frontalini and Wonchoel",
+    "descripcion": "Plate 5. Scanning electron microscope images of Sorites orbiculus (Forsskål in Niebuhr, 1775). A. peripheral, apertural view; B-G. closeup of apertural side. Scales = 100 μm; H-M. close-up of broken part, some diatoms (white arrowhead) are on the inner surface of chamberlet. Scales = 10 μm.",
+    "lic_texto": "cc-by-4.0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "2024",
+    "_crudo": {
+     "id": 13164343,
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "title": "Plate 5 in A new record of larger benthic foraminifera from Jeju Island (South Korea)",
+     "creators": [
+      {
+       "name": "Lee, Somin",
+       "affiliation": "Department of Life Science, College of Natural Sciences, Hanyang University, 04763 Seoul, Republic of Korea"
+      },
+      {
+       "name": "Lee, Fabrizio Frontalini and Wonchoel",
+       "affiliation": null
+      }
+     ],
+     "file": "figure.png"
+    },
+    "lic_id": "CC BY 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 2,
+    "requiere_atribucion": "Si",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 1,
+    "tipo_imagen": "MEB / SEM",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:10-05:00",
+    "etiqueta": "d",
+    "rol": "alternativa"
+   },
+   {
+    "genero": "Sorites",
+    "nombre_buscado": "Sorites",
+    "especie": "Sorites orbiculus",
+    "fuente": "Zenodo",
+    "institucion": "Zenodo",
+    "url_imagen": "https://zenodo.org/api/records/13164341/files/figure.png/content",
+    "url_pagina": "https://zenodo.org/records/13164341",
+    "titulo": "Plate 4 in A new record of larger benthic foraminifera from Jeju Island (South Korea)",
+    "autor": "Lee, Somin, Lee, Fabrizio Frontalini and Wonchoel",
+    "descripcion": "Plate 4. Scanning electron microscope images of Sorites orbiculus (Forsskål in Niebuhr, 1775). A. peripheral, apertural view; B-H. closeup of apertural side. The symbol * is indicating the '8' shaped aperture. Scales: 100 μm; I-K. close-up of broken part, some diatoms (white arrowhead) are on the inner surface of chamberlet. Scales = 10 μm.",
+    "lic_texto": "cc-by-4.0",
+    "ancho": "",
+    "alto": "",
+    "anio_obra": "2024",
+    "_crudo": {
+     "id": 13164341,
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "title": "Plate 4 in A new record of larger benthic foraminifera from Jeju Island (South Korea)",
+     "creators": [
+      {
+       "name": "Lee, Somin",
+       "affiliation": "Department of Life Science, College of Natural Sciences, Hanyang University, 04763 Seoul, Republic of Korea"
+      },
+      {
+       "name": "Lee, Fabrizio Frontalini and Wonchoel",
+       "affiliation": null
+      }
+     ],
+     "file": "figure.png"
+    },
+    "lic_id": "CC BY 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+    "lic_estado": "libre",
+    "lic_nivel": 2,
+    "requiere_atribucion": "Si",
+    "share_alike": false,
+    "lic_motivo": "",
+    "nivel": 1,
+    "tipo_imagen": "MEB / SEM",
+    "terceros": "limpio",
+    "terceros_frase": "",
+    "procedencia": "limpio",
+    "procedencia_motivo": "",
+    "estado_final": "aceptada",
+    "motivo": "",
+    "notas": "",
+    "fecha_verificacion": "2026-07-29T00:12:10-05:00",
+    "etiqueta": "e",
+    "rol": "alternativa"
+   }
+  ],
+  "nota_alternativas": "4 imagen(es) alternativa(s) del mismo género, verificadas con los mismos criterios, para elegir la mejor al ilustrar: b) Sorites orbiculus [Zenodo, CC BY 4.0]; c) Sorites orbiculus [Zenodo, CC BY 4.0]; d) Sorites orbiculus [Zenodo, CC BY 4.0]; e) Sorites orbiculus [Zenodo, CC BY 4.0]. Se publica UNA; la elegida es la que hay que acreditar"
+ },
+ "alternativas_consideradas": [
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Sorites",
+   "especie": "Sorites orbiculus",
+   "url_imagen": "https://zenodo.org/api/records/13164337/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13164337",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Sorites",
+   "especie": "Sorites orbiculus",
+   "url_imagen": "https://zenodo.org/api/records/13164339/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13164339",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Sorites",
+   "especie": "Sorites orbiculus",
+   "url_imagen": "https://zenodo.org/api/records/13164335/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13164335",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Sorites",
+   "especie": "Sorites orbiculus",
+   "url_imagen": "https://zenodo.org/api/records/13164343/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13164343",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "Zenodo",
+   "nombre_buscado": "Sorites",
+   "especie": "Sorites orbiculus",
+   "url_imagen": "https://zenodo.org/api/records/13164341/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13164341",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 1,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Sorites",
+   "especie": "Sorites marginalis",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10498174&h=1920",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/3b786746-247d-4de0-972f-213686b0dae4",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Sorites",
+   "especie": "Sorites marginalis",
+   "url_imagen": "https://collections.nmnh.si.edu/media/?i=10498176&h=1920",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/a57b54da-35a0-49e2-94f1-9277e5fe1d8a",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Sorites",
+   "especie": "Sorites marginalis",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-SoritesmarginalisUSNMPAL330068.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/3c0001d5c-5895-47fb-9d06-072c544c561a",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Smithsonian Open Access",
+   "nombre_buscado": "Sorites",
+   "especie": "Sorites marginalis",
+   "url_imagen": "https://ids.si.edu/ids/download?id=NMNH-SoritesmarginalisUSNMPAL388001.tif",
+   "url_pagina": "http://n2t.net/ark:/65665/39c054fee-4570-47f7-b709-054c6a59ecc4",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "iDigBio",
+   "nombre_buscado": "Sorites",
+   "especie": "Sorites",
+   "url_imagen": "https://images.collections.yale.edu/iiif/2/ypm:3ed44000-4878-4cfa-8adb-d01e75feb8d7/full/full/0/default.jpg",
+   "url_pagina": "https://portal.idigbio.org/portal/mediarecords/34d089d6-8295-4991-af62-501e6a60f7e0",
+   "lic_id": "CC0 1.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Europe PMC (PMC OA)",
+   "nombre_buscado": "Sorites",
+   "especie": "Sorites variabilis",
+   "url_imagen": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/80c8/11833106/4cb1100d5339/41598_2025_90047_Fig3_HTML.jpg",
+   "url_pagina": "https://europepmc.org/article/PMC/PMC11833106",
+   "lic_id": "CC BY 4.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  },
+  {
+   "fuente": "Wikimedia Commons",
+   "nombre_buscado": "Sorites",
+   "especie": "Sorites",
+   "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/9/93/00029_10_mm_foraminifera.jpg",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:00029_10_mm_foraminifera.jpg",
+   "lic_id": "CC BY-SA 3.0",
+   "estado_final": "aceptada",
+   "nivel": 2,
+   "motivo": ""
+  }
+ ],
+ "paneles": [
+  {
+   "genero": "Sorites",
+   "nombre_buscado": "Sorites",
+   "especie": "Sorites orbiculus",
+   "fuente": "Zenodo",
+   "institucion": "Zenodo",
+   "url_imagen": "https://zenodo.org/api/records/13164337/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13164337",
+   "titulo": "Plate 2 in A new record of larger benthic foraminifera from Jeju Island (South Korea)",
+   "autor": "Lee, Somin, Lee, Fabrizio Frontalini and Wonchoel",
+   "descripcion": "Plate 2. Scanning electron microscope images of the newly recorded LBF, Sorites orbiculus (Forsskål in Niebuhr, 1775). A. peripheral, apertural view; B-I. close-up of apertures. Scales = 100 μm.",
+   "lic_texto": "cc-by-4.0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "2024",
+   "_crudo": {
+    "id": 13164337,
+    "license": {
+     "id": "cc-by-4.0"
+    },
+    "title": "Plate 2 in A new record of larger benthic foraminifera from Jeju Island (South Korea)",
+    "creators": [
+     {
+      "name": "Lee, Somin",
+      "affiliation": "Department of Life Science, College of Natural Sciences, Hanyang University, 04763 Seoul, Republic of Korea"
+     },
+     {
+      "name": "Lee, Fabrizio Frontalini and Wonchoel",
+      "affiliation": null
+     }
+    ],
+    "file": "figure.png"
+   },
+   "lic_id": "CC BY 4.0",
+   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 2,
+   "requiere_atribucion": "Si",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 1,
+   "tipo_imagen": "MEB / SEM",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:10-05:00",
+   "snapshot": "http://web.archive.org/web/20250819065740/https://zenodo.org/records/13164337",
+   "snapshot_nota": "instantánea previa de 20250819065740",
+   "url_licencia_api": "https://zenodo.org/api/records/13164337",
+   "especie_vigente": "Sorites orbiculus (Forsskål in Niebuhr, 1775)",
+   "especie_etiqueta": "Sorites orbiculus (Forsskål in Niebuhr, 1775)",
+   "especie_autor": "(Forsskål in Niebuhr, 1775)",
+   "especie_estado": "aceptado",
+   "especie_nota": "",
+   "etiqueta": "a",
+   "rol": "principal"
+  },
+  {
+   "genero": "Sorites",
+   "nombre_buscado": "Sorites",
+   "especie": "Sorites orbiculus",
+   "fuente": "Zenodo",
+   "institucion": "Zenodo",
+   "url_imagen": "https://zenodo.org/api/records/13164339/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13164339",
+   "titulo": "Plate 3 in A new record of larger benthic foraminifera from Jeju Island (South Korea)",
+   "autor": "Lee, Somin, Lee, Fabrizio Frontalini and Wonchoel",
+   "descripcion": "Plate 3. Scanning electron microscope images of the newly recorded LBF, Sorites orbiculus (Forsskål in Niebuhr, 1775). A. peripheral, apertural view; B-I. close-up of apertures. The '8' shaped aperture is indicated with * symbol. Scales = 100 μm.",
+   "lic_texto": "cc-by-4.0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "2024",
+   "_crudo": {
+    "id": 13164339,
+    "license": {
+     "id": "cc-by-4.0"
+    },
+    "title": "Plate 3 in A new record of larger benthic foraminifera from Jeju Island (South Korea)",
+    "creators": [
+     {
+      "name": "Lee, Somin",
+      "affiliation": "Department of Life Science, College of Natural Sciences, Hanyang University, 04763 Seoul, Republic of Korea"
+     },
+     {
+      "name": "Lee, Fabrizio Frontalini and Wonchoel",
+      "affiliation": null
+     }
+    ],
+    "file": "figure.png"
+   },
+   "lic_id": "CC BY 4.0",
+   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 2,
+   "requiere_atribucion": "Si",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 1,
+   "tipo_imagen": "MEB / SEM",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:10-05:00",
+   "etiqueta": "b",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Sorites",
+   "nombre_buscado": "Sorites",
+   "especie": "Sorites orbiculus",
+   "fuente": "Zenodo",
+   "institucion": "Zenodo",
+   "url_imagen": "https://zenodo.org/api/records/13164335/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13164335",
+   "titulo": "Plate 1 in A new record of larger benthic foraminifera from Jeju Island (South Korea)",
+   "autor": "Lee, Somin, Lee, Fabrizio Frontalini and Wonchoel",
+   "descripcion": "Plate 1. Scanning electron microscope (SEM) images and photomicrographs of Sorites orbiculus (Forsskål in Niebuhr, 1775). A-C. SEM image; A. peripheral, apertural view; B, C. lateral view. Scales= 100 μm. D, E. photomicrographs of the lateral view. Scales = 100 μm.",
+   "lic_texto": "cc-by-4.0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "2024",
+   "_crudo": {
+    "id": 13164335,
+    "license": {
+     "id": "cc-by-4.0"
+    },
+    "title": "Plate 1 in A new record of larger benthic foraminifera from Jeju Island (South Korea)",
+    "creators": [
+     {
+      "name": "Lee, Somin",
+      "affiliation": "Department of Life Science, College of Natural Sciences, Hanyang University, 04763 Seoul, Republic of Korea"
+     },
+     {
+      "name": "Lee, Fabrizio Frontalini and Wonchoel",
+      "affiliation": null
+     }
+    ],
+    "file": "figure.png"
+   },
+   "lic_id": "CC BY 4.0",
+   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 2,
+   "requiere_atribucion": "Si",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 1,
+   "tipo_imagen": "MEB / SEM",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:10-05:00",
+   "etiqueta": "c",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Sorites",
+   "nombre_buscado": "Sorites",
+   "especie": "Sorites orbiculus",
+   "fuente": "Zenodo",
+   "institucion": "Zenodo",
+   "url_imagen": "https://zenodo.org/api/records/13164343/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13164343",
+   "titulo": "Plate 5 in A new record of larger benthic foraminifera from Jeju Island (South Korea)",
+   "autor": "Lee, Somin, Lee, Fabrizio Frontalini and Wonchoel",
+   "descripcion": "Plate 5. Scanning electron microscope images of Sorites orbiculus (Forsskål in Niebuhr, 1775). A. peripheral, apertural view; B-G. closeup of apertural side. Scales = 100 μm; H-M. close-up of broken part, some diatoms (white arrowhead) are on the inner surface of chamberlet. Scales = 10 μm.",
+   "lic_texto": "cc-by-4.0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "2024",
+   "_crudo": {
+    "id": 13164343,
+    "license": {
+     "id": "cc-by-4.0"
+    },
+    "title": "Plate 5 in A new record of larger benthic foraminifera from Jeju Island (South Korea)",
+    "creators": [
+     {
+      "name": "Lee, Somin",
+      "affiliation": "Department of Life Science, College of Natural Sciences, Hanyang University, 04763 Seoul, Republic of Korea"
+     },
+     {
+      "name": "Lee, Fabrizio Frontalini and Wonchoel",
+      "affiliation": null
+     }
+    ],
+    "file": "figure.png"
+   },
+   "lic_id": "CC BY 4.0",
+   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 2,
+   "requiere_atribucion": "Si",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 1,
+   "tipo_imagen": "MEB / SEM",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:10-05:00",
+   "etiqueta": "d",
+   "rol": "alternativa"
+  },
+  {
+   "genero": "Sorites",
+   "nombre_buscado": "Sorites",
+   "especie": "Sorites orbiculus",
+   "fuente": "Zenodo",
+   "institucion": "Zenodo",
+   "url_imagen": "https://zenodo.org/api/records/13164341/files/figure.png/content",
+   "url_pagina": "https://zenodo.org/records/13164341",
+   "titulo": "Plate 4 in A new record of larger benthic foraminifera from Jeju Island (South Korea)",
+   "autor": "Lee, Somin, Lee, Fabrizio Frontalini and Wonchoel",
+   "descripcion": "Plate 4. Scanning electron microscope images of Sorites orbiculus (Forsskål in Niebuhr, 1775). A. peripheral, apertural view; B-H. closeup of apertural side. The symbol * is indicating the '8' shaped aperture. Scales: 100 μm; I-K. close-up of broken part, some diatoms (white arrowhead) are on the inner surface of chamberlet. Scales = 10 μm.",
+   "lic_texto": "cc-by-4.0",
+   "ancho": "",
+   "alto": "",
+   "anio_obra": "2024",
+   "_crudo": {
+    "id": 13164341,
+    "license": {
+     "id": "cc-by-4.0"
+    },
+    "title": "Plate 4 in A new record of larger benthic foraminifera from Jeju Island (South Korea)",
+    "creators": [
+     {
+      "name": "Lee, Somin",
+      "affiliation": "Department of Life Science, College of Natural Sciences, Hanyang University, 04763 Seoul, Republic of Korea"
+     },
+     {
+      "name": "Lee, Fabrizio Frontalini and Wonchoel",
+      "affiliation": null
+     }
+    ],
+    "file": "figure.png"
+   },
+   "lic_id": "CC BY 4.0",
+   "lic_url": "https://creativecommons.org/licenses/by/4.0/",
+   "lic_estado": "libre",
+   "lic_nivel": 2,
+   "requiere_atribucion": "Si",
+   "share_alike": false,
+   "lic_motivo": "",
+   "nivel": 1,
+   "tipo_imagen": "MEB / SEM",
+   "terceros": "limpio",
+   "terceros_frase": "",
+   "procedencia": "limpio",
+   "procedencia_motivo": "",
+   "estado_final": "aceptada",
+   "motivo": "",
+   "notas": "",
+   "fecha_verificacion": "2026-07-29T00:12:10-05:00",
+   "etiqueta": "e",
+   "rol": "alternativa"
+  }
+ ],
+ "nota_paneles": "cada panel es una imagen distinta con su propia licencia y su propia respuesta cruda en _crudo; los de rol «alternativa» son opciones para elegir, no partes de una misma figura"
+}

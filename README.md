@@ -8,6 +8,14 @@ Excel entregable más un PDF que documenta el proceso.
 El resultado son **1.033 imágenes** verificadas para 271 géneros, con hasta
 cinco opciones por género para poder elegir la mejor al ilustrar.
 
+Lo que distingue a este trabajo no es la lista de enlaces, sino que **cada
+licencia queda probada**: se conserva la respuesta cruda de la API y el HTML
+íntegro de la página fuente, con su huella SHA-256 y su marca de tiempo, de
+modo que dentro de años se pueda demostrar qué decía esa página el día en que
+se descargó la imagen —aunque para entonces el enlace haya muerto. Son 321
+respuestas crudas y 1.100 capturas selladas. Ver
+[Que la licencia decía eso](#que-la-licencia-decía-eso-y-poder-demostrarlo-años-después).
+
 ## Qué hay aquí
 
 | Entregable | Contenido |
@@ -28,6 +36,62 @@ enlace, su página de licencia, su licencia y su texto de atribución: acreditar
 solo la principal dejaría las demás sin atribución, que es justo lo que CC BY
 prohíbe. Por eso las 1.033 imágenes tienen las cuatro cosas, y los 8.038
 enlaces del Excel son hipervínculos pulsables.
+
+## Que la licencia decía eso, y poder demostrarlo años después
+
+Una licencia no es un dato estable: un repositorio puede cambiarla, retirar la
+ficha o caerse. Decir «esta imagen era CC0» no vale nada si dentro de tres años
+el enlace está muerto. Por eso el proyecto no guarda solo el resultado, sino
+**la prueba de cómo estaban las cosas en el momento de mirarlas**.
+
+Cada imagen deja tres rastros, y cada uno demuestra algo distinto:
+
+| Rastro | Qué contiene | Qué demuestra |
+| --- | --- | --- |
+| `salidas/evidencia/{género}.json` | La **respuesta cruda de la API**, tal como la devolvió el servidor, con su marca ISO 8601 y huso horario | Qué declaraba la fuente sobre esa figura concreta |
+| `salidas/evidencia_paginas/{clave}.html.gz` | El **HTML íntegro** de la página fuente, comprimido | Lo que un editor habría visto al abrir el enlace ese día |
+| `salidas/evidencia_paginas/_indice.json` | Por cada captura: URL pedida, URL final tras redirecciones, código HTTP, tipo de contenido, tamaño, **SHA-256** y fecha | Que la captura **no se ha tocado** desde entonces |
+
+Son **321 respuestas crudas** y **1.100 capturas de página**, todas con su
+huella SHA-256. Las 1.033 imágenes llevan fecha de verificación; las consultas
+se hicieron entre el 29 de julio y el 11 de agosto de 2026.
+
+### Cómo lo comprueba cualquiera
+
+El hash es lo que convierte el archivo en prueba: si alguien edita una captura
+para que diga otra licencia, deja de cuadrar con el índice.
+
+```bash
+python paso10_interventoria.py    # reconstruye el entregable desde cero y
+                                  # verifica las 1.100 capturas contra su hash
+```
+
+`paso10` es deliberadamente **interventoría, no auditoría**: no comprueba el
+Excel contra las estructuras que lo generaron —eso heredaría sus errores—, sino
+que lo reconstruye desde fuentes ajenas al proceso, relee la licencia en la
+respuesta cruda, descarga la imagen y la comprueba por sus *magic bytes*, y abre
+la página capturada.
+
+### Tres niveles, y hasta dónde llega cada uno
+
+Conviene ser exacto sobre lo que prueba cada cosa:
+
+1. **Integridad de cada captura** — el SHA-256 del índice detecta cualquier
+   alteración posterior del HTML guardado.
+2. **Sellado del conjunto** — el commit de Git cubre los 1.850 ficheros con un
+   hash del árbol completo: cambiar un solo byte de una captura cambia el hash
+   del commit. La fecha del *push* la registra GitHub, que es un tercero.
+3. **Testigo independiente** — para **75 imágenes** hay instantánea en la
+   [Wayback Machine](https://web.archive.org) (42 archivadas y 33 con copia
+   verificada donde se lee la licencia). Aquí quien da fe de la fecha es un
+   archivo ajeno al proyecto y al repositorio.
+
+El primer nivel protege frente a la corrupción y la edición accidental; el
+segundo, frente a la modificación silenciosa una vez publicado; el tercero es
+el único que no depende de este repositorio en absoluto. Para las imágenes sin
+instantánea de Wayback, la fecha se apoya en el registro propio y en el sellado
+de Git desde la publicación, no en un notario externo: eso se dice tal cual, en
+vez de dar a entender una garantía que no existe.
 
 ## Criterio de licencias
 
